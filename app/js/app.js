@@ -25,7 +25,7 @@ const ic = (k, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" f
 const LOGO = '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 17h20a10 7 0 0 1-20 0z"/><path d="M24 18l6-2"/><path d="M10 13c-1-2 1-3 0-5M14 13c-1-2 1-3 0-5M18 13c-1-2 1-3 0-5"/></svg>';
 const brand = `<div class="brand">${LOGO}<b>PFANNOMENAL</b><span class="stamp">料</span></div>`;
 
-const KAT = { 'Hauptgerichte': '主菜', 'Beilagen': '副菜', 'Suppen': '汁物', 'Salate': '野菜', 'Saucen': 'ソース', 'Backen': '焼', 'Desserts': '甘味', 'Frühstück': '朝食', 'Pizza': 'ピザ', 'Getränke': '飲物', 'Grundrezepte': '基本' };
+const KAT = { 'Hauptgerichte': '主菜', 'Beilagen': '副菜', 'Suppen': '汁物', 'Salate': '野菜', 'Saucen': 'ソース', 'Backen': '焼', 'Desserts': '甘味', 'Frühstück': '朝食', 'Pizza': 'ピザ', 'Getränke': '飲物', 'Brot': 'パン', 'Gewürze': '香', 'Grundrezepte': '基本' };
 const kanji = k => KAT[k] || '料';
 const WT = [['月', 'Mo'], ['火', 'Di'], ['水', 'Mi'], ['木', 'Do'], ['金', 'Fr'], ['土', 'Sa'], ['日', 'So']];
 const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Getränke', 'Sonstiges'];
@@ -56,9 +56,24 @@ function fmt(m, e) {
   if (e === 'g' || e === 'ml') return (m >= 50 ? Math.round(m / 5) * 5 : Math.round(m)) + ' ' + e;
   const r = Math.round(m * 4) / 4, w = Math.floor(r), f = r - w;
   const fr = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[f] || '';
+  const PL = { Tasse: 'Tassen', Dose: 'Dosen', Scheibe: 'Scheiben', Flasche: 'Flaschen' };
+  if (m > 1 && PL[e]) e = PL[e];
   return ((w || !fr ? w : '') + fr + ' ' + e).trim();
 }
-const scaleIng = (z, f) => ({ ...z, menge: z.menge == null ? null : z.menge * f });
+function fmtZ(z, loeffel) {
+  if (z.menge == null) return '';
+  if (z.menge_bis != null) {
+    const e = z.einheit || '';
+    if ((e === 'g' || e === 'ml') && z.menge_bis >= 1000) return `${nf(Math.round(z.menge / 10) / 100)}–${nf(Math.round(z.menge_bis / 10) / 100)} ${e === 'g' ? 'kg' : 'l'}`;
+    return `${fmt(z.menge, '')}–${fmt(z.menge_bis, e)}`.trim();
+  }
+  if (loeffel && z.einheit === 'TL' && z.menge >= 3) {
+    const el = Math.floor(z.menge / 3 + 1e-9), tl = Math.round((z.menge - el * 3) * 4) / 4;
+    return `${el} EL${tl ? ' + ' + fmt(tl, 'TL') : ''}`;
+  }
+  return fmt(z.menge, z.einheit);
+}
+const scaleIng = (z, f) => ({ ...z, menge: z.menge == null ? null : z.menge * f, menge_bis: z.menge_bis == null ? null : z.menge_bis * f });
 
 /* ---------- Toast & Sheet ---------- */
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2200); }
@@ -140,7 +155,9 @@ function vRezept(id) {
   const portKey = 'port.' + id;
   let port = store.get(portKey, r.portionen);
   const note = store.get('note.' + id, '');
-  const rIng = () => r.zutaten.map(z => { const s = scaleIng(z, port / r.portionen); return `<div class="ing"><span>${esc(s.name)}${s.hinweis ? ` <small>${esc(s.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmt(s.menge, s.einheit)}</em></div>`; }).join('');
+  const rIng = () => { let g = null; return r.zutaten.map(z => { const s = scaleIng(z, port / r.portionen); const kopf = s.gruppe && s.gruppe !== g ? `<div class="grp">${esc(s.gruppe)}</div>` : ''; g = s.gruppe || g; return `${kopf}<div class="ing"><span>${esc(s.name)}${s.hinweis ? ` <small>${esc(s.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(s, r.loeffel)}</em></div>`; }).join(''); };
+  const faktor = r.skala === 'faktor', schritt = r.schritt || (faktor ? 0.5 : 1);
+  const portText = p => faktor ? `Rezeptmenge ${nf(p)}×` : r.portion_label ? `${nf(p)} ${r.portion_label}` : p + (p === 1 ? ' Portion' : ' Portionen');
   const pair = (r.passt_dazu || []).map(p => { const t = p.id && byId(p.id); return t ? `<a href="#/rezept/${t.id}"><small>${esc(p.typ)}</small>${esc(t.titel)}</a>` : `<span><small>${esc(p.typ)}</small>${esc(p.name)}</span>`; }).join('');
   const backlinks = R.filter(x => x.id !== id && (x.passt_dazu || []).some(p => p.id === id));
   view().innerHTML = `<div class="wrap">
@@ -155,8 +172,8 @@ function vRezept(id) {
       <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(store.get('pizza', PIZZA0))}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
-    <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${port} Portionen</b><button id="pp" aria-label="Mehr">+</button></div>
-    ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}
+    <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
+    ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
     <div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
     <div class="lbl">Zubereitung <span class="k">作り方</span></div>
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
@@ -167,8 +184,8 @@ function vRezept(id) {
     ${r.originalfoto ? `<div class="lbl">Originalrezept</div><div class="origfoto"><img src="${r.originalfoto}" alt="Originalfoto" loading="lazy"></div>` : ''}
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
   </div>`;
-  const setPort = v => { port = Math.max(1, Math.min(40, v)); store.set(portKey, port); $('#pv').textContent = port + (port === 1 ? ' Portion' : ' Portionen'); $('#ings').innerHTML = rIng(); };
-  if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - 1); $('#pp').onclick = () => setPort(port + 1); }
+  const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); };
+  if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
