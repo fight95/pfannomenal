@@ -1,5 +1,5 @@
 {
- "version": "20261127-221743",
+ "version": "20261127-222250",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2758,8 +2758,8 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/omas-tortenboden.jpg",
+   "thumb": "bilder/rezepte/omas-tortenboden.thumb.jpg"
   },
   {
    "id": "one-pot-pasta",
