@@ -1,5 +1,5 @@
 {
- "version": "20261127-224251",
+ "version": "20261127-224805",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3770,8 +3770,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/rinderrouladen.jpg",
+   "thumb": "bilder/rezepte/rinderrouladen.thumb.jpg"
   },
   {
    "id": "roastbeef-80-grad",
