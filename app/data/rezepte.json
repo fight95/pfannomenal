@@ -1,5 +1,5 @@
 {
- "version": "20261127-211803",
+ "version": "20261127-212242",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -1191,8 +1191,8 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/hefekuchen-pudding-streusel.jpg",
+   "thumb": "bilder/rezepte/hefekuchen-pudding-streusel.thumb.jpg"
   },
   {
    "id": "huehnerfrikassee",
