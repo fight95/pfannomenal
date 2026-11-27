@@ -278,9 +278,9 @@ R.append(rezept('crepes', 'Crêpes', 'Desserts', None, 2, [
     z(200, 'ml', 'Milch'), z(130, 'g', 'Mehl'), z(2, 'Stk.', 'Eier'), z(1, 'Prise', 'Salz'), z(None, '', 'Fett zum Ausbacken')],
     [s('Milch, Mehl, Eier und Salz zu einem glatten, dünnflüssigen Teig verrühren und kurz ruhen lassen.', 15),
      s('Eine Pfanne mit wenig Fett erhitzen, eine kleine Kelle Teig hineingeben und durch Schwenken dünn verteilen.'),
-     s('Backen, bis der Rand sich löst, wenden und kurz fertig backen. Nach Wunsch füllen.')],
+     s('Backen, bis der Rand sich löst, wenden und kurz fertig backen.')],
     tags=['Frühstück', 'Dessert'], quelle={'name': 'Jackys Kochbuch'},
-    tipps=['Füllideen: Zimt und Zucker, Nuss-Nougat-Creme, Marmelade, Bananen oder Apfelmus.', 'Hinweis: Die Füllung aus dem Original fehlt noch.']))
+    tipps=['Die erste Crêpe wird oft nichts, danach hat die Pfanne die richtige Temperatur.']))
 
 R.append(rezept('bananenbrot', 'Einfaches Bananenbrot', 'Backen', 90, 1, [
     z(3, 'Stk.', 'Bananen', 'reif'), z(80, 'ml', 'Öl', 'neutral', abt='Konserven & Vorrat'), z(110, 'g', 'Zucker'), z(2, 'Stk.', 'Eier'),

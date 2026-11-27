@@ -1,5 +1,5 @@
 {
- "version": "20261127-185415",
+ "version": "20261127-193259",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -160,12 +160,11 @@
      "text": "Eine Pfanne mit wenig Fett erhitzen, eine kleine Kelle Teig hineingeben und durch Schwenken dünn verteilen."
     },
     {
-     "text": "Backen, bis der Rand sich löst, wenden und kurz fertig backen. Nach Wunsch füllen."
+     "text": "Backen, bis der Rand sich löst, wenden und kurz fertig backen."
     }
    ],
    "tipps": [
-    "Füllideen: Zimt und Zucker, Nuss-Nougat-Creme, Marmelade, Bananen oder Apfelmus.",
-    "Hinweis: Die Füllung aus dem Original fehlt noch."
+    "Die erste Crêpe wird oft nichts, danach hat die Pfanne die richtige Temperatur."
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
@@ -4121,8 +4120,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/waffelteig-klassisch.jpg",
+   "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg"
   }
  ]
 }
