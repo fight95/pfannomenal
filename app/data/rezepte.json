@@ -1,5 +1,5 @@
 {
- "version": "20261127-221243",
+ "version": "20261127-221743",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2663,8 +2663,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/ofen-haehnchen.jpg",
+   "thumb": "bilder/rezepte/ofen-haehnchen.thumb.jpg"
   },
   {
    "id": "omas-tortenboden",
