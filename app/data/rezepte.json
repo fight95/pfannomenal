@@ -1,5 +1,5 @@
 {
- "version": "20261127-201716",
+ "version": "20261127-202715",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -241,8 +241,8 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/einfache-kekse.jpg",
+   "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg"
   },
   {
    "id": "fladenbrot",
