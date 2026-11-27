@@ -16,6 +16,7 @@ img{display:block;max-width:100%}
 /* Kopf */
 .brand{display:flex;align-items:center;gap:9px;margin-bottom:22px}
 .brand svg{width:30px;height:30px}
+.brand .logo{width:42px;height:42px;border-radius:10px}
 .brand b{font-family:var(--fh);font-weight:var(--fhw);letter-spacing:.16em;font-size:13px}
 .stamp{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;background:var(--hanko);color:#fff;font:500 13px "Noto Serif JP",var(--fh);flex:none}
 .brand .stamp{margin-left:auto}

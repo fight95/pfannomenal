@@ -22,7 +22,7 @@ const P = {
   chev: '<path d="M9 6l6 6-6 6"/>'
 };
 const ic = (k, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${P[k]}</svg>`;
-const LOGO = '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 17h20a10 7 0 0 1-20 0z"/><path d="M24 18l6-2"/><path d="M10 13c-1-2 1-3 0-5M14 13c-1-2 1-3 0-5M18 13c-1-2 1-3 0-5"/></svg>';
+const LOGO = '<img class="logo" src="icons/icon-192.png" alt="">';
 const brand = `<div class="brand">${LOGO}<b>PFANNOMENAL</b><span class="stamp">料</span></div>`;
 
 const KAT = { 'Hauptgerichte': '主菜', 'Beilagen': '副菜', 'Suppen': '汁物', 'Salate': '野菜', 'Saucen': 'ソース', 'Backen': '焼', 'Desserts': '甘味', 'Frühstück': '朝食', 'Pizza': 'ピザ', 'Getränke': '飲物', 'Brot': 'パン', 'Gewürze': '香', 'Grundrezepte': '基本' };
