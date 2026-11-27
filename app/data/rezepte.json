@@ -1,5 +1,5 @@
 {
- "version": "20261127-223831",
+ "version": "20261127-224251",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3549,8 +3549,8 @@
     "kochen": 20,
     "gesamt": 75
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/ramen.jpg",
+   "thumb": "bilder/rezepte/ramen.thumb.jpg"
   },
   {
    "id": "rinderrouladen",
