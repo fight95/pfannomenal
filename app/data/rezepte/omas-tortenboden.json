@@ -12,7 +12,9 @@
   },
   "portionen": 1,
   "zeiten": {
-    "kochen": 32
+    "arbeit": 20,
+    "kochen": 32,
+    "gesamt": 55
   },
   "skala": "faktor",
   "zutaten": [

@@ -76,5 +76,10 @@
       "id": "waffelteig-klassisch"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+  }
 }

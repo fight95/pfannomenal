@@ -78,5 +78,10 @@
     "Stäbchenprobe: Bleibt kein Teig mehr am Holzstäbchen kleben, ist der Kuchen fertig."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 40,
+    "gesamt": 50
+  }
 }

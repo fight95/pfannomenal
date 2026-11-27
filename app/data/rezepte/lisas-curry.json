@@ -75,5 +75,10 @@
     "Currypaste vorsichtig dosieren und nachschärfen, die Schärfe ist je nach Marke sehr unterschiedlich."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 15,
+    "gesamt": 30
+  }
 }

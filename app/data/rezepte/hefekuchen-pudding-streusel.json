@@ -138,5 +138,10 @@
     "Die Butter für die Streusel muss richtig kalt sein, sonst werden sie nicht krümelig."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 32,
+    "gesamt": 120
+  }
 }

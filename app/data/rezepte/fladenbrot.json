@@ -56,5 +56,10 @@
       "id": "linsensuppe-kokos-curry"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 15,
+    "gesamt": 50
+  }
 }

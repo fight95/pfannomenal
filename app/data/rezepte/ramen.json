@@ -162,5 +162,10 @@
     "Die Eier am besten schon am Vortag einlegen, dann werden sie schön würzig."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 45,
+    "kochen": 20,
+    "gesamt": 75
+  }
 }

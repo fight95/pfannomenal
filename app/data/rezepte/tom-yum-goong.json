@@ -176,5 +176,10 @@
     "Galgant, Zitronengras und Kaffirlimettenblätter werden nicht mitgegessen, sie geben nur Aroma."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 25,
+    "kochen": 15,
+    "gesamt": 40
+  }
 }

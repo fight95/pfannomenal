@@ -144,5 +144,10 @@
     "Nach dem Backen 10 Minuten ruhen lassen, dann lässt sie sich sauber schneiden."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 65,
+    "gesamt": 95
+  }
 }

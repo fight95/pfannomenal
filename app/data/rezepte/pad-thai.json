@@ -146,5 +146,10 @@
     "Alles vorher bereitstellen, im Wok geht es dann sehr schnell."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 10,
+    "gesamt": 35
+  }
 }

@@ -93,5 +93,10 @@
       "name": "Apfelmus"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 10,
+    "gesamt": 35
+  }
 }

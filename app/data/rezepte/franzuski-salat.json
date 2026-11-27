@@ -78,5 +78,10 @@
       "name": "Fleischküchle"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 25,
+    "gesamt": 45
+  }
 }

@@ -49,5 +49,9 @@
   ],
   "tipps": [],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+  }
 }

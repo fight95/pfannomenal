@@ -67,5 +67,10 @@
     "Öfter umrühren, damit nichts am Topfboden ansetzt. Ist es zu dick, einen Schuss Brühe nachgießen."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 20
+  }
 }

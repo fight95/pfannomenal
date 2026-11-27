@@ -132,5 +132,10 @@
     "Veits Tipp: Brett und Messer immer wieder ins kochende Wasser tauchen, dann lässt sich der Teig viel leichter schaben."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 45,
+    "gesamt": 80
+  }
 }

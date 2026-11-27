@@ -1,5 +1,5 @@
 {
- "version": "20261127-215244",
+ "version": "20261127-215556",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -104,6 +104,11 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 55,
+    "gesamt": 70
+   },
    "bild": "bilder/rezepte/bananenbrot.jpg",
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg"
   },
@@ -461,6 +466,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 45
+   },
    "bild": "bilder/rezepte/crepes.jpg",
    "thumb": "bilder/rezepte/crepes.thumb.jpg"
   },
@@ -534,6 +544,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 11,
+    "gesamt": 90
+   },
    "bild": "bilder/rezepte/einfache-kekse.jpg",
    "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg"
   },
@@ -596,6 +611,11 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 15,
+    "gesamt": 50
+   },
    "bild": "bilder/rezepte/fladenbrot.jpg",
    "thumb": "bilder/rezepte/fladenbrot.thumb.jpg"
   },
@@ -680,6 +700,11 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 25,
+    "gesamt": 45
+   },
    "bild": "bilder/rezepte/franzuski-salat.jpg",
    "thumb": "bilder/rezepte/franzuski-salat.thumb.jpg"
   },
@@ -786,6 +811,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 10,
+    "gesamt": 25
+   },
    "bild": "bilder/rezepte/fried-rice.jpg",
    "thumb": "bilder/rezepte/fried-rice.thumb.jpg"
   },
@@ -1047,6 +1077,10 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 10,
+    "gesamt": 10
+   },
    "bild": "bilder/rezepte/gurkensalat-omi.jpg",
    "thumb": "bilder/rezepte/gurkensalat-omi.thumb.jpg"
   },
@@ -1191,6 +1225,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 32,
+    "gesamt": 120
+   },
    "bild": "bilder/rezepte/hefekuchen-pudding-streusel.jpg",
    "thumb": "bilder/rezepte/hefekuchen-pudding-streusel.thumb.jpg"
   },
@@ -1449,6 +1488,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 25,
+    "kochen": 60,
+    "gesamt": 85
+   },
    "bild": "bilder/rezepte/kaesekuchen-pauli.jpg",
    "thumb": "bilder/rezepte/kaesekuchen-pauli.thumb.jpg"
   },
@@ -1548,6 +1592,11 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 10,
+    "gesamt": 35
+   },
    "bild": "bilder/rezepte/kaiserschmarrn.jpg",
    "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg"
   },
@@ -1789,6 +1838,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 60,
+    "gesamt": 80
+   },
    "bild": "bilder/rezepte/kuerbiscremesuppe.jpg",
    "thumb": "bilder/rezepte/kuerbiscremesuppe.thumb.jpg"
   },
@@ -1927,6 +1981,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 45,
+    "gesamt": 80
+   },
    "bild": "bilder/rezepte/linsen-mit-spaetzle.jpg",
    "thumb": "bilder/rezepte/linsen-mit-spaetzle.thumb.jpg"
   },
@@ -2148,6 +2207,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 15,
+    "gesamt": 30
+   },
    "bild": "bilder/rezepte/lisas-curry.jpg",
    "thumb": "bilder/rezepte/lisas-curry.thumb.jpg"
   },
@@ -2298,6 +2362,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 65,
+    "gesamt": 95
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -2380,6 +2449,11 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -2443,6 +2517,10 @@
    "tipps": [],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -2498,6 +2576,10 @@
    "tipps": [],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -2598,7 +2680,9 @@
    },
    "portionen": 1,
    "zeiten": {
-    "kochen": 32
+    "arbeit": 20,
+    "kochen": 32,
+    "gesamt": 55
    },
    "skala": "faktor",
    "zutaten": [
@@ -2747,6 +2831,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 20
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -2899,6 +2988,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 10,
+    "gesamt": 35
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -3450,6 +3544,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 45,
+    "kochen": 20,
+    "gesamt": 75
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -4391,6 +4490,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 40,
+    "gesamt": 50
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -4465,6 +4569,10 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -4763,6 +4871,11 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 25,
+    "kochen": 15,
+    "gesamt": 40
+   },
    "bild": "icons/icon-512.png",
    "thumb": "icons/icon-512.png"
   },
@@ -4855,6 +4968,11 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+   },
    "bild": "bilder/rezepte/waffelteig-klassisch.jpg",
    "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg"
   }

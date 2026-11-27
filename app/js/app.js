@@ -19,7 +19,9 @@ const P = {
   print: '<path d="M7 9V3h10v6M7 17H4v-6h16v6h-3M7 14h10v7H7z"/>',
   play: '<path d="M7 4l13 8-13 8z"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   link: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
-  chev: '<path d="M9 6l6 6-6 6"/>'
+  chev: '<path d="M9 6l6 6-6 6"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/>',
+  haus: '<path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M9 20v-5h6v5"/>'
 };
 const ic = (k, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${P[k]}</svg>`;
 const LOGO = '<img class="logo" src="icons/icon-192.png" alt="">';
@@ -94,39 +96,43 @@ function planAdd(date, id, port) { const p = planGet(); (p[date] ||= []).push({ 
 
 /* ---------- Ansichten ---------- */
 const view = () => $('#view');
-const card = (r, i) => `<a class="item" href="#/rezept/${r.id}">${i != null ? `<span class="n">${String(i + 1).padStart(2, '0')}</span>` : ''}${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${zeit(r)} · ${r.portionen} Portionen</small></div></a>`;
+const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r)].filter(Boolean).join(' · ')}</small></div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
+const favs = () => store.get('fav', []);
+const portKurz = r => r.rechner ? '' : r.skala === 'faktor' ? '' : r.portion_label ? '' : r.portionen + (r.portionen === 1 ? ' Portion' : ' Portionen');
 function zeit(r) { const m = r.zeiten?.gesamt; if (!m) return ''; return m >= 60 ? `${Math.floor(m / 60)} Std.${m % 60 ? ' ' + (m % 60) : ''}` : `${m} Min.`; }
 const kats = () => [...new Set(R.map(r => r.kategorie))];
 
 function vStart() {
   const h = new Date().getHours();
   const gruss = h < 11 ? 'Guten Morgen' : h < 17 ? 'Hallo' : 'Guten Abend';
-  const heute = planGet()[iso(new Date())] || [];
-  const vorschlag = heute.length ? byId(heute[0].id) : R[Math.floor(Date.now() / 864e5) % Math.max(R.length, 1)];
+  const heute = (planGet()[iso(new Date())] || []).map(x => byId(x.id)).filter(Boolean);
+  const fav = favs().map(byId).filter(Boolean).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
   view().innerHTML = `<div class="wrap">${brand}
     <div class="sub" style="margin:0 0 4px">${gruss}</div>
     <h1>Was kochen<br>wir heute?</h1>
     <form class="search" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat" autocomplete="off"></form>
-    <div class="tabsrow" id="tabs"><button class="on" data-k="">Alle</button>${kats().map(k => `<button data-k="${esc(k)}">${esc(k)}</button>`).join('')}</div>
-    <div id="res">
-    ${vorschlag ? `<a class="hero" href="#/rezept/${vorschlag.id}"><img src="${vorschlag.bild}" alt=""><div class="cap"><b>${esc(vorschlag.titel)}</b><small>${heute.length ? 'Heute im Plan' : 'Vorschlag'}</small></div></a>` : ''}
-    <div class="lbl">Zuletzt hinzugefügt</div>${R.slice(0, 8).map(card).join('') || '<div class="empty">Noch keine Rezepte.</div>'}
-    </div>
-    <div class="lbl">Register <span class="k">索引</span></div>
+    <div id="res"></div>
+    <div id="home">
+    ${heute.length ? `<div class="lbl" style="margin-top:0">Heute im Plan <span class="k">今日</span></div>${heute.map(card).join('')}` : ''}
+    <div class="lbl" style="${heute.length ? '' : 'margin-top:0'}">Kategorien <span class="k">索引</span></div>
     ${katListe()}
     <a class="cat" href="#/register"><span class="k">全</span><b>Alle Rezepte von A bis Z</b><span class="dots"></span><small>${R.length}</small></a>
     <div class="lbl">Werkzeug <span class="k">道具</span></div>
-    <a class="item" href="#/werkzeug/umrechner"><div><b>Umrechner</b><small>ml ↔ Gramm, Löffel, Tassen, Unzen, °F</small></div><span class="go">${ic('chev')}</span></a>
+    <a class="item tool" href="#/werkzeug/umrechner"><div><b>Umrechner</b><small>ml ↔ Gramm, Löffel, Tassen, Unzen, °F</small></div><span class="go">${ic('chev')}</span></a>
+    <a class="item tool" href="#/werkzeug/pizza"><div><b>Pizzateig-Rechner</b><small>Napoletana oder Romana, Mengen nach pizzapastabros.ch</small></div><span class="go">${ic('chev')}</span></a>
+    <div class="lbl">Favoriten <span class="k">好物</span></div>
+    ${fav.map(card).join('') || `<div class="empty">Noch keine Favoriten. Im Rezept auf „${ic('heart', 13)} Favorit“ tippen.</div>`}
+    </div>
   </div>`;
   const run = () => {
-    const q = $('#q').value.trim().toLowerCase(), k = $('#tabs .on').dataset.k;
-    if (!q && !k) return;
-    const hits = R.filter(r => (!k || r.kategorie === k) && (!q || [r.titel, r.untertitel, ...(r.tags || []), ...r.zutaten.map(z => z.name)].join(' ').toLowerCase().includes(q)));
-    $('#res').innerHTML = `<div class="lbl">${hits.length} ${hits.length === 1 ? 'Rezept' : 'Rezepte'}</div>` + (hits.map(card).join('') || '<div class="empty">Nichts gefunden. Probier eine Zutat, z. B. „Hähnchen“.</div>');
+    const q = $('#q').value.trim().toLowerCase();
+    $('#home').hidden = !!q;
+    if (!q) { $('#res').innerHTML = ''; return; }
+    const hits = R.filter(r => [r.titel, r.untertitel, r.kategorie, ...(r.tags || []), ...r.zutaten.map(z => z.name)].join(' ').toLowerCase().includes(q));
+    $('#res').innerHTML = `<div class="lbl" style="margin-top:0">${hits.length} ${hits.length === 1 ? 'Rezept' : 'Rezepte'}</div>` + (hits.map(card).join('') || '<div class="empty">Nichts gefunden. Probier eine Zutat, z. B. „Hähnchen“.</div>');
   };
-  $('#q').addEventListener('input', () => { if (!$('#q').value && !$('#tabs .on').dataset.k) vStart(); else run(); });
+  $('#q').addEventListener('input', run);
   $('#sf').addEventListener('submit', e => { e.preventDefault(); $('#q').blur(); });
-  $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('#tabs .on').classList.remove('on'); b.classList.add('on'); if (!b.dataset.k && !$('#q').value) vStart(); else run(); });
 }
 
 function katListe() {
@@ -169,6 +175,7 @@ function vRezept(id) {
       <button class="btn red" id="cookBtn">${ic('play', 14)} Kochmodus</button>
       <button class="btn" id="planBtn">${ic('cal', 14)} Einplanen</button>
       <button class="btn" id="listBtn">${ic('cart', 14)} Auf die Liste</button>
+      <button class="btn${favs().includes(id) ? ' on' : ''}" id="favBtn">${ic('heart', 14)} <span>${favs().includes(id) ? 'Favorit' : 'Merken'}</span></button>
       <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(store.get('pizza', PIZZA0))}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
@@ -190,6 +197,7 @@ function vRezept(id) {
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port);
+  $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
   view().querySelectorAll('.timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
 }
 function planPicker(id, port) {
@@ -272,24 +280,42 @@ function sammleListe() {
   });
   return { items: [...map.entries()], titel: [...titel] };
 }
+const VORRAT_STD = /\b(salz|pfeffer|wasser|zucker|öl)\b/i;
+const vKey = x => 'v:' + x.name.toLowerCase();
+function istVorrat(x) {
+  if (x.manual) return false;
+  const v = store.get('vorrat', {})[vKey(x)];
+  return v != null ? !!v : (x.abteilung === 'Gewürze' || VORRAT_STD.test(x.name));
+}
 function vListe() {
-  const { items, titel } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []);
+  const { items, titel } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []), diesmal = store.get('diesmal', {});
   const all = items.map(([k, v]) => ({ key: k, ...v })).concat(manual.map(m => ({ key: 'm:' + m.id, name: m.text, abteilung: m.abteilung || 'Sonstiges', manual: true, mid: m.id })));
-  const groups = ABT.map(a => [a, all.filter(x => x.abteilung === a)]).filter(g => g[1].length);
-  const offen = all.filter(x => !done[x.key]).length;
+  all.forEach(x => { x.vorrat = istVorrat(x); x.kaufen = !x.vorrat || !!diesmal[vKey(x)]; });
+  const liste = all.filter(x => x.kaufen), vorrat = all.filter(x => !x.kaufen);
+  const groups = ABT.map(a => [a, liste.filter(x => x.abteilung === a)]).filter(g => g[1].length);
+  const offen = liste.filter(x => !done[x.key]).length;
+  const menge = x => x.manual || x.menge == null ? '' : x.exakt ? nf(Math.round(x.menge * 100) / 100) + ' ' + x.einheit : fmt(x.menge, x.einheit);
   view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>
     <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
     <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
-    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${x.manual ? '' : x.exakt ? nf(Math.round(x.menge * 100) / 100) + ' ' + x.einheit : fmt(x.menge, x.einheit)}</span></div>`).join('')}`).join('')}
+    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
+    ${vorrat.length ? `<details class="vorrat"><summary><span>Hab ich meist da <span class="k">常備</span></span><small>${vorrat.length} ${vorrat.length === 1 ? 'Zutat' : 'Zutaten'} · kurz prüfen</small></summary>
+      <p class="hint">Steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p>
+      ${vorrat.sort((p, q) => p.name.localeCompare(q.name, 'de')).map(x => `<div class="vrow" data-v="${esc(vKey(x))}"><span class="t">${esc(x.name)}<small>${[...(x.von || [])].map(esc).join(', ')}</small></span><span class="m">${menge(x)}</span><button class="vx" data-v="${esc(vKey(x))}">Nicht mehr Vorrat</button></div>`).join('')}
+    </details>` : ''}
     ${all.length ? `<div style="display:flex;gap:8px;margin-top:22px;flex-wrap:wrap"><button class="btn" id="cl1">Erledigtes ausblenden</button><button class="btn" id="cl2">Liste neu beginnen</button><button class="btn" id="share">Teilen</button></div>` : ''}
   </div>`;
+  const setV = (k, val) => { const v = store.get('vorrat', {}); v[k] = val; store.set('vorrat', v); const d = store.get('diesmal', {}); delete d[k]; store.set('diesmal', d); };
   view().querySelectorAll('.chk').forEach(c => c.onclick = () => { const d = store.get('done', {}); d[c.dataset.k] ? delete d[c.dataset.k] : d[c.dataset.k] = 1; store.set('done', d); vListe(); });
+  view().querySelectorAll('.vh').forEach(b => b.onclick = e => { e.stopPropagation(); setV(b.dataset.v, 1); toast('Kommt ab jetzt unter „Hab ich meist da“'); vListe(); });
+  view().querySelectorAll('.vrow').forEach(r => r.onclick = () => { const d = store.get('diesmal', {}); d[r.dataset.v] = 1; store.set('diesmal', d); toast('Diesmal auf der Liste'); vListe(); });
+  view().querySelectorAll('.vx').forEach(b => b.onclick = e => { e.stopPropagation(); setV(b.dataset.v, 0); toast('Steht ab jetzt immer auf der Liste'); vListe(); });
   $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (!t) return; const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); vListe(); };
   if (all.length) {
     $('#cl1').onclick = () => { const d = store.get('done', {}); store.set('manual', store.get('manual', []).filter(m => !d['m:' + m.id])); vListe(); };
-    $('#cl2').onclick = () => { if (!confirm('Abgehakte Einträge, eigene Einträge und „Auf die Liste“-Rezepte entfernen? Der Wochenplan bleibt.')) return; store.set('done', {}); store.set('manual', []); store.set('extra', []); vListe(); };
+    $('#cl2').onclick = () => { if (!confirm('Abgehakte Einträge, eigene Einträge und „Auf die Liste“-Rezepte entfernen? Der Wochenplan und dein Vorrat bleiben.')) return; store.set('done', {}); store.set('manual', []); store.set('extra', []); store.set('diesmal', {}); vListe(); };
     $('#share').onclick = async () => {
-      const txt = groups.map(([a, xs]) => a + ':\n' + xs.filter(x => !done[x.key]).map(x => `- ${x.name}${x.manual ? '' : ' ' + (x.exakt ? nf(Math.round(x.menge * 100) / 100) + ' ' + x.einheit : fmt(x.menge, x.einheit))}`).join('\n')).join('\n\n');
+      const txt = groups.map(([a, xs]) => a + ':\n' + xs.filter(x => !done[x.key]).map(x => `- ${x.name}${menge(x) ? ' ' + menge(x) : ''}`).join('\n')).join('\n\n');
       if (navigator.share) navigator.share({ title: 'Einkaufsliste', text: txt }).catch(() => { }); else { await navigator.clipboard.writeText(txt); toast('Liste kopiert'); }
     };
   }
@@ -365,6 +391,14 @@ function pizzaBind(root) {
   $('#hy', root).oninput = e => { s[s.typ === 'nap' ? 'h' : 'hr'] = +e.target.value; calc(); };
   calc();
 }
+function vPizza() {
+  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a>
+    <div class="lbl" style="margin-top:0">Werkzeug <span class="k">計算</span></div><h1>Pizzateig-Rechner</h1>
+    <div id="rechner">${pizzaHTML(store.get('pizza', PIZZA0))}</div>
+    <p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>
+    <a class="item tool" href="#/rezept/pizzateig"><div><b>Zum Rezept Pizzateig</b><small>Zubereitung, Tipps, Kochmodus und Einkaufsliste</small></div><span class="go">${ic('chev')}</span></a></div>`;
+  pizzaBind($('#rechner'));
+}
 const seg = (k, opts, v) => `<div class="seg" data-k="${k}">${opts.map(([val, t]) => `<button data-v="${val}" class="${val === v ? 'on' : ''}">${t}</button>`).join('')}</div>`;
 
 /* --- Einheiten-Umrechner --- */
@@ -415,7 +449,7 @@ function route() {
   const h = location.hash || '#/', [, a, b] = h.split('/');
   const tab = { '': 'Start', register: 'Start', kategorie: 'Start', rezept: 'Start', neu: 'Neues Rezept', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
-  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.hash = '#/rezept/pizzateig') }[a || ''] || vStart)();
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => b === 'umrechner' ? vUmrechner() : vPizza() }[a || ''] || vStart)();
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);

@@ -115,5 +115,10 @@
     "Im ausgeschalteten Ofen bei leicht geöffneter Tür abkühlen lassen, dann reißt die Oberfläche weniger."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 25,
+    "kochen": 60,
+    "gesamt": 85
+  }
 }

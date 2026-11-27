@@ -58,5 +58,10 @@
     "Die erste Crêpe wird oft nichts, danach hat die Pfanne die richtige Temperatur."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 45
+  }
 }
