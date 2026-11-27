@@ -1,5 +1,5 @@
 {
- "version": "20261127-224805",
+ "version": "20261127-225304",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3928,8 +3928,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/roastbeef-80-grad.jpg",
+   "thumb": "bilder/rezepte/roastbeef-80-grad.thumb.jpg"
   },
   {
    "id": "rotwein-rosmarin-jus",
