@@ -1,9 +1,13 @@
 {
   "id": "fladenbrot",
-  "titel": "Fladenbrot",
+  "titel": "Yufka-Fladen",
+  "untertitel": "Hauchdünne Pfannenfladen wie für Gyros oder Dürüm",
   "kategorie": "Brot",
   "tags": [
-    "Beilage"
+    "Beilage",
+    "Gyros",
+    "Dürüm",
+    "Wraps"
   ],
   "quelle": {
     "name": "Jackys Kochbuch, S. 75"
@@ -35,14 +39,15 @@
       "timer_min": 15
     },
     {
-      "text": "Kleine Fladen formen und in einer heißen Pfanne ohne Öl braten."
+      "text": "Teig in kleine Kugeln teilen und auf bemehlter Fläche hauchdünn ausrollen. In einer heißen Pfanne ohne Öl braten."
     },
     {
       "text": "Wenden, sobald der Fladen Blasen wirft."
     }
   ],
   "tipps": [
-    "Garlic Naan: fein gewürfelten Knoblauch in den Teig mischen."
+    "Garlic Naan: fein gewürfelten Knoblauch in den Teig mischen.",
+    "Je dünner ausgerollt, desto weicher und biegsamer werden die Fladen. Gebackene Fladen unter einem Küchentuch stapeln, dann bleiben sie weich und lassen sich gut rollen."
   ],
   "passt_dazu": [
     {
