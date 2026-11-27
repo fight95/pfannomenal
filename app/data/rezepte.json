@@ -1,5 +1,5 @@
 {
- "version": "20261127-222750",
+ "version": "20261127-223247",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2993,8 +2993,8 @@
     "kochen": 10,
     "gesamt": 35
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/pad-thai.jpg",
+   "thumb": "bilder/rezepte/pad-thai.thumb.jpg"
   },
   {
    "id": "pho-bo",
