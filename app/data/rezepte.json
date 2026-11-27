@@ -1,5 +1,5 @@
 {
- "version": "20261127-225556",
+ "version": "20261127-225800",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -4389,8 +4389,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/sarma.jpg",
+   "thumb": "bilder/rezepte/sarma.thumb.jpg"
   },
   {
    "id": "sauerteig-broetchen",
