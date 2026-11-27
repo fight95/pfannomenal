@@ -126,13 +126,13 @@ textarea.note{width:100%;min-height:90px;border:1px solid var(--rule2);backgroun
 .seg button.on{background:var(--accent);color:var(--on);font-weight:700}
 .num{display:flex;gap:14px;margin-top:8px}
 .num label{flex:1;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.num input,.num select{width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;font:var(--fhw) 22px var(--fh);padding:6px 0;outline:0;border-radius:0}
+.num input,.num select{width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;font:700 20px var(--fb);padding:6px 0;outline:0;border-radius:0}
 .num select{font-size:16px;font-family:var(--fb);font-weight:500}
 input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 .res{margin-top:16px;border-top:2px solid var(--ink)}
 .res div{display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px solid var(--rule)}
 .res .dots{flex:1;border-bottom:1px dotted var(--rule2)}
-.res b{font-family:var(--fh);font-weight:var(--fhw);font-size:20px}
+.res b{font-family:var(--fb);font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
 .info{font-size:13px;color:var(--muted);line-height:1.55}
 
 /* Neu */

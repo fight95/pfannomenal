@@ -101,7 +101,7 @@ function vStart() {
     ${katListe()}
     <a class="cat" href="#/register"><span class="k">全</span><b>Alle Rezepte von A bis Z</b><span class="dots"></span><small>${R.length}</small></a>
     <div class="lbl">Werkzeug <span class="k">道具</span></div>
-    <a class="item" href="#/werkzeug/umrechner"><div><b>Einheiten umrechnen</b><small>Tassen, Cups, Unzen, Fahrenheit</small></div><span class="go">${ic('chev')}</span></a>
+    <a class="item" href="#/werkzeug/umrechner"><div><b>Umrechner</b><small>ml ↔ Gramm, Löffel, Tassen, Unzen, °F</small></div><span class="go">${ic('chev')}</span></a>
   </div>`;
   const run = () => {
     const q = $('#q').value.trim().toLowerCase(), k = $('#tabs .on').dataset.k;
@@ -351,25 +351,45 @@ function pizzaBind(root) {
 const seg = (k, opts, v) => `<div class="seg" data-k="${k}">${opts.map(([val, t]) => `<button data-v="${val}" class="${val === v ? 'on' : ''}">${t}</button>`).join('')}</div>`;
 
 /* --- Einheiten-Umrechner --- */
-const CUP = { 'Wasser / Milch / Brühe': 240, 'Mehl': 125, 'Zucker': 200, 'Puderzucker': 120, 'Brauner Zucker': 220, 'Butter': 227, 'Reis (roh)': 185, 'Haferflocken': 90, 'Kakao': 100, 'Honig': 340, 'Öl': 218, 'Sahne': 240, 'Gemahlene Nüsse': 100, 'Käse gerieben': 100 };
+// Dichte in g pro ml (Richtwerte, locker eingefüllt bzw. Flüssigkeit bei Raumtemperatur)
+const DICHTE = [
+  ['Flüssig', [['Wasser', 1.00], ['Milch', 1.03], ['Sahne', 1.00], ['Buttermilch', 1.03], ['Joghurt', 1.05], ['Brühe', 1.00], ['Wein', 0.99], ['Öl (Sonnenblume, Raps)', 0.92], ['Olivenöl', 0.91], ['Butter, geschmolzen', 0.91], ['Honig', 1.42], ['Ahornsirup', 1.32], ['Sojasauce', 1.15], ['Essig', 1.01]]],
+  ['Zucker & Süßes', [['Zucker', 0.85], ['Puderzucker', 0.56], ['Brauner Zucker', 0.93], ['Kakaopulver', 0.42], ['Schokotropfen', 0.70]]],
+  ['Mehl & Getreide', [['Mehl (Weizen)', 0.53], ['Vollkornmehl', 0.55], ['Speisestärke', 0.55], ['Grieß', 0.65], ['Haferflocken', 0.38], ['Reis (roh)', 0.85], ['Couscous', 0.75], ['Paniermehl', 0.45], ['Linsen (roh)', 0.85]]],
+  ['Sonstiges', [['Butter, fest', 0.95], ['Salz (fein)', 1.20], ['Gemahlene Mandeln/Nüsse', 0.45], ['Geriebener Käse', 0.40], ['Backpulver', 0.90], ['Trockenhefe', 0.60], ['Rosinen', 0.65]]]
+];
 function vUmrechner() {
+  const st = store.get('umr', { zutat: 'Milch', menge: 250, richtung: 'ml' });
+  const opts = DICHTE.map(([g, xs]) => `<optgroup label="${g}">${xs.map(([n]) => `<option ${n === st.zutat ? 'selected' : ''}>${n}</option>`).join('')}</optgroup>`).join('');
   view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Zurück</a>
-    <div class="lbl" style="margin-top:0">Werkzeug <span class="k">道具</span></div><h1>Einheiten<br>umrechnen</h1>
-    <div class="lbl">Tassen und Löffel</div>
-    <div class="num"><label>Menge<input type="number" step="0.25" id="cm" value="1" inputmode="decimal"></label><label>Einheit<select id="cu"><option value="1">Cup / Tasse</option><option value=".5">½ Cup</option><option value=".25">¼ Cup</option><option value="0.0625">EL (Tbsp)</option><option value="0.0208">TL (tsp)</option></select></label></div>
-    <div class="num"><label style="flex:2">Zutat<select id="ci">${Object.keys(CUP).map(k => `<option>${k}</option>`).join('')}</select></label></div>
-    <div class="res" id="co"></div>
-    <div class="lbl">Gewicht und Temperatur</div>
+    <div class="lbl" style="margin-top:0">Werkzeug <span class="k">道具</span></div><h1>Umrechner</h1>
+    <div class="sub">Milliliter in Gramm und zurück, für die gängigsten Zutaten.</div>
+    <div class="lbl">ml und Gramm <span class="k">換算</span></div>
+    ${seg('richtung', [['ml', 'ml → Gramm'], ['g', 'Gramm → ml']], st.richtung)}
+    <div class="num"><label>Menge<input type="number" id="um" value="${st.menge}" inputmode="decimal" step="any"></label><label style="flex:2">Zutat<select id="uz">${opts}</select></label></div>
+    <div class="res" id="uo"></div>
+    <div class="lbl">Löffel und Tassen</div>
+    <div class="res" id="ul" style="margin-top:0;border-top:0"></div>
+    <div class="lbl">Amerikanische Angaben</div>
     <div class="num"><label>Unzen (oz)<input type="number" id="oz" value="8" inputmode="decimal"></label><label>Pfund (lb)<input type="number" id="lb" value="1" inputmode="decimal"></label><label>°F<input type="number" id="ff" value="350" inputmode="decimal"></label></div>
     <div class="res" id="wo"></div>
-    <p class="info" style="margin-top:16px">US-Cup = 240 ml. Grammangaben pro Tasse sind Richtwerte, locker eingefüllt.</p></div>`;
+    <p class="info" style="margin-top:16px">Richtwerte bei locker eingefülltem Pulver. 1 EL = 15 ml, 1 TL = 5 ml, 1 US-Cup = 240 ml.</p></div>`;
+  const row = (a, b) => `<div><span>${a}</span><span class="dots"></span><b>${b}</b></div>`;
+  const r1 = v => nf(Math.round(v * 10) / 10);
+  const dichte = n => DICHTE.flatMap(([, xs]) => xs).find(([x]) => x === n)[1];
   const c = () => {
-    const m = +$('#cm').value || 0, u = +$('#cu').value, g = CUP[$('#ci').value];
-    const ml = m * u * 240, gr = m * u * g;
-    $('#co').innerHTML = `<div><span>Volumen</span><span class="dots"></span><b>${Math.round(ml)} ml</b></div><div><span>Gewicht</span><span class="dots"></span><b>${Math.round(gr)} g</b></div>`;
-    $('#wo').innerHTML = `<div><span>${nf(+$('#oz').value || 0)} oz</span><span class="dots"></span><b>${Math.round((+$('#oz').value || 0) * 28.35)} g</b></div><div><span>${nf(+$('#lb').value || 0)} lb</span><span class="dots"></span><b>${Math.round((+$('#lb').value || 0) * 453.6)} g</b></div><div><span>${+$('#ff').value || 0} °F</span><span class="dots"></span><b>${Math.round(((+$('#ff').value || 0) - 32) * 5 / 9)} °C</b></div>`;
+    st.menge = +$('#um').value || 0; st.zutat = $('#uz').value; store.set('umr', st);
+    const d = dichte(st.zutat), z = esc(st.zutat);
+    $('#uo').innerHTML = st.richtung === 'ml'
+      ? row(`${nf(st.menge)} ml ${z}`, `${r1(st.menge * d)} g`)
+      : row(`${nf(st.menge)} g ${z}`, `${r1(st.menge / d)} ml`);
+    $('#ul').innerHTML = row(`1 EL ${z}`, `${r1(15 * d)} g`) + row(`1 TL ${z}`, `${r1(5 * d)} g`) + row(`1 Tasse (240 ml) ${z}`, `${Math.round(240 * d)} g`);
+    const oz = +$('#oz').value || 0, lb = +$('#lb').value || 0, f = +$('#ff').value || 0;
+    $('#wo').innerHTML = row(`${nf(oz)} oz`, `${Math.round(oz * 28.35)} g`) + row(`${nf(lb)} lb`, `${Math.round(lb * 453.6)} g`) + row(`${f} °F`, `${Math.round((f - 32) * 5 / 9)} °C`);
   };
-  view().querySelectorAll('input,select').forEach(e => e.oninput = c); c();
+  view().querySelector('.seg').onclick = e => { const b = e.target.closest('button'); if (!b) return; st.richtung = b.dataset.v; view().querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b)); c(); };
+  view().querySelectorAll('input,select').forEach(e => e.oninput = c);
+  c();
 }
 
 /* ---------- Router ---------- */
