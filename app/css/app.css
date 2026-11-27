@@ -198,3 +198,10 @@ input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 .vrow .t{flex:1}.vrow .t small{display:block;font-size:11px}
 .vrow .m{white-space:nowrap}
 .vrow .vx{border:0;background:none;color:var(--muted);font-size:10px;letter-spacing:.08em;text-transform:uppercase;text-decoration:underline;cursor:pointer;flex:none;padding:2px 0 0}
+
+/* Kategorien mit Bild */
+.cat{padding:10px 0}
+.cat .kb{width:56px;height:56px;border-radius:50%;overflow:hidden;flex:none;background:var(--paper);display:flex;align-items:center;justify-content:center;border:1px solid var(--rule)}
+.cat .kb img{width:100%;height:100%;object-fit:cover}
+.cat .kb .kk{font:500 16px "Noto Serif JP",serif;color:var(--hanko);letter-spacing:-.08em;white-space:nowrap}
+.cat .kj{font:500 13px "Noto Serif JP",serif;color:var(--hanko);margin-left:-4px;white-space:nowrap}
