@@ -1,5 +1,5 @@
 {
- "version": "20261127-212242",
+ "version": "20261127-212741",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -1449,8 +1449,8 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/kaesekuchen-pauli.jpg",
+   "thumb": "bilder/rezepte/kaesekuchen-pauli.thumb.jpg"
   },
   {
    "id": "kaiserschmarrn",
