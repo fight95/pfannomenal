@@ -1,5 +1,5 @@
 {
- "version": "20261127-213751",
+ "version": "20261127-214306",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -1927,8 +1927,8 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/linsen-mit-spaetzle.jpg",
+   "thumb": "bilder/rezepte/linsen-mit-spaetzle.thumb.jpg"
   },
   {
    "id": "linsensuppe-kokos-curry",
