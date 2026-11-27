@@ -1,5 +1,5 @@
 {
- "version": "20261127-211212",
+ "version": "20261127-211803",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -1047,8 +1047,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/gurkensalat-omi.jpg",
+   "thumb": "bilder/rezepte/gurkensalat-omi.thumb.jpg"
   },
   {
    "id": "hefekuchen-pudding-streusel",
