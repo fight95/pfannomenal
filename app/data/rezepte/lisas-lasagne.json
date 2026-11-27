@@ -1,0 +1,148 @@
+{
+  "id": "lisas-lasagne",
+  "titel": "Lisas Lasagne",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Fleisch",
+    "Ofen",
+    "Familienrezept"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 35"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 370,
+      "einheit": "g",
+      "name": "Hackfleisch",
+      "abteilung": "Fleisch",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Petersilie",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "Dose",
+      "name": "geschälte Tomaten",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Rotwein",
+      "hinweis": "ein Schuss",
+      "abteilung": "Getränke",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Öl, Salz",
+      "abteilung": "Gewürze",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 350,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal",
+      "gruppe": "Béchamel"
+    },
+    {
+      "menge": 22,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal",
+      "gruppe": "Béchamel"
+    },
+    {
+      "menge": 30,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Béchamel"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer, Muskat",
+      "abteilung": "Gewürze",
+      "gruppe": "Béchamel"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Zitronensaft",
+      "hinweis": "optional",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Béchamel"
+    },
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "Lasagneplatten",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Streukäse",
+      "abteilung": "Kühlregal",
+      "gruppe": "Außerdem"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Öl erhitzen und das Hack anbraten. Petersilie und Zwiebel dazugeben, dann Knoblauch und Tomatenmark mitbraten."
+    },
+    {
+      "text": "Tomaten dazugeben, salzen, einen Schuss Rotwein dazu und köcheln lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Für die Béchamel Butter schmelzen, Mehl einrühren, Milch dazugießen und glatt rühren. Mit Salz, Pfeffer, Muskat und Zitronensaft würzen."
+    },
+    {
+      "text": "Abwechselnd Soße, Platten und Béchamel in eine Form schichten und mit Käse bestreuen."
+    },
+    {
+      "text": "Bei 180 °C backen.",
+      "timer_min": 35
+    }
+  ],
+  "tipps": [
+    "Schichten und Backen ergänzt, im Original nicht notiert.",
+    "Nach dem Backen 10 Minuten ruhen lassen, dann lässt sie sich sauber schneiden."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

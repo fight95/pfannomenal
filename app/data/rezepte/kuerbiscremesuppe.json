@@ -1,0 +1,93 @@
+{
+  "id": "kuerbiscremesuppe",
+  "titel": "Kürbiscremesuppe",
+  "kategorie": "Suppen",
+  "tags": [
+    "Vegetarisch",
+    "Herbst"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 16"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Hokkaido-Kürbis",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Flasche",
+      "name": "Rama Cremefine",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Suppengemüse",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Kartoffeln",
+      "hinweis": "groß",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Lorbeerblätter",
+      "menge_bis": 2,
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Gemüsebrühe",
+      "hinweis": "je nach Wassermenge",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer, Muskat",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Gemüse würfeln. Die Zwiebel mit ca. ¼ vom Kürbis anbraten."
+    },
+    {
+      "text": "Restliches Gemüse dazugeben, gut mit Wasser bedecken und Brühe dazu."
+    },
+    {
+      "text": "Kochen, bis alles weich ist.",
+      "timer_min": 60
+    },
+    {
+      "text": "Pürieren, Cremefine, Lorbeer und Gewürze dazugeben und kurz aufkochen."
+    }
+  ],
+  "tipps": [
+    "Lorbeerblätter vor dem Servieren herausnehmen.",
+    "Hokkaido muss nicht geschält werden, die Schale wird beim Kochen weich."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "bananenbrot",
+  "titel": "Einfaches Bananenbrot",
+  "kategorie": "Backen",
+  "tags": [
+    "Kuchen"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 90"
+  },
+  "portionen": 1,
+  "ergibt": "1 Kastenform.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Bananen",
+      "hinweis": "reif",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 80,
+      "einheit": "ml",
+      "name": "Öl",
+      "hinweis": "neutral",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 110,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "TL",
+      "name": "Backpulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Vanilleschote",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Zimt",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 42,
+      "einheit": "g",
+      "name": "Walnüsse",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Butter",
+      "hinweis": "für die Form",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Bananen zerdrücken und mit allen anderen Zutaten vermengen."
+    },
+    {
+      "text": "In die gefettete Kastenform füllen und bei 180 °C Umluft backen.",
+      "timer_min": 55
+    }
+  ],
+  "tipps": [
+    "Je brauner die Bananen, desto süßer und saftiger wird das Brot."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Variante",
+      "name": "Bananenbrot (Dinkel)"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

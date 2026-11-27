@@ -1,0 +1,80 @@
+{
+  "id": "mamas-waffeln",
+  "titel": "Mamas Waffeln",
+  "kategorie": "Backen",
+  "tags": [
+    "Frühstück",
+    "Waffeln",
+    "leicht"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 66"
+  },
+  "portionen": 1,
+  "ergibt": "Ergibt ca. 11 Waffeln.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 125,
+      "einheit": "g",
+      "name": "Halbfettmargarine",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 40,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 4,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Milch",
+      "hinweis": "0,1 % Fett",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Backpulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Rapsöl",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten zu einem glatten Teig verrühren."
+    },
+    {
+      "text": "Im heißen Waffeleisen goldbraun backen."
+    }
+  ],
+  "tipps": [
+    "Die leichte Variante mit Halbfettmargarine und fettarmer Milch."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Variante",
+      "name": "Waffelteig (klassisch)",
+      "id": "waffelteig-klassisch"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

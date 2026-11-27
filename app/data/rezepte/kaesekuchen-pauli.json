@@ -1,0 +1,119 @@
+{
+  "id": "kaesekuchen-pauli",
+  "titel": "Käsekuchen (Pauli)",
+  "kategorie": "Backen",
+  "tags": [
+    "Kuchen",
+    "Dessert"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 73"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Teig"
+    },
+    {
+      "menge": 125,
+      "einheit": "g",
+      "name": "Rama",
+      "abteilung": "Kühlregal",
+      "gruppe": "Teig"
+    },
+    {
+      "menge": 65,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Teig"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ei",
+      "abteilung": "Kühlregal",
+      "gruppe": "Teig"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Teig"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Backpulver",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Teig"
+    },
+    {
+      "menge": 750,
+      "einheit": "g",
+      "name": "Quark",
+      "abteilung": "Kühlregal",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 5,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Vanillepuddingpulver",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Becher",
+      "name": "Sahne",
+      "hinweis": "geschlagen",
+      "abteilung": "Kühlregal",
+      "gruppe": "Füllung"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Teigzutaten verkneten, in eine gefettete Springform drücken und einen Rand hochziehen."
+    },
+    {
+      "text": "Zucker und Eier schaumig rühren, die übrigen Füllungszutaten langsam dazugeben, zuletzt die Sahne unterheben."
+    },
+    {
+      "text": "Die Füllung auf den Boden geben und bei 150 °C auf der unteren Schiene backen.",
+      "timer_min": 60
+    }
+  ],
+  "tipps": [
+    "Zubereitung des Bodens ergänzt.",
+    "Im ausgeschalteten Ofen bei leicht geöffneter Tür abkühlen lassen, dann reißt die Oberfläche weniger."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

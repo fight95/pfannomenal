@@ -1,0 +1,104 @@
+{
+  "id": "fried-rice",
+  "titel": "Fried Rice",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Asiatisch",
+    "Resteverwertung"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 37"
+  },
+  "portionen": 2,
+  "zutaten": [
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Reis",
+      "hinweis": "am besten vom Vortag",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "menge_bis": 3,
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Möhren",
+      "menge_bis": 4,
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Erbsen",
+      "hinweis": "TK",
+      "abteilung": "Tiefkühl"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Frühlingszwiebeln",
+      "hinweis": "nur das Grüne",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Austernsauce",
+      "menge_bis": 2,
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Sojasoße",
+      "menge_bis": 2,
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Sesamöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Limette",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Eier zu Rührei braten und herausnehmen."
+    },
+    {
+      "text": "Möhren würfeln und nach Wunsch weich dämpfen."
+    },
+    {
+      "text": "Butter zerlassen und den Reis anbraten. Möhren, Erbsen, Ei und Frühlingszwiebeln dazugeben."
+    },
+    {
+      "text": "Mit Austernsauce, Sojasoße und Sesamöl würzen. Ist es zu trocken, einen Schuss Wasser dazugeben."
+    },
+    {
+      "text": "Mit Limette servieren."
+    }
+  ],
+  "tipps": [
+    "Reis vom Vortag ist trockener und wird beim Braten nicht matschig."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

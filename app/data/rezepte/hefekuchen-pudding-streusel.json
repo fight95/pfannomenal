@@ -1,0 +1,142 @@
+{
+  "id": "hefekuchen-pudding-streusel",
+  "titel": "Hefekuchen vom Blech mit Pudding und Streuseln",
+  "kategorie": "Backen",
+  "tags": [
+    "Kuchen",
+    "Dessert"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch"
+  },
+  "portionen": 1,
+  "ergibt": "Ergibt 1 Blech.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Hefeteig"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Hefeteig"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal",
+      "gruppe": "Hefeteig"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Halbfettmargarine",
+      "abteilung": "Kühlregal",
+      "gruppe": "Hefeteig"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Hefe",
+      "abteilung": "Kühlregal",
+      "gruppe": "Hefeteig"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze",
+      "gruppe": "Hefeteig"
+    },
+    {
+      "menge": 2,
+      "einheit": "Pck.",
+      "name": "Puddingpulver",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Pudding"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Milch und Zucker",
+      "hinweis": "laut Packung",
+      "abteilung": "Kühlregal",
+      "gruppe": "Pudding"
+    },
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Streusel"
+    },
+    {
+      "menge": 130,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Streusel"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "kalt",
+      "abteilung": "Kühlregal",
+      "gruppe": "Streusel"
+    },
+    {
+      "menge": 2,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Streusel"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Honig",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Streusel"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Zimt",
+      "abteilung": "Gewürze",
+      "gruppe": "Streusel"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Zucker, Margarine und Salz glatt kneten und zugedeckt gehen lassen.",
+      "timer_min": 45
+    },
+    {
+      "text": "Pudding nach Packung kochen und etwas abkühlen lassen."
+    },
+    {
+      "text": "Die Streuselzutaten krümelig verkneten."
+    },
+    {
+      "text": "Teig aufs gefettete Blech drücken, Pudding daraufstreichen und die Streusel darüber verteilen."
+    },
+    {
+      "text": "Bei 180 °C backen.",
+      "timer_min": 32
+    }
+  ],
+  "tipps": [
+    "Zubereitung und Butter für die Streusel ergänzt, im Original nur Zutaten notiert.",
+    "Die Butter für die Streusel muss richtig kalt sein, sonst werden sie nicht krümelig."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

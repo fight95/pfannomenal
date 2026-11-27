@@ -1,0 +1,53 @@
+{
+  "id": "mango-kokos-smoothie",
+  "titel": "Mango-Kokos-Smoothie",
+  "kategorie": "Getränke",
+  "tags": [
+    "Smoothie"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 111 & 116"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Mango",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Limette",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Tahin",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 750,
+      "einheit": "ml",
+      "name": "Kokoswasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Eiswürfel",
+      "hinweis": "nach Belieben",
+      "abteilung": "Tiefkühl"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles im Mixer fein pürieren."
+    }
+  ],
+  "tipps": [],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "sauerteig-broetchen",
+  "titel": "Sauerteig-Brötchen",
+  "kategorie": "Brot",
+  "tags": [
+    "Sauerteig",
+    "Brötchen"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 107"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "gesamt": 360
+  },
+  "ergibt": "Ca. 8 Brötchen à 100 g.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Mehl",
+      "hinweis": "Type 700",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Wasser",
+      "hinweis": "handwarm",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 12.5,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 10,
+      "einheit": "g",
+      "name": "Sirup",
+      "menge_bis": 15,
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Sauerteig",
+      "hinweis": "aktiv",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Mehl und Wasser 1 Minute auf Stufe 1 kneten und dann ruhen lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Sauerteig dazugeben und 30 Sekunden kneten, dann den Sirup. Nach etwa 2½ Minuten das Salz zugeben, der Teig soll nicht mehr kleben."
+    },
+    {
+      "text": "Nach insgesamt 4½ Minuten den Fenstertest machen: Der Teig muss matt sein, sonst weiterkneten. Weizen braucht ca. 10 Minuten, Dinkel 4–5, Roggen 4."
+    },
+    {
+      "text": "Zur Kugel formen und in einer gefetteten Box bei 30 °C ruhen lassen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Nach 1, 2 und 3 Stunden dehnen und falten, beim zweiten Mal schon die Brötchen formen. Insgesamt dauert es ca. 6 Stunden."
+    },
+    {
+      "text": "Bei 230 °C mit Dampf 10 Minuten backen, dann bei 200 °C weitere 10 Minuten.",
+      "timer_min": 20
+    }
+  ],
+  "tipps": [
+    "Ab dem Formen kann der Teig in den Kühlschrank. Danach 1 Stunde bei Raumtemperatur warten, bevor er in den Ofen kommt.",
+    "Für Dampf eine ofenfeste Schale mit Wasser unten in den Ofen stellen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Vorbereitung",
+      "name": "Sauerteig füttern",
+      "id": "sauerteig-fuettern"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

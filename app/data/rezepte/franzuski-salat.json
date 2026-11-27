@@ -1,0 +1,82 @@
+{
+  "id": "franzuski-salat",
+  "titel": "„Franzuski“-Salat von Jacks Mama",
+  "kategorie": "Salate",
+  "tags": [
+    "Familienrezept",
+    "Kartoffelsalat"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 63"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Kartoffeln",
+      "hinweis": "gekocht",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Eier",
+      "hinweis": "hartgekocht",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Vegeta-Wasser",
+      "hinweis": "warm",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Mayonnaise",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "saure Gurken",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Gurkenwasser",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Kartoffeln und Eier kochen und würfeln."
+    },
+    {
+      "text": "Mit warmem Vegeta-Wasser übergießen."
+    },
+    {
+      "text": "Mayonnaise, saure Gurken, Gurkenwasser, Salz und Pfeffer unterrühren."
+    }
+  ],
+  "tipps": [
+    "Zubereitung teilweise ergänzt, im Original nicht vollständig notiert.",
+    "Mindestens 1 Stunde durchziehen lassen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Fleischküchle"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

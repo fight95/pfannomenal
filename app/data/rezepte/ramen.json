@@ -1,0 +1,166 @@
+{
+  "id": "ramen",
+  "titel": "Ramen",
+  "kategorie": "Suppen",
+  "tags": [
+    "Japanisch",
+    "Fleisch",
+    "Nudeln"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 21"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 750,
+      "einheit": "ml",
+      "name": "Hühnerbrühe",
+      "menge_bis": 1100,
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Brühe"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "rote Misopaste",
+      "menge_bis": 1.5,
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Brühe"
+    },
+    {
+      "menge": 0.25,
+      "einheit": "EL",
+      "name": "dunkle Sojasoße",
+      "menge_bis": 1,
+      "hinweis": "dick, oder Marinade vom Fleisch",
+      "abteilung": "Fleisch",
+      "gruppe": "Brühe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Ramen-Nudeln",
+      "hinweis": "nach Packung",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Brühe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Fleisch",
+      "hinweis": "Hähnchen, Schwein oder Rind",
+      "abteilung": "Fleisch",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Sojasauce",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": 0.25,
+      "einheit": "EL",
+      "name": "Austernsauce",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": 0.25,
+      "einheit": "EL",
+      "name": "Honig",
+      "hinweis": "oder Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Glutamat",
+      "abteilung": "Gewürze",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Ingwer",
+      "hinweis": "gerieben",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Knoblauch",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Fleisch & Marinade"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Mais",
+      "hinweis": "in Butter",
+      "abteilung": "Kühlregal",
+      "gruppe": "Toppings"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Mungbohnensprossen",
+      "hinweis": "angebraten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Toppings"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Eier",
+      "hinweis": "gekocht, in dunkler Sojasauce eingelegt",
+      "abteilung": "Kühlregal",
+      "gruppe": "Toppings"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Frühlingszwiebeln",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Toppings"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Karotte",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Toppings"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Fleisch in der Marinade ziehen lassen, anbraten und in Scheiben schneiden."
+    },
+    {
+      "text": "Eier kochen, schälen und in dunkler Sojasauce einlegen."
+    },
+    {
+      "text": "Brühe erhitzen, Miso und Sojasoße einrühren und abschmecken."
+    },
+    {
+      "text": "Nudeln garen, auf Schüsseln verteilen, heiße Brühe darüber gießen und mit Fleisch und Toppings belegen."
+    }
+  ],
+  "tipps": [
+    "Nudeln und Zubereitung ergänzt, im Original sind nur die Zutaten notiert.",
+    "Die Eier am besten schon am Vortag einlegen, dann werden sie schön würzig."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "tom-yum-goong",
+  "titel": "Tom Yum Goong",
+  "kategorie": "Suppen",
+  "tags": [
+    "Thai",
+    "Fisch",
+    "scharf"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 19"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 7.5,
+      "einheit": "g",
+      "name": "Chilis",
+      "hinweis": "getrocknet",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Chilipaste"
+    },
+    {
+      "menge": 30,
+      "einheit": "g",
+      "name": "Zitronengras",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Chilipaste"
+    },
+    {
+      "menge": 30,
+      "einheit": "g",
+      "name": "Schalotten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Chilipaste"
+    },
+    {
+      "menge": 7.5,
+      "einheit": "g",
+      "name": "Galgant",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Chilipaste"
+    },
+    {
+      "menge": 3.5,
+      "einheit": "g",
+      "name": "Kaffirlimettenblätter",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Chilipaste"
+    },
+    {
+      "menge": 75,
+      "einheit": "g",
+      "name": "Pflanzenöl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Chilipaste"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Garnelen",
+      "abteilung": "Fisch",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Champignons",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Tomaten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel, weiß",
+      "hinweis": "klein, in Spalten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Galgant",
+      "hinweis": "daumengroßes Stück",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Kaffirlimettenblätter",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Knoblauchzehen",
+      "hinweis": "geschält",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Zitronengras",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Chilis",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Zitrone",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Fischsauce, Zucker",
+      "abteilung": "Fisch",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Kondensmilch",
+      "hinweis": "ungesüßt",
+      "abteilung": "Kühlregal",
+      "gruppe": "Suppe"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Koriander",
+      "hinweis": "frisch",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Suppe"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Für die Paste die Zutaten ohne Öl rösten, fein mörsern und dann im Öl kurz anbraten."
+    },
+    {
+      "text": "Einen großen Topf Wasser aufkochen. Galgant in Scheiben, Kaffirlimettenblätter, Knoblauch, Zitronengras und Chilis hineingeben und kochen.",
+      "timer_min": 10
+    },
+    {
+      "text": "Champignons, Tomaten und Zwiebel dazugeben, dann die Garnelen. Chilipaste nach Geschmack einrühren, mit Fischsauce und etwas Zucker würzen und kurz kochen.",
+      "timer_min": 1
+    },
+    {
+      "text": "Abschmecken: Die Suppe soll richtig sauer und salzig sein."
+    },
+    {
+      "text": "Zum Schluss Kondensmilch und Koriander unterrühren."
+    }
+  ],
+  "tipps": [
+    "Aus dem Englischen übersetzt. Für die Suppe stehen im Original keine Mengen.",
+    "Galgant, Zitronengras und Kaffirlimettenblätter werden nicht mitgegessen, sie geben nur Aroma."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

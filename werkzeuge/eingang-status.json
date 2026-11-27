@@ -1,4 +1,41 @@
 {
-  "erledigt": [],
-  "ohne_bild": []
+  "erledigt": [
+    1
+  ],
+  "ohne_bild": [
+    "bananenbrot",
+    "crepes",
+    "einfache-kekse",
+    "fladenbrot",
+    "franzuski-salat",
+    "fried-rice",
+    "gurkensalat-omi",
+    "hefekuchen-pudding-streusel",
+    "kaesekuchen-pauli",
+    "kaiserschmarrn",
+    "kuerbiscremesuppe",
+    "linsen-mit-spaetzle",
+    "linsensuppe-kokos-curry",
+    "lisas-curry",
+    "lisas-lasagne",
+    "mamas-waffeln",
+    "mango-himbeer-smoothie",
+    "mango-kokos-smoothie",
+    "ofen-haehnchen",
+    "omas-tortenboden",
+    "one-pot-pasta",
+    "pad-thai",
+    "pho-bo",
+    "ramen",
+    "rinderrouladen",
+    "roastbeef-80-grad",
+    "sarma",
+    "sauerteig-broetchen",
+    "sauerteig-fuettern",
+    "schoko-tassenkuchen",
+    "senf-honig-dressing",
+    "taco-gewuerz",
+    "tom-yum-goong",
+    "waffelteig-klassisch"
+  ]
 }

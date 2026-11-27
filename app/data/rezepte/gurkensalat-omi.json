@@ -1,0 +1,85 @@
+{
+  "id": "gurkensalat-omi",
+  "titel": "Gurkensalat von Veits Omi",
+  "kategorie": "Salate",
+  "tags": [
+    "Vegetarisch",
+    "Familienrezept"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 44"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Gurke",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zitrone",
+      "hinweis": "Saft",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 37,
+      "einheit": "ml",
+      "name": "Sahne",
+      "menge_bis": 75,
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "hinweis": "mindestens",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Pfeffer",
+      "hinweis": "grob gemahlen, mindestens",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Dill",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Gurke schälen und in dünne Scheiben schneiden."
+    },
+    {
+      "text": "Alle übrigen Zutaten darübergeben, umrühren und „gut ist!“"
+    }
+  ],
+  "tipps": [
+    "Erst kurz vor dem Essen anmachen, sonst zieht die Gurke viel Wasser."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Fleischküchle"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

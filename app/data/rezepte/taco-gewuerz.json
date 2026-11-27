@@ -1,0 +1,114 @@
+{
+  "id": "taco-gewuerz",
+  "titel": "Taco-Gewürz (Nachbau Santa Maria)",
+  "kategorie": "Gewürze",
+  "tags": [
+    "Gewürzmischung",
+    "Mexikanisch"
+  ],
+  "quelle": {
+    "name": "eigenes Rezept"
+  },
+  "portionen": 100,
+  "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+  },
+  "portion_label": "g Mischung",
+  "schritt": 25,
+  "loeffel": true,
+  "ergibt": "28 g Mischung (gut 3 gestrichene EL) reichen für 400–500 g Hackfleisch. Löffel gestrichen, Richtwerte.",
+  "zutaten": [
+    {
+      "menge": 8,
+      "einheit": "TL",
+      "name": "Zwiebelpulver",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 4,
+      "einheit": "TL",
+      "name": "Chilipulver, mild",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 5,
+      "einheit": "TL",
+      "name": "Kreuzkümmel, gemahlen",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 2,
+      "einheit": "TL",
+      "name": "Knoblauchpulver",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 4,
+      "einheit": "TL",
+      "name": "Oregano, getrocknet",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 3,
+      "einheit": "TL",
+      "name": "Salz, fein",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 6,
+      "einheit": "TL",
+      "name": "Traubenzucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "TL",
+      "name": "Kartoffelstärke",
+      "hinweis": "ca. – mit Waage: Rest auf die Gesamtmenge auffüllen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.125,
+      "einheit": "TL",
+      "name": "MSG (Glutamat)",
+      "menge_bis": 0.25,
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Paprikapulver, edelsüß",
+      "hinweis": "ca.",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles gut vermischen und Klumpen zerdrücken."
+    },
+    {
+      "text": "In einem dichten Glas trocken lagern."
+    },
+    {
+      "text": "Zum Anwenden 28 g Mischung (gut 3 gestrichene EL) auf 400–500 g angebratenes Hackfleisch und 100 ml Wasser geben und köcheln lassen.",
+      "timer_min": 5
+    }
+  ],
+  "tipps": [],
+  "passt_dazu": [
+    {
+      "typ": "Gericht",
+      "name": "Tacos"
+    },
+    {
+      "typ": "Gericht",
+      "name": "Nachos"
+    },
+    {
+      "typ": "Gericht",
+      "name": "Burritos mit Hack"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "crepes",
+  "titel": "Crêpes",
+  "kategorie": "Desserts",
+  "tags": [
+    "Frühstück",
+    "Dessert"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch"
+  },
+  "portionen": 2,
+  "zutaten": [
+    {
+      "menge": 200,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 130,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Fett zum Ausbacken",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Milch, Mehl, Eier und Salz zu einem glatten, dünnflüssigen Teig verrühren und kurz ruhen lassen.",
+      "timer_min": 15
+    },
+    {
+      "text": "Eine Pfanne mit wenig Fett erhitzen, eine kleine Kelle Teig hineingeben und durch Schwenken dünn verteilen."
+    },
+    {
+      "text": "Backen, bis der Rand sich löst, wenden und kurz fertig backen. Nach Wunsch füllen."
+    }
+  ],
+  "tipps": [
+    "Füllideen: Zimt und Zucker, Nuss-Nougat-Creme, Marmelade, Bananen oder Apfelmus.",
+    "Hinweis: Die Füllung aus dem Original fehlt noch."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

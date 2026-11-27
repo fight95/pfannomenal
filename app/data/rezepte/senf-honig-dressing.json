@@ -1,0 +1,72 @@
+{
+  "id": "senf-honig-dressing",
+  "titel": "Senf-Honig-Dressing",
+  "kategorie": "Saucen",
+  "tags": [
+    "Dressing",
+    "Vegetarisch"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 59"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 3.5,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Essig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Senf",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Honig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 56,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salatkräuter",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten gut verrühren oder in einem Glas mit Deckel kräftig schütteln."
+    }
+  ],
+  "tipps": [
+    "Senf verbindet Öl und Essig, so trennt sich das Dressing nicht so schnell."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Salat",
+      "name": "Grüner Salat"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

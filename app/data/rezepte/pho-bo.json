@@ -1,0 +1,168 @@
+{
+  "id": "pho-bo",
+  "titel": "Phở Bò",
+  "kategorie": "Suppen",
+  "tags": [
+    "Vietnamesisch",
+    "Fleisch"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 18"
+  },
+  "portionen": 3,
+  "zeiten": {
+    "gesamt": 40
+  },
+  "zutaten": [
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Rinderfilet",
+      "hinweis": "oder Tofu",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Reisbandnudeln",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 22,
+      "einheit": "g",
+      "name": "Ingwer",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Sonnenblumenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Sesamöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "TL",
+      "name": "Sojasauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "TL",
+      "name": "Rohrzucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zimtstange",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Kardamomkapsel",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Sternanis",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Fischsauce",
+      "abteilung": "Fisch"
+    },
+    {
+      "menge": 950,
+      "einheit": "ml",
+      "name": "Rinderbrühe",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Limette",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Frühlingszwiebeln",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Minze",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Koriander",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Mungobohnensprossen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Chili",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Filet trocken tupfen und ins Gefrierfach legen. Nudeln mit kochendem Wasser übergießen. Ingwer in Scheiben, Schalotte und Knoblauch in Streifen schneiden.",
+      "timer_min": 30
+    },
+    {
+      "text": "Beide Öle erhitzen. Schalotte, Ingwer, Knoblauch, Zimt, Kardamom und Sternanis andünsten, den Zucker leicht karamellisieren lassen.",
+      "timer_min": 3
+    },
+    {
+      "text": "Mit Brühe aufgießen und köcheln lassen. Mit Sojasauce abschmecken, durchsieben und heiß halten.",
+      "timer_min": 12
+    },
+    {
+      "text": "Frühlingszwiebeln, Kräuter und Chili schneiden, Sprossen waschen, Limetten halbieren. Schüsseln vorwärmen."
+    },
+    {
+      "text": "Das angefrorene Filet hauchdünn schneiden. Nudeln und Sprossen in die Schüsseln geben, heiße Brühe darüber, das rohe Fleisch hineinlegen."
+    },
+    {
+      "text": "Mit Kräutern, Chili und Fischsauce abschmecken und Limetten dazu reichen."
+    }
+  ],
+  "tipps": [
+    "Der Aufwand lohnt sich, versprochen!",
+    "Durch das Anfrieren lässt sich das Fleisch hauchdünn schneiden. Es gart dann in der heißen Brühe."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

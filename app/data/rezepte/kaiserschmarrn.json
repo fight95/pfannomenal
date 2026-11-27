@@ -1,0 +1,97 @@
+{
+  "id": "kaiserschmarrn",
+  "titel": "Kaiserschmarrn easy",
+  "kategorie": "Desserts",
+  "tags": [
+    "Süß",
+    "Österreichisch"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 105"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "hinweis": "getrennt",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 95,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 95,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Backpulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 30,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "hinweis": "optional",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Butter",
+      "hinweis": "zum Braten",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Puderzucker",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Eigelb mit Milch, Mehl, Salz, Backpulver und Zucker glatt rühren und ruhen lassen.",
+      "timer_min": 10
+    },
+    {
+      "text": "Eiweiß steif schlagen und unterheben."
+    },
+    {
+      "text": "In Butter bei mittlerer Hitze knusprig braten, wenden und in Stücke reißen."
+    },
+    {
+      "text": "Mit Puderzucker bestäuben."
+    }
+  ],
+  "tipps": [
+    "Für die karamellige Note am Ende etwas Zucker über die Stücke streuen und kurz mitbraten."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Apfelmus"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

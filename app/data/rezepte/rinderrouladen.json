@@ -1,0 +1,219 @@
+{
+  "id": "rinderrouladen",
+  "titel": "Klassische Rinderrouladen",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Fleisch",
+    "Schmoren",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "emmikochteinfach.de",
+    "url": "https://emmikochteinfach.de/"
+  },
+  "portionen": 3,
+  "zeiten": {
+    "arbeit": 50,
+    "kochen": 90,
+    "gesamt": 140
+  },
+  "ergibt": "1 Portion = 1½ Rouladen. Soße gegenüber dem Original um ca. 50 % erhöht.",
+  "zutaten": [
+    {
+      "menge": 5,
+      "einheit": "Stk.",
+      "name": "Rinderrouladen",
+      "hinweis": "à ca. 160–200 g, Oberschale",
+      "abteilung": "Fleisch",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": 5,
+      "einheit": "Scheibe",
+      "name": "Speck, durchwachsen",
+      "abteilung": "Fleisch",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": 5,
+      "einheit": "Stk.",
+      "name": "Gewürzgurken",
+      "hinweis": "dick, längs halbiert",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": 10,
+      "einheit": "TL",
+      "name": "Dijon-Senf",
+      "abteilung": "Gewürze",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Schalotten, groß",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Butterschmalz",
+      "hinweis": "zum Anbraten",
+      "abteilung": "Kühlregal",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Küchengarn",
+      "abteilung": "Sonstiges",
+      "gruppe": "Für die Rouladen"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Suppengrün",
+      "hinweis": "Lauch, Möhre, Sellerie, klein geschnitten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Schalotten, groß",
+      "hinweis": "grob geschnitten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 450,
+      "einheit": "ml",
+      "name": "Rotwein, trocken",
+      "hinweis": "oder roter Traubensaft (100 % Direktsaft)",
+      "abteilung": "Getränke",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 450,
+      "einheit": "ml",
+      "name": "Rinderfond",
+      "hinweis": "gute Qualität, z. B. aus dem Glas",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 60,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "eiskalt, gewürfelt",
+      "abteilung": "Kühlregal",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Schnittlauch",
+      "hinweis": "zum Garnieren",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Für die Soße"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze",
+      "gruppe": "Für die Soße"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles schneiden und bereitstellen. Den Ofen auf 160 °C Umluft vorheizen."
+    },
+    {
+      "text": "Rouladen zwischen Frischhaltefolie 0,5–1 cm dünn und gleichmäßig klopfen."
+    },
+    {
+      "text": "Salzen, pfeffern und je 2 TL Senf aufstreichen. Je 1 Scheibe Speck, 1 halbierte Gurke und etwas Schalotte darauflegen."
+    },
+    {
+      "text": "Die Seiten einschlagen, straff aufrollen und mit Küchengarn zu Päckchen binden."
+    },
+    {
+      "text": "Butterschmalz im Bräter stark erhitzen, die Rouladen rundum kräftig anbraten und herausnehmen."
+    },
+    {
+      "text": "Suppengrün, grobe Schalotten, Tomatenmark und Zucker anschwitzen. Rotwein in 3 Portionen angießen und jeweils einkochen lassen.",
+      "timer_min": 5
+    },
+    {
+      "text": "Fond dazugeben und die Rouladen einlegen. Mit Deckel bei 160 °C auf mittlerer Schiene schmoren. Wird die Soße zu dunkel, mehr Flüssigkeit im Blick behalten und gegen Ende den Deckel drauflassen.",
+      "timer_min": 90
+    },
+    {
+      "text": "Garprobe: Noch zäh? Dann weiter schmoren. Danach herausnehmen, Garn entfernen und warm halten.",
+      "timer_min": 20
+    },
+    {
+      "text": "Die Soße durch ein Sieb passieren und einkochen. Vom Herd nehmen, die eiskalte Butter einrühren und abschmecken.",
+      "timer_min": 4
+    },
+    {
+      "text": "Mit Schnittlauch bestreuen und servieren."
+    }
+  ],
+  "tipps": [
+    "Der Fond ist der wichtigste Geschmacksträger, hier nicht sparen.",
+    "Lässt sich vorkochen und einfrieren: im Kühlschrank auftauen, sanft auf dem Herd erwärmen, ggf. etwas Fond dazu."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Kartoffelknödel"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Semmelknödel"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Spätzle"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Rotkohl"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Glasierte Möhren"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Salzkartoffeln"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

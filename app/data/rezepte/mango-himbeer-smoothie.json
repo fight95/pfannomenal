@@ -1,0 +1,61 @@
+{
+  "id": "mango-himbeer-smoothie",
+  "titel": "Mango-Himbeer-Smoothie (120 kcal)",
+  "kategorie": "Getränke",
+  "tags": [
+    "Smoothie",
+    "leicht"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 117"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "Mango",
+      "hinweis": "gefroren",
+      "abteilung": "Tiefkühl"
+    },
+    {
+      "menge": 156,
+      "einheit": "g",
+      "name": "Himbeeren",
+      "hinweis": "gefroren",
+      "abteilung": "Tiefkühl"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "Stk.",
+      "name": "Karotten",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "Stk.",
+      "name": "Zitronen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 3,
+      "einheit": "Glas",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 6,
+      "einheit": "EL",
+      "name": "Xucker",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles im Mixer fein mixen."
+    }
+  ],
+  "tipps": [],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

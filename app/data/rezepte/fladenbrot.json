@@ -1,0 +1,55 @@
+{
+  "id": "fladenbrot",
+  "titel": "Fladenbrot",
+  "kategorie": "Brot",
+  "tags": [
+    "Beilage"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 75"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 225,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 0.75,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles zu einem geschmeidigen Teig verkneten und ruhen lassen.",
+      "timer_min": 15
+    },
+    {
+      "text": "Kleine Fladen formen und in einer heißen Pfanne ohne Öl braten."
+    },
+    {
+      "text": "Wenden, sobald der Fladen Blasen wirft."
+    }
+  ],
+  "tipps": [
+    "Garlic Naan: fein gewürfelten Knoblauch in den Teig mischen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Suppe",
+      "name": "Orientalische Linsensuppe",
+      "id": "linsensuppe-kokos-curry"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

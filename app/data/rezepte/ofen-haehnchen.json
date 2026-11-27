@@ -1,0 +1,81 @@
+{
+  "id": "ofen-haehnchen",
+  "titel": "Ofen-Hähnchen",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Fleisch",
+    "Ofen"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 22"
+  },
+  "portionen": 3,
+  "zeiten": {
+    "gesamt": 120
+  },
+  "zutaten": [
+    {
+      "menge": 6,
+      "einheit": "Stk.",
+      "name": "Hähnchenschlegel",
+      "hinweis": "ca. 2 pro Person",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Gewürze nach Wahl",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Knoblauch",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Karotten",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Zucchini",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Schlegel waschen, trocken tupfen und in eine Auflaufform legen."
+    },
+    {
+      "text": "Mit Öl beträufeln und würzen. Knoblauch, Karotten und Zucchini dazulegen."
+    },
+    {
+      "text": "Bei 150 °C im Ofen garen, zwischendurch evtl. etwas Öl oder Gewürze nachgeben.",
+      "timer_min": 120
+    }
+  ],
+  "tipps": [
+    "Die niedrige Temperatur macht das Fleisch besonders zart. Für knusprige Haut am Ende 10 Minuten auf 220 °C stellen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Backofen-Süßkartoffel"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Couscous (Grundrezept)"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

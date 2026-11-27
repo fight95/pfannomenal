@@ -1,6 +1,497 @@
 {
- "version": "20261127-131106",
+ "version": "20261127-175018",
  "rezepte": [
+  {
+   "id": "bananenbrot",
+   "titel": "Einfaches Bananenbrot",
+   "kategorie": "Backen",
+   "tags": [
+    "Kuchen"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 90"
+   },
+   "portionen": 1,
+   "ergibt": "1 Kastenform.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Bananen",
+     "hinweis": "reif",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 80,
+     "einheit": "ml",
+     "name": "Öl",
+     "hinweis": "neutral",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 110,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "TL",
+     "name": "Backpulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Vanilleschote",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Zimt",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 42,
+     "einheit": "g",
+     "name": "Walnüsse",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Butter",
+     "hinweis": "für die Form",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Bananen zerdrücken und mit allen anderen Zutaten vermengen."
+    },
+    {
+     "text": "In die gefettete Kastenform füllen und bei 180 °C Umluft backen.",
+     "timer_min": 55
+    }
+   ],
+   "tipps": [
+    "Je brauner die Bananen, desto süßer und saftiger wird das Brot."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Variante",
+     "name": "Bananenbrot (Dinkel)"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "crepes",
+   "titel": "Crêpes",
+   "kategorie": "Desserts",
+   "tags": [
+    "Frühstück",
+    "Dessert"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch"
+   },
+   "portionen": 2,
+   "zutaten": [
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 130,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Fett zum Ausbacken",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Milch, Mehl, Eier und Salz zu einem glatten, dünnflüssigen Teig verrühren und kurz ruhen lassen.",
+     "timer_min": 15
+    },
+    {
+     "text": "Eine Pfanne mit wenig Fett erhitzen, eine kleine Kelle Teig hineingeben und durch Schwenken dünn verteilen."
+    },
+    {
+     "text": "Backen, bis der Rand sich löst, wenden und kurz fertig backen. Nach Wunsch füllen."
+    }
+   ],
+   "tipps": [
+    "Füllideen: Zimt und Zucker, Nuss-Nougat-Creme, Marmelade, Bananen oder Apfelmus.",
+    "Hinweis: Die Füllung aus dem Original fehlt noch."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "einfache-kekse",
+   "titel": "Einfache Kekse",
+   "kategorie": "Backen",
+   "tags": [
+    "Kekse"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 84"
+   },
+   "portionen": 1,
+   "ergibt": "Ergibt 6 Kekse.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 125,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 62,
+     "einheit": "g",
+     "name": "Halbfettmargarine",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 37,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 16,
+     "einheit": "g",
+     "name": "Vanillezucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ei",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles zu einem Teig verkneten und kalt stellen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Ausrollen und ausstechen oder mit dem Löffel kleine Kleckse aufs Blech setzen."
+    },
+    {
+     "text": "Bei ca. 180 °C backen.",
+     "timer_min": 11
+    }
+   ],
+   "tipps": [
+    "Backtemperatur und -zeit ergänzt.",
+    "Die Kekse sind fertig, wenn die Ränder leicht goldbraun werden."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "fladenbrot",
+   "titel": "Fladenbrot",
+   "kategorie": "Brot",
+   "tags": [
+    "Beilage"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 75"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 225,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 0.75,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles zu einem geschmeidigen Teig verkneten und ruhen lassen.",
+     "timer_min": 15
+    },
+    {
+     "text": "Kleine Fladen formen und in einer heißen Pfanne ohne Öl braten."
+    },
+    {
+     "text": "Wenden, sobald der Fladen Blasen wirft."
+    }
+   ],
+   "tipps": [
+    "Garlic Naan: fein gewürfelten Knoblauch in den Teig mischen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Suppe",
+     "name": "Orientalische Linsensuppe",
+     "id": "linsensuppe-kokos-curry"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "franzuski-salat",
+   "titel": "„Franzuski“-Salat von Jacks Mama",
+   "kategorie": "Salate",
+   "tags": [
+    "Familienrezept",
+    "Kartoffelsalat"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 63"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Kartoffeln",
+     "hinweis": "gekocht",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Eier",
+     "hinweis": "hartgekocht",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Vegeta-Wasser",
+     "hinweis": "warm",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Mayonnaise",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "saure Gurken",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Gurkenwasser",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Kartoffeln und Eier kochen und würfeln."
+    },
+    {
+     "text": "Mit warmem Vegeta-Wasser übergießen."
+    },
+    {
+     "text": "Mayonnaise, saure Gurken, Gurkenwasser, Salz und Pfeffer unterrühren."
+    }
+   ],
+   "tipps": [
+    "Zubereitung teilweise ergänzt, im Original nicht vollständig notiert.",
+    "Mindestens 1 Stunde durchziehen lassen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Fleischküchle"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "fried-rice",
+   "titel": "Fried Rice",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Asiatisch",
+    "Resteverwertung"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 37"
+   },
+   "portionen": 2,
+   "zutaten": [
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Reis",
+     "hinweis": "am besten vom Vortag",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "menge_bis": 3,
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Möhren",
+     "menge_bis": 4,
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Erbsen",
+     "hinweis": "TK",
+     "abteilung": "Tiefkühl"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Frühlingszwiebeln",
+     "hinweis": "nur das Grüne",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Austernsauce",
+     "menge_bis": 2,
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Sojasoße",
+     "menge_bis": 2,
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Sesamöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Limette",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Eier zu Rührei braten und herausnehmen."
+    },
+    {
+     "text": "Möhren würfeln und nach Wunsch weich dämpfen."
+    },
+    {
+     "text": "Butter zerlassen und den Reis anbraten. Möhren, Erbsen, Ei und Frühlingszwiebeln dazugeben."
+    },
+    {
+     "text": "Mit Austernsauce, Sojasoße und Sesamöl würzen. Ist es zu trocken, einen Schuss Wasser dazugeben."
+    },
+    {
+     "text": "Mit Limette servieren."
+    }
+   ],
+   "tipps": [
+    "Reis vom Vortag ist trockener und wird beim Braten nicht matschig."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
   {
    "id": "gulasch-oma-magda",
    "titel": "Gulasch nach Oma Magda",
@@ -176,6 +667,237 @@
    "thumb": "bilder/rezepte/gulasch-oma-magda.thumb.jpg"
   },
   {
+   "id": "gurkensalat-omi",
+   "titel": "Gurkensalat von Veits Omi",
+   "kategorie": "Salate",
+   "tags": [
+    "Vegetarisch",
+    "Familienrezept"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 44"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Gurke",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zitrone",
+     "hinweis": "Saft",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 37,
+     "einheit": "ml",
+     "name": "Sahne",
+     "menge_bis": 75,
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "hinweis": "mindestens",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Pfeffer",
+     "hinweis": "grob gemahlen, mindestens",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Dill",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Gurke schälen und in dünne Scheiben schneiden."
+    },
+    {
+     "text": "Alle übrigen Zutaten darübergeben, umrühren und „gut ist!“"
+    }
+   ],
+   "tipps": [
+    "Erst kurz vor dem Essen anmachen, sonst zieht die Gurke viel Wasser."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Fleischküchle"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "hefekuchen-pudding-streusel",
+   "titel": "Hefekuchen vom Blech mit Pudding und Streuseln",
+   "kategorie": "Backen",
+   "tags": [
+    "Kuchen",
+    "Dessert"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch"
+   },
+   "portionen": 1,
+   "ergibt": "Ergibt 1 Blech.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Hefeteig"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Hefeteig"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal",
+     "gruppe": "Hefeteig"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Halbfettmargarine",
+     "abteilung": "Kühlregal",
+     "gruppe": "Hefeteig"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Hefe",
+     "abteilung": "Kühlregal",
+     "gruppe": "Hefeteig"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Hefeteig"
+    },
+    {
+     "menge": 2,
+     "einheit": "Pck.",
+     "name": "Puddingpulver",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Pudding"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Milch und Zucker",
+     "hinweis": "laut Packung",
+     "abteilung": "Kühlregal",
+     "gruppe": "Pudding"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Streusel"
+    },
+    {
+     "menge": 130,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Streusel"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "kalt",
+     "abteilung": "Kühlregal",
+     "gruppe": "Streusel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Streusel"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Honig",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Streusel"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Zimt",
+     "abteilung": "Gewürze",
+     "gruppe": "Streusel"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Zucker, Margarine und Salz glatt kneten und zugedeckt gehen lassen.",
+     "timer_min": 45
+    },
+    {
+     "text": "Pudding nach Packung kochen und etwas abkühlen lassen."
+    },
+    {
+     "text": "Die Streuselzutaten krümelig verkneten."
+    },
+    {
+     "text": "Teig aufs gefettete Blech drücken, Pudding daraufstreichen und die Streusel darüber verteilen."
+    },
+    {
+     "text": "Bei 180 °C backen.",
+     "timer_min": 32
+    }
+   ],
+   "tipps": [
+    "Zubereitung und Butter für die Streusel ergänzt, im Original nur Zutaten notiert.",
+    "Die Butter für die Streusel muss richtig kalt sein, sonst werden sie nicht krümelig."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
    "id": "huehnerfrikassee",
    "titel": "Hühnerfrikassee",
    "untertitel": "Schnell, cremig und perfekt für Hähnchenreste",
@@ -313,6 +1035,1601 @@
    "thumb": "bilder/rezepte/huehnerfrikassee.thumb.jpg"
   },
   {
+   "id": "kaesekuchen-pauli",
+   "titel": "Käsekuchen (Pauli)",
+   "kategorie": "Backen",
+   "tags": [
+    "Kuchen",
+    "Dessert"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 73"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Teig"
+    },
+    {
+     "menge": 125,
+     "einheit": "g",
+     "name": "Rama",
+     "abteilung": "Kühlregal",
+     "gruppe": "Teig"
+    },
+    {
+     "menge": 65,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Teig"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ei",
+     "abteilung": "Kühlregal",
+     "gruppe": "Teig"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Teig"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Backpulver",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Teig"
+    },
+    {
+     "menge": 750,
+     "einheit": "g",
+     "name": "Quark",
+     "abteilung": "Kühlregal",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 5,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Vanillepuddingpulver",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Becher",
+     "name": "Sahne",
+     "hinweis": "geschlagen",
+     "abteilung": "Kühlregal",
+     "gruppe": "Füllung"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Teigzutaten verkneten, in eine gefettete Springform drücken und einen Rand hochziehen."
+    },
+    {
+     "text": "Zucker und Eier schaumig rühren, die übrigen Füllungszutaten langsam dazugeben, zuletzt die Sahne unterheben."
+    },
+    {
+     "text": "Die Füllung auf den Boden geben und bei 150 °C auf der unteren Schiene backen.",
+     "timer_min": 60
+    }
+   ],
+   "tipps": [
+    "Zubereitung des Bodens ergänzt.",
+    "Im ausgeschalteten Ofen bei leicht geöffneter Tür abkühlen lassen, dann reißt die Oberfläche weniger."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "kaiserschmarrn",
+   "titel": "Kaiserschmarrn easy",
+   "kategorie": "Desserts",
+   "tags": [
+    "Süß",
+    "Österreichisch"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 105"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "hinweis": "getrennt",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 95,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 95,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Backpulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "hinweis": "optional",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Butter",
+     "hinweis": "zum Braten",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Puderzucker",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Eigelb mit Milch, Mehl, Salz, Backpulver und Zucker glatt rühren und ruhen lassen.",
+     "timer_min": 10
+    },
+    {
+     "text": "Eiweiß steif schlagen und unterheben."
+    },
+    {
+     "text": "In Butter bei mittlerer Hitze knusprig braten, wenden und in Stücke reißen."
+    },
+    {
+     "text": "Mit Puderzucker bestäuben."
+    }
+   ],
+   "tipps": [
+    "Für die karamellige Note am Ende etwas Zucker über die Stücke streuen und kurz mitbraten."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Apfelmus"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "kuerbiscremesuppe",
+   "titel": "Kürbiscremesuppe",
+   "kategorie": "Suppen",
+   "tags": [
+    "Vegetarisch",
+    "Herbst"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 16"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Hokkaido-Kürbis",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Flasche",
+     "name": "Rama Cremefine",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Suppengemüse",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Kartoffeln",
+     "hinweis": "groß",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Lorbeerblätter",
+     "menge_bis": 2,
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Gemüsebrühe",
+     "hinweis": "je nach Wassermenge",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer, Muskat",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Gemüse würfeln. Die Zwiebel mit ca. ¼ vom Kürbis anbraten."
+    },
+    {
+     "text": "Restliches Gemüse dazugeben, gut mit Wasser bedecken und Brühe dazu."
+    },
+    {
+     "text": "Kochen, bis alles weich ist.",
+     "timer_min": 60
+    },
+    {
+     "text": "Pürieren, Cremefine, Lorbeer und Gewürze dazugeben und kurz aufkochen."
+    }
+   ],
+   "tipps": [
+    "Lorbeerblätter vor dem Servieren herausnehmen.",
+    "Hokkaido muss nicht geschält werden, die Schale wird beim Kochen weich."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "linsen-mit-spaetzle",
+   "titel": "Linsen mit Spätzle",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Schwäbisch",
+    "Fleisch",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 27"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "Linsen",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Suppengemüse",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Speckwürfel",
+     "abteilung": "Fleisch",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Brühwürfel",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Essig",
+     "menge_bis": 1.5,
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Wiener Würstchen",
+     "hinweis": "mit Senf",
+     "abteilung": "Fleisch",
+     "gruppe": "Linsen"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Mehlschwitze"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Butter",
+     "abteilung": "Kühlregal",
+     "gruppe": "Mehlschwitze"
+    },
+    {
+     "menge": 185,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Spätzle"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal",
+     "gruppe": "Spätzle"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Spätzle"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "gruppe": "Spätzle"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Zwiebel und Speck anbraten, Suppengemüse dazugeben und mit Brühe ablöschen."
+    },
+    {
+     "text": "Linsen waschen (je nach Sorte vorher einweichen) und dazugeben. Etwa 2 Teile Wasser auf 1 Teil Linsen kochen.",
+     "timer_min": 45
+    },
+    {
+     "text": "15 Minuten vor Ende die Würstchen mitziehen lassen."
+    },
+    {
+     "text": "Mehl in Butter schön braun anschwitzen, in die Linsen rühren und mit Essig abschmecken."
+    },
+    {
+     "text": "Für die Spätzle Mehl, Eier, Salz und Wasser zu einem Teig verrühren, nicht zu flüssig und nicht zu fest. Ruhen lassen und dabei öfter schlagen, bis er Blasen wirft.",
+     "timer_min": 30
+    },
+    {
+     "text": "Teig vom Brett in kochendes Salzwasser schaben. Sobald die Spätzle oben schwimmen, sind sie fertig."
+    }
+   ],
+   "tipps": [
+    "Veits Tipp: Brett und Messer immer wieder ins kochende Wasser tauchen, dann lässt sich der Teig viel leichter schaben."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "linsensuppe-kokos-curry",
+   "titel": "Orientalische Linsensuppe mit Kokosmilch & Curry",
+   "kategorie": "Suppen",
+   "tags": [
+    "Vegetarisch",
+    "Vegan"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 20"
+   },
+   "portionen": 3,
+   "zeiten": {
+    "gesamt": 30
+   },
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ingwer",
+     "hinweis": "frisch",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Möhre",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 110,
+     "einheit": "g",
+     "name": "rote Linsen",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Curry",
+     "menge_bis": 1.5,
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Kreuzkümmel",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Kokosmilch",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Gemüsebrühe",
+     "menge_bis": 375,
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer, Chili",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Limettensaft",
+     "hinweis": "zum Abschmecken",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Petersilie",
+     "hinweis": "optional",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Zwiebel, Knoblauch, Ingwer und Möhre schälen und klein würfeln."
+    },
+    {
+     "text": "In Öl glasig dünsten. Curry, Kreuzkümmel und Tomatenmark kurz mitrösten.",
+     "timer_min": 3
+    },
+    {
+     "text": "Linsen einrühren, mit Kokosmilch und Brühe aufgießen."
+    },
+    {
+     "text": "Köcheln lassen, bis die Linsen weich sind. Nach Wunsch pürieren.",
+     "timer_min": 18
+    },
+    {
+     "text": "Mit Salz, Pfeffer, Chili und Limettensaft abschmecken und mit Kräutern bestreuen."
+    }
+   ],
+   "tipps": [
+    "Variationen: etwas Zimt oder Kurkuma, ein Schuss Sojasauce oder Miso, oder eine Kartoffel bzw. Süßkartoffel mitkochen.",
+    "Rote Linsen müssen nicht eingeweicht werden."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Fladenbrot",
+     "id": "fladenbrot"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "lisas-curry",
+   "titel": "Lisas Curry (asiatisch)",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Vegetarisch",
+    "Asiatisch"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 23"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Gemüse nach Wahl",
+     "hinweis": "z. B. Brokkoli, Bohnen, Paprika, Zucchini",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "name": "Currypaste",
+     "menge_bis": 4.5,
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "Dose",
+     "name": "Kokosmilch",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Sojasoße, Sesamöl",
+     "hinweis": "optional",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Reis oder asiatische Nudeln",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Gemüse klein schneiden und in Öl anbraten."
+    },
+    {
+     "text": "Currypaste dazugeben und kurz mitbraten."
+    },
+    {
+     "text": "Kokosmilch dazugießen und die Paste klümpchenfrei verrühren."
+    },
+    {
+     "text": "Kurz aufkochen, mit Sesamöl, Sojasoße, Salz und Pfeffer würzen. Mit Reis oder Nudeln servieren."
+    }
+   ],
+   "tipps": [
+    "Currypaste vorsichtig dosieren und nachschärfen, die Schärfe ist je nach Marke sehr unterschiedlich."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "lisas-lasagne",
+   "titel": "Lisas Lasagne",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Fleisch",
+    "Ofen",
+    "Familienrezept"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 35"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 370,
+     "einheit": "g",
+     "name": "Hackfleisch",
+     "abteilung": "Fleisch",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Petersilie",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "Dose",
+     "name": "geschälte Tomaten",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Rotwein",
+     "hinweis": "ein Schuss",
+     "abteilung": "Getränke",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Öl, Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 350,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal",
+     "gruppe": "Béchamel"
+    },
+    {
+     "menge": 22,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal",
+     "gruppe": "Béchamel"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Béchamel"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer, Muskat",
+     "abteilung": "Gewürze",
+     "gruppe": "Béchamel"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Zitronensaft",
+     "hinweis": "optional",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Béchamel"
+    },
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "Lasagneplatten",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Streukäse",
+     "abteilung": "Kühlregal",
+     "gruppe": "Außerdem"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Öl erhitzen und das Hack anbraten. Petersilie und Zwiebel dazugeben, dann Knoblauch und Tomatenmark mitbraten."
+    },
+    {
+     "text": "Tomaten dazugeben, salzen, einen Schuss Rotwein dazu und köcheln lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Für die Béchamel Butter schmelzen, Mehl einrühren, Milch dazugießen und glatt rühren. Mit Salz, Pfeffer, Muskat und Zitronensaft würzen."
+    },
+    {
+     "text": "Abwechselnd Soße, Platten und Béchamel in eine Form schichten und mit Käse bestreuen."
+    },
+    {
+     "text": "Bei 180 °C backen.",
+     "timer_min": 35
+    }
+   ],
+   "tipps": [
+    "Schichten und Backen ergänzt, im Original nicht notiert.",
+    "Nach dem Backen 10 Minuten ruhen lassen, dann lässt sie sich sauber schneiden."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "mamas-waffeln",
+   "titel": "Mamas Waffeln",
+   "kategorie": "Backen",
+   "tags": [
+    "Frühstück",
+    "Waffeln",
+    "leicht"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 66"
+   },
+   "portionen": 1,
+   "ergibt": "Ergibt ca. 11 Waffeln.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 125,
+     "einheit": "g",
+     "name": "Halbfettmargarine",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Milch",
+     "hinweis": "0,1 % Fett",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Backpulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Rapsöl",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten zu einem glatten Teig verrühren."
+    },
+    {
+     "text": "Im heißen Waffeleisen goldbraun backen."
+    }
+   ],
+   "tipps": [
+    "Die leichte Variante mit Halbfettmargarine und fettarmer Milch."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Variante",
+     "name": "Waffelteig (klassisch)",
+     "id": "waffelteig-klassisch"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "mango-himbeer-smoothie",
+   "titel": "Mango-Himbeer-Smoothie (120 kcal)",
+   "kategorie": "Getränke",
+   "tags": [
+    "Smoothie",
+    "leicht"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 117"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "Mango",
+     "hinweis": "gefroren",
+     "abteilung": "Tiefkühl"
+    },
+    {
+     "menge": 156,
+     "einheit": "g",
+     "name": "Himbeeren",
+     "hinweis": "gefroren",
+     "abteilung": "Tiefkühl"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "Stk.",
+     "name": "Karotten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "Stk.",
+     "name": "Zitronen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 3,
+     "einheit": "Glas",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 6,
+     "einheit": "EL",
+     "name": "Xucker",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles im Mixer fein mixen."
+    }
+   ],
+   "tipps": [],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "mango-kokos-smoothie",
+   "titel": "Mango-Kokos-Smoothie",
+   "kategorie": "Getränke",
+   "tags": [
+    "Smoothie"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 111 & 116"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Mango",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Limette",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Tahin",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 750,
+     "einheit": "ml",
+     "name": "Kokoswasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Eiswürfel",
+     "hinweis": "nach Belieben",
+     "abteilung": "Tiefkühl"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles im Mixer fein pürieren."
+    }
+   ],
+   "tipps": [],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "ofen-haehnchen",
+   "titel": "Ofen-Hähnchen",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Fleisch",
+    "Ofen"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 22"
+   },
+   "portionen": 3,
+   "zeiten": {
+    "gesamt": 120
+   },
+   "zutaten": [
+    {
+     "menge": 6,
+     "einheit": "Stk.",
+     "name": "Hähnchenschlegel",
+     "hinweis": "ca. 2 pro Person",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Gewürze nach Wahl",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Knoblauch",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Karotten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Zucchini",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Schlegel waschen, trocken tupfen und in eine Auflaufform legen."
+    },
+    {
+     "text": "Mit Öl beträufeln und würzen. Knoblauch, Karotten und Zucchini dazulegen."
+    },
+    {
+     "text": "Bei 150 °C im Ofen garen, zwischendurch evtl. etwas Öl oder Gewürze nachgeben.",
+     "timer_min": 120
+    }
+   ],
+   "tipps": [
+    "Die niedrige Temperatur macht das Fleisch besonders zart. Für knusprige Haut am Ende 10 Minuten auf 220 °C stellen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Backofen-Süßkartoffel"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Couscous (Grundrezept)"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "omas-tortenboden",
+   "titel": "Omas Tortenboden (Biskuit)",
+   "kategorie": "Backen",
+   "tags": [
+    "Biskuit",
+    "Torte",
+    "Familienrezept"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 92"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "kochen": 32
+   },
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 5,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "hinweis": "3 davon getrennt",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Eierlikör",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Puderzucker",
+     "hinweis": "gesiebt",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Mehl",
+     "hinweis": "gesiebt",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Mondamin",
+     "hinweis": "gesiebt",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Backpulver",
+     "hinweis": "gestrichen",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Die Eier (3 davon getrennt) mit Wasser, Eierlikör, Puderzucker und Vanillezucker schaumig schlagen. Die 3 Eiweiß separat steif schlagen."
+    },
+    {
+     "text": "Mehl, Mondamin und Backpulver sieben und unterheben, zuletzt den Eischnee."
+    },
+    {
+     "text": "Eine Springform mit Backpapier auslegen und bei 190 °C auf mittlerer Schiene backen.",
+     "timer_min": 32
+    }
+   ],
+   "tipps": [
+    "Ablauf teilweise ergänzt, im Original sind nur Zutaten und Backzeit notiert.",
+    "Die Ofentür in den ersten 20 Minuten nicht öffnen, sonst fällt der Biskuit zusammen."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "one-pot-pasta",
+   "titel": "One-Pot-Pasta (Chef-Soße)",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Fleisch",
+    "Schnell",
+    "Kinder"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 25"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 120,
+     "einheit": "g",
+     "name": "Nudeln",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Erbsen-Möhren-Mischung",
+     "abteilung": "Tiefkühl"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Frischkäse",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "passierte Tomaten",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 12,
+     "einheit": "Scheibe",
+     "name": "Putenschinken",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Brühe",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten zusammen in einen Topf geben."
+    },
+    {
+     "text": "Unter gelegentlichem Rühren kochen, bis die Nudeln gar sind."
+    }
+   ],
+   "tipps": [
+    "Öfter umrühren, damit nichts am Topfboden ansetzt. Ist es zu dick, einen Schuss Brühe nachgießen."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "pad-thai",
+   "titel": "Pad Thai",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Thai",
+    "Fisch",
+    "Nudeln"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 36"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 45,
+     "einheit": "g",
+     "name": "Tamarinde",
+     "abteilung": "Fleisch",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "name": "Palmzucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 45,
+     "einheit": "g",
+     "name": "Fischsauce",
+     "abteilung": "Fisch",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "name": "Chilisoße",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": 45,
+     "einheit": "g",
+     "name": "Ketchup",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Soße"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Reisnudeln",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Garnelen",
+     "hinweis": "große und getrocknete",
+     "abteilung": "Fisch",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Tofu",
+     "abteilung": "Kühlregal",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Eier",
+     "abteilung": "Kühlregal",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Knoblauch",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Sojasprossen",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Schnittknoblauch",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Chili, Limette",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Reisnudeln in kochend heißem Wasser einweichen, bis sie weich sind, dann abgießen.",
+     "timer_min": 13
+    },
+    {
+     "text": "Die Zutaten für die Soße verrühren."
+    },
+    {
+     "text": "Öl in der Pfanne stark erhitzen und den Knoblauch wenige Sekunden rühren."
+    },
+    {
+     "text": "Garnelen und Tofu kurz braten, dann Soße und Nudeln dazugeben und garen, bis die Nudeln die Soße aufgesogen haben.",
+     "timer_min": 1
+    },
+    {
+     "text": "Ei dazugeben, kurz stocken lassen, dann Sprossen und Schnittknoblauch unterrühren."
+    },
+    {
+     "text": "Mit Limette und Chili servieren."
+    }
+   ],
+   "tipps": [
+    "Aus dem Englischen übersetzt. Für Nudeln und Einlage stehen im Original keine Mengen.",
+    "Alles vorher bereitstellen, im Wok geht es dann sehr schnell."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "pho-bo",
+   "titel": "Phở Bò",
+   "kategorie": "Suppen",
+   "tags": [
+    "Vietnamesisch",
+    "Fleisch"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 18"
+   },
+   "portionen": 3,
+   "zeiten": {
+    "gesamt": 40
+   },
+   "zutaten": [
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Rinderfilet",
+     "hinweis": "oder Tofu",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Reisbandnudeln",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 22,
+     "einheit": "g",
+     "name": "Ingwer",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Sonnenblumenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Sesamöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "name": "Sojasauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "name": "Rohrzucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zimtstange",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Kardamomkapsel",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Sternanis",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Fischsauce",
+     "abteilung": "Fisch"
+    },
+    {
+     "menge": 950,
+     "einheit": "ml",
+     "name": "Rinderbrühe",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Limette",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Frühlingszwiebeln",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Minze",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Koriander",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Mungobohnensprossen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Chili",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Filet trocken tupfen und ins Gefrierfach legen. Nudeln mit kochendem Wasser übergießen. Ingwer in Scheiben, Schalotte und Knoblauch in Streifen schneiden.",
+     "timer_min": 30
+    },
+    {
+     "text": "Beide Öle erhitzen. Schalotte, Ingwer, Knoblauch, Zimt, Kardamom und Sternanis andünsten, den Zucker leicht karamellisieren lassen.",
+     "timer_min": 3
+    },
+    {
+     "text": "Mit Brühe aufgießen und köcheln lassen. Mit Sojasauce abschmecken, durchsieben und heiß halten.",
+     "timer_min": 12
+    },
+    {
+     "text": "Frühlingszwiebeln, Kräuter und Chili schneiden, Sprossen waschen, Limetten halbieren. Schüsseln vorwärmen."
+    },
+    {
+     "text": "Das angefrorene Filet hauchdünn schneiden. Nudeln und Sprossen in die Schüsseln geben, heiße Brühe darüber, das rohe Fleisch hineinlegen."
+    },
+    {
+     "text": "Mit Kräutern, Chili und Fischsauce abschmecken und Limetten dazu reichen."
+    }
+   ],
+   "tipps": [
+    "Der Aufwand lohnt sich, versprochen!",
+    "Durch das Anfrieren lässt sich das Fleisch hauchdünn schneiden. Es gart dann in der heißen Brühe."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
    "id": "pizzateig",
    "titel": "Pizzateig",
    "untertitel": "Napoletana oder Romana vom Blech, mit Teigrechner",
@@ -386,6 +2703,1426 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/pizzateig.jpg",
    "thumb": "bilder/rezepte/pizzateig.thumb.jpg"
+  },
+  {
+   "id": "ramen",
+   "titel": "Ramen",
+   "kategorie": "Suppen",
+   "tags": [
+    "Japanisch",
+    "Fleisch",
+    "Nudeln"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 21"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 750,
+     "einheit": "ml",
+     "name": "Hühnerbrühe",
+     "menge_bis": 1100,
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Brühe"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "rote Misopaste",
+     "menge_bis": 1.5,
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Brühe"
+    },
+    {
+     "menge": 0.25,
+     "einheit": "EL",
+     "name": "dunkle Sojasoße",
+     "menge_bis": 1,
+     "hinweis": "dick, oder Marinade vom Fleisch",
+     "abteilung": "Fleisch",
+     "gruppe": "Brühe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Ramen-Nudeln",
+     "hinweis": "nach Packung",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Brühe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Fleisch",
+     "hinweis": "Hähnchen, Schwein oder Rind",
+     "abteilung": "Fleisch",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Sojasauce",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": 0.25,
+     "einheit": "EL",
+     "name": "Austernsauce",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": 0.25,
+     "einheit": "EL",
+     "name": "Honig",
+     "hinweis": "oder Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Glutamat",
+     "abteilung": "Gewürze",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Ingwer",
+     "hinweis": "gerieben",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Knoblauch",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Fleisch & Marinade"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Mais",
+     "hinweis": "in Butter",
+     "abteilung": "Kühlregal",
+     "gruppe": "Toppings"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Mungbohnensprossen",
+     "hinweis": "angebraten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Toppings"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Eier",
+     "hinweis": "gekocht, in dunkler Sojasauce eingelegt",
+     "abteilung": "Kühlregal",
+     "gruppe": "Toppings"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Frühlingszwiebeln",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Toppings"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Karotte",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Toppings"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Fleisch in der Marinade ziehen lassen, anbraten und in Scheiben schneiden."
+    },
+    {
+     "text": "Eier kochen, schälen und in dunkler Sojasauce einlegen."
+    },
+    {
+     "text": "Brühe erhitzen, Miso und Sojasoße einrühren und abschmecken."
+    },
+    {
+     "text": "Nudeln garen, auf Schüsseln verteilen, heiße Brühe darüber gießen und mit Fleisch und Toppings belegen."
+    }
+   ],
+   "tipps": [
+    "Nudeln und Zubereitung ergänzt, im Original sind nur die Zutaten notiert.",
+    "Die Eier am besten schon am Vortag einlegen, dann werden sie schön würzig."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "rinderrouladen",
+   "titel": "Klassische Rinderrouladen",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Fleisch",
+    "Schmoren",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "emmikochteinfach.de",
+    "url": "https://emmikochteinfach.de/"
+   },
+   "portionen": 3,
+   "zeiten": {
+    "arbeit": 50,
+    "kochen": 90,
+    "gesamt": 140
+   },
+   "ergibt": "1 Portion = 1½ Rouladen. Soße gegenüber dem Original um ca. 50 % erhöht.",
+   "zutaten": [
+    {
+     "menge": 5,
+     "einheit": "Stk.",
+     "name": "Rinderrouladen",
+     "hinweis": "à ca. 160–200 g, Oberschale",
+     "abteilung": "Fleisch",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": 5,
+     "einheit": "Scheibe",
+     "name": "Speck, durchwachsen",
+     "abteilung": "Fleisch",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": 5,
+     "einheit": "Stk.",
+     "name": "Gewürzgurken",
+     "hinweis": "dick, längs halbiert",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": 10,
+     "einheit": "TL",
+     "name": "Dijon-Senf",
+     "abteilung": "Gewürze",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Schalotten, groß",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Butterschmalz",
+     "hinweis": "zum Anbraten",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Küchengarn",
+     "abteilung": "Sonstiges",
+     "gruppe": "Für die Rouladen"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Suppengrün",
+     "hinweis": "Lauch, Möhre, Sellerie, klein geschnitten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Schalotten, groß",
+     "hinweis": "grob geschnitten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 450,
+     "einheit": "ml",
+     "name": "Rotwein, trocken",
+     "hinweis": "oder roter Traubensaft (100 % Direktsaft)",
+     "abteilung": "Getränke",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 450,
+     "einheit": "ml",
+     "name": "Rinderfond",
+     "hinweis": "gute Qualität, z. B. aus dem Glas",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "eiskalt, gewürfelt",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Schnittlauch",
+     "hinweis": "zum Garnieren",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Für die Soße"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze",
+     "gruppe": "Für die Soße"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles schneiden und bereitstellen. Den Ofen auf 160 °C Umluft vorheizen."
+    },
+    {
+     "text": "Rouladen zwischen Frischhaltefolie 0,5–1 cm dünn und gleichmäßig klopfen."
+    },
+    {
+     "text": "Salzen, pfeffern und je 2 TL Senf aufstreichen. Je 1 Scheibe Speck, 1 halbierte Gurke und etwas Schalotte darauflegen."
+    },
+    {
+     "text": "Die Seiten einschlagen, straff aufrollen und mit Küchengarn zu Päckchen binden."
+    },
+    {
+     "text": "Butterschmalz im Bräter stark erhitzen, die Rouladen rundum kräftig anbraten und herausnehmen."
+    },
+    {
+     "text": "Suppengrün, grobe Schalotten, Tomatenmark und Zucker anschwitzen. Rotwein in 3 Portionen angießen und jeweils einkochen lassen.",
+     "timer_min": 5
+    },
+    {
+     "text": "Fond dazugeben und die Rouladen einlegen. Mit Deckel bei 160 °C auf mittlerer Schiene schmoren. Wird die Soße zu dunkel, mehr Flüssigkeit im Blick behalten und gegen Ende den Deckel drauflassen.",
+     "timer_min": 90
+    },
+    {
+     "text": "Garprobe: Noch zäh? Dann weiter schmoren. Danach herausnehmen, Garn entfernen und warm halten.",
+     "timer_min": 20
+    },
+    {
+     "text": "Die Soße durch ein Sieb passieren und einkochen. Vom Herd nehmen, die eiskalte Butter einrühren und abschmecken.",
+     "timer_min": 4
+    },
+    {
+     "text": "Mit Schnittlauch bestreuen und servieren."
+    }
+   ],
+   "tipps": [
+    "Der Fond ist der wichtigste Geschmacksträger, hier nicht sparen.",
+    "Lässt sich vorkochen und einfrieren: im Kühlschrank auftauen, sanft auf dem Herd erwärmen, ggf. etwas Fond dazu."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelknödel"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Semmelknödel"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Spätzle"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Rotkohl"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Glasierte Möhren"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Salzkartoffeln"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "roastbeef-80-grad",
+   "titel": "Roastbeef bei 80 °C",
+   "untertitel": "Niedrigtemperatur, zart, rosa und kaum Arbeit",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Rind",
+    "Niedrigtemperatur",
+    "Festlich",
+    "Gäste",
+    "Low Carb",
+    "Gelingsicher"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (Casado79)",
+    "url": "https://www.chefkoch.de/rezepte/1590431266397184/Roastbeef-bei-80-C.html",
+    "bewertung": "4,8 / 5 (318)"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 150,
+    "gesamt": 165
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 800,
+     "einheit": "g",
+     "name": "Roastbeef",
+     "hinweis": "am Stück",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Butterschmalz",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "hinweis": "gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Rosmarin",
+     "hinweis": "Nadeln gezupft",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Salbeiblätter",
+     "hinweis": "gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk.",
+     "name": "Thymianstiele",
+     "hinweis": "Blättchen gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Senf, scharf",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Öl",
+     "hinweis": "für die Alufolie",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Backofen auf 80 °C Ober-/Unterhitze vorheizen. Fleisch rechtzeitig aus dem Kühlschrank nehmen, damit es nicht eiskalt ist."
+    },
+    {
+     "text": "Butterschmalz in einer Pfanne stark erhitzen und das Roastbeef von allen Seiten kräftig anbraten."
+    },
+    {
+     "text": "Knoblauch, Rosmarin, Salbei und Thymian mit in die Pfanne geben und kurz mitbraten, bis es duftet.",
+     "timer_min": 3
+    },
+    {
+     "text": "Ein Blech mit Alufolie belegen und die Folie dünn einölen, damit nichts festklebt. Fleisch daraufsetzen (nicht einwickeln), erst jetzt salzen und pfeffern, dünn mit Senf einstreichen und die Kräuter aus der Pfanne darauf verteilen."
+    },
+    {
+     "text": "Im Ofen langsam garen. Mit Thermometer: bei ca. 55 °C Kerntemperatur ist es schön rosa.",
+     "timer_min": 150
+    },
+    {
+     "text": "Ofen ausschalten und das Fleisch bei offener Tür kurz ruhen lassen. Dann quer zur Faser in dünne Scheiben schneiden.",
+     "timer_min": 5
+    }
+   ],
+   "tipps": [
+    "Ein Fleischthermometer macht es sicher: um 50 °C eher medium rare, 55 °C rosa, knapp 60 °C rosa ohne Blut. Darüber wird es durch.",
+    "Die Zeit hängt vor allem von der Dicke ab: Leser berichten von 2,5 Std. für 800 g bis 1 kg. Größere Stücke (1,5–3 kg) brauchen deutlich länger, dann unbedingt mit Thermometer arbeiten.",
+    "Das Fleisch liegt nur auf der Folie und wird nicht eingepackt.",
+    "Manche reiben es schon vor dem Anbraten mit Salz und Pfeffer ein. Geröstete, gehackte Walnüsse auf der Senfkruste passen auch gut.",
+    "Ideal für Gäste, weil es kaum Arbeit macht. Reste schmecken kalt als Aufschnitt am nächsten Tag.",
+    "Beim Niedriggaren entsteht kaum Bratensatz. Für eine Sauce den Ansatz aus der Pfanne nutzen oder eine Rotweinreduktion dazu machen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Sauce",
+     "name": "Remoulade (gern mit Kräutern)"
+    },
+    {
+     "typ": "Sauce",
+     "name": "Sauce béarnaise"
+    },
+    {
+     "typ": "Sauce",
+     "name": "Rotweinsauce"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Bohnen im Speckmantel"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Sellerie-Kartoffelpüree"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Knoblauch-Ofenkartoffeln"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Frischer grüner Salat"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "sarma",
+   "titel": "Sarma (Krautwickel) von Mama",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Fleisch",
+    "Balkan",
+    "Familienrezept"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 26"
+   },
+   "portionen": 3,
+   "zeiten": {
+    "gesamt": 90
+   },
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Hackfleisch",
+     "hinweis": "gemischt",
+     "abteilung": "Fleisch",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Tasse",
+     "name": "Reis",
+     "hinweis": "vorher gewaschen",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ei",
+     "abteilung": "Kühlregal",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "hinweis": "gehackt",
+     "abteilung": "Fleisch",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Pfeffer",
+     "abteilung": "Gewürze",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Vegeta",
+     "abteilung": "Gewürze",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Paprikapulver",
+     "abteilung": "Gewürze",
+     "gruppe": "Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Sauerkrautkopf",
+     "hinweis": "ca. 2 kg, aus der Tüte",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Geräuchertes",
+     "hinweis": "z. B. Bauernbratwurst oder Schweinebauch",
+     "abteilung": "Fleisch",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Karotten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Vegeta",
+     "abteilung": "Gewürze",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Außerdem"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Mehl",
+     "hinweis": "zum Binden",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Außerdem"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Das Kraut aus der Tüte nehmen und gut waschen."
+    },
+    {
+     "text": "Alle Zutaten für die Füllung mit der Hand verkneten. Jeweils etwas Masse auf ein Krautblatt legen und fest einrollen."
+    },
+    {
+     "text": "Öl in einen Topf geben, die Wickel einschichten und gut anbraten. Geräuchertes und Karotten dazugeben."
+    },
+    {
+     "text": "Wasser mit Vegeta und Tomatenmark verrühren und die Sarma damit ablöschen. Sie sollen gut bedeckt sein."
+    },
+    {
+     "text": "Aufkochen, dann die Hitze reduzieren und köcheln lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "2–3 Sarma herausnehmen. Etwas Wasser mit Mehl glatt rühren, in die kochende Soße rühren, aufkochen und abschmecken."
+    }
+   ],
+   "tipps": [
+    "Sarma schmeckt aufgewärmt am nächsten Tag noch besser."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelpüree"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Weißbrot"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "sauerteig-broetchen",
+   "titel": "Sauerteig-Brötchen",
+   "kategorie": "Brot",
+   "tags": [
+    "Sauerteig",
+    "Brötchen"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 107"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "gesamt": 360
+   },
+   "ergibt": "Ca. 8 Brötchen à 100 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Mehl",
+     "hinweis": "Type 700",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Wasser",
+     "hinweis": "handwarm",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 12.5,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "name": "Sirup",
+     "menge_bis": 15,
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Sauerteig",
+     "hinweis": "aktiv",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Mehl und Wasser 1 Minute auf Stufe 1 kneten und dann ruhen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Sauerteig dazugeben und 30 Sekunden kneten, dann den Sirup. Nach etwa 2½ Minuten das Salz zugeben, der Teig soll nicht mehr kleben."
+    },
+    {
+     "text": "Nach insgesamt 4½ Minuten den Fenstertest machen: Der Teig muss matt sein, sonst weiterkneten. Weizen braucht ca. 10 Minuten, Dinkel 4–5, Roggen 4."
+    },
+    {
+     "text": "Zur Kugel formen und in einer gefetteten Box bei 30 °C ruhen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Nach 1, 2 und 3 Stunden dehnen und falten, beim zweiten Mal schon die Brötchen formen. Insgesamt dauert es ca. 6 Stunden."
+    },
+    {
+     "text": "Bei 230 °C mit Dampf 10 Minuten backen, dann bei 200 °C weitere 10 Minuten.",
+     "timer_min": 20
+    }
+   ],
+   "tipps": [
+    "Ab dem Formen kann der Teig in den Kühlschrank. Danach 1 Stunde bei Raumtemperatur warten, bevor er in den Ofen kommt.",
+    "Für Dampf eine ofenfeste Schale mit Wasser unten in den Ofen stellen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Vorbereitung",
+     "name": "Sauerteig füttern",
+     "id": "sauerteig-fuettern"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "sauerteig-fuettern",
+   "titel": "Sauerteig füttern",
+   "kategorie": "Brot",
+   "tags": [
+    "Sauerteig",
+    "Grundrezept"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 108"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Sauerteig",
+     "hinweis": "gut gehäuft",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Sauerteig mit dem Wasser gut verrühren, kurz warten und nochmal rühren.",
+     "timer_min": 10
+    },
+    {
+     "text": "Mehl einrühren und mindestens 1 Stunde bei Zimmertemperatur stehen lassen, dann in den Kühlschrank stellen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Einmal pro Woche füttern."
+    }
+   ],
+   "tipps": [],
+   "passt_dazu": [
+    {
+     "typ": "Verwendung",
+     "name": "Sauerteig-Brötchen",
+     "id": "sauerteig-broetchen"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "schoko-tassenkuchen",
+   "titel": "Schoko-Tassenkuchen",
+   "kategorie": "Backen",
+   "tags": [
+    "Dessert",
+    "Kuchen",
+    "Schokolade"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 96"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "Tasse",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.75,
+     "einheit": "Tasse",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.75,
+     "einheit": "Tasse",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Tasse",
+     "name": "Kakaopulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Backpulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Tasse",
+     "name": "Milch",
+     "hinweis": "warm",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Tasse",
+     "name": "Schokostückchen und Nüsse",
+     "hinweis": "nach Wahl",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten zu einem Teig vermengen und in eine gefettete Form füllen."
+    },
+    {
+     "text": "Bei 200 °C backen.",
+     "timer_min": 40
+    }
+   ],
+   "tipps": [
+    "Eine Tasse für alles nehmen, dann stimmen die Verhältnisse. Gemeint ist eine normale Kaffeetasse (ca. 200–240 ml).",
+    "Stäbchenprobe: Bleibt kein Teig mehr am Holzstäbchen kleben, ist der Kuchen fertig."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "senf-honig-dressing",
+   "titel": "Senf-Honig-Dressing",
+   "kategorie": "Saucen",
+   "tags": [
+    "Dressing",
+    "Vegetarisch"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 59"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 3.5,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Essig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Senf",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "EL",
+     "name": "Honig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 56,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salatkräuter",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten gut verrühren oder in einem Glas mit Deckel kräftig schütteln."
+    }
+   ],
+   "tipps": [
+    "Senf verbindet Öl und Essig, so trennt sich das Dressing nicht so schnell."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Salat",
+     "name": "Grüner Salat"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "taco-gewuerz",
+   "titel": "Taco-Gewürz (Nachbau Santa Maria)",
+   "kategorie": "Gewürze",
+   "tags": [
+    "Gewürzmischung",
+    "Mexikanisch"
+   ],
+   "quelle": {
+    "name": "eigenes Rezept"
+   },
+   "portionen": 100,
+   "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+   },
+   "portion_label": "g Mischung",
+   "schritt": 25,
+   "loeffel": true,
+   "ergibt": "28 g Mischung (gut 3 gestrichene EL) reichen für 400–500 g Hackfleisch. Löffel gestrichen, Richtwerte.",
+   "zutaten": [
+    {
+     "menge": 8,
+     "einheit": "TL",
+     "name": "Zwiebelpulver",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 4,
+     "einheit": "TL",
+     "name": "Chilipulver, mild",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 5,
+     "einheit": "TL",
+     "name": "Kreuzkümmel, gemahlen",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "name": "Knoblauchpulver",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 4,
+     "einheit": "TL",
+     "name": "Oregano, getrocknet",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 3,
+     "einheit": "TL",
+     "name": "Salz, fein",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 6,
+     "einheit": "TL",
+     "name": "Traubenzucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "TL",
+     "name": "Kartoffelstärke",
+     "hinweis": "ca. – mit Waage: Rest auf die Gesamtmenge auffüllen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.125,
+     "einheit": "TL",
+     "name": "MSG (Glutamat)",
+     "menge_bis": 0.25,
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Paprikapulver, edelsüß",
+     "hinweis": "ca.",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles gut vermischen und Klumpen zerdrücken."
+    },
+    {
+     "text": "In einem dichten Glas trocken lagern."
+    },
+    {
+     "text": "Zum Anwenden 28 g Mischung (gut 3 gestrichene EL) auf 400–500 g angebratenes Hackfleisch und 100 ml Wasser geben und köcheln lassen.",
+     "timer_min": 5
+    }
+   ],
+   "tipps": [],
+   "passt_dazu": [
+    {
+     "typ": "Gericht",
+     "name": "Tacos"
+    },
+    {
+     "typ": "Gericht",
+     "name": "Nachos"
+    },
+    {
+     "typ": "Gericht",
+     "name": "Burritos mit Hack"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "tom-yum-goong",
+   "titel": "Tom Yum Goong",
+   "kategorie": "Suppen",
+   "tags": [
+    "Thai",
+    "Fisch",
+    "scharf"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 19"
+   },
+   "portionen": 3,
+   "zutaten": [
+    {
+     "menge": 7.5,
+     "einheit": "g",
+     "name": "Chilis",
+     "hinweis": "getrocknet",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Chilipaste"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "name": "Zitronengras",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Chilipaste"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "name": "Schalotten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Chilipaste"
+    },
+    {
+     "menge": 7.5,
+     "einheit": "g",
+     "name": "Galgant",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Chilipaste"
+    },
+    {
+     "menge": 3.5,
+     "einheit": "g",
+     "name": "Kaffirlimettenblätter",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Chilipaste"
+    },
+    {
+     "menge": 75,
+     "einheit": "g",
+     "name": "Pflanzenöl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Chilipaste"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Garnelen",
+     "abteilung": "Fisch",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Champignons",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Tomaten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel, weiß",
+     "hinweis": "klein, in Spalten",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Galgant",
+     "hinweis": "daumengroßes Stück",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Kaffirlimettenblätter",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Knoblauchzehen",
+     "hinweis": "geschält",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Zitronengras",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Chilis",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Zitrone",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Fischsauce, Zucker",
+     "abteilung": "Fisch",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Kondensmilch",
+     "hinweis": "ungesüßt",
+     "abteilung": "Kühlregal",
+     "gruppe": "Suppe"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Koriander",
+     "hinweis": "frisch",
+     "abteilung": "Obst & Gemüse",
+     "gruppe": "Suppe"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Für die Paste die Zutaten ohne Öl rösten, fein mörsern und dann im Öl kurz anbraten."
+    },
+    {
+     "text": "Einen großen Topf Wasser aufkochen. Galgant in Scheiben, Kaffirlimettenblätter, Knoblauch, Zitronengras und Chilis hineingeben und kochen.",
+     "timer_min": 10
+    },
+    {
+     "text": "Champignons, Tomaten und Zwiebel dazugeben, dann die Garnelen. Chilipaste nach Geschmack einrühren, mit Fischsauce und etwas Zucker würzen und kurz kochen.",
+     "timer_min": 1
+    },
+    {
+     "text": "Abschmecken: Die Suppe soll richtig sauer und salzig sein."
+    },
+    {
+     "text": "Zum Schluss Kondensmilch und Koriander unterrühren."
+    }
+   ],
+   "tipps": [
+    "Aus dem Englischen übersetzt. Für die Suppe stehen im Original keine Mengen.",
+    "Galgant, Zitronengras und Kaffirlimettenblätter werden nicht mitgegessen, sie geben nur Aroma."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "waffelteig-klassisch",
+   "titel": "Waffelteig (klassisch)",
+   "kategorie": "Backen",
+   "tags": [
+    "Frühstück",
+    "Waffeln"
+   ],
+   "quelle": {
+    "name": "Jackys Kochbuch, S. 80"
+   },
+   "portionen": 1,
+   "ergibt": "Ergibt 8 Waffeln.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 185,
+     "einheit": "g",
+     "name": "Margarine oder Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 112,
+     "einheit": "g",
+     "name": "Zucker",
+     "hinweis": "oder Xlight",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 375,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "TL",
+     "name": "Backpulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Milch oder Sojamilch",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten zu einem glatten Teig verrühren."
+    },
+    {
+     "text": "Im heißen, leicht gefetteten Waffeleisen goldbraun ausbacken."
+    }
+   ],
+   "tipps": [
+    "Weiche Butter oder Margarine lässt sich viel leichter unterrühren.",
+    "Den Teig 10 Minuten ruhen lassen, dann werden die Waffeln lockerer."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Variante",
+     "name": "Skyr-Waffeln"
+    },
+    {
+     "typ": "Variante",
+     "name": "Mamas Waffeln",
+     "id": "mamas-waffeln"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
   }
  ]
 }

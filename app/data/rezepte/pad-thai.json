@@ -1,0 +1,150 @@
+{
+  "id": "pad-thai",
+  "titel": "Pad Thai",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Thai",
+    "Fisch",
+    "Nudeln"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 36"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 45,
+      "einheit": "g",
+      "name": "Tamarinde",
+      "abteilung": "Fleisch",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 15,
+      "einheit": "g",
+      "name": "Palmzucker",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 45,
+      "einheit": "g",
+      "name": "Fischsauce",
+      "abteilung": "Fisch",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 15,
+      "einheit": "g",
+      "name": "Chilisoße",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": 45,
+      "einheit": "g",
+      "name": "Ketchup",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz",
+      "abteilung": "Gewürze",
+      "gruppe": "Soße"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Reisnudeln",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Garnelen",
+      "hinweis": "große und getrocknete",
+      "abteilung": "Fisch",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Tofu",
+      "abteilung": "Kühlregal",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Eier",
+      "abteilung": "Kühlregal",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Knoblauch",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Sojasprossen",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Schnittknoblauch",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Chili, Limette",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Reisnudeln in kochend heißem Wasser einweichen, bis sie weich sind, dann abgießen.",
+      "timer_min": 13
+    },
+    {
+      "text": "Die Zutaten für die Soße verrühren."
+    },
+    {
+      "text": "Öl in der Pfanne stark erhitzen und den Knoblauch wenige Sekunden rühren."
+    },
+    {
+      "text": "Garnelen und Tofu kurz braten, dann Soße und Nudeln dazugeben und garen, bis die Nudeln die Soße aufgesogen haben.",
+      "timer_min": 1
+    },
+    {
+      "text": "Ei dazugeben, kurz stocken lassen, dann Sprossen und Schnittknoblauch unterrühren."
+    },
+    {
+      "text": "Mit Limette und Chili servieren."
+    }
+  ],
+  "tipps": [
+    "Aus dem Englischen übersetzt. Für Nudeln und Einlage stehen im Original keine Mengen.",
+    "Alles vorher bereitstellen, im Wok geht es dann sehr schnell."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

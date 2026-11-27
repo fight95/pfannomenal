@@ -1,0 +1,71 @@
+{
+  "id": "one-pot-pasta",
+  "titel": "One-Pot-Pasta (Chef-Soße)",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Fleisch",
+    "Schnell",
+    "Kinder"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 25"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 120,
+      "einheit": "g",
+      "name": "Nudeln",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Erbsen-Möhren-Mischung",
+      "abteilung": "Tiefkühl"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Frischkäse",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "passierte Tomaten",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 12,
+      "einheit": "Scheibe",
+      "name": "Putenschinken",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Brühe",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten zusammen in einen Topf geben."
+    },
+    {
+      "text": "Unter gelegentlichem Rühren kochen, bis die Nudeln gar sind."
+    }
+  ],
+  "tipps": [
+    "Öfter umrühren, damit nichts am Topfboden ansetzt. Ist es zu dick, einen Schuss Brühe nachgießen."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

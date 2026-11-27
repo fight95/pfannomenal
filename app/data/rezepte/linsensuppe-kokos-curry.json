@@ -1,0 +1,138 @@
+{
+  "id": "linsensuppe-kokos-curry",
+  "titel": "Orientalische Linsensuppe mit Kokosmilch & Curry",
+  "kategorie": "Suppen",
+  "tags": [
+    "Vegetarisch",
+    "Vegan"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 20"
+  },
+  "portionen": 3,
+  "zeiten": {
+    "gesamt": 30
+  },
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ingwer",
+      "hinweis": "frisch",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Möhre",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 110,
+      "einheit": "g",
+      "name": "rote Linsen",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Curry",
+      "menge_bis": 1.5,
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Kreuzkümmel",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Kokosmilch",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Gemüsebrühe",
+      "menge_bis": 375,
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer, Chili",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Limettensaft",
+      "hinweis": "zum Abschmecken",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Petersilie",
+      "hinweis": "optional",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Zwiebel, Knoblauch, Ingwer und Möhre schälen und klein würfeln."
+    },
+    {
+      "text": "In Öl glasig dünsten. Curry, Kreuzkümmel und Tomatenmark kurz mitrösten.",
+      "timer_min": 3
+    },
+    {
+      "text": "Linsen einrühren, mit Kokosmilch und Brühe aufgießen."
+    },
+    {
+      "text": "Köcheln lassen, bis die Linsen weich sind. Nach Wunsch pürieren.",
+      "timer_min": 18
+    },
+    {
+      "text": "Mit Salz, Pfeffer, Chili und Limettensaft abschmecken und mit Kräutern bestreuen."
+    }
+  ],
+  "tipps": [
+    "Variationen: etwas Zimt oder Kurkuma, ein Schuss Sojasauce oder Miso, oder eine Kartoffel bzw. Süßkartoffel mitkochen.",
+    "Rote Linsen müssen nicht eingeweicht werden."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Fladenbrot",
+      "id": "fladenbrot"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

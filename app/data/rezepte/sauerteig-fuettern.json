@@ -1,0 +1,57 @@
+{
+  "id": "sauerteig-fuettern",
+  "titel": "Sauerteig füttern",
+  "kategorie": "Brot",
+  "tags": [
+    "Sauerteig",
+    "Grundrezept"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 108"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Sauerteig",
+      "hinweis": "gut gehäuft",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 60,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 60,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Sauerteig mit dem Wasser gut verrühren, kurz warten und nochmal rühren.",
+      "timer_min": 10
+    },
+    {
+      "text": "Mehl einrühren und mindestens 1 Stunde bei Zimmertemperatur stehen lassen, dann in den Kühlschrank stellen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Einmal pro Woche füttern."
+    }
+  ],
+  "tipps": [],
+  "passt_dazu": [
+    {
+      "typ": "Verwendung",
+      "name": "Sauerteig-Brötchen",
+      "id": "sauerteig-broetchen"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

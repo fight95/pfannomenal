@@ -1,0 +1,136 @@
+{
+  "id": "linsen-mit-spaetzle",
+  "titel": "Linsen mit Spätzle",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Schwäbisch",
+    "Fleisch",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 27"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "Linsen",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Suppengemüse",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Speckwürfel",
+      "abteilung": "Fleisch",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Brühwürfel",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Essig",
+      "menge_bis": 1.5,
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Wiener Würstchen",
+      "hinweis": "mit Senf",
+      "abteilung": "Fleisch",
+      "gruppe": "Linsen"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Mehlschwitze"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Butter",
+      "abteilung": "Kühlregal",
+      "gruppe": "Mehlschwitze"
+    },
+    {
+      "menge": 185,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Spätzle"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal",
+      "gruppe": "Spätzle"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze",
+      "gruppe": "Spätzle"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "gruppe": "Spätzle"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Zwiebel und Speck anbraten, Suppengemüse dazugeben und mit Brühe ablöschen."
+    },
+    {
+      "text": "Linsen waschen (je nach Sorte vorher einweichen) und dazugeben. Etwa 2 Teile Wasser auf 1 Teil Linsen kochen.",
+      "timer_min": 45
+    },
+    {
+      "text": "15 Minuten vor Ende die Würstchen mitziehen lassen."
+    },
+    {
+      "text": "Mehl in Butter schön braun anschwitzen, in die Linsen rühren und mit Essig abschmecken."
+    },
+    {
+      "text": "Für die Spätzle Mehl, Eier, Salz und Wasser zu einem Teig verrühren, nicht zu flüssig und nicht zu fest. Ruhen lassen und dabei öfter schlagen, bis er Blasen wirft.",
+      "timer_min": 30
+    },
+    {
+      "text": "Teig vom Brett in kochendes Salzwasser schaben. Sobald die Spätzle oben schwimmen, sind sie fertig."
+    }
+  ],
+  "tipps": [
+    "Veits Tipp: Brett und Messer immer wieder ins kochende Wasser tauchen, dann lässt sich der Teig viel leichter schaben."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

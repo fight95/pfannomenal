@@ -1,0 +1,82 @@
+{
+  "id": "schoko-tassenkuchen",
+  "titel": "Schoko-Tassenkuchen",
+  "kategorie": "Backen",
+  "tags": [
+    "Dessert",
+    "Kuchen",
+    "Schokolade"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 96"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 2,
+      "einheit": "Tasse",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.75,
+      "einheit": "Tasse",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.75,
+      "einheit": "Tasse",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Tasse",
+      "name": "Kakaopulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Backpulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Tasse",
+      "name": "Milch",
+      "hinweis": "warm",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Tasse",
+      "name": "Schokostückchen und Nüsse",
+      "hinweis": "nach Wahl",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten zu einem Teig vermengen und in eine gefettete Form füllen."
+    },
+    {
+      "text": "Bei 200 °C backen.",
+      "timer_min": 40
+    }
+  ],
+  "tipps": [
+    "Eine Tasse für alles nehmen, dann stimmen die Verhältnisse. Gemeint ist eine normale Kaffeetasse (ca. 200–240 ml).",
+    "Stäbchenprobe: Bleibt kein Teig mehr am Holzstäbchen kleben, ist der Kuchen fertig."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

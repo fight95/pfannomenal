@@ -53,7 +53,7 @@ function fmt(m, e) {
   e = e || '';
   if (e === 'g' && m >= 1000) return nf(Math.round(m / 100) / 10) + ' kg';
   if (e === 'ml' && m >= 1000) return nf(Math.round(m / 100) / 10) + ' l';
-  if (e === 'g' || e === 'ml') return (m >= 50 ? Math.round(m / 5) * 5 : Math.round(m)) + ' ' + e;
+  if (e === 'g' || e === 'ml') return (m >= 10 ? Math.round(m) : nf(Math.round(m * 10) / 10)) + ' ' + e;
   const r = Math.round(m * 4) / 4, w = Math.floor(r), f = r - w;
   const fr = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[f] || '';
   const PL = { Tasse: 'Tassen', Dose: 'Dosen', Scheibe: 'Scheiben', Flasche: 'Flaschen' };

@@ -1,0 +1,79 @@
+{
+  "id": "lisas-curry",
+  "titel": "Lisas Curry (asiatisch)",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Vegetarisch",
+    "Asiatisch"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 23"
+  },
+  "portionen": 3,
+  "zutaten": [
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Gemüse nach Wahl",
+      "hinweis": "z. B. Brokkoli, Bohnen, Paprika, Zucchini",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "TL",
+      "name": "Currypaste",
+      "menge_bis": 4.5,
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "Dose",
+      "name": "Kokosmilch",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Sojasoße, Sesamöl",
+      "hinweis": "optional",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz, Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Reis oder asiatische Nudeln",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Gemüse klein schneiden und in Öl anbraten."
+    },
+    {
+      "text": "Currypaste dazugeben und kurz mitbraten."
+    },
+    {
+      "text": "Kokosmilch dazugießen und die Paste klümpchenfrei verrühren."
+    },
+    {
+      "text": "Kurz aufkochen, mit Sesamöl, Sojasoße, Salz und Pfeffer würzen. Mit Reis oder Nudeln servieren."
+    }
+  ],
+  "tipps": [
+    "Currypaste vorsichtig dosieren und nachschärfen, die Schärfe ist je nach Marke sehr unterschiedlich."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

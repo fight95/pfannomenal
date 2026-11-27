@@ -1,0 +1,71 @@
+{
+  "id": "einfache-kekse",
+  "titel": "Einfache Kekse",
+  "kategorie": "Backen",
+  "tags": [
+    "Kekse"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 84"
+  },
+  "portionen": 1,
+  "ergibt": "Ergibt 6 Kekse.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 125,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 62,
+      "einheit": "g",
+      "name": "Halbfettmargarine",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 37,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 16,
+      "einheit": "g",
+      "name": "Vanillezucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ei",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles zu einem Teig verkneten und kalt stellen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Ausrollen und ausstechen oder mit dem Löffel kleine Kleckse aufs Blech setzen."
+    },
+    {
+      "text": "Bei ca. 180 °C backen.",
+      "timer_min": 11
+    }
+  ],
+  "tipps": [
+    "Backtemperatur und -zeit ergänzt.",
+    "Die Kekse sind fertig, wenn die Ränder leicht goldbraun werden."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}

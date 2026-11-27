@@ -1,0 +1,90 @@
+{
+  "id": "waffelteig-klassisch",
+  "titel": "Waffelteig (klassisch)",
+  "kategorie": "Backen",
+  "tags": [
+    "Frühstück",
+    "Waffeln"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 80"
+  },
+  "portionen": 1,
+  "ergibt": "Ergibt 8 Waffeln.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 185,
+      "einheit": "g",
+      "name": "Margarine oder Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 112,
+      "einheit": "g",
+      "name": "Zucker",
+      "hinweis": "oder Xlight",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 4,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 375,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "TL",
+      "name": "Backpulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Milch oder Sojamilch",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten zu einem glatten Teig verrühren."
+    },
+    {
+      "text": "Im heißen, leicht gefetteten Waffeleisen goldbraun ausbacken."
+    }
+  ],
+  "tipps": [
+    "Weiche Butter oder Margarine lässt sich viel leichter unterrühren.",
+    "Den Teig 10 Minuten ruhen lassen, dann werden die Waffeln lockerer."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Variante",
+      "name": "Skyr-Waffeln"
+    },
+    {
+      "typ": "Variante",
+      "name": "Mamas Waffeln",
+      "id": "mamas-waffeln"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

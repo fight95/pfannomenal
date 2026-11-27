@@ -1,0 +1,179 @@
+{
+  "id": "sarma",
+  "titel": "Sarma (Krautwickel) von Mama",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Fleisch",
+    "Balkan",
+    "Familienrezept"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 26"
+  },
+  "portionen": 3,
+  "zeiten": {
+    "gesamt": 90
+  },
+  "zutaten": [
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Hackfleisch",
+      "hinweis": "gemischt",
+      "abteilung": "Fleisch",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Tasse",
+      "name": "Reis",
+      "hinweis": "vorher gewaschen",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ei",
+      "abteilung": "Kühlregal",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "hinweis": "gehackt",
+      "abteilung": "Fleisch",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Salz",
+      "abteilung": "Gewürze",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Pfeffer",
+      "abteilung": "Gewürze",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Vegeta",
+      "abteilung": "Gewürze",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Paprikapulver",
+      "abteilung": "Gewürze",
+      "gruppe": "Füllung"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Sauerkrautkopf",
+      "hinweis": "ca. 2 kg, aus der Tüte",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Geräuchertes",
+      "hinweis": "z. B. Bauernbratwurst oder Schweinebauch",
+      "abteilung": "Fleisch",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Karotten",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": 500,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Vegeta",
+      "abteilung": "Gewürze",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Außerdem"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Mehl",
+      "hinweis": "zum Binden",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Außerdem"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Das Kraut aus der Tüte nehmen und gut waschen."
+    },
+    {
+      "text": "Alle Zutaten für die Füllung mit der Hand verkneten. Jeweils etwas Masse auf ein Krautblatt legen und fest einrollen."
+    },
+    {
+      "text": "Öl in einen Topf geben, die Wickel einschichten und gut anbraten. Geräuchertes und Karotten dazugeben."
+    },
+    {
+      "text": "Wasser mit Vegeta und Tomatenmark verrühren und die Sarma damit ablöschen. Sie sollen gut bedeckt sein."
+    },
+    {
+      "text": "Aufkochen, dann die Hitze reduzieren und köcheln lassen.",
+      "timer_min": 60
+    },
+    {
+      "text": "2–3 Sarma herausnehmen. Etwas Wasser mit Mehl glatt rühren, in die kochende Soße rühren, aufkochen und abschmecken."
+    }
+  ],
+  "tipps": [
+    "Sarma schmeckt aufgewärmt am nächsten Tag noch besser."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Kartoffelpüree"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Weißbrot"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

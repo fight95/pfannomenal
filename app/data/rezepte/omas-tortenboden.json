@@ -1,0 +1,91 @@
+{
+  "id": "omas-tortenboden",
+  "titel": "Omas Tortenboden (Biskuit)",
+  "kategorie": "Backen",
+  "tags": [
+    "Biskuit",
+    "Torte",
+    "Familienrezept"
+  ],
+  "quelle": {
+    "name": "Jackys Kochbuch, S. 92"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "kochen": 32
+  },
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 5,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "hinweis": "3 davon getrennt",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Eierlikör",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Puderzucker",
+      "hinweis": "gesiebt",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Mehl",
+      "hinweis": "gesiebt",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Mondamin",
+      "hinweis": "gesiebt",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Backpulver",
+      "hinweis": "gestrichen",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Die Eier (3 davon getrennt) mit Wasser, Eierlikör, Puderzucker und Vanillezucker schaumig schlagen. Die 3 Eiweiß separat steif schlagen."
+    },
+    {
+      "text": "Mehl, Mondamin und Backpulver sieben und unterheben, zuletzt den Eischnee."
+    },
+    {
+      "text": "Eine Springform mit Backpapier auslegen und bei 190 °C auf mittlerer Schiene backen.",
+      "timer_min": 32
+    }
+  ],
+  "tipps": [
+    "Ablauf teilweise ergänzt, im Original sind nur Zutaten und Backzeit notiert.",
+    "Die Ofentür in den ersten 20 Minuten nicht öffnen, sonst fällt der Biskuit zusammen."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-11-27"
+}
