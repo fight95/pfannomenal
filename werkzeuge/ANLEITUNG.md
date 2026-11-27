@@ -40,4 +40,4 @@ Volle Auflösung: `create-design` mit dem Medien-ID als Referenz („nur das Fot
 python werkzeuge/build.py
 git add -A && git commit -m "Rezept: <Titel>" && git push
 ```
-Den Eingangs-Issue danach mit Link zum Rezept schließen.
+Die Issue-Nummer in `werkzeuge/eingang-status.json` unter "erledigt" eintragen. Die geplante Aufgabe „pfannomenal-eingang“ (täglich 8, 12, 16, 20, 22 Uhr) arbeitet den Eingang automatisch ab.
