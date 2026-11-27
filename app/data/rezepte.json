@@ -1,5 +1,5 @@
 {
- "version": "20261127-215558",
+ "version": "20261127-215748",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2367,8 +2367,8 @@
     "kochen": 65,
     "gesamt": 95
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/lisas-lasagne.jpg",
+   "thumb": "bilder/rezepte/lisas-lasagne.thumb.jpg"
   },
   {
    "id": "mamas-waffeln",
