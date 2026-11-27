@@ -1,5 +1,5 @@
 {
- "version": "20261127-220920",
+ "version": "20261127-221243",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2580,8 +2580,8 @@
     "arbeit": 5,
     "gesamt": 5
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/mango-kokos-smoothie.jpg",
+   "thumb": "bilder/rezepte/mango-kokos-smoothie.thumb.jpg"
   },
   {
    "id": "ofen-haehnchen",
