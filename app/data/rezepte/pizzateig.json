@@ -1,0 +1,35 @@
+{
+  "id": "pizzateig",
+  "titel": "Pizzateig",
+  "untertitel": "Napoletana oder Romana vom Blech, mit Teigrechner",
+  "kategorie": "Pizza",
+  "rechner": "pizzateig",
+  "tags": ["Pizza", "Teig", "Grundrezept", "Vorbereiten", "Napoletana", "Romana"],
+  "quelle": { "name": "Teigrechner nach pizzapastabros.ch", "url": "https://pizzapastabros.ch/pizzateig-rechner/" },
+  "portionen": 4,
+  "zeiten": { "arbeit": 30, "kochen": 10, "gesamt": 1500 },
+  "schwierigkeit": "normal",
+  "zutaten": [],
+  "schritte": [
+    { "text": "Alle Zutaten mit dem Teigrechner oben abwiegen. Das Wasser in eine große Schüssel geben und die Hefe darin vollständig auflösen." },
+    { "text": "Etwa zwei Drittel des Mehls einrühren, bis ein dicker Brei entsteht. Erst dann das Salz zugeben, damit es nicht direkt auf die Hefe trifft. Restliches Mehl (und das Olivenöl) nach und nach einarbeiten." },
+    { "text": "Den Teig 10 bis 15 Minuten kräftig kneten, bis er glatt und elastisch ist. Er ist fertig, wenn er sich dünn ziehen lässt, ohne zu reißen.", "timer_min": 12 },
+    { "text": "Abgedeckt kurz ruhen lassen. Bei 24 h Kühlschrank-Gare den Teig jetzt luftdicht verschlossen in den Kühlschrank stellen.", "timer_min": 30 },
+    { "text": "Napoletana: Teig in Kugeln mit dem Gewicht aus dem Rechner teilen und straff formen. Romana: Teig als Ganzes lassen. Abgedeckt bei Zimmertemperatur gehen lassen (2 oder 6 Stunden, wie im Rechner gewählt)." },
+    { "text": "Ofen auf höchste Stufe vorheizen, im Haushaltsbackofen mit Pizzastein oder -stahl mindestens 45 Minuten.", "timer_min": 45 },
+    { "text": "Napoletana: Kugel mit den Fingern von der Mitte nach außen flach drücken, den Rand stehen lassen und nicht ausrollen. Romana: Teig auf dem geölten Blech mit den Fingerspitzen bis in die Ecken drücken. Belegen und backen: im Pizzaofen 60 bis 90 Sekunden, im Backofen etwa 6 bis 9 Minuten.", "timer_min": 8 }
+  ],
+  "tipps": [
+    "Mehl Tipo 00 macht den Teig besonders elastisch. Für die Romana darf es auch ein kräftiges Mehl (Tipo 0 oder Manitoba) sein.",
+    "Bei langer Kühlschrank-Gare kaltes Wasser nehmen, bei kurzer Gare lauwarmes.",
+    "Lange Gare bedeutet weniger Hefe und mehr Geschmack. Der Rechner passt die Hefemenge automatisch an.",
+    "Teig nie mit dem Nudelholz ausrollen, sonst drückt man die Luft aus dem Rand.",
+    "Für die Sauce reichen passierte Tomaten mit einer Prise Salz und etwas Olivenöl, nicht kochen.",
+    "Teigkugeln lassen sich einfrieren. Über Nacht im Kühlschrank auftauen und 2 Stunden bei Zimmertemperatur akklimatisieren."
+  ],
+  "passt_dazu": [
+    { "typ": "Belag", "name": "Margherita: Tomate, Mozzarella, Basilikum" },
+    { "typ": "Getränk", "name": "Rotwein oder ein kühles Bier" }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

@@ -1,6 +1,6 @@
 /* Pfannomenal Service Worker: offline-fähig, Rezeptdaten immer frisch wenn online */
-const VERSION = 'pf-20261127-115628';
-const IMAGES = ["bilder/rezepte/gulasch-oma-magda.jpg", "bilder/rezepte/gulasch-oma-magda.thumb.jpg", "bilder/rezepte/huehnerfrikassee.jpg", "bilder/rezepte/huehnerfrikassee.thumb.jpg"];
+const VERSION = 'pf-20261127-121346';
+const IMAGES = ["bilder/rezepte/gulasch-oma-magda.jpg", "bilder/rezepte/gulasch-oma-magda.thumb.jpg", "bilder/rezepte/huehnerfrikassee.jpg", "bilder/rezepte/huehnerfrikassee.thumb.jpg", "bilder/rezepte/pizzateig.jpg", "bilder/rezepte/pizzateig.thumb.jpg"];
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
 
 self.addEventListener('install', e => {

@@ -97,9 +97,11 @@ function vStart() {
     ${vorschlag ? `<a class="hero" href="#/rezept/${vorschlag.id}"><img src="${vorschlag.bild}" alt=""><div class="cap"><b>${esc(vorschlag.titel)}</b><small>${heute.length ? 'Heute im Plan' : 'Vorschlag'}</small></div></a>` : ''}
     <div class="lbl">Zuletzt hinzugefügt</div>${R.slice(0, 8).map(card).join('') || '<div class="empty">Noch keine Rezepte.</div>'}
     </div>
-    <div class="lbl">Werkzeuge <span class="k">道具</span></div>
-    <a class="item" href="#/werkzeug/pizza"><span class="n">01</span><div><b>Pizzateig-Rechner</b><small>Napoletana und Romana</small></div><span class="go">${ic('chev')}</span></a>
-    <a class="item" href="#/werkzeug/umrechner"><span class="n">02</span><div><b>Einheiten umrechnen</b><small>Tassen, Cups, Unzen, Fahrenheit</small></div><span class="go">${ic('chev')}</span></a>
+    <div class="lbl">Register <span class="k">索引</span></div>
+    ${katListe()}
+    <a class="cat" href="#/register"><span class="k">全</span><b>Alle Rezepte von A bis Z</b><span class="dots"></span><small>${R.length}</small></a>
+    <div class="lbl">Werkzeug <span class="k">道具</span></div>
+    <a class="item" href="#/werkzeug/umrechner"><div><b>Einheiten umrechnen</b><small>Tassen, Cups, Unzen, Fahrenheit</small></div><span class="go">${ic('chev')}</span></a>
   </div>`;
   const run = () => {
     const q = $('#q').value.trim().toLowerCase(), k = $('#tabs .on').dataset.k;
@@ -112,20 +114,21 @@ function vStart() {
   $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('#tabs .on').classList.remove('on'); b.classList.add('on'); if (!b.dataset.k && !$('#q').value) vStart(); else run(); });
 }
 
+function katListe() {
+  const order = Object.keys(KAT);
+  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="k">${kanji(k)}</span><b>${esc(k)}</b><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`).join('');
+}
 function vRegister(kat) {
   if (kat) {
     const list = R.filter(r => r.kategorie === kat).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-    view().innerHTML = `<div class="wrap"><a class="back plain" href="#/register">${ic('back', 16)} Register</a>
+    view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a>
       <div class="lbl" style="margin-top:0">Kategorie <span class="k">${kanji(kat)}</span></div><h1>${esc(kat)}</h1>
       ${list.map(card).join('') || '<div class="empty">Noch leer.</div>'}</div>`;
     return;
   }
-  const order = Object.keys(KAT);
-  const ks = kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
   const az = [...R].sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-  view().innerHTML = `<div class="wrap">${brand}<h1>Register</h1><div class="sub">${R.length} Rezepte in ${ks.length} Kategorien</div>
-    ${ks.map(k => `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="k">${kanji(k)}</span><b>${esc(k)}</b><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`).join('')}
-    <a class="cat" href="#/werkzeug/pizza"><span class="k">道具</span><b>Werkzeuge</b><span class="dots"></span><small>2</small></a>
+  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a><h1>Register</h1><div class="sub">${R.length} Rezepte</div>
+    ${katListe()}
     <div class="lbl">Alle Rezepte von A bis Z</div>${az.map(r => card(r)).join('')}</div>`;
 }
 
@@ -151,9 +154,10 @@ function vRezept(id) {
       <button class="btn" id="listBtn">${ic('cart', 14)} Auf die Liste</button>
       <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
+    ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(store.get('pizza', PIZZA0))}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${port} Portionen</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}
-    <div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>
+    <div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
     <div class="lbl">Zubereitung <span class="k">作り方</span></div>
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
@@ -164,10 +168,10 @@ function vRezept(id) {
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
   </div>`;
   const setPort = v => { port = Math.max(1, Math.min(40, v)); store.set(portKey, port); $('#pv').textContent = port + (port === 1 ? ' Portion' : ' Portionen'); $('#ings').innerHTML = rIng(); };
-  $('#pm').onclick = () => setPort(port - 1); $('#pp').onclick = () => setPort(port + 1);
+  if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - 1); $('#pp').onclick = () => setPort(port + 1); }
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
-  $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(`${r.titel} (${port} Port.) ist auf der Liste`); };
+  $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port);
   view().querySelectorAll('.timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
 }
@@ -221,8 +225,8 @@ function vPlan() {
   const range = `${days[0].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })} – ${days[6].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })}`;
   view().innerHTML = `<div class="wrap">${brand}<h1>Wochenplan</h1>
     <div class="weeknav"><button id="wp">${ic('back', 14)} früher</button><span>${{ '-1': 'Letzte Woche · ', 0: 'Diese Woche · ', 1: 'Nächste Woche · ' }[weekOff] || ''}${range}</span><button id="wn">später ›</button></div>
-    ${days.map((d, i) => { const k = iso(d), e = plan[k] || []; return `<div class="day ${k === today ? 'today' : ''}"><div class="k"><b>${WT[i][0]}</b><small>${WT[i][1]}</small></div><div class="entries">
-      ${e.map((x, j) => { const r = byId(x.id); return r ? `<div class="entry"><img src="${r.thumb}" alt=""><a href="#/rezept/${r.id}">${esc(r.titel)}<small>${x.port} Portionen</small></a><button class="iconbtn" data-del="${k}|${j}" aria-label="Entfernen">${ic('x', 16)}</button></div>` : ''; }).join('')}
+    ${days.map((d, i) => { const k = iso(d), e = plan[k] || []; return `<div class="day ${k === today ? 'today' : ''}"><div class="k"><b>${WT[i][0]}</b><small>${k === today ? "HEUTE" : WT[i][1]}</small></div><div class="entries">
+      ${e.map((x, j) => { const r = byId(x.id); return r ? `<div class="entry"><img src="${r.thumb}" alt=""><a href="#/rezept/${r.id}">${esc(r.titel)}<small>${r.rechner ? 'Menge laut Teigrechner' : x.port + ' Portionen'}</small></a><button class="iconbtn" data-del="${k}|${j}" aria-label="Entfernen">${ic('x', 16)}</button></div>` : ''; }).join('')}
       <button class="add" data-add="${k}">+ Rezept einplanen</button></div></div>`; }).join('')}
     <div style="margin-top:20px"><a class="btn fill full" href="#/liste">${ic('cart', 16)} Einkaufsliste für diese Woche</a></div></div>`;
   $('#wp').onclick = () => { weekOff--; vPlan(); }; $('#wn').onclick = () => { weekOff++; vPlan(); };
@@ -242,9 +246,9 @@ function sammleListe() {
   const map = new Map(), titel = new Set();
   quellen.forEach(({ id, port }) => {
     const r = byId(id); if (!r) return; titel.add(r.titel);
-    r.zutaten.forEach(z => {
-      const s = scaleIng(z, port / r.portionen), key = (z.name + '|' + (z.einheit || '')).toLowerCase();
-      const cur = map.get(key) || { name: z.name, einheit: z.einheit, menge: z.menge == null ? null : 0, abteilung: z.abteilung || 'Sonstiges', von: new Set() };
+    (r.rechner === 'pizzateig' ? pizzaZutaten() : r.zutaten).forEach(z => {
+      const s = scaleIng(z, r.rechner ? 1 : port / r.portionen), key = (z.name + '|' + (z.einheit || '')).toLowerCase();
+      const cur = map.get(key) || { name: z.name, einheit: z.einheit, menge: z.menge == null ? null : 0, abteilung: z.abteilung || 'Sonstiges', exakt: z.exakt, von: new Set() };
       if (s.menge != null && cur.menge != null) cur.menge += s.menge;
       cur.von.add(r.titel); map.set(key, cur);
     });
@@ -259,7 +263,7 @@ function vListe() {
   view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>
     <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
     <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
-    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${x.manual ? '' : fmt(x.menge, x.einheit)}</span></div>`).join('')}`).join('')}
+    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${x.manual ? '' : x.exakt ? nf(Math.round(x.menge * 100) / 100) + ' ' + x.einheit : fmt(x.menge, x.einheit)}</span></div>`).join('')}`).join('')}
     ${all.length ? `<div style="display:flex;gap:8px;margin-top:22px;flex-wrap:wrap"><button class="btn" id="cl1">Erledigtes ausblenden</button><button class="btn" id="cl2">Liste neu beginnen</button><button class="btn" id="share">Teilen</button></div>` : ''}
   </div>`;
   view().querySelectorAll('.chk').forEach(c => c.onclick = () => { const d = store.get('done', {}); d[c.dataset.k] ? delete d[c.dataset.k] : d[c.dataset.k] = 1; store.set('done', d); vListe(); });
@@ -268,7 +272,7 @@ function vListe() {
     $('#cl1').onclick = () => { const d = store.get('done', {}); store.set('manual', store.get('manual', []).filter(m => !d['m:' + m.id])); vListe(); };
     $('#cl2').onclick = () => { if (!confirm('Abgehakte Einträge, eigene Einträge und „Auf die Liste“-Rezepte entfernen? Der Wochenplan bleibt.')) return; store.set('done', {}); store.set('manual', []); store.set('extra', []); vListe(); };
     $('#share').onclick = async () => {
-      const txt = groups.map(([a, xs]) => a + ':\n' + xs.filter(x => !done[x.key]).map(x => `- ${x.name}${x.manual ? '' : ' ' + fmt(x.menge, x.einheit)}`).join('\n')).join('\n\n');
+      const txt = groups.map(([a, xs]) => a + ':\n' + xs.filter(x => !done[x.key]).map(x => `- ${x.name}${x.manual ? '' : ' ' + (x.exakt ? nf(Math.round(x.menge * 100) / 100) + ' ' + x.einheit : fmt(x.menge, x.einheit))}`).join('\n')).join('\n\n');
       if (navigator.share) navigator.share({ title: 'Einkaufsliste', text: txt }).catch(() => { }); else { await navigator.clipboard.writeText(txt); toast('Liste kopiert'); }
     };
   }
@@ -299,43 +303,49 @@ function vNeu() {
   };
 }
 
-/* --- Pizzateig-Rechner (Formeln 1:1 wie pizzapastabros.ch) --- */
-function vPizza() {
-  const s = store.get('pizza', { typ: 'nap', hefe: 'frisch', kuehl: '24', rt: '6', n: 1, ball: 280, h: 65, l: 40, b: 20, hr: 80 });
-  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Zurück</a>
-    <div class="lbl" style="margin-top:0">Werkzeug <span class="k">道具</span></div><h1>Pizzateig-<br>Rechner</h1>
-    <div class="sub">Napoletana: runde Pizza (280 g ergeben ca. 32 cm). Romana in Teglia: eckige Pizza vom Blech.</div>
+/* --- Pizzateig-Rechner (Formeln 1:1 wie pizzapastabros.ch), eingebettet im Rezept "Pizzateig" --- */
+const PIZZA0 = { typ: 'nap', hefe: 'frisch', kuehl: '24', rt: '6', n: 4, ball: 280, h: 65, l: 40, b: 20, hr: 80 };
+function pizzaCalc(s) {
+  const nap = s.typ === 'nap', h = nap ? s.h : s.hr, prec = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
+  const mehl = nap ? Math.floor((s.n * (s.ball + 10)) / (100 + h + 3 + 0.2) * 100) : Math.floor(((s.b * s.l) / 2) / (100 + h + 3 + 0.2) * 100);
+  const wasser = Math.floor(mehl * (h / 100));
+  const mult = { '24-6': 1, '99-6': 2, '24-2': 3, '99-2': 4 }[s.kuehl + '-' + s.rt];
+  return { nap, h, mehl, wasser, salz: prec(mehl * 0.03, 1), hefe: prec(mehl * (s.hefe === 'frisch' ? 0.002 : 0.001) * mult, 2), oel: prec(wasser * (nap ? 0.03125 : 0.0625), 1) };
+}
+function pizzaZutaten() {
+  const s = store.get('pizza', PIZZA0), c = pizzaCalc(s);
+  return [
+    { menge: c.mehl, einheit: 'g', name: 'Mehl Tipo 00', abteilung: 'Konserven & Vorrat', exakt: true },
+    { menge: c.wasser, einheit: 'ml', name: 'Wasser', abteilung: 'Getränke', exakt: true },
+    { menge: c.salz, einheit: 'g', name: 'Salz', abteilung: 'Gewürze', exakt: true },
+    { menge: c.hefe, einheit: 'g', name: s.hefe === 'frisch' ? 'Frischhefe' : 'Trockenhefe', abteilung: s.hefe === 'frisch' ? 'Kühlregal' : 'Konserven & Vorrat', exakt: true },
+    { menge: c.oel, einheit: 'g', name: 'Olivenöl', abteilung: 'Konserven & Vorrat', exakt: true }];
+}
+const pizzaHTML = s => `
     ${seg('typ', [['nap', 'Napoletana'], ['rom', 'Romana (Blech)']], s.typ)}
     ${seg('hefe', [['frisch', 'Frischhefe'], ['trocken', 'Trockenhefe']], s.hefe)}
     ${seg('kuehl', [['24', '24 h Kühlschrank'], ['99', 'Ohne Kühlschrank']], s.kuehl)}
     ${seg('rt', [['6', '6 h Zimmer'], ['2', '2 h Zimmer']], s.rt)}
     <div class="num" id="nap"><label>Anzahl Pizzen<input type="number" inputmode="numeric" data-k="n" value="${s.n}" min="1"></label><label>Teigkugel (g)<input type="number" inputmode="numeric" data-k="ball" value="${s.ball}" min="100"></label></div>
     <div class="num" id="rom"><label>Blech Länge (cm)<input type="number" inputmode="numeric" data-k="l" value="${s.l}"></label><label>Blech Breite (cm)<input type="number" inputmode="numeric" data-k="b" value="${s.b}"></label></div>
-    <div class="lbl">Hydratation <b id="hv" style="color:var(--ink);letter-spacing:0">${s.typ === 'nap' ? s.h : s.hr} %</b></div>
-    <input type="range" min="50" max="100" step="1" id="hy" value="${s.typ === 'nap' ? s.h : s.hr}">
+    <div class="lbl">Hydratation <b id="hv" style="color:var(--ink);letter-spacing:0"></b></div>
+    <input type="range" min="50" max="100" step="1" id="hy">
     <p class="info" id="hinfo"></p>
-    <div class="res" id="out"></div>
-    <p class="info" style="margin-top:18px">Formeln wie im Pizzateig-Rechner von pizzapastabros.ch.</p></div>`;
-  const save = () => store.set('pizza', s);
+    <div class="res" id="out"></div>`;
+function pizzaBind(root) {
+  const s = store.get('pizza', PIZZA0);
   function calc() {
-    const nap = s.typ === 'nap';
-    $('#nap').style.display = nap ? 'flex' : 'none'; $('#rom').style.display = nap ? 'none' : 'flex';
-    const h = nap ? s.h : s.hr; $('#hv').textContent = h + ' %'; $('#hy').value = h;
-    $('#hinfo').textContent = nap ? 'Für die Napoletana werden 65 % empfohlen.' : 'Für die Romana in Teglia werden 80 % empfohlen.';
-    const prec = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
-    const mehl = nap ? Math.floor((s.n * (s.ball + 10)) / (100 + h + 3 + 0.2) * 100) : Math.floor(((s.b * s.l) / 2) / (100 + h + 3 + 0.2) * 100);
-    const wasser = Math.floor(mehl * (h / 100));
-    const salz = prec(mehl * 0.03, 1);
-    const mult = { '24-6': 1, '99-6': 2, '24-2': 3, '99-2': 4 }[s.kuehl + '-' + s.rt];
-    const hefe = prec(mehl * (s.hefe === 'frisch' ? 0.002 : 0.001) * mult, 2);
-    const oel = prec(wasser * (nap ? 0.03125 : 0.0625), 1);
+    const c = pizzaCalc(s);
+    $('#nap', root).style.display = c.nap ? 'flex' : 'none'; $('#rom', root).style.display = c.nap ? 'none' : 'flex';
+    $('#hv', root).textContent = c.h + ' %'; $('#hy', root).value = c.h;
+    $('#hinfo', root).textContent = c.nap ? '280 g ergeben eine Pizza von ca. 32 cm. Empfohlen: 65 % Hydratation.' : 'Eckige Pizza vom Blech. Empfohlen: 80 % Hydratation.';
     const row = (n, v) => `<div><span>${n}</span><span class="dots"></span><b>${v}</b></div>`;
-    $('#out').innerHTML = row('Mehl', mehl + ' g') + row('Wasser', wasser + ' ml') + row('Salz', nf(salz) + ' g') + row(s.hefe === 'frisch' ? 'Frischhefe' : 'Trockenhefe', nf(hefe) + ' g') + row('Olivenöl', nf(oel) + ' g');
-    save();
+    $('#out', root).innerHTML = row('Mehl Tipo 00', c.mehl + ' g') + row('Wasser', c.wasser + ' ml') + row('Salz', nf(c.salz) + ' g') + row(s.hefe === 'frisch' ? 'Frischhefe' : 'Trockenhefe', nf(c.hefe) + ' g') + row('Olivenöl', nf(c.oel) + ' g');
+    store.set('pizza', s);
   }
-  view().querySelectorAll('.seg').forEach(sg => sg.onclick = e => { const b = e.target.closest('button'); if (!b) return; s[sg.dataset.k] = b.dataset.v; sg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); calc(); });
-  view().querySelectorAll('[data-k]').forEach(i => { if (i.tagName === 'INPUT') i.oninput = () => { s[i.dataset.k] = +i.value || 0; calc(); }; });
-  $('#hy').oninput = e => { s[s.typ === 'nap' ? 'h' : 'hr'] = +e.target.value; calc(); };
+  root.querySelectorAll('.seg').forEach(sg => sg.onclick = e => { const b = e.target.closest('button'); if (!b) return; s[sg.dataset.k] = b.dataset.v; sg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); if (sg.dataset.k === 'typ') { } calc(); });
+  root.querySelectorAll('input[data-k]').forEach(i => i.oninput = () => { s[i.dataset.k] = +i.value || 0; calc(); });
+  $('#hy', root).oninput = e => { s[s.typ === 'nap' ? 'h' : 'hr'] = +e.target.value; calc(); };
   calc();
 }
 const seg = (k, opts, v) => `<div class="seg" data-k="${k}">${opts.map(([val, t]) => `<button data-v="${val}" class="${val === v ? 'on' : ''}">${t}</button>`).join('')}</div>`;
@@ -363,12 +373,12 @@ function vUmrechner() {
 }
 
 /* ---------- Router ---------- */
-const NAV = [['home', 'Start', '#/'], ['book', 'Register', '#/register'], ['plus', 'Neu', '#/neu'], ['cal', 'Plan', '#/plan'], ['cart', 'Liste', '#/liste']];
+const NAV = [['home', 'Start', '#/'], ['plus', 'Neues Rezept', '#/neu'], ['cal', 'Wochenplan', '#/plan'], ['cart', 'Liste', '#/liste']];
 function route() {
   const h = location.hash || '#/', [, a, b] = h.split('/');
-  const tab = { '': 'Start', register: 'Register', kategorie: 'Register', rezept: 'Register', neu: 'Neu', plan: 'Plan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
+  const tab = { '': 'Start', register: 'Start', kategorie: 'Start', rezept: 'Start', neu: 'Neues Rezept', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
-  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => (b === 'umrechner' ? vUmrechner : vPizza)() }[a || ''] || vStart)();
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.hash = '#/rezept/pizzateig') }[a || ''] || vStart)();
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);

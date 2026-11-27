@@ -96,7 +96,8 @@ textarea.note{width:100%;min-height:90px;border:1px solid var(--rule2);backgroun
 .day .k{width:36px;text-align:center;flex:none}
 .day .k b{display:block;font:500 19px "Noto Serif JP",var(--fh);color:var(--hanko);line-height:1.1}
 .day .k small{font-size:10px;letter-spacing:.12em;color:var(--muted)}
-.day.today .k b{color:#fff;background:var(--hanko);border-radius:4px}
+.day.today{background:var(--paper);margin:0 -12px;padding-left:12px;padding-right:12px}
+.day.today .k small{color:var(--hanko);font-weight:700;letter-spacing:.08em}
 .day .entries{flex:1;display:flex;flex-direction:column;gap:6px}
 .entry{display:flex;align-items:center;gap:10px}
 .entry img{width:52px;height:39px;object-fit:cover;border-radius:var(--r)}
