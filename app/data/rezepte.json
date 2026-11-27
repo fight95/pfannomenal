@@ -1,5 +1,5 @@
 {
- "version": "20261127-222250",
+ "version": "20261127-222750",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2836,8 +2836,8 @@
     "kochen": 15,
     "gesamt": 20
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/one-pot-pasta.jpg",
+   "thumb": "bilder/rezepte/one-pot-pasta.thumb.jpg"
   },
   {
    "id": "pad-thai",
