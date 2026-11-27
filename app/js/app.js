@@ -373,6 +373,18 @@ function route() {
 }
 window.addEventListener('hashchange', route);
 
+/* ---------- Schrift-Testmodus: ?font=Name&w=400 ---------- */
+(() => {
+  const q = new URLSearchParams(location.search), f = q.get('font');
+  if (!f) return;
+  const w = q.get('w') || '400';
+  const l = document.createElement('link'); l.rel = 'stylesheet';
+  l.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(f)}:wght@${w}&display=swap`;
+  document.head.append(l);
+  document.documentElement.style.setProperty('--fh', `"${f}", Georgia, serif`);
+  document.documentElement.style.setProperty('--fhw', w);
+})();
+
 /* ---------- Start ---------- */
 (async () => {
   await loadData();
