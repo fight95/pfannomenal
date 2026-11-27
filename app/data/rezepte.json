@@ -1,5 +1,5 @@
 {
- "version": "20261127-214306",
+ "version": "20261127-214739",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2067,8 +2067,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/linsensuppe-kokos-curry.jpg",
+   "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg"
   },
   {
    "id": "lisas-curry",
