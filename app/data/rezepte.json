@@ -1,5 +1,5 @@
 {
- "version": "20261127-205741",
+ "version": "20261127-210716",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -596,8 +596,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/fladenbrot.jpg",
+   "thumb": "bilder/rezepte/fladenbrot.thumb.jpg"
   },
   {
    "id": "franzuski-salat",
