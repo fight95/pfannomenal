@@ -151,9 +151,8 @@ function vRegister(kat) {
     return;
   }
   const az = [...R].sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a><h1>Register</h1><div class="sub">${R.length} Rezepte</div>
-    ${katListe()}
-    <div class="lbl">Alle Rezepte von A bis Z</div>${az.map(r => card(r)).join('')}</div>`;
+  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a><div class="lbl" style="margin-top:0">Von A bis Z <span class="k">全</span></div><h1>Alle Rezepte</h1><div class="sub">${R.length} Rezepte</div>
+    ${az.map(r => card(r)).join('')}</div>`;
 }
 
 /* --- Rezept --- */
