@@ -2,7 +2,7 @@
 :root{
   --bg:#F4EEE1; --paper:#FAF6EC; --ink:#1F3550; --muted:#7D8796; --rule:rgba(31,53,80,.14); --rule2:rgba(31,53,80,.35);
   --accent:#1F3550; --on:#F4EEE1; --hanko:#C8432B; --nav:#EFE7D6; --r:2px;
-  --fhw:900; --fh:"Zen Old Mincho","Hiragino Mincho ProN",Georgia,serif; --fb:"Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;
+  --fhw:400; --fh:"Italiana","Hiragino Mincho ProN",Georgia,serif; --fb:"Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;
   --safe-b:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}

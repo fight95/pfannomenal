@@ -24,7 +24,7 @@
 <div class="g" id="g"></div>
 </div>
 <script>
-const F=[['','','Zen Old Mincho','aktuell'],['Italiana','400','Italiana','am nächsten an Katsumi, sehr fein'],['Bodoni Moda','500','Bodoni Moda','klassisch, hoher Kontrast'],['Gloock','400','Gloock','kräftig mit feinen Serifen'],['Cormorant Garamond','600','Cormorant Garamond','zart und edel'],['Marcellus','400','Marcellus','ruhig, leicht japanisch wirkend']];
+const F=[['','','Italiana','aktuell, am nächsten an Katsumi'],['Zen Old Mincho','900','Zen Old Mincho','vorher'],['Bodoni Moda','500','Bodoni Moda','klassisch, hoher Kontrast'],['Gloock','400','Gloock','kräftig mit feinen Serifen'],['Cormorant Garamond','600','Cormorant Garamond','zart und edel'],['Marcellus','400','Marcellus','ruhig, leicht japanisch wirkend']];
 let page='#/';
 function draw(){document.getElementById('g').innerHTML=F.map(([f,w,n,d])=>`<div class="c"><h3>${n} <small>· ${d}</small></h3><iframe loading="lazy" src="index.html${f?`?font=${encodeURIComponent(f)}&w=${w}`:''}${page}"></iframe></div>`).join('');}
 document.querySelector('.bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.bar button').forEach(x=>x.classList.toggle('on',x===b));page=b.dataset.p;draw();};
