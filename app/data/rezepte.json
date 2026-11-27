@@ -1,5 +1,5 @@
 {
- "version": "20261127-212741",
+ "version": "20261127-213310",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -1548,8 +1548,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/kaiserschmarrn.jpg",
+   "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg"
   },
   {
    "id": "kartoffelgratin",
