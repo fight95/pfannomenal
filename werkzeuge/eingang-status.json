@@ -3,7 +3,6 @@
     1
   ],
   "ohne_bild": [
-    "fried-rice",
     "gurkensalat-omi",
     "hefekuchen-pudding-streusel",
     "kaesekuchen-pauli",
@@ -37,7 +36,5 @@
     "rotwein-rosmarin-jus",
     "kartoffelgratin"
   ],
-  "medien": {
-    "fried-rice": "MAHcI6vEBw0"
-  }
+  "medien": {}
 }

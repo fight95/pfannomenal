@@ -1,5 +1,5 @@
 {
- "version": "20261127-210716",
+ "version": "20261127-211212",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -786,8 +786,8 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/fried-rice.jpg",
+   "thumb": "bilder/rezepte/fried-rice.thumb.jpg"
   },
   {
    "id": "gulasch-oma-magda",
