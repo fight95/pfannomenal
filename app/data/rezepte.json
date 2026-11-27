@@ -1,0 +1,316 @@
+{
+ "version": "20261127-112616",
+ "rezepte": [
+  {
+   "id": "gulasch-oma-magda",
+   "titel": "Gulasch nach Oma Magda",
+   "untertitel": "Zartes Rindergulasch, ohne Anbraten geschmort",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Rind",
+    "Schmoren",
+    "Vorbereiten",
+    "Einfrieren",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (voege)",
+    "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html",
+    "bewertung": "4,8 / 5 (2427)"
+   },
+   "portionen": 6,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 130,
+    "gesamt": 160
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte_pro_portion": {
+    "kcal": 427,
+    "eiweiss": 35.1,
+    "fett": 19.5,
+    "kh": 9.9
+   },
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "Stk.",
+     "name": "Zwiebeln, groß",
+     "hinweis": "gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Karotte",
+     "hinweis": "gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Knollensellerie",
+     "hinweis": "gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Butterschmalz",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Paprikapulver edelsüß",
+     "hinweis": "gehäuft",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Paprikapulver rosenscharf",
+     "hinweis": "gehäuft",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 700,
+     "einheit": "ml",
+     "name": "Rotwein",
+     "hinweis": "trocken",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Rinderbrühe",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Rindfleisch (Wade, Bug oder Schulter)",
+     "hinweis": "gewürfelt",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Lorbeerblätter",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Saucenbinder oder Speisestärke",
+     "hinweis": "nach Bedarf",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Zwiebeln, Karotte und Sellerie fein würfeln (ca. 0,5 cm). Butterschmalz in einem großen Topf oder Bräter erhitzen und das Gemüse kräftig anbraten."
+    },
+    {
+     "text": "Tomatenmark dazugeben und rösten, bis eine einheitliche Masse entsteht. Es darf leicht am Boden ansetzen, das gibt Farbe und Geschmack."
+    },
+    {
+     "text": "Paprikapulver kurz mitrösten, dabei rühren. Mit Rotwein und Brühe ablöschen und aufkochen."
+    },
+    {
+     "text": "Das rohe Fleisch dazugeben (nicht anbraten!), erneut aufkochen, Lorbeer dazu und mit Deckel bei kleiner Hitze schmoren.",
+     "timer_min": 120
+    },
+    {
+     "text": "Ist die Sauce zu dünn, 1 EL Stärke in kaltem Wasser anrühren und einrühren. Mit Salz und Pfeffer abschmecken, Lorbeer herausnehmen."
+    }
+   ],
+   "tipps": [
+    "Paprikapulver nur kurz rösten und dabei rühren, sonst wird es bitter.",
+    "Das Fleisch wird bewusst nicht angebraten, das ist der Kniff dieses Rezepts und spart Zeit.",
+    "Die Garzeit hängt vom Fleisch ab: fertig ist es, wenn die Würfel bei leichtem Druck zerfallen. Ab 1,5 Std. regelmäßig prüfen.",
+    "Am besten am Vortag kochen, aufgewärmt schmeckt es noch kräftiger. Lässt sich bis zu 3 Monate einfrieren.",
+    "Ein paar ganze Knoblauchzehen zusammen mit dem Lorbeer mitschmoren lassen.",
+    "Für eine Beilage im Topf: eine halbe Stunde vor Ende Kartoffelstücke und einen Schuss Sahne dazugeben."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Semmelknödel"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelknödel"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Spätzle"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Salzkartoffeln"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Bauernbrot"
+    },
+    {
+     "typ": "Getränk",
+     "name": "Der Rotwein, mit dem gekocht wurde"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "bilder/rezepte/gulasch-oma-magda.jpg",
+   "thumb": "bilder/rezepte/gulasch-oma-magda.thumb.jpg"
+  },
+  {
+   "id": "huehnerfrikassee",
+   "titel": "Hühnerfrikassee",
+   "untertitel": "Schnell, cremig und perfekt für Hähnchenreste",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Hähnchen",
+    "Schnell",
+    "Resteverwertung",
+    "Familie",
+    "Einfrieren"
+   ],
+   "quelle": {
+    "name": "emmikochteinfach.de",
+    "url": "https://emmikochteinfach.de/huehnerfrikassee-schnell-und-einfach-gemacht/",
+    "bewertung": "5,0 / 5 (573)"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 15,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "naehrwerte_pro_portion": {
+    "kcal": 277,
+    "eiweiss": 21,
+    "fett": 15,
+    "kh": 13
+   },
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "name": "Hühnerbrühe oder Geflügelfond",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Hähnchenfleisch, gegart",
+     "hinweis": "ohne Knochen und Haut, z. B. Reste",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Möhren",
+     "hinweis": "sehr fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Champignons, weiß",
+     "hinweis": "geviertelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Erbsen (TK)",
+     "abteilung": "Tiefkühl"
+    },
+    {
+     "menge": 25,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 25,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Sahne",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Zitronensaft",
+     "hinweis": "nach Geschmack mehr",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Hähnchenfleisch klein würfeln. Möhren schälen und sehr fein würfeln, Champignons putzen und vierteln, Erbsen abwiegen."
+    },
+    {
+     "text": "Butter im Topf schmelzen, Mehl einrühren und unter ständigem Rühren mit dem Schneebesen goldgelb anschwitzen."
+    },
+    {
+     "text": "Brühe nach und nach einrühren, dabei kräftig weiterrühren. Kurz aufkochen."
+    },
+    {
+     "text": "Sahne, Champignons, Möhren und Erbsen dazugeben und köcheln lassen, ab und zu umrühren.",
+     "timer_min": 8
+    },
+    {
+     "text": "Mit Zitronensaft, Salz und Pfeffer abschmecken. Hähnchen dazugeben und darin warm ziehen lassen.",
+     "timer_min": 5
+    }
+   ],
+   "tipps": [
+    "Keine Angst vor der Mehlschwitze: Die Temperatur der Brühe ist egal, wichtig ist zügiges Rühren mit dem Schneebesen.",
+    "Ideal für Reste von Suppenhuhn, Grillhähnchen oder gebratener Hähnchenbrust. Gebratenes bringt zusätzlich Röstaromen.",
+    "Rohe Hähnchenbrust nicht in der Sauce garen, sondern vorher gesalzen anbraten oder in Salzwasser garen, sonst schmeckt sie fade.",
+    "Ein „Spritzer“ Zitrone ist vielen zu wenig, eher 1 TL nehmen und nachschmecken.",
+    "Mehrere Leser geben einen Schuss Sojasauce dazu. Spargelspitzen oder Kapern passen ebenfalls.",
+    "Hält 3 Tage im Kühlschrank, eingefroren bis zu 6 Monate. Beim Aufwärmen im Topf ein paar EL Wasser dazugeben."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Reis"
+    },
+    {
+     "typ": "Vorspeise",
+     "name": "Hühnersuppe (liefert Brühe und Fleisch gleich mit)"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "bilder/rezepte/huehnerfrikassee.jpg",
+   "thumb": "bilder/rezepte/huehnerfrikassee.thumb.jpg"
+  }
+ ]
+}

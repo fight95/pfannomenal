@@ -1,0 +1,47 @@
+"""Pfannomenal – Build
+Fasst alle Rezepte aus app/data/rezepte/*.json zu app/data/rezepte.json zusammen,
+erzeugt fehlende Vorschaubilder und schreibt app/sw.js mit neuer Version.
+Aufruf:  python werkzeuge/build.py
+"""
+import json, glob, os, datetime
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+APP = os.path.join(ROOT, 'app')
+PFLICHT = ['id', 'titel', 'kategorie', 'portionen', 'zutaten', 'schritte']
+
+def main():
+    rezepte, bilder = [], []
+    for f in sorted(glob.glob(os.path.join(APP, 'data', 'rezepte', '*.json'))):
+        r = json.load(open(f, encoding='utf-8'))
+        fehlt = [k for k in PFLICHT if k not in r]
+        if fehlt:
+            raise SystemExit(f'{os.path.basename(f)}: es fehlt {fehlt}')
+        jpg = f"bilder/rezepte/{r['id']}.jpg"
+        if os.path.exists(os.path.join(APP, jpg)):
+            thumb = f"bilder/rezepte/{r['id']}.thumb.jpg"
+            tp = os.path.join(APP, thumb)
+            if not os.path.exists(tp):
+                Image.open(os.path.join(APP, jpg)).convert('RGB').resize((240, 180), Image.LANCZOS).save(tp, quality=80)
+            r['bild'], r['thumb'] = jpg, thumb
+            bilder += [jpg, thumb]
+        else:
+            print(f"Hinweis: kein Bild für {r['id']}")
+            r['bild'] = r['thumb'] = 'icons/icon-512.png'
+        if r.get('originalfoto'):
+            bilder.append(r['originalfoto'])
+        rezepte.append(r)
+    ids = {r['id'] for r in rezepte}
+    for r in rezepte:
+        for p in r.get('passt_dazu', []):
+            if p.get('id') and p['id'] not in ids:
+                print(f"Hinweis: {r['id']} verweist auf unbekanntes Rezept {p['id']}")
+    version = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
+    json.dump({'version': version, 'rezepte': rezepte}, open(os.path.join(APP, 'data', 'rezepte.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    sw = open(os.path.join(ROOT, 'werkzeuge', 'sw.template.js'), encoding='utf-8').read()
+    sw = sw.replace('__BUILD__', version).replace('__IMAGES__', json.dumps(bilder))
+    open(os.path.join(APP, 'sw.js'), 'w', encoding='utf-8').write(sw)
+    print(f'{len(rezepte)} Rezepte, {len(bilder)} Bilder, Version {version}')
+
+if __name__ == '__main__':
+    main()

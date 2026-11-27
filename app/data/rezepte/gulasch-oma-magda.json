@@ -1,0 +1,51 @@
+{
+  "id": "gulasch-oma-magda",
+  "titel": "Gulasch nach Oma Magda",
+  "untertitel": "Zartes Rindergulasch, ohne Anbraten geschmort",
+  "kategorie": "Hauptgerichte",
+  "tags": ["Rind", "Schmoren", "Vorbereiten", "Einfrieren", "Klassiker"],
+  "quelle": { "name": "chefkoch.de (voege)", "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html", "bewertung": "4,8 / 5 (2427)" },
+  "portionen": 6,
+  "zeiten": { "arbeit": 30, "kochen": 130, "gesamt": 160 },
+  "schwierigkeit": "normal",
+  "naehrwerte_pro_portion": { "kcal": 427, "eiweiss": 35.1, "fett": 19.5, "kh": 9.9 },
+  "zutaten": [
+    { "menge": 4, "einheit": "Stk.", "name": "Zwiebeln, groß", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
+    { "menge": 1, "einheit": "Stk.", "name": "Karotte", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
+    { "menge": 50, "einheit": "g", "name": "Knollensellerie", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
+    { "menge": 2, "einheit": "EL", "name": "Butterschmalz", "abteilung": "Kühlregal" },
+    { "menge": 2, "einheit": "EL", "name": "Tomatenmark", "abteilung": "Konserven & Vorrat" },
+    { "menge": 1, "einheit": "TL", "name": "Paprikapulver edelsüß", "hinweis": "gehäuft", "abteilung": "Gewürze" },
+    { "menge": 1, "einheit": "TL", "name": "Paprikapulver rosenscharf", "hinweis": "gehäuft", "abteilung": "Gewürze" },
+    { "menge": 700, "einheit": "ml", "name": "Rotwein", "hinweis": "trocken", "abteilung": "Getränke" },
+    { "menge": 300, "einheit": "ml", "name": "Rinderbrühe", "abteilung": "Konserven & Vorrat" },
+    { "menge": 1000, "einheit": "g", "name": "Rindfleisch (Wade, Bug oder Schulter)", "hinweis": "gewürfelt", "abteilung": "Fleisch" },
+    { "menge": 2, "einheit": "Stk.", "name": "Lorbeerblätter", "abteilung": "Gewürze" },
+    { "menge": null, "einheit": "", "name": "Saucenbinder oder Speisestärke", "hinweis": "nach Bedarf", "abteilung": "Konserven & Vorrat" },
+    { "menge": null, "einheit": "", "name": "Salz und Pfeffer", "abteilung": "Gewürze" }
+  ],
+  "schritte": [
+    { "text": "Zwiebeln, Karotte und Sellerie fein würfeln (ca. 0,5 cm). Butterschmalz in einem großen Topf oder Bräter erhitzen und das Gemüse kräftig anbraten." },
+    { "text": "Tomatenmark dazugeben und rösten, bis eine einheitliche Masse entsteht. Es darf leicht am Boden ansetzen, das gibt Farbe und Geschmack." },
+    { "text": "Paprikapulver kurz mitrösten, dabei rühren. Mit Rotwein und Brühe ablöschen und aufkochen." },
+    { "text": "Das rohe Fleisch dazugeben (nicht anbraten!), erneut aufkochen, Lorbeer dazu und mit Deckel bei kleiner Hitze schmoren.", "timer_min": 120 },
+    { "text": "Ist die Sauce zu dünn, 1 EL Stärke in kaltem Wasser anrühren und einrühren. Mit Salz und Pfeffer abschmecken, Lorbeer herausnehmen." }
+  ],
+  "tipps": [
+    "Paprikapulver nur kurz rösten und dabei rühren, sonst wird es bitter.",
+    "Das Fleisch wird bewusst nicht angebraten, das ist der Kniff dieses Rezepts und spart Zeit.",
+    "Die Garzeit hängt vom Fleisch ab: fertig ist es, wenn die Würfel bei leichtem Druck zerfallen. Ab 1,5 Std. regelmäßig prüfen.",
+    "Am besten am Vortag kochen, aufgewärmt schmeckt es noch kräftiger. Lässt sich bis zu 3 Monate einfrieren.",
+    "Ein paar ganze Knoblauchzehen zusammen mit dem Lorbeer mitschmoren lassen.",
+    "Für eine Beilage im Topf: eine halbe Stunde vor Ende Kartoffelstücke und einen Schuss Sahne dazugeben."
+  ],
+  "passt_dazu": [
+    { "typ": "Beilage", "name": "Semmelknödel" },
+    { "typ": "Beilage", "name": "Kartoffelknödel" },
+    { "typ": "Beilage", "name": "Spätzle" },
+    { "typ": "Beilage", "name": "Salzkartoffeln" },
+    { "typ": "Beilage", "name": "Bauernbrot" },
+    { "typ": "Getränk", "name": "Der Rotwein, mit dem gekocht wurde" }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

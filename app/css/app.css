@@ -1,0 +1,179 @@
+/* Pfannomenal – Washi-Design */
+:root{
+  --bg:#F4EEE1; --paper:#FAF6EC; --ink:#1F3550; --muted:#7D8796; --rule:rgba(31,53,80,.14); --rule2:rgba(31,53,80,.35);
+  --accent:#1F3550; --on:#F4EEE1; --hanko:#C8432B; --nav:#EFE7D6; --r:2px;
+  --fh:"Zen Old Mincho","Hiragino Mincho ProN",Georgia,serif; --fb:"Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:15px;line-height:1.5}
+body{padding-bottom:calc(70px + var(--safe-b))}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:720px;margin:0 auto;padding:22px 20px 30px}
+
+/* Kopf */
+.brand{display:flex;align-items:center;gap:9px;margin-bottom:22px}
+.brand svg{width:30px;height:30px}
+.brand b{font-family:var(--fh);font-weight:900;letter-spacing:.16em;font-size:13px}
+.stamp{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;background:var(--hanko);color:#fff;font:500 13px "Noto Serif JP",var(--fh);flex:none}
+.brand .stamp{margin-left:auto}
+h1,.big{font-family:var(--fh);font-weight:900;font-size:34px;line-height:1.1;margin:0 0 8px}
+h2{font-family:var(--fh);font-weight:900;font-size:24px;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px;margin:26px 0 10px}
+.lbl::after{content:"";flex:1;height:1px;background:var(--rule)}
+.lbl .k{font:500 13px "Noto Serif JP",var(--fh);letter-spacing:0;color:var(--hanko);text-transform:none}
+
+/* Suche & Tabs */
+.search{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--ink);padding:8px 0;margin-bottom:14px}
+.search input{border:0;background:transparent;flex:1;outline:0;font-size:15px}
+.tabsrow{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;margin-bottom:18px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.tabsrow::-webkit-scrollbar{display:none}
+.tabsrow button{border:0;background:none;padding:0 0 5px;color:var(--muted);white-space:nowrap;cursor:pointer;letter-spacing:inherit;text-transform:inherit}
+.tabsrow button.on{color:var(--ink);font-weight:700;border-bottom:2px solid var(--hanko)}
+
+/* Karten */
+.hero{display:block;text-decoration:none;margin-bottom:8px}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:#e8e0cf}
+.hero .cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;gap:10px}
+.hero .cap b{font-family:var(--fh);font-weight:900;font-size:19px}
+.hero .cap small{color:var(--muted);font-size:12px;white-space:nowrap}
+.item{display:flex;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.item .n{font-family:var(--fh);font-weight:900;font-size:13px;color:var(--hanko);width:22px;flex:none}
+.item img,.item .ph{width:58px;height:58px;object-fit:cover;border-radius:var(--r);flex:none;background:#e8e0cf}
+.item b{display:block;font-family:var(--fh);font-weight:700;font-size:16px;line-height:1.25}
+.item small{color:var(--muted);font-size:12px}
+.item .go{margin-left:auto;color:var(--muted)}
+.empty{color:var(--muted);font-size:14px;padding:16px 0}
+
+/* Register */
+.cat{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.cat .k{font:500 20px "Noto Serif JP",var(--fh);color:var(--hanko);width:44px;text-align:center;flex:none}
+.cat b{font-family:var(--fh);font-weight:700;font-size:17px}
+.cat .dots{flex:1;border-bottom:1px dotted var(--rule2);margin:0 4px;transform:translateY(-4px)}
+.cat small{color:var(--muted);font-size:13px}
+
+/* Rezept */
+.rimg{margin:-22px -20px 18px;position:relative}
+.rimg img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e8e0cf}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:14px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(244,238,225,.92);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.back.plain{position:static;background:none;width:auto;height:auto;padding:0;margin-bottom:14px;gap:6px;font-size:13px;color:var(--muted)}
+.rt{font-family:var(--fh);font-weight:900;font-size:30px;line-height:1.12;margin:0 0 6px}
+.untertitel{color:var(--muted);font-size:14px;margin:0 0 10px}
+.meta{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--ink);background:transparent;border-radius:var(--r);padding:9px 13px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.btn.fill{background:var(--accent);color:var(--on)}
+.btn.red{border-color:var(--hanko);background:var(--hanko);color:#fff}
+.btn.full{width:100%;justify-content:center;padding:14px}
+.btn svg{width:16px;height:16px}
+.stepper{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--ink);border-radius:var(--r);padding:4px;margin-bottom:6px}
+.stepper button{width:44px;height:38px;border:0;background:none;font-size:22px;cursor:pointer}
+.stepper b{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.hint{font-size:12px;color:var(--muted);margin:4px 0 0}
+.ing{display:flex;align-items:baseline;gap:8px;padding:7px 0;font-size:15px}
+.ing .dots{flex:1;border-bottom:1px dotted var(--rule2);min-width:16px}
+.ing em{font-style:normal;font-weight:700;white-space:nowrap}
+.ing small{color:var(--muted);font-size:12px}
+.st{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--rule);font-size:15px;line-height:1.6}
+.st i{font-style:normal;font-family:var(--fh);font-weight:900;color:var(--hanko);font-size:16px;min-width:24px}
+.timer{margin-top:6px;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule2);background:none;border-radius:999px;padding:4px 11px;font-size:12px;cursor:pointer}
+.timer.run{background:var(--hanko);border-color:var(--hanko);color:#fff}
+.tip{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--rule);font-size:14px;line-height:1.55}
+.tip .stamp{width:22px;height:22px;font-size:11px;margin-top:2px}
+.pair{display:flex;flex-wrap:wrap;gap:8px}
+.pair a,.pair span{border:1px solid var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;text-decoration:none}
+.pair span{border-color:var(--rule2);color:var(--muted)}
+.pair a small,.pair span small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:5px}
+textarea.note{width:100%;min-height:90px;border:1px solid var(--rule2);background:var(--paper);border-radius:var(--r);padding:10px;font-size:14px;resize:vertical}
+.quelle{font-size:12px;color:var(--muted);margin-top:24px}
+.origfoto img{border:1px solid var(--rule);margin-top:6px}
+
+/* Plan */
+.day{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.day .k{width:36px;text-align:center;flex:none}
+.day .k b{display:block;font:500 19px "Noto Serif JP",var(--fh);color:var(--hanko);line-height:1.1}
+.day .k small{font-size:10px;letter-spacing:.12em;color:var(--muted)}
+.day.today .k b{color:#fff;background:var(--hanko);border-radius:4px}
+.day .entries{flex:1;display:flex;flex-direction:column;gap:6px}
+.entry{display:flex;align-items:center;gap:10px}
+.entry img{width:52px;height:39px;object-fit:cover;border-radius:var(--r)}
+.entry a{text-decoration:none;font-family:var(--fh);font-weight:700;flex:1;font-size:15px;line-height:1.2}
+.entry small{color:var(--muted);font-size:11px;display:block;font-family:var(--fb);font-weight:400}
+.iconbtn{border:0;background:none;padding:6px;cursor:pointer;color:var(--muted)}
+.add{border:0;background:none;color:var(--muted);text-align:left;padding:4px 0;cursor:pointer;font-size:14px}
+.weeknav{display:flex;justify-content:space-between;align-items:center;margin:-4px 0 6px;font-size:13px;color:var(--muted)}
+.weeknav button{border:0;background:none;cursor:pointer;font-size:13px;color:var(--ink);padding:6px 0}
+
+/* Liste */
+.grp{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:18px 0 4px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+.chk .bx{width:18px;height:18px;border:1.5px solid var(--ink);flex:none;margin-top:2px}
+.chk.x .bx{background:var(--hanko);border-color:var(--hanko)}
+.chk.x .t{text-decoration:line-through;color:var(--muted)}
+.chk .t{flex:1}.chk .t small{display:block;color:var(--muted);font-size:11px}
+.chk .m{font-weight:700;white-space:nowrap}
+.addrow{display:flex;gap:8px;margin:14px 0}
+.addrow input{flex:1;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:8px 0;outline:0}
+
+/* Werkzeuge */
+.seg{display:flex;border:1px solid var(--ink);border-radius:var(--r);margin-bottom:9px;overflow:hidden}
+.seg button{flex:1;border:0;background:transparent;padding:11px 4px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--on);font-weight:700}
+.num{display:flex;gap:14px;margin-top:8px}
+.num label{flex:1;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.num input,.num select{width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;font:900 22px var(--fh);padding:6px 0;outline:0;border-radius:0}
+.num select{font-size:16px;font-family:var(--fb);font-weight:500}
+input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
+.res{margin-top:16px;border-top:2px solid var(--ink)}
+.res div{display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.res .dots{flex:1;border-bottom:1px dotted var(--rule2)}
+.res b{font-family:var(--fh);font-weight:900;font-size:20px}
+.info{font-size:13px;color:var(--muted);line-height:1.55}
+
+/* Neu */
+.field{display:block;margin-bottom:16px}
+.field span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.field input,.field textarea{width:100%;border:1px solid var(--rule2);background:var(--paper);border-radius:var(--r);padding:11px;font-size:15px}
+.steps{counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;display:flex;gap:12px;padding:8px 0;font-size:14px}
+.steps li::before{content:"0" counter(s);font-family:var(--fh);font-weight:900;color:var(--hanko)}
+
+/* Navigation */
+.nav{position:fixed;left:0;right:0;bottom:0;height:calc(64px + var(--safe-b));padding-bottom:var(--safe-b);background:var(--nav);border-top:1px solid var(--rule);display:flex;justify-content:space-around;align-items:center;z-index:20}
+.nav a{text-decoration:none;text-align:center;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);flex:1;padding:6px 0}
+.nav a svg{display:block;margin:0 auto 3px;width:22px;height:22px}
+.nav a.on{color:var(--ink);font-weight:700}
+.nav a.on::after{content:"";display:block;width:5px;height:5px;border-radius:9px;background:var(--hanko);margin:3px auto 0}
+
+/* Dialog / Sheet */
+.sheet-bg{position:fixed;inset:0;background:rgba(20,30,45,.45);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);width:100%;max-width:720px;max-height:82vh;overflow:auto;border-radius:10px 10px 0 0;padding:20px 20px calc(24px + var(--safe-b))}
+.sheet h3{font-family:var(--fh);font-weight:900;font-size:20px;margin:0 0 12px}
+.sheet .opt{display:flex;align-items:center;gap:12px;width:100%;border:0;border-bottom:1px solid var(--rule);background:none;padding:11px 0;text-align:left;cursor:pointer}
+.sheet .opt img{width:48px;height:36px;object-fit:cover;border-radius:var(--r)}
+.toast{position:fixed;left:50%;bottom:calc(84px + var(--safe-b));transform:translateX(-50%);background:var(--ink);color:var(--on);padding:10px 16px;border-radius:4px;font-size:13px;z-index:60;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+
+/* Kochmodus */
+.cook{position:fixed;inset:0;background:var(--ink);color:var(--on);z-index:70;display:flex;flex-direction:column;padding:calc(20px + env(safe-area-inset-top,0px)) 22px calc(22px + var(--safe-b))}
+.cook .top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.cook .top button{border:1px solid rgba(244,238,225,.5);background:none;color:var(--on);border-radius:var(--r);padding:8px 12px;cursor:pointer;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.cook .num{display:block;font-family:var(--fh);font-weight:900;font-size:64px;color:var(--hanko);margin:26px 0 4px}
+.cook .txt{font-family:var(--fh);font-size:clamp(22px,5.5vw,32px);line-height:1.45;flex:1;overflow:auto}
+.cook .nav2{display:flex;gap:10px}
+.cook .nav2 button{flex:1;padding:16px;border:1px solid rgba(244,238,225,.5);background:none;color:var(--on);border-radius:var(--r);font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.cook .nav2 button.fill{background:var(--on);color:var(--ink);border-color:var(--on)}
+.cook .timer{border-color:rgba(244,238,225,.6);color:var(--on);font-size:15px;padding:8px 16px;margin:14px 0}
+.cook .ingmini{font-size:13px;opacity:.75;margin-top:10px}
+
+.update{background:var(--ink);color:var(--on);font-size:13px;padding:10px 20px;text-align:center}
+.update button{background:none;border:1px solid var(--on);color:var(--on);border-radius:var(--r);margin-left:8px;padding:3px 9px;cursor:pointer}
+
+@media print{
+  body{background:#fff;padding:0}
+  .nav,.actions,.back,.stepper,.timer,.noprint,textarea.note,.pair,.toast{display:none!important}
+  .rimg{margin:0 0 12px}.rimg img{max-height:7cm;width:auto}
+  .wrap{max-width:none;padding:0}
+}

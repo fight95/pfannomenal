@@ -1,0 +1,5 @@
+entwuerfe/
+daten/
+.claude/
+__pycache__/
+*.tmp

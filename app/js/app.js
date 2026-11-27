@@ -1,0 +1,394 @@
+/* Pfannomenal – App-Logik (ohne Framework) */
+const REPO = 'fight95/pfannomenal';
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const store = {
+  get: (k, d) => { try { return JSON.parse(localStorage.getItem('pf.' + k)) ?? d; } catch { return d; } },
+  set: (k, v) => localStorage.setItem('pf.' + k, JSON.stringify(v))
+};
+
+/* ---------- Icons ---------- */
+const P = {
+  home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+  book: '<path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z M8 8h6"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  cal: '<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  cart: '<path d="M3 4h2l2 12h11l2-8H6"/><circle cx="9" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  back: '<path d="M15 18l-6-6 6-6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
+  print: '<path d="M7 9V3h10v6M7 17H4v-6h16v6h-3M7 14h10v7H7z"/>',
+  play: '<path d="M7 4l13 8-13 8z"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  link: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
+  chev: '<path d="M9 6l6 6-6 6"/>'
+};
+const ic = (k, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${P[k]}</svg>`;
+const LOGO = '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 17h20a10 7 0 0 1-20 0z"/><path d="M24 18l6-2"/><path d="M10 13c-1-2 1-3 0-5M14 13c-1-2 1-3 0-5M18 13c-1-2 1-3 0-5"/></svg>';
+const brand = `<div class="brand">${LOGO}<b>PFANNOMENAL</b><span class="stamp">料</span></div>`;
+
+const KAT = { 'Hauptgerichte': '主菜', 'Beilagen': '副菜', 'Suppen': '汁物', 'Salate': '野菜', 'Saucen': 'ソース', 'Backen': '焼', 'Desserts': '甘味', 'Frühstück': '朝食', 'Pizza': 'ピザ', 'Getränke': '飲物', 'Grundrezepte': '基本' };
+const kanji = k => KAT[k] || '料';
+const WT = [['月', 'Mo'], ['火', 'Di'], ['水', 'Mi'], ['木', 'Do'], ['金', 'Fr'], ['土', 'Sa'], ['日', 'So']];
+const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Getränke', 'Sonstiges'];
+
+/* ---------- Daten ---------- */
+let R = [], DATA_VERSION = '';
+const byId = id => R.find(r => r.id === id);
+async function loadData() {
+  try {
+    const res = await fetch('data/rezepte.json', { cache: 'no-cache' });
+    const j = await res.json();
+    R = j.rezepte; DATA_VERSION = j.version;
+    store.set('cache', j);
+  } catch {
+    const j = store.get('cache', { rezepte: [] });
+    R = j.rezepte; DATA_VERSION = j.version || '';
+  }
+  R.sort((a, b) => (b.hinzugefuegt || '').localeCompare(a.hinzugefuegt || ''));
+}
+
+/* ---------- Mengen ---------- */
+const nf = v => String(v).replace('.', ',');
+function fmt(m, e) {
+  if (m == null || isNaN(m)) return '';
+  e = e || '';
+  if (e === 'g' && m >= 1000) return nf(Math.round(m / 100) / 10) + ' kg';
+  if (e === 'ml' && m >= 1000) return nf(Math.round(m / 100) / 10) + ' l';
+  if (e === 'g' || e === 'ml') return (m >= 50 ? Math.round(m / 5) * 5 : Math.round(m)) + ' ' + e;
+  const r = Math.round(m * 4) / 4, w = Math.floor(r), f = r - w;
+  const fr = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[f] || '';
+  return ((w || !fr ? w : '') + fr + ' ' + e).trim();
+}
+const scaleIng = (z, f) => ({ ...z, menge: z.menge == null ? null : z.menge * f });
+
+/* ---------- Toast & Sheet ---------- */
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2200); }
+function sheet(html, onclick) {
+  const bg = document.createElement('div'); bg.className = 'sheet-bg';
+  bg.innerHTML = `<div class="sheet">${html}</div>`;
+  bg.addEventListener('click', e => { if (e.target === bg) bg.remove(); else onclick?.(e, () => bg.remove()); });
+  document.body.append(bg); return bg;
+}
+
+/* ---------- Woche ---------- */
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function monday(off = 0) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7) + off * 7); return d; }
+function weekDays(off) { const m = monday(off); return [...Array(7)].map((_, i) => { const d = new Date(m); d.setDate(m.getDate() + i); return d; }); }
+let weekOff = 0;
+const planGet = () => store.get('plan', {});
+function planAdd(date, id, port) { const p = planGet(); (p[date] ||= []).push({ id, port }); store.set('plan', p); }
+
+/* ---------- Ansichten ---------- */
+const view = () => $('#view');
+const card = (r, i) => `<a class="item" href="#/rezept/${r.id}">${i != null ? `<span class="n">${String(i + 1).padStart(2, '0')}</span>` : ''}${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${zeit(r)} · ${r.portionen} Portionen</small></div></a>`;
+function zeit(r) { const m = r.zeiten?.gesamt; if (!m) return ''; return m >= 60 ? `${Math.floor(m / 60)} Std.${m % 60 ? ' ' + (m % 60) : ''}` : `${m} Min.`; }
+const kats = () => [...new Set(R.map(r => r.kategorie))];
+
+function vStart() {
+  const h = new Date().getHours();
+  const gruss = h < 11 ? 'Guten Morgen' : h < 17 ? 'Hallo' : 'Guten Abend';
+  const heute = planGet()[iso(new Date())] || [];
+  const vorschlag = heute.length ? byId(heute[0].id) : R[Math.floor(Date.now() / 864e5) % Math.max(R.length, 1)];
+  view().innerHTML = `<div class="wrap">${brand}
+    <div class="sub" style="margin:0 0 4px">${gruss}</div>
+    <h1>Was kochen<br>wir heute?</h1>
+    <form class="search" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat" autocomplete="off"></form>
+    <div class="tabsrow" id="tabs"><button class="on" data-k="">Alle</button>${kats().map(k => `<button data-k="${esc(k)}">${esc(k)}</button>`).join('')}</div>
+    <div id="res">
+    ${vorschlag ? `<a class="hero" href="#/rezept/${vorschlag.id}"><img src="${vorschlag.bild}" alt=""><div class="cap"><b>${esc(vorschlag.titel)}</b><small>${heute.length ? 'Heute im Plan' : 'Vorschlag'}</small></div></a>` : ''}
+    <div class="lbl">Zuletzt hinzugefügt</div>${R.slice(0, 8).map(card).join('') || '<div class="empty">Noch keine Rezepte.</div>'}
+    </div>
+    <div class="lbl">Werkzeuge <span class="k">道具</span></div>
+    <a class="item" href="#/werkzeug/pizza"><span class="n">01</span><div><b>Pizzateig-Rechner</b><small>Napoletana und Romana</small></div><span class="go">${ic('chev')}</span></a>
+    <a class="item" href="#/werkzeug/umrechner"><span class="n">02</span><div><b>Einheiten umrechnen</b><small>Tassen, Cups, Unzen, Fahrenheit</small></div><span class="go">${ic('chev')}</span></a>
+  </div>`;
+  const run = () => {
+    const q = $('#q').value.trim().toLowerCase(), k = $('#tabs .on').dataset.k;
+    if (!q && !k) return;
+    const hits = R.filter(r => (!k || r.kategorie === k) && (!q || [r.titel, r.untertitel, ...(r.tags || []), ...r.zutaten.map(z => z.name)].join(' ').toLowerCase().includes(q)));
+    $('#res').innerHTML = `<div class="lbl">${hits.length} ${hits.length === 1 ? 'Rezept' : 'Rezepte'}</div>` + (hits.map(card).join('') || '<div class="empty">Nichts gefunden. Probier eine Zutat, z. B. „Hähnchen“.</div>');
+  };
+  $('#q').addEventListener('input', () => { if (!$('#q').value && !$('#tabs .on').dataset.k) vStart(); else run(); });
+  $('#sf').addEventListener('submit', e => { e.preventDefault(); $('#q').blur(); });
+  $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('#tabs .on').classList.remove('on'); b.classList.add('on'); if (!b.dataset.k && !$('#q').value) vStart(); else run(); });
+}
+
+function vRegister(kat) {
+  if (kat) {
+    const list = R.filter(r => r.kategorie === kat).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
+    view().innerHTML = `<div class="wrap"><a class="back plain" href="#/register">${ic('back', 16)} Register</a>
+      <div class="lbl" style="margin-top:0">Kategorie <span class="k">${kanji(kat)}</span></div><h1>${esc(kat)}</h1>
+      ${list.map(card).join('') || '<div class="empty">Noch leer.</div>'}</div>`;
+    return;
+  }
+  const order = Object.keys(KAT);
+  const ks = kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+  const az = [...R].sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
+  view().innerHTML = `<div class="wrap">${brand}<h1>Register</h1><div class="sub">${R.length} Rezepte in ${ks.length} Kategorien</div>
+    ${ks.map(k => `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="k">${kanji(k)}</span><b>${esc(k)}</b><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`).join('')}
+    <a class="cat" href="#/werkzeug/pizza"><span class="k">道具</span><b>Werkzeuge</b><span class="dots"></span><small>2</small></a>
+    <div class="lbl">Alle Rezepte von A bis Z</div>${az.map(r => card(r)).join('')}</div>`;
+}
+
+/* --- Rezept --- */
+let timers = {};
+function vRezept(id) {
+  const r = byId(id);
+  if (!r) { view().innerHTML = `<div class="wrap">${brand}<h2>Rezept nicht gefunden</h2><a class="btn" href="#/">Zur Startseite</a></div>`; return; }
+  const portKey = 'port.' + id;
+  let port = store.get(portKey, r.portionen);
+  const note = store.get('note.' + id, '');
+  const rIng = () => r.zutaten.map(z => { const s = scaleIng(z, port / r.portionen); return `<div class="ing"><span>${esc(s.name)}${s.hinweis ? ` <small>${esc(s.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmt(s.menge, s.einheit)}</em></div>`; }).join('');
+  const pair = (r.passt_dazu || []).map(p => { const t = p.id && byId(p.id); return t ? `<a href="#/rezept/${t.id}"><small>${esc(p.typ)}</small>${esc(t.titel)}</a>` : `<span><small>${esc(p.typ)}</small>${esc(p.name)}</span>`; }).join('');
+  const backlinks = R.filter(x => x.id !== id && (x.passt_dazu || []).some(p => p.id === id));
+  view().innerHTML = `<div class="wrap">
+    <div class="rimg"><img src="${r.bild}" alt=""><button class="back" onclick="history.length>1?history.back():location.hash='#/'" aria-label="Zurück">${ic('back')}</button></div>
+    <div class="lbl" style="margin-top:0">${esc(r.kategorie)} <span class="k">${kanji(r.kategorie)}</span></div>
+    <div class="rt">${esc(r.titel)}</div>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}
+    <div class="meta">${[zeit(r), r.zeiten?.arbeit ? r.zeiten.arbeit + ' Min. Arbeit' : '', r.schwierigkeit].filter(Boolean).join(' · ')}</div>
+    <div class="actions">
+      <button class="btn red" id="cookBtn">${ic('play', 14)} Kochmodus</button>
+      <button class="btn" id="planBtn">${ic('cal', 14)} Einplanen</button>
+      <button class="btn" id="listBtn">${ic('cart', 14)} Auf die Liste</button>
+      <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
+    </div>
+    <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${port} Portionen</b><button id="pp" aria-label="Mehr">+</button></div>
+    ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}
+    <div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>
+    <div class="lbl">Zubereitung <span class="k">作り方</span></div>
+    ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
+    ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
+    ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
+    <div class="lbl noprint">Meine Notizen</div>
+    <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
+    ${r.originalfoto ? `<div class="lbl">Originalrezept</div><div class="origfoto"><img src="${r.originalfoto}" alt="Originalfoto" loading="lazy"></div>` : ''}
+    <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
+  </div>`;
+  const setPort = v => { port = Math.max(1, Math.min(40, v)); store.set(portKey, port); $('#pv').textContent = port + (port === 1 ? ' Portion' : ' Portionen'); $('#ings').innerHTML = rIng(); };
+  $('#pm').onclick = () => setPort(port - 1); $('#pp').onclick = () => setPort(port + 1);
+  $('#note').oninput = e => store.set('note.' + id, e.target.value);
+  $('#cookBtn').onclick = () => kochmodus(r, port);
+  $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(`${r.titel} (${port} Port.) ist auf der Liste`); };
+  $('#planBtn').onclick = () => planPicker(id, port);
+  view().querySelectorAll('.timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
+}
+function planPicker(id, port) {
+  const days = weekDays(0).concat(weekDays(1));
+  sheet(`<h3>Wann gibt es das?</h3>${days.map((d, i) => `<button class="opt" data-d="${iso(d)}"><span class="stamp" style="background:${i < 7 ? 'var(--hanko)' : 'var(--ink)'}">${WT[i % 7][0]}</span>${WT[i % 7][1]}, ${d.toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}${i === 7 ? ' · nächste Woche' : ''}</button>`).join('')}`,
+    (e, close) => { const b = e.target.closest('[data-d]'); if (!b) return; planAdd(b.dataset.d, id, port); close(); toast('Eingeplant'); });
+}
+
+/* --- Timer --- */
+function beep() { try { const a = new AudioContext(); [0, .35, .7].forEach(t => { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; o.connect(g); g.connect(a.destination); g.gain.setValueAtTime(.3, a.currentTime + t); o.start(a.currentTime + t); o.stop(a.currentTime + t + .2); }); } catch { } navigator.vibrate?.([300, 150, 300, 150, 300]); }
+function startTimer(btn, min, text) {
+  const key = text.slice(0, 40);
+  if (timers[key]) { clearInterval(timers[key]); delete timers[key]; btn.classList.remove('run'); btn.querySelector('span').textContent = `${min} Min. Timer`; return; }
+  const end = Date.now() + min * 60000; btn.classList.add('run');
+  const tick = () => {
+    const s = Math.max(0, Math.round((end - Date.now()) / 1000));
+    btn.querySelector('span').textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    if (!s) { clearInterval(timers[key]); delete timers[key]; btn.classList.remove('run'); btn.querySelector('span').textContent = 'Fertig!'; beep(); toast('Timer abgelaufen: ' + text.slice(0, 40) + '…'); }
+  };
+  tick(); timers[key] = setInterval(tick, 1000);
+}
+
+/* --- Kochmodus --- */
+async function kochmodus(r, port) {
+  let i = 0, lock = null;
+  try { lock = await navigator.wakeLock?.request('screen'); } catch { }
+  const el = document.createElement('div'); el.className = 'cook'; document.body.append(el);
+  const f = port / r.portionen;
+  const draw = () => {
+    const s = r.schritte[i];
+    const used = r.zutaten.filter(z => z.name && s.text.toLowerCase().includes(z.name.split(/[ ,(]/)[0].toLowerCase()));
+    el.innerHTML = `<div class="top"><span>${esc(r.titel)} · ${port} Port.</span><button id="cx">Beenden</button></div>
+      <span class="num">${String(i + 1).padStart(2, '0')}<small style="font-size:18px;color:var(--on);opacity:.5"> / ${String(r.schritte.length).padStart(2, '0')}</small></span>
+      <div class="txt">${esc(s.text)}
+        ${used.length ? `<div class="ingmini">${used.map(z => { const x = scaleIng(z, f); return `${fmt(x.menge, x.einheit)} ${esc(x.name)}`; }).join(' · ')}</div>` : ''}
+        ${s.timer_min ? `<div><button class="timer" id="ct">${ic('clock', 16)} <span>${s.timer_min} Min. Timer</span></button></div>` : ''}</div>
+      <div class="nav2"><button id="cp" ${i ? '' : 'style="visibility:hidden"'}>Zurück</button><button class="fill" id="cn">${i < r.schritte.length - 1 ? 'Weiter' : 'Fertig'}</button></div>`;
+    $('#cx', el).onclick = close;
+    $('#cp', el).onclick = () => { i--; draw(); };
+    $('#cn', el).onclick = () => { if (i < r.schritte.length - 1) { i++; draw(); } else close(); };
+    if (s.timer_min) $('#ct', el).onclick = e => startTimer(e.currentTarget, s.timer_min, s.text);
+  };
+  const close = () => { el.remove(); lock?.release?.(); };
+  draw();
+}
+
+/* --- Plan --- */
+function vPlan() {
+  const plan = planGet(), days = weekDays(weekOff), today = iso(new Date());
+  const range = `${days[0].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })} – ${days[6].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })}`;
+  view().innerHTML = `<div class="wrap">${brand}<h1>Wochenplan</h1>
+    <div class="weeknav"><button id="wp">${ic('back', 14)} früher</button><span>${{ '-1': 'Letzte Woche · ', 0: 'Diese Woche · ', 1: 'Nächste Woche · ' }[weekOff] || ''}${range}</span><button id="wn">später ›</button></div>
+    ${days.map((d, i) => { const k = iso(d), e = plan[k] || []; return `<div class="day ${k === today ? 'today' : ''}"><div class="k"><b>${WT[i][0]}</b><small>${WT[i][1]}</small></div><div class="entries">
+      ${e.map((x, j) => { const r = byId(x.id); return r ? `<div class="entry"><img src="${r.thumb}" alt=""><a href="#/rezept/${r.id}">${esc(r.titel)}<small>${x.port} Portionen</small></a><button class="iconbtn" data-del="${k}|${j}" aria-label="Entfernen">${ic('x', 16)}</button></div>` : ''; }).join('')}
+      <button class="add" data-add="${k}">+ Rezept einplanen</button></div></div>`; }).join('')}
+    <div style="margin-top:20px"><a class="btn fill full" href="#/liste">${ic('cart', 16)} Einkaufsliste für diese Woche</a></div></div>`;
+  $('#wp').onclick = () => { weekOff--; vPlan(); }; $('#wn').onclick = () => { weekOff++; vPlan(); };
+  view().querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const [k, j] = b.dataset.del.split('|'); const p = planGet(); p[k].splice(+j, 1); if (!p[k].length) delete p[k]; store.set('plan', p); vPlan(); });
+  view().querySelectorAll('[data-add]').forEach(b => b.onclick = () => {
+    const k = b.dataset.add;
+    sheet(`<h3>Rezept wählen</h3>${[...R].sort((a, c) => a.titel.localeCompare(c.titel, 'de')).map(r => `<button class="opt" data-id="${r.id}"><img src="${r.thumb}" alt="">${esc(r.titel)}</button>`).join('')}`,
+      (e, close) => { const o = e.target.closest('[data-id]'); if (!o) return; const r = byId(o.dataset.id); planAdd(k, r.id, store.get('port.' + r.id, r.portionen)); close(); vPlan(); });
+  });
+}
+
+/* --- Einkaufsliste --- */
+function sammleListe() {
+  const plan = planGet(), quellen = [];
+  weekDays(weekOff).forEach(d => (plan[iso(d)] || []).forEach(x => quellen.push(x)));
+  store.get('extra', []).forEach(x => quellen.push(x));
+  const map = new Map(), titel = new Set();
+  quellen.forEach(({ id, port }) => {
+    const r = byId(id); if (!r) return; titel.add(r.titel);
+    r.zutaten.forEach(z => {
+      const s = scaleIng(z, port / r.portionen), key = (z.name + '|' + (z.einheit || '')).toLowerCase();
+      const cur = map.get(key) || { name: z.name, einheit: z.einheit, menge: z.menge == null ? null : 0, abteilung: z.abteilung || 'Sonstiges', von: new Set() };
+      if (s.menge != null && cur.menge != null) cur.menge += s.menge;
+      cur.von.add(r.titel); map.set(key, cur);
+    });
+  });
+  return { items: [...map.entries()], titel: [...titel] };
+}
+function vListe() {
+  const { items, titel } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []);
+  const all = items.map(([k, v]) => ({ key: k, ...v })).concat(manual.map(m => ({ key: 'm:' + m.id, name: m.text, abteilung: m.abteilung || 'Sonstiges', manual: true, mid: m.id })));
+  const groups = ABT.map(a => [a, all.filter(x => x.abteilung === a)]).filter(g => g[1].length);
+  const offen = all.filter(x => !done[x.key]).length;
+  view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>
+    <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
+    <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
+    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${x.manual ? '' : fmt(x.menge, x.einheit)}</span></div>`).join('')}`).join('')}
+    ${all.length ? `<div style="display:flex;gap:8px;margin-top:22px;flex-wrap:wrap"><button class="btn" id="cl1">Erledigtes ausblenden</button><button class="btn" id="cl2">Liste neu beginnen</button><button class="btn" id="share">Teilen</button></div>` : ''}
+  </div>`;
+  view().querySelectorAll('.chk').forEach(c => c.onclick = () => { const d = store.get('done', {}); d[c.dataset.k] ? delete d[c.dataset.k] : d[c.dataset.k] = 1; store.set('done', d); vListe(); });
+  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (!t) return; const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); vListe(); };
+  if (all.length) {
+    $('#cl1').onclick = () => { const d = store.get('done', {}); store.set('manual', store.get('manual', []).filter(m => !d['m:' + m.id])); vListe(); };
+    $('#cl2').onclick = () => { if (!confirm('Abgehakte Einträge, eigene Einträge und „Auf die Liste“-Rezepte entfernen? Der Wochenplan bleibt.')) return; store.set('done', {}); store.set('manual', []); store.set('extra', []); vListe(); };
+    $('#share').onclick = async () => {
+      const txt = groups.map(([a, xs]) => a + ':\n' + xs.filter(x => !done[x.key]).map(x => `- ${x.name}${x.manual ? '' : ' ' + fmt(x.menge, x.einheit)}`).join('\n')).join('\n\n');
+      if (navigator.share) navigator.share({ title: 'Einkaufsliste', text: txt }).catch(() => { }); else { await navigator.clipboard.writeText(txt); toast('Liste kopiert'); }
+    };
+  }
+}
+
+/* --- Neu (Eingang) --- */
+function vNeu() {
+  const eingang = store.get('eingang', []);
+  view().innerHTML = `<div class="wrap">${brand}<h1>Neues Rezept</h1>
+    <div class="sub">Link, Foto aus einem Kochbuch oder ein handgeschriebenes Rezept: alles landet im Eingang und Claude pflegt es ins Kochbuch ein, mit Bild, Tipps und „Passt dazu“.</div>
+    <label class="field"><span>Link zum Rezept</span><input id="nl" type="url" placeholder="https://www.chefkoch.de/rezepte/…" inputmode="url"></label>
+    <label class="field"><span>Notiz (optional)</span><textarea id="nn" rows="3" placeholder="z. B. „Kategorie Beilagen“ oder „Bitte mit weniger Zucker“"></textarea></label>
+    <button class="btn red full" id="ns">Ab in den Eingang</button>
+    <div class="lbl">So geht's <span class="k">手順</span></div>
+    <ol class="steps"><li>„Ab in den Eingang“ öffnet GitHub mit deinem Rezept als Eintrag. Einmal auf „Submit“ tippen.</li>
+      <li>Für Fotos (Kochbuch, handgeschrieben): im GitHub-Eintrag einfach Bilder anhängen.</li>
+      <li>Claude arbeitet den Eingang ab. Das neue Rezept erscheint danach automatisch in der App.</li></ol>
+    ${eingang.length ? `<div class="lbl">Zuletzt gesendet</div>${eingang.slice(-6).reverse().map(e => `<div class="item"><div><b style="font-size:14px;word-break:break-all">${esc(e.link || e.notiz)}</b><small>${new Date(e.t).toLocaleDateString('de-DE')}</small></div></div>`).join('')}` : ''}
+  </div>`;
+  $('#ns').onclick = () => {
+    const link = $('#nl').value.trim(), notiz = $('#nn').value.trim();
+    if (!link && !notiz) { toast('Bitte einen Link oder eine Notiz eingeben'); return; }
+    let host = ''; try { host = new URL(link).hostname.replace('www.', ''); } catch { }
+    const title = 'Rezept: ' + (host || notiz.slice(0, 50));
+    const body = `${link}\n\n${notiz}\n\n<!-- Fotos hier anhängen (Kochbuchseite, handgeschriebenes Rezept) -->`;
+    const e = store.get('eingang', []); e.push({ link, notiz, t: Date.now() }); store.set('eingang', e);
+    window.open(`https://github.com/${REPO}/issues/new?labels=rezept&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank');
+  };
+}
+
+/* --- Pizzateig-Rechner (Formeln 1:1 wie pizzapastabros.ch) --- */
+function vPizza() {
+  const s = store.get('pizza', { typ: 'nap', hefe: 'frisch', kuehl: '24', rt: '6', n: 1, ball: 280, h: 65, l: 40, b: 20, hr: 80 });
+  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Zurück</a>
+    <div class="lbl" style="margin-top:0">Werkzeug <span class="k">道具</span></div><h1>Pizzateig-<br>Rechner</h1>
+    <div class="sub">Napoletana: runde Pizza (280 g ergeben ca. 32 cm). Romana in Teglia: eckige Pizza vom Blech.</div>
+    ${seg('typ', [['nap', 'Napoletana'], ['rom', 'Romana (Blech)']], s.typ)}
+    ${seg('hefe', [['frisch', 'Frischhefe'], ['trocken', 'Trockenhefe']], s.hefe)}
+    ${seg('kuehl', [['24', '24 h Kühlschrank'], ['99', 'Ohne Kühlschrank']], s.kuehl)}
+    ${seg('rt', [['6', '6 h Zimmer'], ['2', '2 h Zimmer']], s.rt)}
+    <div class="num" id="nap"><label>Anzahl Pizzen<input type="number" inputmode="numeric" data-k="n" value="${s.n}" min="1"></label><label>Teigkugel (g)<input type="number" inputmode="numeric" data-k="ball" value="${s.ball}" min="100"></label></div>
+    <div class="num" id="rom"><label>Blech Länge (cm)<input type="number" inputmode="numeric" data-k="l" value="${s.l}"></label><label>Blech Breite (cm)<input type="number" inputmode="numeric" data-k="b" value="${s.b}"></label></div>
+    <div class="lbl">Hydratation <b id="hv" style="color:var(--ink);letter-spacing:0">${s.typ === 'nap' ? s.h : s.hr} %</b></div>
+    <input type="range" min="50" max="100" step="1" id="hy" value="${s.typ === 'nap' ? s.h : s.hr}">
+    <p class="info" id="hinfo"></p>
+    <div class="res" id="out"></div>
+    <p class="info" style="margin-top:18px">Formeln wie im Pizzateig-Rechner von pizzapastabros.ch.</p></div>`;
+  const save = () => store.set('pizza', s);
+  function calc() {
+    const nap = s.typ === 'nap';
+    $('#nap').style.display = nap ? 'flex' : 'none'; $('#rom').style.display = nap ? 'none' : 'flex';
+    const h = nap ? s.h : s.hr; $('#hv').textContent = h + ' %'; $('#hy').value = h;
+    $('#hinfo').textContent = nap ? 'Für die Napoletana werden 65 % empfohlen.' : 'Für die Romana in Teglia werden 80 % empfohlen.';
+    const prec = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
+    const mehl = nap ? Math.floor((s.n * (s.ball + 10)) / (100 + h + 3 + 0.2) * 100) : Math.floor(((s.b * s.l) / 2) / (100 + h + 3 + 0.2) * 100);
+    const wasser = Math.floor(mehl * (h / 100));
+    const salz = prec(mehl * 0.03, 1);
+    const mult = { '24-6': 1, '99-6': 2, '24-2': 3, '99-2': 4 }[s.kuehl + '-' + s.rt];
+    const hefe = prec(mehl * (s.hefe === 'frisch' ? 0.002 : 0.001) * mult, 2);
+    const oel = prec(wasser * (nap ? 0.03125 : 0.0625), 1);
+    const row = (n, v) => `<div><span>${n}</span><span class="dots"></span><b>${v}</b></div>`;
+    $('#out').innerHTML = row('Mehl', mehl + ' g') + row('Wasser', wasser + ' ml') + row('Salz', nf(salz) + ' g') + row(s.hefe === 'frisch' ? 'Frischhefe' : 'Trockenhefe', nf(hefe) + ' g') + row('Olivenöl', nf(oel) + ' g');
+    save();
+  }
+  view().querySelectorAll('.seg').forEach(sg => sg.onclick = e => { const b = e.target.closest('button'); if (!b) return; s[sg.dataset.k] = b.dataset.v; sg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); calc(); });
+  view().querySelectorAll('[data-k]').forEach(i => { if (i.tagName === 'INPUT') i.oninput = () => { s[i.dataset.k] = +i.value || 0; calc(); }; });
+  $('#hy').oninput = e => { s[s.typ === 'nap' ? 'h' : 'hr'] = +e.target.value; calc(); };
+  calc();
+}
+const seg = (k, opts, v) => `<div class="seg" data-k="${k}">${opts.map(([val, t]) => `<button data-v="${val}" class="${val === v ? 'on' : ''}">${t}</button>`).join('')}</div>`;
+
+/* --- Einheiten-Umrechner --- */
+const CUP = { 'Wasser / Milch / Brühe': 240, 'Mehl': 125, 'Zucker': 200, 'Puderzucker': 120, 'Brauner Zucker': 220, 'Butter': 227, 'Reis (roh)': 185, 'Haferflocken': 90, 'Kakao': 100, 'Honig': 340, 'Öl': 218, 'Sahne': 240, 'Gemahlene Nüsse': 100, 'Käse gerieben': 100 };
+function vUmrechner() {
+  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Zurück</a>
+    <div class="lbl" style="margin-top:0">Werkzeug <span class="k">道具</span></div><h1>Einheiten<br>umrechnen</h1>
+    <div class="lbl">Tassen und Löffel</div>
+    <div class="num"><label>Menge<input type="number" step="0.25" id="cm" value="1" inputmode="decimal"></label><label>Einheit<select id="cu"><option value="1">Cup / Tasse</option><option value=".5">½ Cup</option><option value=".25">¼ Cup</option><option value="0.0625">EL (Tbsp)</option><option value="0.0208">TL (tsp)</option></select></label></div>
+    <div class="num"><label style="flex:2">Zutat<select id="ci">${Object.keys(CUP).map(k => `<option>${k}</option>`).join('')}</select></label></div>
+    <div class="res" id="co"></div>
+    <div class="lbl">Gewicht und Temperatur</div>
+    <div class="num"><label>Unzen (oz)<input type="number" id="oz" value="8" inputmode="decimal"></label><label>Pfund (lb)<input type="number" id="lb" value="1" inputmode="decimal"></label><label>°F<input type="number" id="ff" value="350" inputmode="decimal"></label></div>
+    <div class="res" id="wo"></div>
+    <p class="info" style="margin-top:16px">US-Cup = 240 ml. Grammangaben pro Tasse sind Richtwerte, locker eingefüllt.</p></div>`;
+  const c = () => {
+    const m = +$('#cm').value || 0, u = +$('#cu').value, g = CUP[$('#ci').value];
+    const ml = m * u * 240, gr = m * u * g;
+    $('#co').innerHTML = `<div><span>Volumen</span><span class="dots"></span><b>${Math.round(ml)} ml</b></div><div><span>Gewicht</span><span class="dots"></span><b>${Math.round(gr)} g</b></div>`;
+    $('#wo').innerHTML = `<div><span>${nf(+$('#oz').value || 0)} oz</span><span class="dots"></span><b>${Math.round((+$('#oz').value || 0) * 28.35)} g</b></div><div><span>${nf(+$('#lb').value || 0)} lb</span><span class="dots"></span><b>${Math.round((+$('#lb').value || 0) * 453.6)} g</b></div><div><span>${+$('#ff').value || 0} °F</span><span class="dots"></span><b>${Math.round(((+$('#ff').value || 0) - 32) * 5 / 9)} °C</b></div>`;
+  };
+  view().querySelectorAll('input,select').forEach(e => e.oninput = c); c();
+}
+
+/* ---------- Router ---------- */
+const NAV = [['home', 'Start', '#/'], ['book', 'Register', '#/register'], ['plus', 'Neu', '#/neu'], ['cal', 'Plan', '#/plan'], ['cart', 'Liste', '#/liste']];
+function route() {
+  const h = location.hash || '#/', [, a, b] = h.split('/');
+  const tab = { '': 'Start', register: 'Register', kategorie: 'Register', rezept: 'Register', neu: 'Neu', plan: 'Plan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
+  $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => (b === 'umrechner' ? vUmrechner : vPizza)() }[a || ''] || vStart)();
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+
+/* ---------- Start ---------- */
+(async () => {
+  await loadData();
+  route();
+  if ('serviceWorker' in navigator) {
+    const reg = await navigator.serviceWorker.register('sw.js').catch(() => null);
+    reg?.addEventListener('updatefound', () => {
+      const w = reg.installing;
+      w?.addEventListener('statechange', () => {
+        if (w.state === 'installed' && navigator.serviceWorker.controller) {
+          const d = document.createElement('div'); d.className = 'update';
+          d.innerHTML = 'Pfannomenal wurde aktualisiert. <button>Neu laden</button>';
+          d.querySelector('button').onclick = () => location.reload();
+          document.body.prepend(d);
+        }
+      });
+    });
+  }
+})();
