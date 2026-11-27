@@ -264,6 +264,8 @@ function vPlan() {
 }
 
 /* --- Einkaufsliste --- */
+// Suppengrün: Möhren, Sellerie, Lauch usw. kauft der User immer als Bund
+const SUPPENGRUEN = /^(karotten?|möhren?|mohrrüben?|knollensellerie|sellerie|lauch|porree|petersilienwurzeln?|suppengemüse|suppengrün)$/i;
 function sammleListe() {
   const plan = planGet(), quellen = [];
   weekDays(weekOff).forEach(d => (plan[iso(d)] || []).forEach(x => quellen.push(x)));
@@ -272,12 +274,20 @@ function sammleListe() {
   quellen.forEach(({ id, port }) => {
     const r = byId(id); if (!r) return; titel.add(r.titel);
     (r.rechner === 'pizzateig' ? pizzaZutaten() : r.zutaten).forEach(z => {
-      const s = scaleIng(z, r.rechner ? 1 : port / r.portionen), key = (z.name + '|' + (z.einheit || '')).toLowerCase();
+      const s = scaleIng(z, r.rechner ? 1 : port / r.portionen);
+      if (SUPPENGRUEN.test(z.name.trim())) {
+        const cur = map.get('suppengrün') || { name: 'Suppengrün', einheit: 'Bund', menge: 0, abteilung: 'Obst & Gemüse', von: new Set(), teile: [], sg: true };
+        if (s.einheit === 'Bund' && s.menge != null) cur.menge += s.menge;
+        else cur.teile.push(z.name + (s.menge != null ? ' ' + fmt(s.menge, s.einheit) : ''));
+        cur.von.add(r.titel); map.set('suppengrün', cur); return;
+      }
+      const key = (z.name + '|' + (z.einheit || '')).toLowerCase();
       const cur = map.get(key) || { name: z.name, einheit: z.einheit, menge: z.menge == null ? null : 0, abteilung: z.abteilung || 'Sonstiges', exakt: z.exakt, von: new Set() };
       if (s.menge != null && cur.menge != null) cur.menge += s.menge;
       cur.von.add(r.titel); map.set(key, cur);
     });
   });
+  const sg = map.get('suppengrün'); if (sg) sg.menge = Math.max(1, Math.ceil(sg.menge - 0.01));
   return { items: [...map.entries()], titel: [...titel] };
 }
 const VORRAT_STD = /\b(salz|pfeffer|wasser|zucker|öl)\b/i;
@@ -298,7 +308,7 @@ function vListe() {
   view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>
     <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
     <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
-    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
+    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.teile?.length ? `<small>reicht für: ${x.teile.map(esc).join(', ')}</small>` : ''}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
     ${vorrat.length ? `<details class="vorrat"><summary><span>Hab ich meist da <span class="k">常備</span></span><small>${vorrat.length} ${vorrat.length === 1 ? 'Zutat' : 'Zutaten'} · kurz prüfen</small></summary>
       <p class="hint">Steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p>
       ${vorrat.sort((p, q) => p.name.localeCompare(q.name, 'de')).map(x => `<div class="vrow" data-v="${esc(vKey(x))}"><span class="t">${esc(x.name)}<small>${[...(x.von || [])].map(esc).join(', ')}</small></span><span class="m">${menge(x)}</span><button class="vx" data-v="${esc(vKey(x))}">Nicht mehr Vorrat</button></div>`).join('')}
