@@ -1,5 +1,5 @@
 {
- "version": "20261127-225304",
+ "version": "20261127-225556",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3380,6 +3380,133 @@
    "thumb": "icons/icon-512.png"
   },
   {
+   "id": "ramen-nudeln-fleischwolf",
+   "titel": "Ramen-Nudeln aus dem Fleischwolf",
+   "untertitel": "Dicke, bissfeste Ramen-Nudeln mit gebackenem Natron, einfach durch die Lochscheibe gedrückt",
+   "kategorie": "Grundrezepte",
+   "tags": [
+    "Ramen",
+    "Nudeln",
+    "Japanisch",
+    "Selbstgemacht",
+    "Fleischwolf"
+   ],
+   "quelle": {
+    "name": "nach nicostanitzok.de (Mie-Nudeln), angepasst für den Fleischwolf",
+    "url": "https://nicostanitzok.de/mie-nudeln-selber-machen/"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 4,
+    "gesamt": 95
+   },
+   "schwierigkeit": "mittel",
+   "ergibt": "Ca. 700 g frische Nudeln, für 4 Schüsseln Ramen. Das gebackene Natron einmal auf Vorrat machen, es hält luftdicht monatelang.",
+   "zutaten": [
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Natron",
+     "hinweis": "zum Backen, ergibt den Vorrat",
+     "gruppe": "Gebackenes Natron (Vorrat)",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Weizenmehl Type 550",
+     "hinweis": "oder Manitoba / Tipo 0 mit viel Eiweiß",
+     "gruppe": "Nudelteig",
+     "abteilung": "Konserven & Vorrat",
+     "exakt": true
+    },
+    {
+     "menge": 190,
+     "einheit": "ml",
+     "name": "Wasser",
+     "hinweis": "kalt, 38 % vom Mehl",
+     "gruppe": "Nudelteig",
+     "abteilung": "Getränke",
+     "exakt": true
+    },
+    {
+     "menge": 5,
+     "einheit": "g",
+     "name": "Gebackenes Natron",
+     "hinweis": "1 % vom Mehl",
+     "gruppe": "Nudelteig",
+     "abteilung": "Konserven & Vorrat",
+     "exakt": true
+    },
+    {
+     "menge": 5,
+     "einheit": "g",
+     "name": "Salz",
+     "hinweis": "1 % vom Mehl",
+     "gruppe": "Nudelteig",
+     "abteilung": "Gewürze",
+     "exakt": true
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Speisestärke",
+     "hinweis": "zum Bestäuben",
+     "gruppe": "Nudelteig",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Gebackenes Natron (einmalig): Natron auf einem Blech mit Backpapier verteilen und bei 150 °C Ober-/Unterhitze backen. Abkühlen lassen und luftdicht in ein Glas füllen. Es ist danach deutlich stärker alkalisch: nicht in die Augen bringen, am besten mit Handschuhen arbeiten.",
+     "timer_min": 60
+    },
+    {
+     "text": "Wasser, gebackenes Natron und Salz verrühren, bis sich alles gelöst hat."
+    },
+    {
+     "text": "Mehl in eine Schüssel (oder die Küchenmaschine mit Knethaken) geben, zwei Drittel der Lauge dazugießen und gut verkneten. Dann den Rest dazu und weiterkneten. Der Teig bleibt krümelig wie grobe Streusel, das ist richtig. Zusammengedrückt muss er zu einem Klumpen halten.",
+     "timer_min": 8
+    },
+    {
+     "text": "Die Krümel in einen Gefrierbeutel füllen, fest zu einem Block zusammendrücken, Luft herauslassen und verschließen. Ruhen lassen, damit das Mehl das Wasser gleichmäßig aufnimmt.",
+     "timer_min": 60
+    },
+    {
+     "text": "Fleischwolf mit der Lochscheibe 4–5 mm montieren (für dickere Nudeln). Den Teig in kleinen Stücken einfüllen und die Nudeln herausdrücken. Ist der Teig zu bröselig, einmal ohne Scheibe bzw. mit grober Scheibe durchlassen, wieder zusammendrücken und dann durch die feine Scheibe drehen."
+    },
+    {
+     "text": "Die Nudelstränge alle 25–30 cm abschneiden, sofort mit Speisestärke bestäuben und locker zu kleinen Nestern legen, damit nichts zusammenklebt."
+    },
+    {
+     "text": "Am besten abgedeckt im Kühlschrank ein paar Stunden oder über Nacht ruhen lassen. Dann werden sie fester und bissiger."
+    },
+    {
+     "text": "In reichlich sprudelndem Wasser ohne Salz kochen, dabei mit Stäbchen auflockern. Abgießen, kurz abtropfen und sofort in die heiße Ramen-Brühe geben.",
+     "timer_min": 4
+    }
+   ],
+   "tipps": [
+    "Das gebackene Natron ersetzt Kansui. Es macht die Nudeln gelb, elastisch und gibt den typischen Ramen-Biss.",
+    "Der Teig ist absichtlich sehr trocken (38 % Wasser). Ist er zu nass, klebt er im Fleischwolf und die Stränge pappen zusammen. Ist er so trocken, dass die Nudeln reißen, löffelweise Wasser ergänzen.",
+    "Der Fleischwolf erwärmt den Teig beim Drehen. Nicht zu lange am Stück arbeiten und den Teig zwischendurch kalt stellen, dann bleiben die Nudeln glatt.",
+    "Kochzeit testen: Dicke Nudeln brauchen 3–5 Minuten. Lieber etwas fester lassen, in der heißen Brühe ziehen sie noch nach.",
+    "Portionsweise mit Stärke bestäubt einfrieren geht gut. Gefroren direkt ins kochende Wasser geben und 1 Minute länger kochen.",
+    "Ohne Natron werden es eher weiche Weizennudeln wie Udon. Ein Ei pro 250 g Mehl (Wasser entsprechend reduzieren) ist eine einfache Alternative."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Suppe",
+     "name": "Ramen",
+     "id": "ramen"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
    "id": "ramen",
    "titel": "Ramen",
    "kategorie": "Suppen",
@@ -3542,7 +3669,13 @@
     "Nudeln und Zubereitung ergänzt, im Original sind nur die Zutaten notiert.",
     "Die Eier am besten schon am Vortag einlegen, dann werden sie schön würzig."
    ],
-   "passt_dazu": [],
+   "passt_dazu": [
+    {
+     "typ": "Grundrezept",
+     "name": "Ramen-Nudeln aus dem Fleischwolf",
+     "id": "ramen-nudeln-fleischwolf"
+    }
+   ],
    "hinzugefuegt": "2026-11-27",
    "zeiten": {
     "arbeit": 45,

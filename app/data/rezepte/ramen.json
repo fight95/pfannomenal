@@ -161,7 +161,13 @@
     "Nudeln und Zubereitung ergänzt, im Original sind nur die Zutaten notiert.",
     "Die Eier am besten schon am Vortag einlegen, dann werden sie schön würzig."
   ],
-  "passt_dazu": [],
+  "passt_dazu": [
+    {
+      "typ": "Grundrezept",
+      "name": "Ramen-Nudeln aus dem Fleischwolf",
+      "id": "ramen-nudeln-fleischwolf"
+    }
+  ],
   "hinzugefuegt": "2026-11-27",
   "zeiten": {
     "arbeit": 45,
