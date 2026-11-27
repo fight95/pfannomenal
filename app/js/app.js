@@ -29,10 +29,8 @@ const brand = `<div class="brand">${LOGO}<b>PFANNOMENAL</b><span class="stamp">�
 
 // Reihenfolge wie ein Menü: Frühstück, Suppe, Salat, Hauptgang, Beilagen, Saucen, Brot & Backen, Süßes, Getränke, Vorrat
 const KAT = { 'Frühstück': '朝食', 'Suppen': '汁物', 'Salate': '野菜', 'Hauptgerichte': '主菜', 'Pizza': 'ピザ', 'Beilagen': '副菜', 'Saucen': 'ソース', 'Brot': 'パン', 'Backen': '焼', 'Desserts': '甘味', 'Getränke': '飲物', 'Gewürze': '香', 'Grundrezepte': '基本' };
-// Titelbild je Kategorie (erstes vorhandene Foto gewinnt, sonst irgendein Rezeptfoto der Kategorie)
-const KATBILD = { 'Hauptgerichte': ['gulasch-oma-magda'], 'Suppen': ['ramen', 'pho-bo'], 'Salate': ['gurkensalat-omi'], 'Saucen': ['champignon-rahmsauce', 'rotwein-rosmarin-jus'], 'Backen': ['hefekuchen-pudding-streusel'], 'Desserts': ['crepes'], 'Pizza': ['pizzateig'], 'Brot': ['fladenbrot'], 'Getränke': ['mango-himbeer-smoothie'], 'Gewürze': ['taco-gewuerz', 'pommes-gewuerzsalz'], 'Beilagen': ['kartoffelgratin'], 'Grundrezepte': ['ramen-nudeln-fleischwolf'] };
-const hatFoto = r => r && r.thumb && !r.thumb.startsWith('icons/');
-function katFoto(k) { const r = (KATBILD[k] || []).map(byId).find(hatFoto) || R.find(x => x.kategorie === k && hatFoto(x)); return r ? r.thumb : null; }
+// Kategorie-Icons (Canva, Stil „Linie + roter Akzent“, transparent)
+const KATICON = { 'Suppen': 'suppen', 'Salate': 'salate', 'Hauptgerichte': 'hauptgerichte', 'Pizza': 'pizza', 'Beilagen': 'beilagen', 'Saucen': 'saucen', 'Brot': 'brot', 'Backen': 'backen', 'Desserts': 'desserts', 'Getränke': 'getraenke', 'Gewürze': 'gewuerze', 'Grundrezepte': 'grundrezepte' };
 const kanji = k => KAT[k] || '料';
 const WT = [['月', 'Mo'], ['火', 'Di'], ['水', 'Mi'], ['木', 'Do'], ['金', 'Fr'], ['土', 'Sa'], ['日', 'So']];
 const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Getränke', 'Sonstiges'];
@@ -142,7 +140,7 @@ function vStart() {
 
 function katListe() {
   const order = Object.keys(KAT);
-  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = katFoto(k); return `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="kb">${f ? `<img src="${f}" alt="" loading="lazy">` : `<span class="kk">${kanji(k)}</span>`}</span><b>${esc(k)}</b><span class="kj">${kanji(k)}</span><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`; }).join('');
+  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = KATICON[k]; return `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="kb">${f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`}</span><b>${esc(k)}</b><span class="kj">${kanji(k)}</span><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`; }).join('');
 }
 function vRegister(kat) {
   if (kat) {

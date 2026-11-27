@@ -201,7 +201,7 @@ input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 
 /* Kategorien mit Bild */
 .cat{padding:10px 0}
-.cat .kb{width:56px;height:56px;border-radius:50%;overflow:hidden;flex:none;background:var(--paper);display:flex;align-items:center;justify-content:center;border:1px solid var(--rule)}
-.cat .kb img{width:100%;height:100%;object-fit:cover}
+.cat .kb{width:56px;height:56px;flex:none;display:flex;align-items:center;justify-content:center}
+.cat .kb img{width:100%;height:100%;object-fit:contain}
 .cat .kb .kk{font:500 16px "Noto Serif JP",serif;color:var(--hanko);letter-spacing:-.08em;white-space:nowrap}
 .cat .kj{font:500 13px "Noto Serif JP",serif;color:var(--hanko);margin-left:-4px;white-space:nowrap}
