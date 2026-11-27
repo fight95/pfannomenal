@@ -1,5 +1,5 @@
 {
- "version": "20261127-215748",
+ "version": "20261127-220242",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2454,8 +2454,8 @@
     "kochen": 20,
     "gesamt": 30
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/mamas-waffeln.jpg",
+   "thumb": "bilder/rezepte/mamas-waffeln.thumb.jpg"
   },
   {
    "id": "mango-himbeer-smoothie",
