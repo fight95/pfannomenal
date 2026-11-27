@@ -1,0 +1,136 @@
+{
+  "id": "pommes-gewuerzsalz",
+  "titel": "Pommes-Gewürzsalz",
+  "untertitel": "Würzsalz wie von der Frittenbude",
+  "kategorie": "Gewürze",
+  "tags": [
+    "Gewürzmischung",
+    "Pommes",
+    "Imbiss",
+    "Vorrat"
+  ],
+  "quelle": {
+    "name": "eigenes Rezept"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "loeffel": true,
+  "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+  },
+  "schwierigkeit": "einfach",
+  "ergibt": "Ergibt ein kleines Glas (ca. 9 EL). Löffel gestrichen.",
+  "zutaten": [
+    {
+      "menge": 4,
+      "einheit": "EL",
+      "name": "Salz",
+      "hinweis": "fein",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Paprikapulver",
+      "hinweis": "edelsüß",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Paprikapulver",
+      "hinweis": "geräuchert",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Zwiebelpulver",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Knoblauchpulver",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Kreuzkümmel",
+      "hinweis": "gemahlen",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Chilipulver oder Cayennepfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Schwarzer Pfeffer",
+      "hinweis": "gemahlen",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Currypulver",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Oregano",
+      "hinweis": "getrocknet",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Selleriesalz",
+      "hinweis": "optional",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten in eine Schüssel geben."
+    },
+    {
+      "text": "Gründlich verrühren, bis die Farbe gleichmäßig ist. Klümpchen im Paprikapulver mit dem Löffelrücken zerdrücken."
+    },
+    {
+      "text": "Abschmecken, z. B. an einer Fritte: für mehr Schärfe Chili nachlegen, für mehr Rauch das geräucherte Paprikapulver."
+    },
+    {
+      "text": "In ein luftdichtes Glas füllen und dunkel und trocken lagern. Heiße Pommes direkt nach dem Abtropfen kräftig damit bestäuben."
+    }
+  ],
+  "tipps": [
+    "Das Prinzip der Buden-Würze: Salz und süßes Paprika als Basis, Rauchpaprika für Tiefe, Zwiebel- und Knoblauchpulver für Umami, eine Prise Zucker rundet ab.",
+    "Currypulver ist der typische Imbiss-Kniff, Kreuzkümmel gibt die Dönerbuden-Note.",
+    "Nicht extra salzen: Die Mischung ersetzt Salz komplett.",
+    "Haftet am besten auf frisch frittierten, noch leicht feuchten Pommes. Hält dunkel gelagert mehrere Monate."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Pommes frites"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Ofenkartoffeln / Wedges"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

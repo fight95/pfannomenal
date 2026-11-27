@@ -1,0 +1,142 @@
+{
+  "id": "champignon-rahmsauce",
+  "titel": "Champignon-Rahmsauce",
+  "untertitel": "Cremige Pilzsauce mit Petersilie, am besten aus dem Bratensatz vom Filet",
+  "kategorie": "Saucen",
+  "tags": [
+    "Pilze",
+    "Sahne",
+    "Schnell",
+    "15 Minuten"
+  ],
+  "quelle": {
+    "name": "eigenes Rezept"
+  },
+  "portionen": 2,
+  "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 15
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Champignons",
+      "hinweis": "in Scheiben",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Öl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 15,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte oder kleine Zwiebel",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "hinweis": "fein gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Weißwein oder Gemüsebrühe",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 200,
+      "einheit": "ml",
+      "name": "Schlagsahne",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Senf",
+      "hinweis": "mittelscharf oder Dijon",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Petersilie",
+      "hinweis": "gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.25,
+      "einheit": "TL",
+      "name": "Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Zitronensaft",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Öl in der Pfanne stark erhitzen, gern mit dem Bratensatz vom Filet. Champignons darin anbraten, ohne gleich umzurühren, bis sie gebräunt sind.",
+      "timer_min": 5
+    },
+    {
+      "text": "Hitze auf mittel reduzieren. Butter, Schalotte und Knoblauch dazugeben und glasig dünsten.",
+      "timer_min": 2
+    },
+    {
+      "text": "Mit Weißwein oder Brühe ablöschen, den Bratensatz lösen und etwa um die Hälfte einkochen.",
+      "timer_min": 2
+    },
+    {
+      "text": "Sahne und Senf einrühren und leicht köcheln lassen, bis die Sauce cremig ist.",
+      "timer_min": 4
+    },
+    {
+      "text": "Vom Herd nehmen, Petersilie einrühren und mit Salz, Pfeffer und Zitronensaft abschmecken. Fleischsaft vom ruhenden Filet dazugießen."
+    }
+  ],
+  "tipps": [
+    "Ist die Pfanne zu klein, die Pilze in zwei Portionen braten. Sonst kochen sie im eigenen Saft statt zu bräunen.",
+    "Zu dick geworden? Einen Schuss Brühe dazu."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Schweinefilet"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Spätzle oder Bandnudeln"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Kartoffelgratin",
+      "id": "kartoffelgratin"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

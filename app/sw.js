@@ -1,5 +1,5 @@
 /* Pfannomenal Service Worker: offline-fähig, Rezeptdaten immer frisch wenn online */
-const VERSION = 'pf-20261127-205212';
+const VERSION = 'pf-20261127-205526';
 const IMAGES = ["bilder/rezepte/bananenbrot.jpg", "bilder/rezepte/bananenbrot.thumb.jpg", "bilder/rezepte/crepes.jpg", "bilder/rezepte/crepes.thumb.jpg", "bilder/rezepte/einfache-kekse.jpg", "bilder/rezepte/einfache-kekse.thumb.jpg", "bilder/rezepte/fladenbrot.jpg", "bilder/rezepte/fladenbrot.thumb.jpg", "bilder/rezepte/franzuski-salat.jpg", "bilder/rezepte/franzuski-salat.thumb.jpg", "bilder/rezepte/gulasch-oma-magda.jpg", "bilder/rezepte/gulasch-oma-magda.thumb.jpg", "bilder/rezepte/huehnerfrikassee.jpg", "bilder/rezepte/huehnerfrikassee.thumb.jpg", "bilder/rezepte/pizzateig.jpg", "bilder/rezepte/pizzateig.thumb.jpg", "bilder/rezepte/waffelteig-klassisch.jpg", "bilder/rezepte/waffelteig-klassisch.thumb.jpg"];
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
 

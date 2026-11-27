@@ -1,0 +1,147 @@
+{
+  "id": "champignon-rahmsauce-parmesan",
+  "titel": "Champignon-Rahmsauce mit Parmesan",
+  "untertitel": "Aus dem Frikadellen-Bratensatz, passt zu Kartoffelbrei",
+  "kategorie": "Saucen",
+  "tags": [
+    "Pilze",
+    "Sahne",
+    "Schnell",
+    "Vegetarisch möglich"
+  ],
+  "quelle": {
+    "name": "eigenes Rezept"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Champignons",
+      "hinweis": "in Scheiben",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "hinweis": "fein gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 150,
+      "einheit": "ml",
+      "name": "Gemüse- oder Rinderbrühe",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Schlagsahne",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Schmand",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 30,
+      "einheit": "g",
+      "name": "Parmesan",
+      "hinweis": "gerieben",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Senf",
+      "hinweis": "mittelscharf",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.25,
+      "einheit": "TL",
+      "name": "Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Frühlingszwiebel",
+      "hinweis": "in Ringen",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Frikadellen aus der Pfanne nehmen und warm halten. Das Fett bis auf ca. 1 EL abgießen. Butter dazugeben und die Champignons bei hoher Hitze ohne viel Rühren goldbraun anbraten.",
+      "timer_min": 5
+    },
+    {
+      "text": "Hitze auf mittel reduzieren. Zwiebel glasig dünsten, dann den Knoblauch kurz mitbraten, bis er duftet. Er soll nicht braun werden.",
+      "timer_min": 3
+    },
+    {
+      "text": "Mit der Brühe ablöschen und den Bratensatz vom Pfannenboden lösen. Etwas einkochen lassen.",
+      "timer_min": 2
+    },
+    {
+      "text": "Sahne und Senf einrühren und bei mittlerer Hitze sämig einköcheln.",
+      "timer_min": 5
+    },
+    {
+      "text": "Hitze ausschalten. Schmand und Parmesan einrühren, bis die Sauce glatt ist, danach nicht mehr kochen. Mit Salz und Pfeffer abschmecken."
+    },
+    {
+      "text": "Frikadellen kurz in die Sauce legen und mit Frühlingszwiebel bestreuen."
+    }
+  ],
+  "tipps": [
+    "Schmand und Parmesan erst ohne Hitze unterrühren, sonst wird die Sauce körnig oder flockt aus.",
+    "Vorsichtig salzen, der Parmesan bringt schon Salz mit.",
+    "Ist die Sauce zu dick, mit etwas Brühe oder Sahne verdünnen.",
+    "Ohne Frikadellen einfach mit 1 EL Öl und Butter starten, dann ist die Sauce vegetarisch (mit Gemüsebrühe)."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Frikadellen"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Kartoffelbrei"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Gemüse"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

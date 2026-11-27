@@ -1,0 +1,144 @@
+{
+  "id": "kartoffelgratin",
+  "titel": "Das beste Kartoffelgratin",
+  "untertitel": "Rohe Kartoffelscheiben in Sahne-Milch, mit Muskat und Knoblauch goldgelb gebacken",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Kartoffeln",
+    "Vegetarisch",
+    "Ofen",
+    "Festlich",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (etikette)",
+    "url": "https://www.chefkoch.de/rezepte/644981165672475/Das-beste-Kartoffelgratin.html",
+    "bewertung": "4,5 / 5 (2477)"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 60,
+    "gesamt": 90
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 10,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "für die Form",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 800,
+      "einheit": "g",
+      "name": "Kartoffeln",
+      "hinweis": "festkochend oder vorwiegend festkochend",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Sahne",
+      "hinweis": "mind. 30 % Fett",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Vollmilch",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Gemüsebrühepulver",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Kräutersalz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Pfeffer",
+      "hinweis": "frisch gemahlen",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Muskatnuss",
+      "hinweis": "frisch gerieben",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 45,
+      "einheit": "g",
+      "name": "Butterflöckchen",
+      "hinweis": "zum Verteilen",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Eine flache Gratinform mit Butter einfetten. Knoblauch schälen und fein gewürfelt in der Form verteilen oder direkt hineinpressen."
+    },
+    {
+      "text": "Kartoffeln schälen und in feine, gleichmäßige Scheiben hobeln (Gurkenhobel geht am schnellsten). Nicht waschen, die Stärke bindet die Sauce."
+    },
+    {
+      "text": "Die Hälfte der Scheiben in die Form schichten, leicht mit Kräutersalz und Muskat würzen und die restlichen Kartoffeln daraufschichten."
+    },
+    {
+      "text": "Sahne und Milch mischen und mit Brühepulver, Kräutersalz, Muskat und Pfeffer kräftig würzen. Über die Kartoffeln gießen, sie sollen nur knapp bedeckt sein. Butterflöckchen darauf verteilen."
+    },
+    {
+      "text": "Im Ofen backen, bis die Kartoffeln weich sind und die Oberfläche goldgelb ist. Wird sie zu dunkel, mit Alufolie abdecken.",
+      "timer_min": 60
+    },
+    {
+      "text": "Vor dem Anschneiden kurz ruhen lassen, dann setzt es sich und lässt sich sauber portionieren.",
+      "timer_min": 10
+    }
+  ],
+  "tipps": [
+    "Bleibt es zu flüssig, lag es meist an mehligen oder gewaschenen Kartoffeln oder an zu viel Flüssigkeit für die Form. Die Kartoffeln nur knapp bedecken, je nach Form reicht auch weniger.",
+    "Käse erst 5–10 Minuten vor Schluss aufstreuen (100–120 g, z. B. Gruyère, Comté oder Bergkäse). Kommt er gleich drauf, bildet er einen Deckel und die Flüssigkeit kann nicht verdampfen.",
+    "Keine vorgekochten Kartoffeln nehmen: Rohe binden die Sauce mit ihrer Stärke, nehmen mehr Geschmack an und zerfallen nicht zu Brei.",
+    "Scheiben leicht versetzt aufgestellt schichten sieht schön aus und gart gleichmäßiger.",
+    "Varianten: etwas Lauch zwischen die Schichten, Speckwürfel in die Sahne oder fein gehackter Rosmarin und Thymian."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Roastbeef bei 80 °C",
+      "id": "roastbeef-80-grad"
+    },
+    {
+      "typ": "Sauce",
+      "name": "Rotwein-Rosmarin-Jus",
+      "id": "rotwein-rosmarin-jus"
+    },
+    {
+      "typ": "Sauce",
+      "name": "Champignon-Rahmsauce",
+      "id": "champignon-rahmsauce"
+    },
+    {
+      "typ": "Salat",
+      "name": "Grüner Salat"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}

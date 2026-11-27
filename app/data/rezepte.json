@@ -1,5 +1,5 @@
 {
- "version": "20261127-205212",
+ "version": "20261127-205526",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -106,6 +106,299 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/bananenbrot.jpg",
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg"
+  },
+  {
+   "id": "champignon-rahmsauce-parmesan",
+   "titel": "Champignon-Rahmsauce mit Parmesan",
+   "untertitel": "Aus dem Frikadellen-Bratensatz, passt zu Kartoffelbrei",
+   "kategorie": "Saucen",
+   "tags": [
+    "Pilze",
+    "Sahne",
+    "Schnell",
+    "Vegetarisch möglich"
+   ],
+   "quelle": {
+    "name": "eigenes Rezept"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Champignons",
+     "hinweis": "in Scheiben",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "hinweis": "fein gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "name": "Gemüse- oder Rinderbrühe",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Schlagsahne",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Schmand",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "name": "Parmesan",
+     "hinweis": "gerieben",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Senf",
+     "hinweis": "mittelscharf",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.25,
+     "einheit": "TL",
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Frühlingszwiebel",
+     "hinweis": "in Ringen",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Frikadellen aus der Pfanne nehmen und warm halten. Das Fett bis auf ca. 1 EL abgießen. Butter dazugeben und die Champignons bei hoher Hitze ohne viel Rühren goldbraun anbraten.",
+     "timer_min": 5
+    },
+    {
+     "text": "Hitze auf mittel reduzieren. Zwiebel glasig dünsten, dann den Knoblauch kurz mitbraten, bis er duftet. Er soll nicht braun werden.",
+     "timer_min": 3
+    },
+    {
+     "text": "Mit der Brühe ablöschen und den Bratensatz vom Pfannenboden lösen. Etwas einkochen lassen.",
+     "timer_min": 2
+    },
+    {
+     "text": "Sahne und Senf einrühren und bei mittlerer Hitze sämig einköcheln.",
+     "timer_min": 5
+    },
+    {
+     "text": "Hitze ausschalten. Schmand und Parmesan einrühren, bis die Sauce glatt ist, danach nicht mehr kochen. Mit Salz und Pfeffer abschmecken."
+    },
+    {
+     "text": "Frikadellen kurz in die Sauce legen und mit Frühlingszwiebel bestreuen."
+    }
+   ],
+   "tipps": [
+    "Schmand und Parmesan erst ohne Hitze unterrühren, sonst wird die Sauce körnig oder flockt aus.",
+    "Vorsichtig salzen, der Parmesan bringt schon Salz mit.",
+    "Ist die Sauce zu dick, mit etwas Brühe oder Sahne verdünnen.",
+    "Ohne Frikadellen einfach mit 1 EL Öl und Butter starten, dann ist die Sauce vegetarisch (mit Gemüsebrühe)."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Frikadellen"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelbrei"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Gemüse"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "champignon-rahmsauce",
+   "titel": "Champignon-Rahmsauce",
+   "untertitel": "Cremige Pilzsauce mit Petersilie, am besten aus dem Bratensatz vom Filet",
+   "kategorie": "Saucen",
+   "tags": [
+    "Pilze",
+    "Sahne",
+    "Schnell",
+    "15 Minuten"
+   ],
+   "quelle": {
+    "name": "eigenes Rezept"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 15
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Champignons",
+     "hinweis": "in Scheiben",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte oder kleine Zwiebel",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "hinweis": "fein gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Weißwein oder Gemüsebrühe",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Schlagsahne",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Senf",
+     "hinweis": "mittelscharf oder Dijon",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Petersilie",
+     "hinweis": "gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.25,
+     "einheit": "TL",
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Zitronensaft",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Öl in der Pfanne stark erhitzen, gern mit dem Bratensatz vom Filet. Champignons darin anbraten, ohne gleich umzurühren, bis sie gebräunt sind.",
+     "timer_min": 5
+    },
+    {
+     "text": "Hitze auf mittel reduzieren. Butter, Schalotte und Knoblauch dazugeben und glasig dünsten.",
+     "timer_min": 2
+    },
+    {
+     "text": "Mit Weißwein oder Brühe ablöschen, den Bratensatz lösen und etwa um die Hälfte einkochen.",
+     "timer_min": 2
+    },
+    {
+     "text": "Sahne und Senf einrühren und leicht köcheln lassen, bis die Sauce cremig ist.",
+     "timer_min": 4
+    },
+    {
+     "text": "Vom Herd nehmen, Petersilie einrühren und mit Salz, Pfeffer und Zitronensaft abschmecken. Fleischsaft vom ruhenden Filet dazugießen."
+    }
+   ],
+   "tipps": [
+    "Ist die Pfanne zu klein, die Pilze in zwei Portionen braten. Sonst kochen sie im eigenen Saft statt zu bräunen.",
+    "Zu dick geworden? Einen Schuss Brühe dazu."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Schweinefilet"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Spätzle oder Bandnudeln"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelgratin",
+     "id": "kartoffelgratin"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
   },
   {
    "id": "crepes",
@@ -1247,6 +1540,152 @@
     {
      "typ": "Beilage",
      "name": "Apfelmus"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "kartoffelgratin",
+   "titel": "Das beste Kartoffelgratin",
+   "untertitel": "Rohe Kartoffelscheiben in Sahne-Milch, mit Muskat und Knoblauch goldgelb gebacken",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Kartoffeln",
+    "Vegetarisch",
+    "Ofen",
+    "Festlich",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (etikette)",
+    "url": "https://www.chefkoch.de/rezepte/644981165672475/Das-beste-Kartoffelgratin.html",
+    "bewertung": "4,5 / 5 (2477)"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 60,
+    "gesamt": 90
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 10,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "für die Form",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "hinweis": "festkochend oder vorwiegend festkochend",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Sahne",
+     "hinweis": "mind. 30 % Fett",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Vollmilch",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Gemüsebrühepulver",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Kräutersalz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Pfeffer",
+     "hinweis": "frisch gemahlen",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Muskatnuss",
+     "hinweis": "frisch gerieben",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 45,
+     "einheit": "g",
+     "name": "Butterflöckchen",
+     "hinweis": "zum Verteilen",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Eine flache Gratinform mit Butter einfetten. Knoblauch schälen und fein gewürfelt in der Form verteilen oder direkt hineinpressen."
+    },
+    {
+     "text": "Kartoffeln schälen und in feine, gleichmäßige Scheiben hobeln (Gurkenhobel geht am schnellsten). Nicht waschen, die Stärke bindet die Sauce."
+    },
+    {
+     "text": "Die Hälfte der Scheiben in die Form schichten, leicht mit Kräutersalz und Muskat würzen und die restlichen Kartoffeln daraufschichten."
+    },
+    {
+     "text": "Sahne und Milch mischen und mit Brühepulver, Kräutersalz, Muskat und Pfeffer kräftig würzen. Über die Kartoffeln gießen, sie sollen nur knapp bedeckt sein. Butterflöckchen darauf verteilen."
+    },
+    {
+     "text": "Im Ofen backen, bis die Kartoffeln weich sind und die Oberfläche goldgelb ist. Wird sie zu dunkel, mit Alufolie abdecken.",
+     "timer_min": 60
+    },
+    {
+     "text": "Vor dem Anschneiden kurz ruhen lassen, dann setzt es sich und lässt sich sauber portionieren.",
+     "timer_min": 10
+    }
+   ],
+   "tipps": [
+    "Bleibt es zu flüssig, lag es meist an mehligen oder gewaschenen Kartoffeln oder an zu viel Flüssigkeit für die Form. Die Kartoffeln nur knapp bedecken, je nach Form reicht auch weniger.",
+    "Käse erst 5–10 Minuten vor Schluss aufstreuen (100–120 g, z. B. Gruyère, Comté oder Bergkäse). Kommt er gleich drauf, bildet er einen Deckel und die Flüssigkeit kann nicht verdampfen.",
+    "Keine vorgekochten Kartoffeln nehmen: Rohe binden die Sauce mit ihrer Stärke, nehmen mehr Geschmack an und zerfallen nicht zu Brei.",
+    "Scheiben leicht versetzt aufgestellt schichten sieht schön aus und gart gleichmäßiger.",
+    "Varianten: etwas Lauch zwischen die Schichten, Speckwürfel in die Sahne oder fein gehackter Rosmarin und Thymian."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Roastbeef bei 80 °C",
+     "id": "roastbeef-80-grad"
+    },
+    {
+     "typ": "Sauce",
+     "name": "Rotwein-Rosmarin-Jus",
+     "id": "rotwein-rosmarin-jus"
+    },
+    {
+     "typ": "Sauce",
+     "name": "Champignon-Rahmsauce",
+     "id": "champignon-rahmsauce"
+    },
+    {
+     "typ": "Salat",
+     "name": "Grüner Salat"
     }
    ],
    "hinzugefuegt": "2026-11-27",
@@ -2704,6 +3143,144 @@
    "thumb": "bilder/rezepte/pizzateig.thumb.jpg"
   },
   {
+   "id": "pommes-gewuerzsalz",
+   "titel": "Pommes-Gewürzsalz",
+   "untertitel": "Würzsalz wie von der Frittenbude",
+   "kategorie": "Gewürze",
+   "tags": [
+    "Gewürzmischung",
+    "Pommes",
+    "Imbiss",
+    "Vorrat"
+   ],
+   "quelle": {
+    "name": "eigenes Rezept"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "loeffel": true,
+   "zeiten": {
+    "arbeit": 5,
+    "gesamt": 5
+   },
+   "schwierigkeit": "einfach",
+   "ergibt": "Ergibt ein kleines Glas (ca. 9 EL). Löffel gestrichen.",
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "name": "Salz",
+     "hinweis": "fein",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Paprikapulver",
+     "hinweis": "edelsüß",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Paprikapulver",
+     "hinweis": "geräuchert",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Zwiebelpulver",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Knoblauchpulver",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Kreuzkümmel",
+     "hinweis": "gemahlen",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Chilipulver oder Cayennepfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Schwarzer Pfeffer",
+     "hinweis": "gemahlen",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Currypulver",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Oregano",
+     "hinweis": "getrocknet",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Selleriesalz",
+     "hinweis": "optional",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten in eine Schüssel geben."
+    },
+    {
+     "text": "Gründlich verrühren, bis die Farbe gleichmäßig ist. Klümpchen im Paprikapulver mit dem Löffelrücken zerdrücken."
+    },
+    {
+     "text": "Abschmecken, z. B. an einer Fritte: für mehr Schärfe Chili nachlegen, für mehr Rauch das geräucherte Paprikapulver."
+    },
+    {
+     "text": "In ein luftdichtes Glas füllen und dunkel und trocken lagern. Heiße Pommes direkt nach dem Abtropfen kräftig damit bestäuben."
+    }
+   ],
+   "tipps": [
+    "Das Prinzip der Buden-Würze: Salz und süßes Paprika als Basis, Rauchpaprika für Tiefe, Zwiebel- und Knoblauchpulver für Umami, eine Prise Zucker rundet ab.",
+    "Currypulver ist der typische Imbiss-Kniff, Kreuzkümmel gibt die Dönerbuden-Note.",
+    "Nicht extra salzen: Die Mischung ersetzt Salz komplett.",
+    "Haftet am besten auf frisch frittierten, noch leicht feuchten Pommes. Hält dunkel gelagert mehrere Monate."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Pommes frites"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Ofenkartoffeln / Wedges"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
    "id": "ramen",
    "titel": "Ramen",
    "kategorie": "Suppen",
@@ -3221,7 +3798,13 @@
     },
     {
      "typ": "Sauce",
-     "name": "Rotweinsauce"
+     "name": "Rotwein-Rosmarin-Jus",
+     "id": "rotwein-rosmarin-jus"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Das beste Kartoffelgratin",
+     "id": "kartoffelgratin"
     },
     {
      "typ": "Beilage",
@@ -3238,6 +3821,153 @@
     {
      "typ": "Beilage",
      "name": "Frischer grüner Salat"
+    }
+   ],
+   "hinzugefuegt": "2026-11-27",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png"
+  },
+  {
+   "id": "rotwein-rosmarin-jus",
+   "titel": "Rotwein-Rosmarin-Jus",
+   "untertitel": "Dunkle, kräftige Sauce zu Roastbeef aus Portwein, Rotwein und Rosmarin",
+   "kategorie": "Saucen",
+   "tags": [
+    "Rind",
+    "Festlich",
+    "Rotwein",
+    "Gäste"
+   ],
+   "quelle": {
+    "name": "eigenes Rezept"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 30,
+    "gesamt": 40
+   },
+   "schwierigkeit": "mittel",
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Schalotten",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Butterschmalz oder Öl",
+     "hinweis": "falls im Bratensatz zu wenig Fett ist",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Portwein",
+     "hinweis": "ersatzweise mehr Rotwein",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Rotwein",
+     "hinweis": "trocken",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Rinderfond",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Rosmarinzweige",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Lorbeerblatt",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "hinweis": "angedrückt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "hinweis": "kalt, in Stückchen",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.25,
+     "einheit": "TL",
+     "name": "Schwarzer Pfeffer",
+     "hinweis": "frisch gemahlen",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Roastbeef nach dem Braten zum Ruhen wegstellen. In der Pfanne mit dem Bratensatz Schalotten und Knoblauch bei mittlerer Hitze anschwitzen, bei Bedarf etwas Butterschmalz dazu.",
+     "timer_min": 3
+    },
+    {
+     "text": "Tomatenmark zugeben und unter Rühren dunkel anrösten.",
+     "timer_min": 2
+    },
+    {
+     "text": "Mit Portwein und Rotwein ablöschen, den Bratensatz lösen und auf etwa ein Drittel einkochen.",
+     "timer_min": 8
+    },
+    {
+     "text": "Fond, Rosmarin und Lorbeer zugeben und offen bei kleiner Hitze köcheln, bis die Sauce leicht sämig ist. Den Fleischsaft vom ruhenden Roastbeef mit einrühren.",
+     "timer_min": 15
+    },
+    {
+     "text": "Durch ein Sieb gießen und mit Salz und Pfeffer abschmecken."
+    },
+    {
+     "text": "Vom Herd nehmen und die kalte Butter einrühren, bis die Sauce glänzt. Nicht mehr aufkochen."
+    }
+   ],
+   "tipps": [
+    "Bleibt die Sauce zu dünn: 1 TL Speisestärke in etwas kaltem Wasser anrühren, einrühren und kurz aufkochen, bevor die Butter dazukommt.",
+    "Beim Roastbeef bei 80 °C entsteht kaum Bratensatz. Dann das Fleisch vorher in derselben Pfanne anbraten und die Pfanne für die Sauce aufheben.",
+    "Wird das Roastbeef kalt serviert, passt statt der Jus eher Remoulade oder eine Senf-Meerrettich-Creme."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Roastbeef bei 80 °C",
+     "id": "roastbeef-80-grad"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelgratin",
+     "id": "kartoffelgratin"
     }
    ],
    "hinzugefuegt": "2026-11-27",

@@ -3,29 +3,110 @@
   "titel": "Roastbeef bei 80 °C",
   "untertitel": "Niedrigtemperatur, zart, rosa und kaum Arbeit",
   "kategorie": "Hauptgerichte",
-  "tags": ["Rind", "Niedrigtemperatur", "Festlich", "Gäste", "Low Carb", "Gelingsicher"],
-  "quelle": { "name": "chefkoch.de (Casado79)", "url": "https://www.chefkoch.de/rezepte/1590431266397184/Roastbeef-bei-80-C.html", "bewertung": "4,8 / 5 (318)" },
+  "tags": [
+    "Rind",
+    "Niedrigtemperatur",
+    "Festlich",
+    "Gäste",
+    "Low Carb",
+    "Gelingsicher"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (Casado79)",
+    "url": "https://www.chefkoch.de/rezepte/1590431266397184/Roastbeef-bei-80-C.html",
+    "bewertung": "4,8 / 5 (318)"
+  },
   "portionen": 2,
-  "zeiten": { "arbeit": 15, "kochen": 150, "gesamt": 165 },
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 150,
+    "gesamt": 165
+  },
   "schwierigkeit": "einfach",
   "zutaten": [
-    { "menge": 800, "einheit": "g", "name": "Roastbeef", "hinweis": "am Stück", "abteilung": "Fleisch" },
-    { "menge": 50, "einheit": "g", "name": "Butterschmalz", "abteilung": "Kühlregal" },
-    { "menge": 2, "einheit": "Stk.", "name": "Knoblauchzehen", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
-    { "menge": null, "einheit": "", "name": "Rosmarin", "hinweis": "Nadeln gezupft", "abteilung": "Obst & Gemüse" },
-    { "menge": 2, "einheit": "Stk.", "name": "Salbeiblätter", "hinweis": "gehackt", "abteilung": "Obst & Gemüse" },
-    { "menge": 4, "einheit": "Stk.", "name": "Thymianstiele", "hinweis": "Blättchen gehackt", "abteilung": "Obst & Gemüse" },
-    { "menge": 100, "einheit": "g", "name": "Senf, scharf", "abteilung": "Konserven & Vorrat" },
-    { "menge": null, "einheit": "", "name": "Salz und Pfeffer", "abteilung": "Gewürze" },
-    { "menge": null, "einheit": "", "name": "Öl", "hinweis": "für die Alufolie", "abteilung": "Konserven & Vorrat" }
+    {
+      "menge": 800,
+      "einheit": "g",
+      "name": "Roastbeef",
+      "hinweis": "am Stück",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Butterschmalz",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "hinweis": "gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Rosmarin",
+      "hinweis": "Nadeln gezupft",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Salbeiblätter",
+      "hinweis": "gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 4,
+      "einheit": "Stk.",
+      "name": "Thymianstiele",
+      "hinweis": "Blättchen gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Senf, scharf",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Öl",
+      "hinweis": "für die Alufolie",
+      "abteilung": "Konserven & Vorrat"
+    }
   ],
   "schritte": [
-    { "text": "Backofen auf 80 °C Ober-/Unterhitze vorheizen. Fleisch rechtzeitig aus dem Kühlschrank nehmen, damit es nicht eiskalt ist." },
-    { "text": "Butterschmalz in einer Pfanne stark erhitzen und das Roastbeef von allen Seiten kräftig anbraten." },
-    { "text": "Knoblauch, Rosmarin, Salbei und Thymian mit in die Pfanne geben und kurz mitbraten, bis es duftet.", "timer_min": 3 },
-    { "text": "Ein Blech mit Alufolie belegen und die Folie dünn einölen, damit nichts festklebt. Fleisch daraufsetzen (nicht einwickeln), erst jetzt salzen und pfeffern, dünn mit Senf einstreichen und die Kräuter aus der Pfanne darauf verteilen." },
-    { "text": "Im Ofen langsam garen. Mit Thermometer: bei ca. 55 °C Kerntemperatur ist es schön rosa.", "timer_min": 150 },
-    { "text": "Ofen ausschalten und das Fleisch bei offener Tür kurz ruhen lassen. Dann quer zur Faser in dünne Scheiben schneiden.", "timer_min": 5 }
+    {
+      "text": "Backofen auf 80 °C Ober-/Unterhitze vorheizen. Fleisch rechtzeitig aus dem Kühlschrank nehmen, damit es nicht eiskalt ist."
+    },
+    {
+      "text": "Butterschmalz in einer Pfanne stark erhitzen und das Roastbeef von allen Seiten kräftig anbraten."
+    },
+    {
+      "text": "Knoblauch, Rosmarin, Salbei und Thymian mit in die Pfanne geben und kurz mitbraten, bis es duftet.",
+      "timer_min": 3
+    },
+    {
+      "text": "Ein Blech mit Alufolie belegen und die Folie dünn einölen, damit nichts festklebt. Fleisch daraufsetzen (nicht einwickeln), erst jetzt salzen und pfeffern, dünn mit Senf einstreichen und die Kräuter aus der Pfanne darauf verteilen."
+    },
+    {
+      "text": "Im Ofen langsam garen. Mit Thermometer: bei ca. 55 °C Kerntemperatur ist es schön rosa.",
+      "timer_min": 150
+    },
+    {
+      "text": "Ofen ausschalten und das Fleisch bei offener Tür kurz ruhen lassen. Dann quer zur Faser in dünne Scheiben schneiden.",
+      "timer_min": 5
+    }
   ],
   "tipps": [
     "Ein Fleischthermometer macht es sicher: um 50 °C eher medium rare, 55 °C rosa, knapp 60 °C rosa ohne Blut. Darüber wird es durch.",
@@ -36,13 +117,40 @@
     "Beim Niedriggaren entsteht kaum Bratensatz. Für eine Sauce den Ansatz aus der Pfanne nutzen oder eine Rotweinreduktion dazu machen."
   ],
   "passt_dazu": [
-    { "typ": "Sauce", "name": "Remoulade (gern mit Kräutern)" },
-    { "typ": "Sauce", "name": "Sauce béarnaise" },
-    { "typ": "Sauce", "name": "Rotweinsauce" },
-    { "typ": "Beilage", "name": "Bohnen im Speckmantel" },
-    { "typ": "Beilage", "name": "Sellerie-Kartoffelpüree" },
-    { "typ": "Beilage", "name": "Knoblauch-Ofenkartoffeln" },
-    { "typ": "Beilage", "name": "Frischer grüner Salat" }
+    {
+      "typ": "Sauce",
+      "name": "Remoulade (gern mit Kräutern)"
+    },
+    {
+      "typ": "Sauce",
+      "name": "Sauce béarnaise"
+    },
+    {
+      "typ": "Sauce",
+      "name": "Rotwein-Rosmarin-Jus",
+      "id": "rotwein-rosmarin-jus"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Das beste Kartoffelgratin",
+      "id": "kartoffelgratin"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Bohnen im Speckmantel"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Sellerie-Kartoffelpüree"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Knoblauch-Ofenkartoffeln"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Frischer grüner Salat"
+    }
   ],
   "hinzugefuegt": "2026-11-27"
 }

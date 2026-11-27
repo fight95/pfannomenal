@@ -1,0 +1,145 @@
+{
+  "id": "rotwein-rosmarin-jus",
+  "titel": "Rotwein-Rosmarin-Jus",
+  "untertitel": "Dunkle, kräftige Sauce zu Roastbeef aus Portwein, Rotwein und Rosmarin",
+  "kategorie": "Saucen",
+  "tags": [
+    "Rind",
+    "Festlich",
+    "Rotwein",
+    "Gäste"
+  ],
+  "quelle": {
+    "name": "eigenes Rezept"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 30,
+    "gesamt": 40
+  },
+  "schwierigkeit": "mittel",
+  "zutaten": [
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Schalotten",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Butterschmalz oder Öl",
+      "hinweis": "falls im Bratensatz zu wenig Fett ist",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Portwein",
+      "hinweis": "ersatzweise mehr Rotwein",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 200,
+      "einheit": "ml",
+      "name": "Rotwein",
+      "hinweis": "trocken",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Rinderfond",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Rosmarinzweige",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Lorbeerblatt",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "hinweis": "angedrückt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Butter",
+      "hinweis": "kalt, in Stückchen",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.25,
+      "einheit": "TL",
+      "name": "Schwarzer Pfeffer",
+      "hinweis": "frisch gemahlen",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Roastbeef nach dem Braten zum Ruhen wegstellen. In der Pfanne mit dem Bratensatz Schalotten und Knoblauch bei mittlerer Hitze anschwitzen, bei Bedarf etwas Butterschmalz dazu.",
+      "timer_min": 3
+    },
+    {
+      "text": "Tomatenmark zugeben und unter Rühren dunkel anrösten.",
+      "timer_min": 2
+    },
+    {
+      "text": "Mit Portwein und Rotwein ablöschen, den Bratensatz lösen und auf etwa ein Drittel einkochen.",
+      "timer_min": 8
+    },
+    {
+      "text": "Fond, Rosmarin und Lorbeer zugeben und offen bei kleiner Hitze köcheln, bis die Sauce leicht sämig ist. Den Fleischsaft vom ruhenden Roastbeef mit einrühren.",
+      "timer_min": 15
+    },
+    {
+      "text": "Durch ein Sieb gießen und mit Salz und Pfeffer abschmecken."
+    },
+    {
+      "text": "Vom Herd nehmen und die kalte Butter einrühren, bis die Sauce glänzt. Nicht mehr aufkochen."
+    }
+  ],
+  "tipps": [
+    "Bleibt die Sauce zu dünn: 1 TL Speisestärke in etwas kaltem Wasser anrühren, einrühren und kurz aufkochen, bevor die Butter dazukommt.",
+    "Beim Roastbeef bei 80 °C entsteht kaum Bratensatz. Dann das Fleisch vorher in derselben Pfanne anbraten und die Pfanne für die Sauce aufheben.",
+    "Wird das Roastbeef kalt serviert, passt statt der Jus eher Remoulade oder eine Senf-Meerrettich-Creme."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Roastbeef bei 80 °C",
+      "id": "roastbeef-80-grad"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Kartoffelgratin",
+      "id": "kartoffelgratin"
+    }
+  ],
+  "hinzugefuegt": "2026-11-27"
+}
