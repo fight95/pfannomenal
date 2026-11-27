@@ -1,5 +1,5 @@
 {
- "version": "20261127-220242",
+ "version": "20261127-220737",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2521,8 +2521,8 @@
     "arbeit": 5,
     "gesamt": 5
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/mango-himbeer-smoothie.jpg",
+   "thumb": "bilder/rezepte/mango-himbeer-smoothie.thumb.jpg"
   },
   {
    "id": "mango-kokos-smoothie",
