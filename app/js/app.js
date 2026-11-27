@@ -178,7 +178,7 @@ function vRezept(id) {
       <button class="btn${favs().includes(id) ? ' on' : ''}" id="favBtn">${ic('heart', 14)} <span>${favs().includes(id) ? 'Favorit' : 'Merken'}</span></button>
       <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
-    ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(store.get('pizza', PIZZA0))}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
+    ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
     <div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
@@ -357,16 +357,18 @@ function vNeu() {
 }
 
 /* --- Pizzateig-Rechner (Formeln 1:1 wie pizzapastabros.ch), eingebettet im Rezept "Pizzateig" --- */
-const PIZZA0 = { typ: 'nap', hefe: 'frisch', kuehl: '24', rt: '6', n: 4, ball: 280, h: 65, l: 40, b: 20, hr: 80 };
+const PIZZA0 = { typ: 'nap', hefe: 'frisch', kuehl: '24', rt: '6', n: 4, ball: 280, h: 65, bl: 1, l: 40, b: 30, hr: 80 };
+// Standardblech 40 x 30 cm; alte Einstellungen (40 x 20) einmalig übernehmen
+const pizzaState = () => { const o = store.get('pizza2'); if (o) return { ...PIZZA0, ...o }; return { ...PIZZA0, ...store.get('pizza', {}), bl: 1, l: 40, b: 30 }; };
 function pizzaCalc(s) {
   const nap = s.typ === 'nap', h = nap ? s.h : s.hr, prec = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
-  const mehl = nap ? Math.floor((s.n * (s.ball + 10)) / (100 + h + 3 + 0.2) * 100) : Math.floor(((s.b * s.l) / 2) / (100 + h + 3 + 0.2) * 100);
+  const mehl = nap ? Math.floor((s.n * (s.ball + 10)) / (100 + h + 3 + 0.2) * 100) : (s.bl || 1) * Math.floor(((s.b * s.l) / 2) / (100 + h + 3 + 0.2) * 100);
   const wasser = Math.floor(mehl * (h / 100));
   const mult = { '24-6': 1, '99-6': 2, '24-2': 3, '99-2': 4 }[s.kuehl + '-' + s.rt];
   return { nap, h, mehl, wasser, salz: prec(mehl * 0.03, 1), hefe: prec(mehl * (s.hefe === 'frisch' ? 0.002 : 0.001) * mult, 2), oel: prec(wasser * (nap ? 0.03125 : 0.0625), 1) };
 }
 function pizzaZutaten() {
-  const s = store.get('pizza', PIZZA0), c = pizzaCalc(s);
+  const s = pizzaState(), c = pizzaCalc(s);
   return [
     { menge: c.mehl, einheit: 'g', name: 'Mehl Tipo 00', abteilung: 'Konserven & Vorrat', exakt: true },
     { menge: c.wasser, einheit: 'ml', name: 'Wasser', abteilung: 'Getränke', exakt: true },
@@ -380,21 +382,21 @@ const pizzaHTML = s => `
     ${seg('kuehl', [['24', '24 h Kühlschrank'], ['99', 'Ohne Kühlschrank']], s.kuehl)}
     ${seg('rt', [['6', '6 h Zimmer'], ['2', '2 h Zimmer']], s.rt)}
     <div class="num" id="nap"><label>Anzahl Pizzen<input type="number" inputmode="numeric" data-k="n" value="${s.n}" min="1"></label><label>Teigkugel (g)<input type="number" inputmode="numeric" data-k="ball" value="${s.ball}" min="100"></label></div>
-    <div class="num" id="rom"><label>Blech Länge (cm)<input type="number" inputmode="numeric" data-k="l" value="${s.l}"></label><label>Blech Breite (cm)<input type="number" inputmode="numeric" data-k="b" value="${s.b}"></label></div>
+    <div class="num" id="rom"><label>Bleche<input type="number" inputmode="numeric" data-k="bl" value="${s.bl}" min="1"></label><label>Länge cm<input type="number" inputmode="numeric" data-k="l" value="${s.l}"></label><label>Breite cm<input type="number" inputmode="numeric" data-k="b" value="${s.b}"></label></div>
     <div class="lbl">Hydratation <b id="hv" style="color:var(--ink);letter-spacing:0"></b></div>
     <input type="range" min="50" max="100" step="1" id="hy">
     <p class="info" id="hinfo"></p>
     <div class="res" id="out"></div>`;
 function pizzaBind(root) {
-  const s = store.get('pizza', PIZZA0);
+  const s = pizzaState();
   function calc() {
     const c = pizzaCalc(s);
     $('#nap', root).style.display = c.nap ? 'flex' : 'none'; $('#rom', root).style.display = c.nap ? 'none' : 'flex';
     $('#hv', root).textContent = c.h + ' %'; $('#hy', root).value = c.h;
-    $('#hinfo', root).textContent = c.nap ? '280 g ergeben eine Pizza von ca. 32 cm. Empfohlen: 65 % Hydratation.' : 'Eckige Pizza vom Blech. Empfohlen: 80 % Hydratation.';
+    $('#hinfo', root).textContent = c.nap ? '280 g ergeben eine Pizza von ca. 32 cm. Empfohlen: 65 % Hydratation.' : `Eckige Pizza vom Blech, Mengen für ${s.bl || 1} ${(s.bl || 1) === 1 ? 'Blech' : 'Bleche'} à ${s.l} × ${s.b} cm. Empfohlen: 80 % Hydratation.`;
     const row = (n, v) => `<div><span>${n}</span><span class="dots"></span><b>${v}</b></div>`;
     $('#out', root).innerHTML = row('Mehl Tipo 00', c.mehl + ' g') + row('Wasser', c.wasser + ' ml') + row('Salz', nf(c.salz) + ' g') + row(s.hefe === 'frisch' ? 'Frischhefe' : 'Trockenhefe', nf(c.hefe) + ' g') + row('Olivenöl', nf(c.oel) + ' g');
-    store.set('pizza', s);
+    store.set('pizza2', s);
   }
   root.querySelectorAll('.seg').forEach(sg => sg.onclick = e => { const b = e.target.closest('button'); if (!b) return; s[sg.dataset.k] = b.dataset.v; sg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); if (sg.dataset.k === 'typ') { } calc(); });
   root.querySelectorAll('input[data-k]').forEach(i => i.oninput = () => { s[i.dataset.k] = +i.value || 0; calc(); });
@@ -404,7 +406,7 @@ function pizzaBind(root) {
 function vPizza() {
   view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a>
     <div class="lbl" style="margin-top:0">Werkzeug <span class="k">計算</span></div><h1>Pizzateig-Rechner</h1>
-    <div id="rechner">${pizzaHTML(store.get('pizza', PIZZA0))}</div>
+    <div id="rechner">${pizzaHTML(pizzaState())}</div>
     <p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>
     <a class="item tool" href="#/rezept/pizzateig"><div><b>Zum Rezept Pizzateig</b><small>Zubereitung, Tipps, Kochmodus und Einkaufsliste</small></div><span class="go">${ic('chev')}</span></a></div>`;
   pizzaBind($('#rechner'));
