@@ -115,9 +115,9 @@ function vStart() {
     <div id="res"></div>
     <div id="home">
     <div class="lbl" style="margin-top:0">Kategorien <span class="k">索引</span></div>
+    <a class="alle" href="#/register"><b>Alle Rezepte</b><span>A–Z · ${R.length}</span>${ic('chev', 16)}</a>
     <div class="kacheln" id="kacheln">${katKacheln()}</div>
     ${heute.length ? `<div class="lbl">Heute im Plan <span class="k">今日</span></div>${heute.map(card).join('')}` : ''}
-    <a class="cat az" href="#/register"><span class="kb"><span class="kk">全</span></span><b>Alle Rezepte von A bis Z</b><span class="dots"></span><small>${R.length}</small></a>
     <div class="lbl">Werkzeug <span class="k">道具</span></div>
     <a class="item tool" href="#/werkzeug/umrechner"><div><b>Umrechner</b><small>ml ↔ Gramm, Löffel, Tassen, Unzen, °F</small></div><span class="go">${ic('chev')}</span></a>
     <a class="item tool" href="#/werkzeug/pizza"><div><b>Pizzateig-Rechner</b><small>Napoletana oder Romana, Mengen nach pizzapastabros.ch</small></div><span class="go">${ic('chev')}</span></a>
