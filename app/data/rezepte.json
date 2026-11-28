@@ -1,5 +1,5 @@
 {
- "version": "20261128-022713",
+ "version": "20261128-023712",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -5009,8 +5009,8 @@
     "kochen": 15,
     "gesamt": 40
    },
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/tom-yum-goong.jpg",
+   "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg"
   },
   {
    "id": "waffelteig-klassisch",
