@@ -218,3 +218,4 @@ input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 
 h1.frage{font-size:24px;margin:-6px 0 4px}
 .alle{display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:11px 14px;margin-bottom:10px;text-decoration:none}.alle b{font-family:var(--fh);font-weight:400;font-size:17px;flex:1}.alle span{font-size:12px;color:var(--muted)}.alle svg{color:var(--muted)}
+.chk .t small.pro,.vrow .t small.pro{line-height:1.5}.chk .t small.pro b,.vrow .t small.pro b{font-weight:500;color:var(--ink)}.vrow .t small.pro b{color:inherit}.vorrat{border-top:0;margin-top:10px;opacity:.75}.vorrat .lbl{margin-top:18px}

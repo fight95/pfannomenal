@@ -61,7 +61,7 @@ function fmt(m, e) {
   if (e === 'g' || e === 'ml') return (m >= 10 ? Math.round(m) : nf(Math.round(m * 10) / 10)) + ' ' + e;
   const r = Math.round(m * 4) / 4, w = Math.floor(r), f = r - w;
   const fr = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[f] || '';
-  const PL = { Tasse: 'Tassen', Dose: 'Dosen', Scheibe: 'Scheiben', Flasche: 'Flaschen' };
+  const PL = { Tasse: 'Tassen', Dose: 'Dosen', Scheibe: 'Scheiben', Flasche: 'Flaschen', Prise: 'Prisen' };
   if (m > 1 && PL[e]) e = PL[e];
   return ((w || !fr ? w : '') + fr + ' ' + e).trim();
 }
@@ -281,6 +281,17 @@ function vPlan() {
 /* --- Einkaufsliste --- */
 // Suppengrün: Möhren, Sellerie, Lauch usw. kauft der User immer als Bund
 const SUPPENGRUEN = /^(karotten?|möhren?|mohrrüben?|knollensellerie|sellerie|lauch|porree|petersilienwurzeln?|suppengemüse|suppengrün)$/i;
+// Gleiche Zutaten zusammenfassen (Einzahl/Mehrzahl und Schreibweisen vereinheitlichen)
+const GLEICH = { 'ei': 'eier', 'knoblauchzehen': 'knoblauchzehe', 'zwiebeln': 'zwiebel', 'tomate': 'tomaten', 'kartoffel': 'kartoffeln', 'schalotten': 'schalotte', 'lorbeerblätter': 'lorbeerblatt', 'zitronen': 'zitrone', 'limetten': 'limette', 'bananen': 'banane', 'chilis': 'chili', 'frühlingszwiebeln': 'frühlingszwiebel', 'sojasauce': 'sojasoße', 'vollmilch': 'milch', 'schlagsahne': 'sahne', 'champignons, weiß': 'champignons', 'gemüsebrühe': 'brühe', 'mungobohnensprossen': 'sprossen', 'mungbohnensprossen': 'sprossen', 'sojasprossen': 'sprossen' };
+const normName = n => { const k = n.toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ').trim(); return GLEICH[k] || k; };
+// Einheiten in Grundeinheit: g, ml, TL (1 EL = 3 TL), sonst die Einheit selbst
+const basis = (m, e) => e === 'kg' ? [m * 1000, 'g'] : e === 'l' ? [m * 1000, 'ml'] : e === 'EL' ? [m * 3, 'TL'] : [m, e || ''];
+function mengeText(m, e, exakt) {
+  if (m == null) return '';
+  if (exakt) return nf(Math.round(m * 100) / 100) + ' ' + e;
+  if (e === 'TL') return m >= 3 && Math.abs(m / 3 * 4 - Math.round(m / 3 * 4)) < 0.01 ? fmt(m / 3, 'EL') : fmt(m, 'TL');
+  return fmt(m, e);
+}
 function sammleListe() {
   const plan = planGet(), quellen = [];
   weekDays(weekOff).forEach(d => (plan[iso(d)] || []).forEach(x => quellen.push(x)));
@@ -290,19 +301,29 @@ function sammleListe() {
     const r = byId(id); if (!r) return; titel.add(r.titel);
     (r.rechner === 'pizzateig' ? pizzaZutaten() : r.zutaten).forEach(z => {
       const s = scaleIng(z, r.rechner ? 1 : port / r.portionen);
-      if (SUPPENGRUEN.test(z.name.trim())) {
-        const cur = map.get('suppengrün') || { name: 'Suppengrün', einheit: 'Bund', menge: 0, abteilung: 'Obst & Gemüse', von: new Set(), teile: [], sg: true };
-        if (s.einheit === 'Bund' && s.menge != null) cur.menge += s.menge;
-        else cur.teile.push(z.name + (s.menge != null ? ' ' + fmt(s.menge, s.einheit) : ''));
-        cur.von.add(r.titel); map.set('suppengrün', cur); return;
-      }
-      const key = (z.name + '|' + (z.einheit || '')).toLowerCase();
-      const cur = map.get(key) || { name: z.name, einheit: z.einheit, menge: z.menge == null ? null : 0, abteilung: z.abteilung || 'Sonstiges', exakt: z.exakt, von: new Set() };
-      if (s.menge != null && cur.menge != null) cur.menge += s.menge;
-      cur.von.add(r.titel); map.set(key, cur);
+      const sg = SUPPENGRUEN.test(z.name.trim()), key = sg ? 'suppengrün' : normName(z.name);
+      const cur = map.get(key) || { name: sg ? 'Suppengrün' : z.name, abteilung: sg ? 'Obst & Gemüse' : z.abteilung || 'Sonstiges', exakt: z.exakt, summe: {}, ohne: false, pro: [], sg };
+      if (!sg && z.name.toLowerCase() === key) cur.name = z.name; // Hauptschreibweise bevorzugen, z. B. „Eier“ statt „Ei“
+      if (sg) {
+        if (s.einheit === 'Bund' && s.menge != null) cur.summe.Bund = (cur.summe.Bund || 0) + s.menge;
+        cur.pro.push({ titel: r.titel, text: s.einheit === 'Bund' ? mengeText(s.menge, 'Bund') : z.name + (s.menge != null ? ' ' + fmt(s.menge, s.einheit) : '') });
+      } else if (s.menge != null) {
+        const [m, e] = basis(s.menge, s.einheit);
+        cur.summe[e] = (cur.summe[e] || 0) + m;
+        cur.pro.push({ titel: r.titel, m, e });
+      } else { cur.ohne = true; cur.pro.push({ titel: r.titel, text: '' }); }
+      map.set(key, cur);
     });
   });
-  const sg = map.get('suppengrün'); if (sg) sg.menge = Math.max(1, Math.ceil(sg.menge - 0.01));
+  map.forEach(x => {
+    if (x.sg) x.summe = { Bund: Math.max(1, Math.ceil((x.summe.Bund || 0) - 0.01)) };
+    // gleiche Rezepte in der Aufschlüsselung zusammenfassen
+    const pr = new Map();
+    x.pro.forEach(p => { const o = pr.get(p.titel) || { sum: {}, txt: [] }; if (p.e != null) o.sum[p.e] = (o.sum[p.e] || 0) + p.m; else if (p.text) o.txt.push(p.text); pr.set(p.titel, o); });
+    x.pro = [...pr].map(([t, o]) => ({ titel: t, text: [...Object.entries(o.sum).map(([e, m]) => mengeText(m, e, x.exakt)), ...o.txt].join(' + ') }));
+    x.von = new Set(x.pro.map(p => p.titel));
+    x.mengeText = Object.entries(x.summe).map(([e, m]) => mengeText(m, e, x.exakt)).join(' + ');
+  });
   return { items: [...map.entries()], titel: [...titel] };
 }
 const VORRAT_STD = /\b(salz|pfeffer|wasser|zucker|öl)\b/i;
@@ -319,15 +340,16 @@ function vListe() {
   const liste = all.filter(x => x.kaufen), vorrat = all.filter(x => !x.kaufen);
   const groups = ABT.map(a => [a, liste.filter(x => x.abteilung === a)]).filter(g => g[1].length);
   const offen = liste.filter(x => !done[x.key]).length;
-  const menge = x => x.manual || x.menge == null ? '' : x.exakt ? nf(Math.round(x.menge * 100) / 100) + ' ' + x.einheit : fmt(x.menge, x.einheit);
+  const menge = x => x.manual ? '' : x.mengeText || '';
+  const herkunft = x => !x.pro ? '' : x.pro.length > 1 || x.sg ? `<small class="pro">${x.pro.map(p => `${esc(p.titel)}${p.text ? ' <b>' + esc(p.text) + '</b>' : ''}`).join('<br>')}</small>` : `<small>${esc(x.pro[0].titel)}</small>`;
   view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>
     <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
     <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
-    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${x.teile?.length ? `<small>reicht für: ${x.teile.map(esc).join(', ')}</small>` : ''}${x.von ? `<small>${[...x.von].map(esc).join(', ')}</small>` : ''}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
-    ${vorrat.length ? `<details class="vorrat"><summary><span>Hab ich meist da <span class="k">常備</span></span><small>${vorrat.length} ${vorrat.length === 1 ? 'Zutat' : 'Zutaten'} · kurz prüfen</small></summary>
-      <p class="hint">Steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p>
-      ${vorrat.sort((p, q) => p.name.localeCompare(q.name, 'de')).map(x => `<div class="vrow" data-v="${esc(vKey(x))}"><span class="t">${esc(x.name)}<small>${[...(x.von || [])].map(esc).join(', ')}</small></span><span class="m">${menge(x)}</span><button class="vx" data-v="${esc(vKey(x))}">Nicht mehr Vorrat</button></div>`).join('')}
-    </details>` : ''}
+    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${herkunft(x)}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
+    ${vorrat.length ? `<div class="vorrat"><div class="lbl">Hab ich meist da <span class="k">常備</span></div>
+      <p class="hint">Kurz prüfen: steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p>
+      ${vorrat.sort((p, q) => p.name.localeCompare(q.name, 'de')).map(x => `<div class="vrow" data-v="${esc(vKey(x))}"><span class="t">${esc(x.name)}${herkunft(x)}</span><span class="m">${menge(x)}</span><button class="vx" data-v="${esc(vKey(x))}">Nicht mehr Vorrat</button></div>`).join('')}
+    </div>` : ''}
     ${all.length ? `<div style="display:flex;gap:8px;margin-top:22px;flex-wrap:wrap"><button class="btn" id="cl1">Erledigtes ausblenden</button><button class="btn" id="cl2">Liste neu beginnen</button><button class="btn" id="share">Teilen</button></div>` : ''}
   </div>`;
   const setV = (k, val) => { const v = store.get('vorrat', {}); v[k] = val; store.set('vorrat', v); const d = store.get('diesmal', {}); delete d[k]; store.set('diesmal', d); };
