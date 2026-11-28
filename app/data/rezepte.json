@@ -1,5 +1,5 @@
 {
- "version": "20261128-020715",
+ "version": "20261128-022713",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -4822,8 +4822,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/taco-gewuerz.jpg",
+   "thumb": "bilder/rezepte/taco-gewuerz.thumb.jpg"
   },
   {
    "id": "tom-yum-goong",
