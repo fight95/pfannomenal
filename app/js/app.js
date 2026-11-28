@@ -107,13 +107,10 @@ function zeit(r) { const m = r.zeiten?.gesamt; if (!m) return ''; return m >= 60
 const kats = () => [...new Set(R.map(r => r.kategorie))];
 
 function vStart() {
-  const h = new Date().getHours();
-  const gruss = h < 11 ? 'Guten Morgen' : h < 17 ? 'Hallo' : 'Guten Abend';
   const heute = (planGet()[iso(new Date())] || []).map(x => byId(x.id)).filter(Boolean);
   const fav = favs().map(byId).filter(Boolean).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
   view().innerHTML = `<div class="wrap">${brand}
-    <div class="sub" style="margin:0 0 4px">${gruss}</div>
-    <h1>Was kochen<br>wir heute?</h1>
+    <h1 class="frage">Was kochen wir heute?</h1>
     <form class="search" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat" autocomplete="off"></form>
     <div id="res"></div>
     <div id="home">

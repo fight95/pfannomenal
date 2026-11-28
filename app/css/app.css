@@ -215,3 +215,5 @@ input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 .kachel small{font:500 11px "Noto Serif JP",serif;color:var(--hanko);line-height:1.2}
 .kachel:active{background:#fff}
 .cat.az{margin-top:14px;border-top:1px solid var(--rule)}
+
+h1.frage{font-size:24px;margin:-6px 0 4px}
