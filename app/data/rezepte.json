@@ -1,5 +1,5 @@
 {
- "version": "20261128-033211",
+ "version": "20261128-034212",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3503,8 +3503,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/ramen-nudeln-fleischwolf.jpg",
+   "thumb": "bilder/rezepte/ramen-nudeln-fleischwolf.thumb.jpg"
   },
   {
    "id": "ramen",
