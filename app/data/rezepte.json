@@ -1,5 +1,5 @@
 {
- "version": "20261128-030717",
+ "version": "20261128-031717",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -4208,8 +4208,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/rotwein-rosmarin-jus.jpg",
+   "thumb": "bilder/rezepte/rotwein-rosmarin-jus.thumb.jpg"
   },
   {
    "id": "sarma",
