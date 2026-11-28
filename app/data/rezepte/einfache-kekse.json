@@ -72,5 +72,9 @@
     "arbeit": 15,
     "kochen": 11,
     "gesamt": 90
-  }
+  },
+  "stueck": [
+    30,
+    "Keks"
+  ]
 }

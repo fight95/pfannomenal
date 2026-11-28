@@ -173,5 +173,6 @@
     "arbeit": 45,
     "kochen": 20,
     "gesamt": 75
-  }
+  },
+  "kcal_manuell": 650
 }

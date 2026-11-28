@@ -99,8 +99,9 @@ function planAdd(date, id, port) { const p = planGet(); (p[date] ||= []).push({ 
 
 /* ---------- Ansichten ---------- */
 const view = () => $('#view');
-const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r)].filter(Boolean).join(' · ')}</small></div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
+const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r), kcalText(r)].filter(Boolean).join(' · ')}</small></div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
 const favs = () => store.get('fav', []);
+const kcalText = (r, lang) => !r.kcal ? '' : `≈ ${r.kcal} kcal${lang ? (r.kcal_basis === 'Portion' ? ' pro Portion' : r.kcal_basis === 'gesamt' ? ' gesamt' : ' pro ' + r.kcal_basis) : r.kcal_basis === 'Portion' ? '' : ' / ' + r.kcal_basis}`;
 const portKurz = r => r.rechner ? '' : r.skala === 'faktor' ? '' : r.portion_label ? '' : r.portionen + (r.portionen === 1 ? ' Portion' : ' Portionen');
 function zeit(r) { const m = r.zeiten?.gesamt; if (!m) return ''; return m >= 60 ? `${Math.floor(m / 60)} Std.${m % 60 ? ' ' + (m % 60) : ''}` : `${m} Min.`; }
 const kats = () => [...new Set(R.map(r => r.kategorie))];
@@ -172,7 +173,7 @@ function vRezept(id) {
     <div class="rimg"><img src="${r.bild}" alt=""><button class="back" onclick="history.length>1?history.back():location.hash='#/'" aria-label="Zurück">${ic('back')}</button></div>
     <div class="lbl" style="margin-top:0">${esc(r.kategorie)} <span class="k">${kanji(r.kategorie)}</span></div>
     <div class="rt">${esc(r.titel)}</div>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}
-    <div class="meta">${[zeit(r), r.zeiten?.arbeit ? r.zeiten.arbeit + ' Min. Arbeit' : '', r.schwierigkeit].filter(Boolean).join(' · ')}</div>
+    <div class="meta">${[zeit(r), r.zeiten?.arbeit ? r.zeiten.arbeit + ' Min. Arbeit' : '', r.schwierigkeit, kcalText(r, true)].filter(Boolean).join(' · ')}</div>
     <div class="actions">
       <button class="btn red" id="cookBtn">${ic('play', 14)} Kochmodus</button>
       <button class="btn" id="planBtn">${ic('cal', 14)} Einplanen</button>

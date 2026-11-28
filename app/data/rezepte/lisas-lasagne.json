@@ -149,5 +149,6 @@
     "arbeit": 30,
     "kochen": 65,
     "gesamt": 95
-  }
+  },
+  "kcal_manuell": 850
 }

@@ -4,6 +4,8 @@ erzeugt fehlende Vorschaubilder und schreibt app/sw.js mit neuer Version.
 Aufruf:  python werkzeuge/build.py
 """
 import json, glob, os, datetime
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import naehrwerte
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,6 +32,11 @@ def main():
             r['bild'] = r['thumb'] = 'icons/icon-512.png'
         if r.get('originalfoto'):
             bilder.append(r['originalfoto'])
+        k, basis, fehlt = naehrwerte.kcal(r)
+        if k:
+            r['kcal'], r['kcal_basis'] = k, basis
+        if fehlt:
+            print(f"Kalorien {r['id']}: ohne Werte für {', '.join(fehlt)}")
         rezepte.append(r)
     ids = {r['id'] for r in rezepte}
     for r in rezepte:

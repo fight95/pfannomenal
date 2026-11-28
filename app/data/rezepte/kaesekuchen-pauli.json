@@ -120,5 +120,9 @@
     "arbeit": 25,
     "kochen": 60,
     "gesamt": 85
-  }
+  },
+  "stueck": [
+    12,
+    "Stück"
+  ]
 }

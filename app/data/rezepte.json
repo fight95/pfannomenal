@@ -1,5 +1,5 @@
 {
- "version": "20261128-034212",
+ "version": "20261128-081549",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -109,8 +109,14 @@
     "kochen": 55,
     "gesamt": 70
    },
+   "stueck": [
+    12,
+    "Scheibe"
+   ],
    "bild": "bilder/rezepte/bananenbrot.jpg",
-   "thumb": "bilder/rezepte/bananenbrot.thumb.jpg"
+   "thumb": "bilder/rezepte/bananenbrot.thumb.jpg",
+   "kcal": 210,
+   "kcal_basis": "Scheibe"
   },
   {
    "id": "champignon-rahmsauce-parmesan",
@@ -259,7 +265,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/champignon-rahmsauce-parmesan.jpg",
-   "thumb": "bilder/rezepte/champignon-rahmsauce-parmesan.thumb.jpg"
+   "thumb": "bilder/rezepte/champignon-rahmsauce-parmesan.thumb.jpg",
+   "kcal": 310,
+   "kcal_basis": "Portion"
   },
   {
    "id": "champignon-rahmsauce",
@@ -403,7 +411,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/champignon-rahmsauce.jpg",
-   "thumb": "bilder/rezepte/champignon-rahmsauce.thumb.jpg"
+   "thumb": "bilder/rezepte/champignon-rahmsauce.thumb.jpg",
+   "kcal": 460,
+   "kcal_basis": "Portion"
   },
   {
    "id": "crepes",
@@ -472,7 +482,9 @@
     "gesamt": 45
    },
    "bild": "bilder/rezepte/crepes.jpg",
-   "thumb": "bilder/rezepte/crepes.thumb.jpg"
+   "thumb": "bilder/rezepte/crepes.thumb.jpg",
+   "kcal": 380,
+   "kcal_basis": "Portion"
   },
   {
    "id": "einfache-kekse",
@@ -549,8 +561,14 @@
     "kochen": 11,
     "gesamt": 90
    },
+   "stueck": [
+    30,
+    "Keks"
+   ],
    "bild": "bilder/rezepte/einfache-kekse.jpg",
-   "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg"
+   "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg",
+   "kcal": 30,
+   "kcal_basis": "Keks"
   },
   {
    "id": "fladenbrot",
@@ -617,7 +635,9 @@
     "gesamt": 50
    },
    "bild": "bilder/rezepte/fladenbrot.jpg",
-   "thumb": "bilder/rezepte/fladenbrot.thumb.jpg"
+   "thumb": "bilder/rezepte/fladenbrot.thumb.jpg",
+   "kcal": 350,
+   "kcal_basis": "Portion"
   },
   {
    "id": "franzuski-salat",
@@ -705,8 +725,11 @@
     "kochen": 25,
     "gesamt": 45
    },
+   "kcal_manuell": 450,
    "bild": "bilder/rezepte/franzuski-salat.jpg",
-   "thumb": "bilder/rezepte/franzuski-salat.thumb.jpg"
+   "thumb": "bilder/rezepte/franzuski-salat.thumb.jpg",
+   "kcal": 450,
+   "kcal_basis": "Portion"
   },
   {
    "id": "fried-rice",
@@ -816,8 +839,11 @@
     "kochen": 10,
     "gesamt": 25
    },
+   "kcal_manuell": 520,
    "bild": "bilder/rezepte/fried-rice.jpg",
-   "thumb": "bilder/rezepte/fried-rice.thumb.jpg"
+   "thumb": "bilder/rezepte/fried-rice.thumb.jpg",
+   "kcal": 520,
+   "kcal_basis": "Portion"
   },
   {
    "id": "gulasch-oma-magda",
@@ -991,7 +1017,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/gulasch-oma-magda.jpg",
-   "thumb": "bilder/rezepte/gulasch-oma-magda.thumb.jpg"
+   "thumb": "bilder/rezepte/gulasch-oma-magda.thumb.jpg",
+   "kcal": 440,
+   "kcal_basis": "Portion"
   },
   {
    "id": "gurkensalat-omi",
@@ -1082,7 +1110,9 @@
     "gesamt": 10
    },
    "bild": "bilder/rezepte/gurkensalat-omi.jpg",
-   "thumb": "bilder/rezepte/gurkensalat-omi.thumb.jpg"
+   "thumb": "bilder/rezepte/gurkensalat-omi.thumb.jpg",
+   "kcal": 90,
+   "kcal_basis": "Portion"
   },
   {
    "id": "hefekuchen-pudding-streusel",
@@ -1230,8 +1260,14 @@
     "kochen": 32,
     "gesamt": 120
    },
+   "stueck": [
+    20,
+    "Stück"
+   ],
    "bild": "bilder/rezepte/hefekuchen-pudding-streusel.jpg",
-   "thumb": "bilder/rezepte/hefekuchen-pudding-streusel.thumb.jpg"
+   "thumb": "bilder/rezepte/hefekuchen-pudding-streusel.thumb.jpg",
+   "kcal": 300,
+   "kcal_basis": "Stück"
   },
   {
    "id": "huehnerfrikassee",
@@ -1368,7 +1404,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/huehnerfrikassee.jpg",
-   "thumb": "bilder/rezepte/huehnerfrikassee.thumb.jpg"
+   "thumb": "bilder/rezepte/huehnerfrikassee.thumb.jpg",
+   "kcal": 300,
+   "kcal_basis": "Portion"
   },
   {
    "id": "kaesekuchen-pauli",
@@ -1493,8 +1531,14 @@
     "kochen": 60,
     "gesamt": 85
    },
+   "stueck": [
+    12,
+    "Stück"
+   ],
    "bild": "bilder/rezepte/kaesekuchen-pauli.jpg",
-   "thumb": "bilder/rezepte/kaesekuchen-pauli.thumb.jpg"
+   "thumb": "bilder/rezepte/kaesekuchen-pauli.thumb.jpg",
+   "kcal": 400,
+   "kcal_basis": "Stück"
   },
   {
    "id": "kaiserschmarrn",
@@ -1598,7 +1642,9 @@
     "gesamt": 35
    },
    "bild": "bilder/rezepte/kaiserschmarrn.jpg",
-   "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg"
+   "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg",
+   "kcal": 260,
+   "kcal_basis": "Portion"
   },
   {
    "id": "kartoffelgratin",
@@ -1744,7 +1790,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/kartoffelgratin.jpg",
-   "thumb": "bilder/rezepte/kartoffelgratin.thumb.jpg"
+   "thumb": "bilder/rezepte/kartoffelgratin.thumb.jpg",
+   "kcal": 490,
+   "kcal_basis": "Portion"
   },
   {
    "id": "kuerbiscremesuppe",
@@ -1844,7 +1892,9 @@
     "gesamt": 80
    },
    "bild": "bilder/rezepte/kuerbiscremesuppe.jpg",
-   "thumb": "bilder/rezepte/kuerbiscremesuppe.thumb.jpg"
+   "thumb": "bilder/rezepte/kuerbiscremesuppe.thumb.jpg",
+   "kcal": 330,
+   "kcal_basis": "Portion"
   },
   {
    "id": "linsen-mit-spaetzle",
@@ -1986,8 +2036,11 @@
     "kochen": 45,
     "gesamt": 80
    },
+   "kcal_manuell": 800,
    "bild": "bilder/rezepte/linsen-mit-spaetzle.jpg",
-   "thumb": "bilder/rezepte/linsen-mit-spaetzle.thumb.jpg"
+   "thumb": "bilder/rezepte/linsen-mit-spaetzle.thumb.jpg",
+   "kcal": 800,
+   "kcal_basis": "Portion"
   },
   {
    "id": "linsensuppe-kokos-curry",
@@ -2127,7 +2180,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/linsensuppe-kokos-curry.jpg",
-   "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg"
+   "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg",
+   "kcal": 370,
+   "kcal_basis": "Portion"
   },
   {
    "id": "lisas-curry",
@@ -2212,8 +2267,11 @@
     "kochen": 15,
     "gesamt": 30
    },
+   "kcal_manuell": 650,
    "bild": "bilder/rezepte/lisas-curry.jpg",
-   "thumb": "bilder/rezepte/lisas-curry.thumb.jpg"
+   "thumb": "bilder/rezepte/lisas-curry.thumb.jpg",
+   "kcal": 650,
+   "kcal_basis": "Portion"
   },
   {
    "id": "lisas-lasagne",
@@ -2367,8 +2425,11 @@
     "kochen": 65,
     "gesamt": 95
    },
+   "kcal_manuell": 850,
    "bild": "bilder/rezepte/lisas-lasagne.jpg",
-   "thumb": "bilder/rezepte/lisas-lasagne.thumb.jpg"
+   "thumb": "bilder/rezepte/lisas-lasagne.thumb.jpg",
+   "kcal": 850,
+   "kcal_basis": "Portion"
   },
   {
    "id": "mamas-waffeln",
@@ -2454,8 +2515,14 @@
     "kochen": 20,
     "gesamt": 30
    },
+   "stueck": [
+    11,
+    "Waffel"
+   ],
    "bild": "bilder/rezepte/mamas-waffeln.jpg",
-   "thumb": "bilder/rezepte/mamas-waffeln.thumb.jpg"
+   "thumb": "bilder/rezepte/mamas-waffeln.thumb.jpg",
+   "kcal": 190,
+   "kcal_basis": "Waffel"
   },
   {
    "id": "mango-himbeer-smoothie",
@@ -2522,7 +2589,9 @@
     "gesamt": 5
    },
    "bild": "bilder/rezepte/mango-himbeer-smoothie.jpg",
-   "thumb": "bilder/rezepte/mango-himbeer-smoothie.thumb.jpg"
+   "thumb": "bilder/rezepte/mango-himbeer-smoothie.thumb.jpg",
+   "kcal": 170,
+   "kcal_basis": "Portion"
   },
   {
    "id": "mango-kokos-smoothie",
@@ -2581,7 +2650,9 @@
     "gesamt": 5
    },
    "bild": "bilder/rezepte/mango-kokos-smoothie.jpg",
-   "thumb": "bilder/rezepte/mango-kokos-smoothie.thumb.jpg"
+   "thumb": "bilder/rezepte/mango-kokos-smoothie.thumb.jpg",
+   "kcal": 160,
+   "kcal_basis": "Portion"
   },
   {
    "id": "ofen-haehnchen",
@@ -2664,7 +2735,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/ofen-haehnchen.jpg",
-   "thumb": "bilder/rezepte/ofen-haehnchen.thumb.jpg"
+   "thumb": "bilder/rezepte/ofen-haehnchen.thumb.jpg",
+   "kcal": 740,
+   "kcal_basis": "Portion"
   },
   {
    "id": "omas-tortenboden",
@@ -2758,8 +2831,14 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "stueck": [
+    12,
+    "Stück"
+   ],
    "bild": "bilder/rezepte/omas-tortenboden.jpg",
-   "thumb": "bilder/rezepte/omas-tortenboden.thumb.jpg"
+   "thumb": "bilder/rezepte/omas-tortenboden.thumb.jpg",
+   "kcal": 170,
+   "kcal_basis": "Stück"
   },
   {
    "id": "one-pot-pasta",
@@ -2837,7 +2916,9 @@
     "gesamt": 20
    },
    "bild": "bilder/rezepte/one-pot-pasta.jpg",
-   "thumb": "bilder/rezepte/one-pot-pasta.thumb.jpg"
+   "thumb": "bilder/rezepte/one-pot-pasta.thumb.jpg",
+   "kcal": 370,
+   "kcal_basis": "Portion"
   },
   {
    "id": "pad-thai",
@@ -2993,8 +3074,11 @@
     "kochen": 10,
     "gesamt": 35
    },
+   "kcal_manuell": 600,
    "bild": "bilder/rezepte/pad-thai.jpg",
-   "thumb": "bilder/rezepte/pad-thai.thumb.jpg"
+   "thumb": "bilder/rezepte/pad-thai.thumb.jpg",
+   "kcal": 600,
+   "kcal_basis": "Portion"
   },
   {
    "id": "pho-bo",
@@ -3164,7 +3248,9 @@
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/pho-bo.jpg",
-   "thumb": "bilder/rezepte/pho-bo.thumb.jpg"
+   "thumb": "bilder/rezepte/pho-bo.thumb.jpg",
+   "kcal": 460,
+   "kcal_basis": "Portion"
   },
   {
    "id": "pizzateig",
@@ -3504,7 +3590,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/ramen-nudeln-fleischwolf.jpg",
-   "thumb": "bilder/rezepte/ramen-nudeln-fleischwolf.thumb.jpg"
+   "thumb": "bilder/rezepte/ramen-nudeln-fleischwolf.thumb.jpg",
+   "kcal": 440,
+   "kcal_basis": "Portion"
   },
   {
    "id": "ramen",
@@ -3682,8 +3770,11 @@
     "kochen": 20,
     "gesamt": 75
    },
+   "kcal_manuell": 650,
    "bild": "bilder/rezepte/ramen.jpg",
-   "thumb": "bilder/rezepte/ramen.thumb.jpg"
+   "thumb": "bilder/rezepte/ramen.thumb.jpg",
+   "kcal": 650,
+   "kcal_basis": "Portion"
   },
   {
    "id": "rinderrouladen",
@@ -3904,7 +3995,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/rinderrouladen.jpg",
-   "thumb": "bilder/rezepte/rinderrouladen.thumb.jpg"
+   "thumb": "bilder/rezepte/rinderrouladen.thumb.jpg",
+   "kcal": 990,
+   "kcal_basis": "Portion"
   },
   {
    "id": "roastbeef-80-grad",
@@ -4062,7 +4155,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/roastbeef-80-grad.jpg",
-   "thumb": "bilder/rezepte/roastbeef-80-grad.thumb.jpg"
+   "thumb": "bilder/rezepte/roastbeef-80-grad.thumb.jpg",
+   "kcal": 800,
+   "kcal_basis": "Portion"
   },
   {
    "id": "rotwein-rosmarin-jus",
@@ -4209,7 +4304,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/rotwein-rosmarin-jus.jpg",
-   "thumb": "bilder/rezepte/rotwein-rosmarin-jus.thumb.jpg"
+   "thumb": "bilder/rezepte/rotwein-rosmarin-jus.thumb.jpg",
+   "kcal": 130,
+   "kcal_basis": "Portion"
   },
   {
    "id": "sarma",
@@ -4390,7 +4487,9 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/sarma.jpg",
-   "thumb": "bilder/rezepte/sarma.thumb.jpg"
+   "thumb": "bilder/rezepte/sarma.thumb.jpg",
+   "kcal": 680,
+   "kcal_basis": "Portion"
   },
   {
    "id": "sauerteig-broetchen",
@@ -4480,8 +4579,14 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "stueck": [
+    8,
+    "Brötchen"
+   ],
    "bild": "bilder/rezepte/sauerteig-broetchen.jpg",
-   "thumb": "bilder/rezepte/sauerteig-broetchen.thumb.jpg"
+   "thumb": "bilder/rezepte/sauerteig-broetchen.thumb.jpg",
+   "kcal": 220,
+   "kcal_basis": "Brötchen"
   },
   {
    "id": "sauerteig-fuettern",
@@ -4539,6 +4644,7 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "ohne_kcal": true,
    "bild": "bilder/rezepte/sauerteig-fuettern.jpg",
    "thumb": "bilder/rezepte/sauerteig-fuettern.thumb.jpg"
   },
@@ -4628,8 +4734,14 @@
     "kochen": 40,
     "gesamt": 50
    },
+   "stueck": [
+    8,
+    "Stück"
+   ],
    "bild": "bilder/rezepte/schoko-tassenkuchen.jpg",
-   "thumb": "bilder/rezepte/schoko-tassenkuchen.thumb.jpg"
+   "thumb": "bilder/rezepte/schoko-tassenkuchen.thumb.jpg",
+   "kcal": 500,
+   "kcal_basis": "Stück"
   },
   {
    "id": "senf-honig-dressing",
@@ -4707,7 +4819,9 @@
     "gesamt": 5
    },
    "bild": "bilder/rezepte/senf-honig-dressing.jpg",
-   "thumb": "bilder/rezepte/senf-honig-dressing.thumb.jpg"
+   "thumb": "bilder/rezepte/senf-honig-dressing.thumb.jpg",
+   "kcal": 150,
+   "kcal_basis": "Portion"
   },
   {
    "id": "taco-gewuerz",
@@ -5010,7 +5124,9 @@
     "gesamt": 40
    },
    "bild": "bilder/rezepte/tom-yum-goong.jpg",
-   "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg"
+   "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg",
+   "kcal": 240,
+   "kcal_basis": "Portion"
   },
   {
    "id": "waffelteig-klassisch",
@@ -5106,8 +5222,14 @@
     "kochen": 20,
     "gesamt": 30
    },
+   "stueck": [
+    8,
+    "Waffel"
+   ],
    "bild": "bilder/rezepte/waffelteig-klassisch.jpg",
-   "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg"
+   "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg",
+   "kcal": 460,
+   "kcal_basis": "Waffel"
   }
  ]
 }

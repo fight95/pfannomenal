@@ -105,5 +105,9 @@
     "arbeit": 15,
     "kochen": 55,
     "gesamt": 70
-  }
+  },
+  "stueck": [
+    12,
+    "Scheibe"
+  ]
 }

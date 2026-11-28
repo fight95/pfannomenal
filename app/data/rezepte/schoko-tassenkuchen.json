@@ -83,5 +83,9 @@
     "arbeit": 10,
     "kochen": 40,
     "gesamt": 50
-  }
+  },
+  "stueck": [
+    8,
+    "Stück"
+  ]
 }

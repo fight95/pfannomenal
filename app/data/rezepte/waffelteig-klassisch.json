@@ -91,5 +91,9 @@
     "arbeit": 10,
     "kochen": 20,
     "gesamt": 30
-  }
+  },
+  "stueck": [
+    8,
+    "Waffel"
+  ]
 }
