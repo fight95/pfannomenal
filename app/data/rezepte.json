@@ -1,5 +1,5 @@
 {
- "version": "20261128-031717",
+ "version": "20261128-033211",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -1743,8 +1743,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png"
+   "bild": "bilder/rezepte/kartoffelgratin.jpg",
+   "thumb": "bilder/rezepte/kartoffelgratin.thumb.jpg"
   },
   {
    "id": "kuerbiscremesuppe",
