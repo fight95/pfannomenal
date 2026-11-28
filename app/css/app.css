@@ -212,7 +212,7 @@ input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 .kachel img{height:calc(var(--kh) * .48);width:auto;max-width:80%;object-fit:contain;flex:none}
 .kachel .kk{font:500 calc(var(--kh) * .2) "Noto Serif JP",serif;color:var(--hanko);height:calc(var(--kh) * .48);display:flex;align-items:center}
 .kachel b{font-family:var(--fh);font-weight:400;font-size:15.5px;line-height:1.1;text-align:center;white-space:nowrap}
-.kachel small{font:500 11px "Noto Serif JP",serif;color:var(--hanko);line-height:1.2}
+.kachel small{font-size:11px;color:var(--muted);line-height:1.2}
 .kachel:active{background:#fff}
 .cat.az{margin-top:14px;border-top:1px solid var(--rule)}
 

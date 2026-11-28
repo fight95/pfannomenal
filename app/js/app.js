@@ -139,7 +139,7 @@ function vStart() {
 // Kategorie-Kacheln (3 Spalten); Höhe so, dass alle Kacheln auf den ersten Bildschirm passen
 function katKacheln() {
   const order = Object.keys(KAT);
-  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = KATICON[k]; return `<a class="kachel" href="#/kategorie/${encodeURIComponent(k)}">${f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`}<b>${esc(k)}</b><small>${kanji(k)} · ${R.filter(r => r.kategorie === k).length}</small></a>`; }).join('');
+  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = KATICON[k]; return `<a class="kachel" href="#/kategorie/${encodeURIComponent(k)}">${f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`}<b>${esc(k)}</b><small>${R.filter(r => r.kategorie === k).length} ${R.filter(r => r.kategorie === k).length === 1 ? 'Rezept' : 'Rezepte'}</small></a>`; }).join('');
 }
 function kachelnEinpassen() {
   const g = $('#kacheln'); if (!g) return;
