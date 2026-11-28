@@ -498,17 +498,12 @@ window.addEventListener('hashchange', route);
   await loadData();
   route();
   if ('serviceWorker' in navigator) {
-    const reg = await navigator.serviceWorker.register('sw.js').catch(() => null);
-    reg?.addEventListener('updatefound', () => {
-      const w = reg.installing;
-      w?.addEventListener('statechange', () => {
-        if (w.state === 'installed' && navigator.serviceWorker.controller) {
-          const d = document.createElement('div'); d.className = 'update';
-          d.innerHTML = 'Pfannomenal wurde aktualisiert. <button>Neu laden</button>';
-          d.querySelector('button').onclick = () => location.reload();
-          document.body.prepend(d);
-        }
-      });
-    });
+    const hatteSW = !!navigator.serviceWorker.controller;
+    const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => null);
+    // Neue Version übernimmt sofort: einmal automatisch neu laden
+    let neu = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hatteSW && !neu) { neu = true; location.reload(); } });
+    // Beim Zurückkehren in die App (z. B. vom Homescreen) nach Updates schauen
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg?.update().catch(() => { }); });
   }
 })();
