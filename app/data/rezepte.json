@@ -1,5 +1,5 @@
 {
- "version": "20261129-182357",
+ "version": "20261129-184032",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -220,8 +220,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/butterplaetzchen.jpg",
+   "thumb": "bilder/rezepte/butterplaetzchen.thumb.jpg",
    "kcal": 90,
    "kcal_basis": "Plätzchen"
   },
