@@ -1,5 +1,5 @@
 {
- "version": "20261129-191359",
+ "version": "20261129-192357",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -2918,8 +2918,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/muerbteigkekse-marille.jpg",
+   "thumb": "bilder/rezepte/muerbteigkekse-marille.thumb.jpg",
    "kcal": 130,
    "kcal_basis": "Keks"
   },
