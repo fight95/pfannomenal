@@ -1,5 +1,5 @@
 {
- "version": "20261129-123521",
+ "version": "20261129-180129",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -5108,8 +5108,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/schweinefilet-pfanne-ofen.jpg",
+   "thumb": "bilder/rezepte/schweinefilet-pfanne-ofen.thumb.jpg",
    "kcal": 410,
    "kcal_basis": "Portion"
   },
