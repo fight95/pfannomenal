@@ -1,5 +1,5 @@
 {
- "version": "20261128-093507",
+ "version": "20261129-123048",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -392,12 +392,14 @@
    ],
    "tipps": [
     "Ist die Pfanne zu klein, die Pilze in zwei Portionen braten. Sonst kochen sie im eigenen Saft statt zu bräunen.",
-    "Zu dick geworden? Einen Schuss Brühe dazu."
+    "Zu dick geworden? Einen Schuss Brühe dazu.",
+    "Mit Schweinefilet: Filet zuerst braten und im Ofen garen, dann in Folie ruhen lassen und in derselben Pfanne die Sauce machen. Den Fleischsaft aus der Folie zum Schluss in die Sauce gießen."
    ],
    "passt_dazu": [
     {
      "typ": "Hauptgericht",
-     "name": "Schweinefilet"
+     "name": "Schweinefilet aus Pfanne und Ofen",
+     "id": "schweinefilet-pfanne-ofen"
     },
     {
      "typ": "Beilage",
@@ -4742,6 +4744,133 @@
    "thumb": "bilder/rezepte/schoko-tassenkuchen.thumb.jpg",
    "kcal": 500,
    "kcal_basis": "Stück"
+  },
+  {
+   "id": "schweinefilet-pfanne-ofen",
+   "titel": "Schweinefilet aus Pfanne und Ofen",
+   "untertitel": "Scharf anbraten und im Ofen sanft fertig garen, damit es saftig und leicht rosa bleibt",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Schwein",
+    "Filet",
+    "Ofen",
+    "Schnell",
+    "Gäste"
+   ],
+   "quelle": {
+    "name": "eigenes Rezept"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 25,
+    "gesamt": 60
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Schweinefilet",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Öl",
+     "hinweis": "zum Anbraten, z. B. Raps",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Pfeffer",
+     "hinweis": "frisch gemahlen",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "hinweis": "angedrückt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Thymian- oder Rosmarinzweige",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Filet etwa 30 Minuten vorher aus dem Kühlschrank nehmen. Silberhaut und Sehnen mit einem spitzen Messer entfernen, trocken tupfen und mit dem Salz würzen. Backofen auf 160 °C Ober-/Unterhitze vorheizen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Öl in einer ofenfesten Pfanne stark erhitzen und das Filet rundum kräftig braun anbraten.",
+     "timer_min": 4
+    },
+    {
+     "text": "Die Pfanne in den Ofen stellen und garen, bis die Kerntemperatur 60–62 °C (zartrosa) oder 65 °C (durch) erreicht. Je nach Dicke dauert das 12–18 Minuten.",
+     "timer_min": 15
+    },
+    {
+     "text": "Pfanne zurück auf den Herd stellen. Butter, Knoblauch und Kräuter hineingeben und das Filet etwa 1 Minute lang mit der schäumenden Butter übergießen.",
+     "timer_min": 1
+    },
+    {
+     "text": "Filet locker in Alufolie wickeln und ruhen lassen. Dann pfeffern und in 2–3 cm dicke Scheiben schneiden.",
+     "timer_min": 5
+    }
+   ],
+   "tipps": [
+    "Ein Kernthermometer ist die wichtigste Hilfe: Schweinefilet ist sehr mager und wird über 65 °C schnell trocken.",
+    "Ohne Thermometer hilft die Druckprobe: Gibt das Fleisch auf Fingerdruck nur noch leicht nach, ist es gar.",
+    "Keine ofenfeste Pfanne? Das angebratene Filet einfach auf ein Blech oder in eine Auflaufform legen.",
+    "Den Bratensatz nicht wegwerfen: Mit einem Schuss Sahne oder Weißwein ablöschen, gibt eine schnelle Sauce. Oder gleich die Champignon-Rahmsauce darin zubereiten, solange das Filet in der Folie ruht."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Sauce",
+     "name": "Champignon-Rahmsauce",
+     "id": "champignon-rahmsauce"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Das beste Kartoffelgratin",
+     "id": "kartoffelgratin"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Bandnudeln oder Spätzle"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Kartoffelpüree"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Reis"
+    }
+   ],
+   "hinzugefuegt": "2026-11-29",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 410,
+   "kcal_basis": "Portion"
   },
   {
    "id": "senf-honig-dressing",

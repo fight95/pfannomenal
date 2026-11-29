@@ -121,12 +121,14 @@
   ],
   "tipps": [
     "Ist die Pfanne zu klein, die Pilze in zwei Portionen braten. Sonst kochen sie im eigenen Saft statt zu bräunen.",
-    "Zu dick geworden? Einen Schuss Brühe dazu."
+    "Zu dick geworden? Einen Schuss Brühe dazu.",
+    "Mit Schweinefilet: Filet zuerst braten und im Ofen garen, dann in Folie ruhen lassen und in derselben Pfanne die Sauce machen. Den Fleischsaft aus der Folie zum Schluss in die Sauce gießen."
   ],
   "passt_dazu": [
     {
       "typ": "Hauptgericht",
-      "name": "Schweinefilet"
+      "name": "Schweinefilet aus Pfanne und Ofen",
+      "id": "schweinefilet-pfanne-ofen"
     },
     {
       "typ": "Beilage",
