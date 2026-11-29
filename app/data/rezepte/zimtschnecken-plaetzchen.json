@@ -1,0 +1,141 @@
+{
+  "id": "zimtschnecken-plaetzchen",
+  "titel": "Zimtschnecken-Plätzchen",
+  "untertitel": "Mini-Zimtschnecken mit Frischkäse im Teig, aufgerollt und in Scheiben gebacken",
+  "kategorie": "Backen",
+  "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Zimt"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (sabsi25380)",
+    "url": "https://www.chefkoch.de/rezepte/1298801234972769/Zimtschnecken-Plaetzchen.html",
+    "bewertung": "4,6 / 5 (885)"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "stueck": [
+    40,
+    "Plätzchen"
+  ],
+  "ergibt": "Ergibt ca. 40 Plätzchen.",
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 12,
+    "gesamt": 225
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 60,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "weich",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Frischkäse",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Zucker",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Eigelb",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 180,
+      "einheit": "g",
+      "name": "Mehl",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Msp.",
+      "name": "Backpulver",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Butter",
+      "hinweis": "geschmolzen",
+      "gruppe": "Füllung",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 60,
+      "einheit": "g",
+      "name": "Zucker",
+      "gruppe": "Füllung",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "TL",
+      "name": "Zimt",
+      "hinweis": "gehäuft",
+      "gruppe": "Füllung",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Butter und Frischkäse mit dem Handrührgerät verrühren. 80 g Zucker, Vanillezucker und Eigelb unterrühren. Mehl und Backpulver mischen, darüber sieben und unterrühren."
+    },
+    {
+      "text": "Den Teig zwischen zwei Lagen Frischhaltefolie zu einem Rechteck von ca. 20 × 30 cm ausrollen und die obere Folie abziehen."
+    },
+    {
+      "text": "Mit der geschmolzenen Butter bestreichen. 60 g Zucker mit dem Zimt mischen, etwa 1 EL davon beiseitestellen und den Rest großzügig auf den Teig streuen."
+    },
+    {
+      "text": "Mithilfe der Folie von der schmalen Seite her aufrollen, die Rolle im restlichen Zimtzucker wälzen, fest in Folie wickeln und kalt stellen.",
+      "timer_min": 180
+    },
+    {
+      "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Die Rolle in ca. ½ cm dicke Scheiben schneiden, auf ein Blech mit Backpapier legen und auf der mittleren Schiene hell backen.",
+      "timer_min": 12
+    },
+    {
+      "text": "Auf einem Kuchengitter auskühlen lassen."
+    }
+  ],
+  "tipps": [
+    "Die Rolle vor dem Schneiden 10–15 Minuten ins Gefrierfach legen. Dann bleiben die Schnecken schön rund.",
+    "Den Teig in einem aufgeschnittenen 3-Liter-Gefrierbeutel ausrollen, so wird das Rechteck gleichmäßig und nichts klebt.",
+    "Füllung als Paste: Zimt mit der flüssigen Butter und etwas Puderzucker verrühren und dünn aufstreichen, dann verbinden sich Teig und Füllung besser.",
+    "Für mehr Crunch die Rolle zum Schluss in Hagelzucker statt Zimtzucker wälzen. Zwei dünnere Rollen ergeben kleinere, feinere Plätzchen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Plätzchen",
+      "name": "Vanillekipferl",
+      "id": "vanillekipferl"
+    }
+  ],
+  "hinzugefuegt": "2026-11-29"
+}

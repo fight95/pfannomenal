@@ -3,7 +3,13 @@
     1
   ],
   "ohne_bild": [
-    "schweinefilet-pfanne-ofen"
+    "schweinefilet-pfanne-ofen",
+    "vanillekipferl",
+    "zimtschnecken-plaetzchen",
+    "butterplaetzchen",
+    "pater-pius-butterplaetzchen"
   ],
-  "medien": {}
+  "medien": {
+    "schweinefilet-pfanne-ofen": "MAHcSwtfK14"
+  }
 }

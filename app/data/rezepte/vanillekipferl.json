@@ -1,0 +1,112 @@
+{
+  "id": "vanillekipferl",
+  "titel": "Vanillekipferl",
+  "untertitel": "Generationsrezept aus Omas Bäckerei: mürbe, nussig und in Vanillezucker gewälzt",
+  "kategorie": "Backen",
+  "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Nüsse",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (Chililinde)",
+    "url": "https://www.chefkoch.de/rezepte/29321007560010/Vanillekipferl.html",
+    "bewertung": "4,7 / 5 (2840)"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "stueck": [
+    100,
+    "Kipferl"
+  ],
+  "ergibt": "Ergibt ca. 100 Kipferl. Die halbe Menge (Rezeptmenge ½×) reicht für 2 Bleche.",
+  "zeiten": {
+    "arbeit": 60,
+    "kochen": 15,
+    "gesamt": 135
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 560,
+      "einheit": "g",
+      "name": "Mehl",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 160,
+      "einheit": "g",
+      "name": "Zucker",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 400,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "kalt, in kleinen Stücken",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Haselnüsse",
+      "hinweis": "gemahlen, oder Mandeln",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Zucker",
+      "gruppe": "Zum Wälzen",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 4,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "gruppe": "Zum Wälzen",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Mehl, Zucker, Butterstücke und Nüsse zügig von Hand zu einem glatten Teig verkneten. In Folie gewickelt kühlen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Backofen auf 175 °C Ober-/Unterhitze vorheizen. Den Teig zu Rollen formen, kleine Stücke abschneiden und zu Kipferln (Hörnchen) formen. Auf ein Blech mit Backpapier setzen."
+    },
+    {
+      "text": "Auf der zweiten Schiene von unten goldgelb backen.",
+      "timer_min": 15
+    },
+    {
+      "text": "Zucker und Vanillezucker mischen. Die Kipferl kurz auf dem Blech anziehen lassen, dann noch warm darin wenden und auskühlen lassen."
+    }
+  ],
+  "tipps": [
+    "Von Hand kneten statt mit dem Mixer: Mit der Maschine wird der Teig schnell krümelig.",
+    "Die Kipferl nach dem Backen ein paar Minuten auf dem Blech lassen, bevor sie gewälzt werden. Ganz heiß brechen sie leicht.",
+    "Feiner wird es mit gesiebtem Puderzucker statt Zucker, gern mit einer ausgekratzten Vanilleschote darin aromatisiert.",
+    "In Blechdosen lagern, eine Schicht Vanillezucker darüberstreuen und erst schließen, wenn alles kalt ist. Nicht warm stellen, sonst werden sie weich."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Plätzchen",
+      "name": "Pater-Pius-Butterplätzchen",
+      "id": "pater-pius-butterplaetzchen"
+    },
+    {
+      "typ": "Plätzchen",
+      "name": "Zimtschnecken-Plätzchen",
+      "id": "zimtschnecken-plaetzchen"
+    }
+  ],
+  "hinzugefuegt": "2026-11-29"
+}

@@ -1,5 +1,5 @@
 {
- "version": "20261129-123048",
+ "version": "20261129-123521",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -117,6 +117,113 @@
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg",
    "kcal": 210,
    "kcal_basis": "Scheibe"
+  },
+  {
+   "id": "butterplaetzchen",
+   "titel": "Butterplätzchen mit Zitrone",
+   "untertitel": "Einfache Ausstechplätzchen, mürbe und frisch nach Zitrone, ideal zum Backen mit Kindern",
+   "kategorie": "Backen",
+   "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Ausstechen",
+    "Kinder",
+    "Einfach"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (sertaybor)",
+    "url": "https://www.chefkoch.de/rezepte/924721197807254/Butterplaetzchen.html",
+    "bewertung": "4,7 / 5 (49)"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "stueck": [
+    30,
+    "Plätzchen"
+   ],
+   "ergibt": "Ergibt ca. 30 Plätzchen.",
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 10,
+    "gesamt": 130
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "weich",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Bio-Zitrone",
+     "hinweis": "nur die abgeriebene Schale",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ei",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Kuchenglasur oder Zuckerguss",
+     "hinweis": "nach Belieben",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Butter mit Zucker, Zitronenschale und Ei verrühren, dann das Mehl unterkneten. In Folie gewickelt kühlen.",
+     "timer_min": 90
+    },
+    {
+     "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen und zwei Bleche mit Backpapier auslegen. Den Teig ca. 3 mm dick ausrollen und Formen ausstechen."
+    },
+    {
+     "text": "Auf der mittleren Schiene hell goldgelb backen. Dabeibleiben, die Plätzchen sind schnell fertig.",
+     "timer_min": 8
+    },
+    {
+     "text": "Auskühlen lassen und nach Belieben mit Glasur oder Zuckerguss verzieren."
+    }
+   ],
+   "tipps": [
+    "Das Original sagt 200 °C, in den Kommentaren verbrennen sie dabei oft. 180 °C auf der mittleren Schiene und 6–8 Minuten sind sicherer.",
+    "Gleichmäßig dick ausrollen, dann werden alle Plätzchen gleichzeitig fertig. Ist der Teig zu warm, reißt er: zwischendurch wieder kühlen.",
+    "Varianten: Orangenschale statt Zitrone, etwas Vanillezucker, eine Prise Zimt oder Tonkabohne. Für Schokoplätzchen 30–40 g Mehl durch Kakao ersetzen und 1–2 EL Milch dazugeben.",
+    "Zuckerguss: Puderzucker mit etwas Zitronensaft glatt rühren. Der Teig lässt sich gut einfrieren, die Plätzchen halten in der Dose 2–3 Wochen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Plätzchen",
+     "name": "Pater-Pius-Butterplätzchen",
+     "id": "pater-pius-butterplaetzchen"
+    }
+   ],
+   "hinzugefuegt": "2026-11-29",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 90,
+   "kcal_basis": "Plätzchen"
   },
   {
    "id": "champignon-rahmsauce-parmesan",
@@ -3083,6 +3190,140 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "pater-pius-butterplaetzchen",
+   "titel": "Pater-Pius-Butterplätzchen",
+   "untertitel": "Klosterrezept für die mürbesten Ausstechplätzchen, mit Eigelb und bunten Streuseln",
+   "kategorie": "Backen",
+   "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Ausstechen",
+    "Großes Rezept"
+   ],
+   "quelle": {
+    "name": "chefkoch.de",
+    "url": "https://www.chefkoch.de/rezepte/1330761237911954/Pater-Pius-Butterplaetzchen.html",
+    "bewertung": "4,6 / 5 (976)"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "stueck": [
+    100,
+    "Plätzchen"
+   ],
+   "ergibt": "Ergibt ca. 100 Plätzchen. Die halbe Menge (Rezeptmenge ½×) reicht für 2–3 Bleche.",
+   "zeiten": {
+    "arbeit": 60,
+    "kochen": 10,
+    "gesamt": 130
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 750,
+     "einheit": "g",
+     "name": "Mehl",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "kalt, in Stücken",
+     "gruppe": "Teig",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Puderzucker",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eigelb",
+     "gruppe": "Teig",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Backpulver",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "gruppe": "Teig",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eigelb",
+     "hinweis": "zum Bestreichen",
+     "gruppe": "Verzieren",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Schokostreusel",
+     "hinweis": "oder bunte Streusel",
+     "gruppe": "Verzieren",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Mehl, Puderzucker, Backpulver und Salz mischen (am besten sieben). In die Mitte eine Mulde drücken, Eigelb und kalte Butterstücke hineingeben und mit den Händen zügig zu einem glatten Teig verkneten. In Folie kühlen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Immer nur ein Stück Teig aus dem Kühlschrank nehmen, dünn ausrollen und Formen ausstechen."
+    },
+    {
+     "text": "Auf Bleche mit Backpapier legen, mit verquirltem Eigelb bestreichen und mit Streuseln verzieren."
+    },
+    {
+     "text": "Backen, bis die Ränder leicht golden sind.",
+     "timer_min": 10
+    },
+    {
+     "text": "Kurz auf dem Blech abkühlen lassen, dann erst herunternehmen. Durch die viele Butter brechen sie warm leicht."
+    }
+   ],
+   "tipps": [
+    "Alle Zutaten möglichst kalt verwenden und nur kurz kneten, dann wird der Teig richtig mürbe.",
+    "Mit dem Handrührgerät dauert es 5–10 Minuten, bis aus den Krümeln ein Teig wird. Nicht aufgeben, er verbindet sich plötzlich.",
+    "Ist der Teig beim Ausrollen zu weich, einfach länger kühlen. Er eignet sich auch gut für Stempelausstecher.",
+    "Das Rezept ist groß. Mit Rezeptmenge ½× oben im Rezept lässt sich alles halbieren."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Plätzchen",
+     "name": "Butterplätzchen mit Zitrone",
+     "id": "butterplaetzchen"
+    },
+    {
+     "typ": "Plätzchen",
+     "name": "Vanillekipferl",
+     "id": "vanillekipferl"
+    }
+   ],
+   "hinzugefuegt": "2026-11-29",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 80,
+   "kcal_basis": "Plätzchen"
+  },
+  {
    "id": "pho-bo",
    "titel": "Phở Bò",
    "kategorie": "Suppen",
@@ -5258,6 +5499,122 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "vanillekipferl",
+   "titel": "Vanillekipferl",
+   "untertitel": "Generationsrezept aus Omas Bäckerei: mürbe, nussig und in Vanillezucker gewälzt",
+   "kategorie": "Backen",
+   "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Nüsse",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (Chililinde)",
+    "url": "https://www.chefkoch.de/rezepte/29321007560010/Vanillekipferl.html",
+    "bewertung": "4,7 / 5 (2840)"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "stueck": [
+    100,
+    "Kipferl"
+   ],
+   "ergibt": "Ergibt ca. 100 Kipferl. Die halbe Menge (Rezeptmenge ½×) reicht für 2 Bleche.",
+   "zeiten": {
+    "arbeit": 60,
+    "kochen": 15,
+    "gesamt": 135
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 560,
+     "einheit": "g",
+     "name": "Mehl",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 160,
+     "einheit": "g",
+     "name": "Zucker",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "kalt, in kleinen Stücken",
+     "gruppe": "Teig",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Haselnüsse",
+     "hinweis": "gemahlen, oder Mandeln",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Zucker",
+     "gruppe": "Zum Wälzen",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 4,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "gruppe": "Zum Wälzen",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Mehl, Zucker, Butterstücke und Nüsse zügig von Hand zu einem glatten Teig verkneten. In Folie gewickelt kühlen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Backofen auf 175 °C Ober-/Unterhitze vorheizen. Den Teig zu Rollen formen, kleine Stücke abschneiden und zu Kipferln (Hörnchen) formen. Auf ein Blech mit Backpapier setzen."
+    },
+    {
+     "text": "Auf der zweiten Schiene von unten goldgelb backen.",
+     "timer_min": 15
+    },
+    {
+     "text": "Zucker und Vanillezucker mischen. Die Kipferl kurz auf dem Blech anziehen lassen, dann noch warm darin wenden und auskühlen lassen."
+    }
+   ],
+   "tipps": [
+    "Von Hand kneten statt mit dem Mixer: Mit der Maschine wird der Teig schnell krümelig.",
+    "Die Kipferl nach dem Backen ein paar Minuten auf dem Blech lassen, bevor sie gewälzt werden. Ganz heiß brechen sie leicht.",
+    "Feiner wird es mit gesiebtem Puderzucker statt Zucker, gern mit einer ausgekratzten Vanilleschote darin aromatisiert.",
+    "In Blechdosen lagern, eine Schicht Vanillezucker darüberstreuen und erst schließen, wenn alles kalt ist. Nicht warm stellen, sonst werden sie weich."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Plätzchen",
+     "name": "Pater-Pius-Butterplätzchen",
+     "id": "pater-pius-butterplaetzchen"
+    },
+    {
+     "typ": "Plätzchen",
+     "name": "Zimtschnecken-Plätzchen",
+     "id": "zimtschnecken-plaetzchen"
+    }
+   ],
+   "hinzugefuegt": "2026-11-29",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 70,
+   "kcal_basis": "Kipferl"
+  },
+  {
    "id": "waffelteig-klassisch",
    "titel": "Waffelteig (klassisch)",
    "kategorie": "Backen",
@@ -5359,6 +5716,151 @@
    "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg",
    "kcal": 460,
    "kcal_basis": "Waffel"
+  },
+  {
+   "id": "zimtschnecken-plaetzchen",
+   "titel": "Zimtschnecken-Plätzchen",
+   "untertitel": "Mini-Zimtschnecken mit Frischkäse im Teig, aufgerollt und in Scheiben gebacken",
+   "kategorie": "Backen",
+   "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Zimt"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (sabsi25380)",
+    "url": "https://www.chefkoch.de/rezepte/1298801234972769/Zimtschnecken-Plaetzchen.html",
+    "bewertung": "4,6 / 5 (885)"
+   },
+   "portionen": 1,
+   "skala": "faktor",
+   "stueck": [
+    40,
+    "Plätzchen"
+   ],
+   "ergibt": "Ergibt ca. 40 Plätzchen.",
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 12,
+    "gesamt": 225
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 60,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "weich",
+     "gruppe": "Teig",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Frischkäse",
+     "gruppe": "Teig",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Zucker",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck.",
+     "name": "Vanillezucker",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Eigelb",
+     "gruppe": "Teig",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 180,
+     "einheit": "g",
+     "name": "Mehl",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Msp.",
+     "name": "Backpulver",
+     "gruppe": "Teig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Butter",
+     "hinweis": "geschmolzen",
+     "gruppe": "Füllung",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "name": "Zucker",
+     "gruppe": "Füllung",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "name": "Zimt",
+     "hinweis": "gehäuft",
+     "gruppe": "Füllung",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Butter und Frischkäse mit dem Handrührgerät verrühren. 80 g Zucker, Vanillezucker und Eigelb unterrühren. Mehl und Backpulver mischen, darüber sieben und unterrühren."
+    },
+    {
+     "text": "Den Teig zwischen zwei Lagen Frischhaltefolie zu einem Rechteck von ca. 20 × 30 cm ausrollen und die obere Folie abziehen."
+    },
+    {
+     "text": "Mit der geschmolzenen Butter bestreichen. 60 g Zucker mit dem Zimt mischen, etwa 1 EL davon beiseitestellen und den Rest großzügig auf den Teig streuen."
+    },
+    {
+     "text": "Mithilfe der Folie von der schmalen Seite her aufrollen, die Rolle im restlichen Zimtzucker wälzen, fest in Folie wickeln und kalt stellen.",
+     "timer_min": 180
+    },
+    {
+     "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Die Rolle in ca. ½ cm dicke Scheiben schneiden, auf ein Blech mit Backpapier legen und auf der mittleren Schiene hell backen.",
+     "timer_min": 12
+    },
+    {
+     "text": "Auf einem Kuchengitter auskühlen lassen."
+    }
+   ],
+   "tipps": [
+    "Die Rolle vor dem Schneiden 10–15 Minuten ins Gefrierfach legen. Dann bleiben die Schnecken schön rund.",
+    "Den Teig in einem aufgeschnittenen 3-Liter-Gefrierbeutel ausrollen, so wird das Rechteck gleichmäßig und nichts klebt.",
+    "Füllung als Paste: Zimt mit der flüssigen Butter und etwas Puderzucker verrühren und dünn aufstreichen, dann verbinden sich Teig und Füllung besser.",
+    "Für mehr Crunch die Rolle zum Schluss in Hagelzucker statt Zimtzucker wälzen. Zwei dünnere Rollen ergeben kleinere, feinere Plätzchen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Plätzchen",
+     "name": "Vanillekipferl",
+     "id": "vanillekipferl"
+    }
+   ],
+   "hinzugefuegt": "2026-11-29",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 50,
+   "kcal_basis": "Plätzchen"
   }
  ]
 }

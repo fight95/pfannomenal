@@ -1,0 +1,130 @@
+{
+  "id": "pater-pius-butterplaetzchen",
+  "titel": "Pater-Pius-Butterplätzchen",
+  "untertitel": "Klosterrezept für die mürbesten Ausstechplätzchen, mit Eigelb und bunten Streuseln",
+  "kategorie": "Backen",
+  "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Ausstechen",
+    "Großes Rezept"
+  ],
+  "quelle": {
+    "name": "chefkoch.de",
+    "url": "https://www.chefkoch.de/rezepte/1330761237911954/Pater-Pius-Butterplaetzchen.html",
+    "bewertung": "4,6 / 5 (976)"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "stueck": [
+    100,
+    "Plätzchen"
+  ],
+  "ergibt": "Ergibt ca. 100 Plätzchen. Die halbe Menge (Rezeptmenge ½×) reicht für 2–3 Bleche.",
+  "zeiten": {
+    "arbeit": 60,
+    "kochen": 10,
+    "gesamt": 130
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 750,
+      "einheit": "g",
+      "name": "Mehl",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "kalt, in Stücken",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Puderzucker",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eigelb",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Backpulver",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "gruppe": "Teig",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eigelb",
+      "hinweis": "zum Bestreichen",
+      "gruppe": "Verzieren",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Schokostreusel",
+      "hinweis": "oder bunte Streusel",
+      "gruppe": "Verzieren",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Mehl, Puderzucker, Backpulver und Salz mischen (am besten sieben). In die Mitte eine Mulde drücken, Eigelb und kalte Butterstücke hineingeben und mit den Händen zügig zu einem glatten Teig verkneten. In Folie kühlen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Immer nur ein Stück Teig aus dem Kühlschrank nehmen, dünn ausrollen und Formen ausstechen."
+    },
+    {
+      "text": "Auf Bleche mit Backpapier legen, mit verquirltem Eigelb bestreichen und mit Streuseln verzieren."
+    },
+    {
+      "text": "Backen, bis die Ränder leicht golden sind.",
+      "timer_min": 10
+    },
+    {
+      "text": "Kurz auf dem Blech abkühlen lassen, dann erst herunternehmen. Durch die viele Butter brechen sie warm leicht."
+    }
+  ],
+  "tipps": [
+    "Alle Zutaten möglichst kalt verwenden und nur kurz kneten, dann wird der Teig richtig mürbe.",
+    "Mit dem Handrührgerät dauert es 5–10 Minuten, bis aus den Krümeln ein Teig wird. Nicht aufgeben, er verbindet sich plötzlich.",
+    "Ist der Teig beim Ausrollen zu weich, einfach länger kühlen. Er eignet sich auch gut für Stempelausstecher.",
+    "Das Rezept ist groß. Mit Rezeptmenge ½× oben im Rezept lässt sich alles halbieren."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Plätzchen",
+      "name": "Butterplätzchen mit Zitrone",
+      "id": "butterplaetzchen"
+    },
+    {
+      "typ": "Plätzchen",
+      "name": "Vanillekipferl",
+      "id": "vanillekipferl"
+    }
+  ],
+  "hinzugefuegt": "2026-11-29"
+}

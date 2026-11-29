@@ -1,0 +1,103 @@
+{
+  "id": "butterplaetzchen",
+  "titel": "Butterplätzchen mit Zitrone",
+  "untertitel": "Einfache Ausstechplätzchen, mürbe und frisch nach Zitrone, ideal zum Backen mit Kindern",
+  "kategorie": "Backen",
+  "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Ausstechen",
+    "Kinder",
+    "Einfach"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (sertaybor)",
+    "url": "https://www.chefkoch.de/rezepte/924721197807254/Butterplaetzchen.html",
+    "bewertung": "4,7 / 5 (49)"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "stueck": [
+    30,
+    "Plätzchen"
+  ],
+  "ergibt": "Ergibt ca. 30 Plätzchen.",
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 10,
+    "gesamt": 130
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "weich",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Bio-Zitrone",
+      "hinweis": "nur die abgeriebene Schale",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ei",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Kuchenglasur oder Zuckerguss",
+      "hinweis": "nach Belieben",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Butter mit Zucker, Zitronenschale und Ei verrühren, dann das Mehl unterkneten. In Folie gewickelt kühlen.",
+      "timer_min": 90
+    },
+    {
+      "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen und zwei Bleche mit Backpapier auslegen. Den Teig ca. 3 mm dick ausrollen und Formen ausstechen."
+    },
+    {
+      "text": "Auf der mittleren Schiene hell goldgelb backen. Dabeibleiben, die Plätzchen sind schnell fertig.",
+      "timer_min": 8
+    },
+    {
+      "text": "Auskühlen lassen und nach Belieben mit Glasur oder Zuckerguss verzieren."
+    }
+  ],
+  "tipps": [
+    "Das Original sagt 200 °C, in den Kommentaren verbrennen sie dabei oft. 180 °C auf der mittleren Schiene und 6–8 Minuten sind sicherer.",
+    "Gleichmäßig dick ausrollen, dann werden alle Plätzchen gleichzeitig fertig. Ist der Teig zu warm, reißt er: zwischendurch wieder kühlen.",
+    "Varianten: Orangenschale statt Zitrone, etwas Vanillezucker, eine Prise Zimt oder Tonkabohne. Für Schokoplätzchen 30–40 g Mehl durch Kakao ersetzen und 1–2 EL Milch dazugeben.",
+    "Zuckerguss: Puderzucker mit etwas Zitronensaft glatt rühren. Der Teig lässt sich gut einfrieren, die Plätzchen halten in der Dose 2–3 Wochen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Plätzchen",
+      "name": "Pater-Pius-Butterplätzchen",
+      "id": "pater-pius-butterplaetzchen"
+    }
+  ],
+  "hinzugefuegt": "2026-11-29"
+}
