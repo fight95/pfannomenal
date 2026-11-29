@@ -1,5 +1,5 @@
 {
- "version": "20261129-180129",
+ "version": "20261129-181515",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -5609,8 +5609,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/vanillekipferl.jpg",
+   "thumb": "bilder/rezepte/vanillekipferl.thumb.jpg",
    "kcal": 70,
    "kcal_basis": "Kipferl"
   },
