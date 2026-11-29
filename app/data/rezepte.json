@@ -1,5 +1,5 @@
 {
- "version": "20261129-184032",
+ "version": "20261129-185409",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3318,8 +3318,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/pater-pius-butterplaetzchen.jpg",
+   "thumb": "bilder/rezepte/pater-pius-butterplaetzchen.thumb.jpg",
    "kcal": 80,
    "kcal_basis": "Plätzchen"
   },
