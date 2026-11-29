@@ -22,7 +22,7 @@ TAB = [
     (r'mehl|weizenmehl', 350, 1, 9, 1), (r'mondamin|speisestärke|kartoffelstärke|saucenbinder', 350, 1, 9, 1),
     (r'puddingpulver|vanillepudding', 350, 37, 9, 1), (r'vanillezucker', 400, 8, 12, 1),
     (r'puderzucker|traubenzucker|rohrzucker|palmzucker|^zucker', 400, 1, 15, 1), (r'xucker', 240, 1, 15, 1),
-    (r'honig', 305, 1, 21, 1.4), (r'sirup', 300, 1, 20, 1.3), (r'kakaopulver', 360, 1, 7, 1),
+    (r'honig', 305, 1, 21, 1.4), (r'marmelade|konfitüre', 250, 1, 20, 1), (r'kuvertüre', 530, 1, 10, 1), (r'zitronenschale', 50, 1, 6, 1), (r'sirup', 300, 1, 20, 1.3), (r'kakaopulver', 360, 1, 7, 1),
     (r'schokostückchen', 530, 1, 10, 1), (r'walnüsse|haselnüsse|mandeln', 650, 1, 8, 1), (r'eigelb', 330, 18, 15, 1), (r'schokostreusel|streusel|glasur', 450, 1, 10, 1),
     (r'hefe', 300, 7, 10, 1), (r'sauerteig', 220, 1, 20, 1),
     (r'reisbandnudeln|reisnudeln', 360, 1, 10, 1), (r'lasagneplatten|^nudeln|ramen-nudeln', 350, 1, 10, 1),

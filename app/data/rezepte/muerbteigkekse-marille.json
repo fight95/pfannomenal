@@ -1,0 +1,156 @@
+{
+  "id": "muerbteigkekse-marille",
+  "titel": "Mürbteigkekse mit Marillenfüllung",
+  "untertitel": "Doppelte Ausstechkekse mit Marmelade, halb in Zartbitterschokolade getaucht",
+  "kategorie": "Backen",
+  "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Kekse",
+    "Ausstechen",
+    "Gefüllt",
+    "Schokolade"
+  ],
+  "quelle": {
+    "name": "gutekueche.at (Julia-K)",
+    "url": "https://www.gutekueche.at/pdf/recipes/6383?portions=30&image=1"
+  },
+  "portionen": 1,
+  "skala": "faktor",
+  "stueck": [
+    30,
+    "Keks"
+  ],
+  "ergibt": "Ergibt ca. 30 gefüllte Kekse (60 ausgestochene Hälften).",
+  "zeiten": {
+    "arbeit": 35,
+    "kochen": 25,
+    "gesamt": 90
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl",
+      "hinweis": "glatt (Type 405/480)",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "kalt, in kleinen Stücken",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Puderzucker",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Pck.",
+      "name": "Vanillezucker",
+      "gruppe": "Teig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "gruppe": "Teig",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ei",
+      "hinweis": "Größe M",
+      "gruppe": "Teig",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Msp.",
+      "name": "Kardamom",
+      "hinweis": "gemahlen",
+      "gruppe": "Teig",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Zitronenschale",
+      "hinweis": "abgerieben, Bio",
+      "gruppe": "Teig",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 60,
+      "einheit": "g",
+      "name": "Marillenmarmelade",
+      "hinweis": "oder Ribiselmarmelade",
+      "gruppe": "Füllung",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Zartbitterkuvertüre",
+      "hinweis": "50–60 % Kakao",
+      "gruppe": "Zum Eintunken",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 10,
+      "einheit": "g",
+      "name": "Butter",
+      "gruppe": "Zum Eintunken",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Mehl, kalte Butterstücke, Puderzucker, Vanillezucker, Salz, Ei, Kardamom und Zitronenschale auf der Arbeitsfläche rasch zu einem glatten Teig verkneten. Flach drücken, in Folie wickeln und kühlen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Backofen auf 180 °C Ober-/Unterhitze vorheizen, zwei Bleche mit Backpapier belegen. Den Teig auf wenig Mehl ca. 3 mm dick ausrollen und etwa 60 gleich große Kekse ausstechen."
+    },
+    {
+      "text": "Blech für Blech auf der mittleren Schiene backen, dann vollständig auskühlen lassen.",
+      "timer_min": 11
+    },
+    {
+      "text": "Marmelade glatt rühren, die Unterseite der Hälfte der Kekse dünn bestreichen und je zwei gleiche Kekse zusammensetzen."
+    },
+    {
+      "text": "Kuvertüre mit der Butter langsam über dem Wasserbad schmelzen. Die Kekse mit einer Ecke oder Seite eintauchen, abtropfen lassen und auf Backpapier fest werden lassen."
+    }
+  ],
+  "tipps": [
+    "Kalte Butter nehmen und nur kurz kneten. Wird der Teig warm oder zu lange bearbeitet, werden die Kekse hart.",
+    "Den Teig vor dem Kühlen flach drücken: Er kühlt gleichmäßiger durch und lässt sich leichter ausrollen.",
+    "Von der Bio-Zitrone nur das Gelbe abreiben, die weiße Schicht darunter ist bitter.",
+    "Erst füllen, wenn die Kekse ganz kalt sind. Warm brechen sie leicht und die Marmelade verläuft.",
+    "In einer gut verschlossenen Dose werden sie nach ein paar Tagen richtig mürbe und halten kühl und trocken etwa drei Wochen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Plätzchen",
+      "name": "Vanillekipferl",
+      "id": "vanillekipferl"
+    },
+    {
+      "typ": "Plätzchen",
+      "name": "Pater-Pius-Butterplätzchen",
+      "id": "pater-pius-butterplaetzchen"
+    }
+  ],
+  "hinzugefuegt": "2026-11-29"
+}
