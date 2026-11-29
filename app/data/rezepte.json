@@ -1,5 +1,5 @@
 {
- "version": "20261129-181515",
+ "version": "20261129-182357",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -5857,8 +5857,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/zimtschnecken-plaetzchen.jpg",
+   "thumb": "bilder/rezepte/zimtschnecken-plaetzchen.thumb.jpg",
    "kcal": 50,
    "kcal_basis": "Plätzchen"
   }
