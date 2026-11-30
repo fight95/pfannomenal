@@ -1,7 +1,7 @@
 {
   "id": "omas-spaetzle",
   "titel": "Omas Spätzle",
-  "untertitel": "Spätzleteig nach süddeutscher Tradition: nur Mehl, Eier, Salz und Wasser",
+  "untertitel": "Das Beste aus zwei Omas-Rezepten: zäher, blasiger Teig, kurz gequollen, im siedenden Salzwasser gegart",
   "kategorie": "Beilagen",
   "tags": [
     "Spätzle",
@@ -11,14 +11,13 @@
     "Nudeln"
   ],
   "quelle": {
-    "name": "emmikochteinfach.de",
-    "url": "https://emmikochteinfach.de/omas-spaetzle-rezept-spaetzleteig-selber-machen/",
-    "bewertung": "5,0 / 5 (226)"
+    "name": "Kombination aus emmikochteinfach.de (5,0 / 226) und chefkoch.de Schwäbischer Spätzleteig (4,5 / 271)",
+    "url": "https://emmikochteinfach.de/omas-spaetzle-rezept-spaetzleteig-selber-machen/"
   },
   "portionen": 4,
   "zeiten": {
-    "arbeit": 10,
-    "kochen": 25,
+    "arbeit": 25,
+    "kochen": 15,
     "gesamt": 50
   },
   "schwierigkeit": "einfach",
@@ -26,8 +25,8 @@
     {
       "menge": 400,
       "einheit": "g",
-      "name": "Mehl",
-      "hinweis": "Type 550, Spätzlemehl oder Dinkel 630",
+      "name": "Spätzlemehl",
+      "hinweis": "oder Weizenmehl Type 550, Dinkel 630",
       "abteilung": "Konserven & Vorrat"
     },
     {
@@ -41,49 +40,53 @@
       "menge": 1,
       "einheit": "TL",
       "name": "Salz",
-      "hinweis": "plus Salz fürs Kochwasser",
+      "hinweis": "plus kräftig Salz fürs Kochwasser",
       "abteilung": "Gewürze"
     },
     {
       "menge": 220,
+      "menge_bis": 250,
       "einheit": "ml",
-      "name": "Wasser",
-      "hinweis": "kalt",
+      "name": "Mineralwasser mit Kohlensäure",
+      "hinweis": "oder lauwarmes Leitungswasser",
       "abteilung": "Getränke"
     },
     {
-      "menge": null,
-      "einheit": "",
+      "menge": 1,
+      "einheit": "EL",
       "name": "Butter",
-      "hinweis": "zum Schwenken, nach Belieben",
+      "hinweis": "für die Servierschüssel",
       "abteilung": "Kühlregal"
     }
   ],
   "schritte": [
     {
-      "text": "Mehl, Salz und Eier in eine Schüssel geben. Das Wasser nach und nach unterrühren (Holzlöffel oder Handrührgerät) und den Teig kräftig schlagen, bis er zähflüssig vom Löffel fließt und Blasen wirft. Zum Schaben vom Brett nur knapp 200 ml Wasser nehmen, dann wird er fester."
+      "text": "Mehl, Salz und Eier in einer Schüssel verrühren. Das Wasser nach und nach einrühren und den Teig mit Holzlöffel oder Knethaken kräftig schlagen, bis er zäh vom Löffel fließt, beim Durchziehen leicht Widerstand gibt und Blasen wirft. Für Spätzle vom Brett eher 200 ml Wasser nehmen, dann wird er fester."
     },
     {
-      "text": "Abgedeckt im Kühlschrank ruhen lassen, gern auch länger. Dabei verbinden sich die Zutaten und der Teig wird stabiler.",
+      "text": "Abgedeckt ruhen lassen, damit das Mehl die Flüssigkeit aufnimmt und der Teig stabiler wird. Danach kurz durchrühren. Ist er jetzt zu fest, 1–2 TL Wasser unterrühren.",
       "timer_min": 15
     },
     {
-      "text": "Reichlich Salzwasser aufkochen, dann die Hitze reduzieren, sodass es nur noch siedet. Den Teig portionsweise mit Spätzlehobel oder -presse hineindrücken oder vom nassen Brett schaben."
+      "text": "Inzwischen ca. 2 l Wasser aufkochen und kräftig salzen. Eine Servierschüssel (nicht aus Plastik) mit etwas Butter in den Ofen bei ca. 70 °C stellen."
     },
     {
-      "text": "Sobald die Spätzle oben schwimmen, sind sie gar. Die erste Portion kann ruhig im Wasser bleiben, bis der ganze Teig verarbeitet ist."
+      "text": "Den Teig portionsweise mit Spätzlehobel oder -presse ins Wasser drücken oder vom nassen Brett schaben. Nur so viel auf einmal, dass die Oberfläche locker bedeckt ist, sonst kühlt das Wasser ab und die Spätzle kleben zusammen. Das Wasser soll danach nur noch sieden."
     },
     {
-      "text": "Mit der Schaumkelle herausheben. Als Beilage direkt in eine vorgewärmte Schüssel geben, oder kalt abschrecken und später in heißer Butter schwenken."
+      "text": "Sobald die Spätzle oben schwimmen und einmal kurz aufgekocht sind, mit dem Schaumlöffel herausheben, in die warme Butterschüssel geben und im Ofen warm halten. Wiederholen, bis der Teig aufgebraucht ist, dann sofort servieren.",
+      "timer_min": 2
     }
   ],
   "tipps": [
-    "Faustregel pro Person: 100 g Mehl, 1 Ei, 1 Prise Salz und etwa 50 ml Wasser. So lässt sich jede Menge machen.",
-    "Type 550 ist griffiger als 405 und macht die Spätzle bissfester. Mit Roggen- oder Vollkornmehl schluckweise etwas mehr Wasser zugeben.",
-    "Spätzlehobel gibt kurze, knubbelige Knöpfle, die Presse lange, dünne Spätzle. Vom Brett geschabt ist die Königsdisziplin und braucht Übung.",
-    "Manche nehmen Mineralwasser statt Leitungswasser, dann wird der Teig etwas lockerer. Eine Prise Kurkuma macht sie gelber.",
-    "Varianten: geriebenen Parmesan, Paprika oder gehackte Kräuter wie Bärlauch oder Petersilie in den Teig rühren.",
-    "Gekochte Spätzle halten luftdicht 1–2 Tage im Kühlschrank. Zum Aufwärmen in heißer Butter mit Salz, Pfeffer und etwas Muskat schwenken. Einfrieren geht auch."
+    "Faustregel pro Person: 100 g Mehl, 1 Ei, 1 Prise Salz und gut 50 ml Wasser. So lässt sich jede Menge machen.",
+    "Spätzlemehl (griffiges Mehl, „Dunst“) ist gröber und macht die Spätzle besonders bissfest. Type 550 geht auch gut, mit Roggen- oder Vollkornmehl schluckweise mehr Wasser zugeben.",
+    "Mineralwasser mit Kohlensäure macht die Spätzle fluffiger als Leitungswasser.",
+    "Badische Variante ganz ohne Wasser: 1 Ei pro 50 g Mehl (für 400 g also 8 Eier) und so lange schlagen, bis sich der Teig vom Schüsselrand löst.",
+    "Hobel gibt kurze, knubbelige Knöpfle, die Presse lange Spätzle. Vom Brett geschabt ist die Königsdisziplin und braucht Übung.",
+    "Schüsseln, Löffel und Hobel gleich mit eiskaltem Wasser abspülen. Warmes Wasser lässt das Ei gerinnen und alles klebt fest.",
+    "Varianten: geriebenen Parmesan, Paprika, gehackte Kräuter, fein gehackten Spinat oder pürierten Bärlauch (grüne Spätzle) in den Teig rühren. Eine Prise Kurkuma macht sie gelber.",
+    "Zum Einfrieren die Spätzle kalt abschrecken, gut abtropfen lassen und portionsweise einfrieren. Gekocht halten sie auch 1–2 Tage im Kühlschrank. Zum Aufwärmen in heißer Butter mit Salz, Pfeffer und etwas Muskat schwenken."
   ],
   "passt_dazu": [
     {

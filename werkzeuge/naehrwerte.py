@@ -6,7 +6,7 @@ import re
 # Muster, kcal/100 g, Gramm je Stück, Gramm je EL, Dichte g/ml
 TAB = [
     # 0 kcal / vernachlässigbar
-    (r'^wasser|eiswürfel|gurkenwasser|vegeta-wasser|lorbeer|zimtstange|sternanis|kardamom|vanilleschote|rosmarin|salbei|thymian|kaffirlimette|galgant|zitronengras|salz|pfeffer|muskat|glutamat|msg|natron|backpulver|küchengarn|kräutersalz|selleriesalz|oregano|kreuzkümmel|chilipulver|^curry$|^zimt', 0, 1, 7, 1),
+    (r'^wasser|mineralwasser|eiswürfel|gurkenwasser|vegeta-wasser|lorbeer|zimtstange|sternanis|kardamom|vanilleschote|rosmarin|salbei|thymian|kaffirlimette|galgant|zitronengras|salz|pfeffer|muskat|glutamat|msg|natron|backpulver|küchengarn|kräutersalz|selleriesalz|oregano|kreuzkümmel|chilipulver|^curry$|^zimt', 0, 1, 7, 1),
     (r'paprikapulver|currypulver|zwiebelpulver|knoblauchpulver', 330, 1, 7, 1),
     (r'currypaste', 120, 1, 16, 1), (r'misopaste', 200, 1, 18, 1), (r'tahin', 600, 1, 15, 1),
     # Fette & Öle
