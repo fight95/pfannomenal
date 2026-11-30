@@ -1,5 +1,5 @@
 {
- "version": "20261130-120957",
+ "version": "20261130-121242",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3009,6 +3009,126 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "omas-spaetzle",
+   "titel": "Omas Spätzle",
+   "untertitel": "Spätzleteig nach süddeutscher Tradition: nur Mehl, Eier, Salz und Wasser",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Spätzle",
+    "Schwäbisch",
+    "Vegetarisch",
+    "Grundrezept",
+    "Nudeln"
+   ],
+   "quelle": {
+    "name": "emmikochteinfach.de",
+    "url": "https://emmikochteinfach.de/omas-spaetzle-rezept-spaetzleteig-selber-machen/",
+    "bewertung": "5,0 / 5 (226)"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 25,
+    "gesamt": 50
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "g",
+     "name": "Mehl",
+     "hinweis": "Type 550, Spätzlemehl oder Dinkel 630",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "hinweis": "Größe M",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "hinweis": "plus Salz fürs Kochwasser",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 220,
+     "einheit": "ml",
+     "name": "Wasser",
+     "hinweis": "kalt",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Butter",
+     "hinweis": "zum Schwenken, nach Belieben",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Mehl, Salz und Eier in eine Schüssel geben. Das Wasser nach und nach unterrühren (Holzlöffel oder Handrührgerät) und den Teig kräftig schlagen, bis er zähflüssig vom Löffel fließt und Blasen wirft. Zum Schaben vom Brett nur knapp 200 ml Wasser nehmen, dann wird er fester."
+    },
+    {
+     "text": "Abgedeckt im Kühlschrank ruhen lassen, gern auch länger. Dabei verbinden sich die Zutaten und der Teig wird stabiler.",
+     "timer_min": 15
+    },
+    {
+     "text": "Reichlich Salzwasser aufkochen, dann die Hitze reduzieren, sodass es nur noch siedet. Den Teig portionsweise mit Spätzlehobel oder -presse hineindrücken oder vom nassen Brett schaben."
+    },
+    {
+     "text": "Sobald die Spätzle oben schwimmen, sind sie gar. Die erste Portion kann ruhig im Wasser bleiben, bis der ganze Teig verarbeitet ist."
+    },
+    {
+     "text": "Mit der Schaumkelle herausheben. Als Beilage direkt in eine vorgewärmte Schüssel geben, oder kalt abschrecken und später in heißer Butter schwenken."
+    }
+   ],
+   "tipps": [
+    "Faustregel pro Person: 100 g Mehl, 1 Ei, 1 Prise Salz und etwa 50 ml Wasser. So lässt sich jede Menge machen.",
+    "Type 550 ist griffiger als 405 und macht die Spätzle bissfester. Mit Roggen- oder Vollkornmehl schluckweise etwas mehr Wasser zugeben.",
+    "Spätzlehobel gibt kurze, knubbelige Knöpfle, die Presse lange, dünne Spätzle. Vom Brett geschabt ist die Königsdisziplin und braucht Übung.",
+    "Manche nehmen Mineralwasser statt Leitungswasser, dann wird der Teig etwas lockerer. Eine Prise Kurkuma macht sie gelber.",
+    "Varianten: geriebenen Parmesan, Paprika oder gehackte Kräuter wie Bärlauch oder Petersilie in den Teig rühren.",
+    "Gekochte Spätzle halten luftdicht 1–2 Tage im Kühlschrank. Zum Aufwärmen in heißer Butter mit Salz, Pfeffer und etwas Muskat schwenken. Einfrieren geht auch."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Linsen mit Spätzle",
+     "id": "linsen-mit-spaetzle"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Gulasch nach Oma Magda",
+     "id": "gulasch-oma-magda"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassische Rinderrouladen",
+     "id": "rinderrouladen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Schweinefilet aus Pfanne und Ofen",
+     "id": "schweinefilet-pfanne-ofen"
+    },
+    {
+     "typ": "Sauce",
+     "name": "Champignon-Rahmsauce",
+     "id": "champignon-rahmsauce"
+    }
+   ],
+   "hinzugefuegt": "2026-11-30",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 440,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "omas-tortenboden",
    "titel": "Omas Tortenboden (Biskuit)",
    "kategorie": "Backen",
@@ -5369,7 +5489,8 @@
     },
     {
      "typ": "Beilage",
-     "name": "Bandnudeln oder Spätzle"
+     "name": "Omas Spätzle",
+     "id": "omas-spaetzle"
     },
     {
      "typ": "Beilage",
