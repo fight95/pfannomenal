@@ -1,5 +1,5 @@
 {
- "version": "20261130-121242",
+ "version": "20261130-123235",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3123,8 +3123,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-30",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/omas-spaetzle.jpg",
+   "thumb": "bilder/rezepte/omas-spaetzle.thumb.jpg",
    "kcal": 440,
    "kcal_basis": "Portion"
   },
