@@ -1,5 +1,5 @@
 {
- "version": "20261130-120437",
+ "version": "20261130-120957",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3976,8 +3976,8 @@
     }
    ],
    "hinzugefuegt": "2026-11-30",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/pommes-selbst-gemacht.jpg",
+   "thumb": "bilder/rezepte/pommes-selbst-gemacht.thumb.jpg",
    "kcal": 470,
    "kcal_basis": "Portion"
   },
