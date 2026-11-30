@@ -1,5 +1,5 @@
 {
- "version": "20261129-192357",
+ "version": "20261130-120437",
  "rezepte": [
   {
    "id": "bananenbrot",
@@ -3857,7 +3857,8 @@
    "passt_dazu": [
     {
      "typ": "Beilage",
-     "name": "Pommes frites"
+     "name": "Pommes selbst gemacht",
+     "id": "pommes-selbst-gemacht"
     },
     {
      "typ": "Beilage",
@@ -3867,6 +3868,118 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/pommes-gewuerzsalz.jpg",
    "thumb": "bilder/rezepte/pommes-gewuerzsalz.thumb.jpg"
+  },
+  {
+   "id": "pommes-selbst-gemacht",
+   "titel": "Pommes selbst gemacht",
+   "untertitel": "Vorgegart und doppelt frittiert: außen knusprig, innen weich",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Kartoffeln",
+    "Frittieren",
+    "Vegan",
+    "Snack",
+    "Kinder"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (TVV)",
+    "url": "https://www.chefkoch.de/rezepte/3740941568031096/Pommes-selbst-gemacht.html",
+    "bewertung": "4,9 / 5 (9)"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 45,
+    "kochen": 45,
+    "gesamt": 90
+   },
+   "schwierigkeit": "einfach",
+   "kcal_manuell": 470,
+   "zutaten": [
+    {
+     "menge": 2000,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "hinweis": "festkochend oder vorwiegend festkochend",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "name": "Essig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Frittierfett",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Paprikapulver",
+     "hinweis": "oder Pommes-Gewürzsalz",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Kartoffeln schälen und in 0,5–1 cm dicke Stifte schneiden, möglichst alle gleich dick."
+    },
+    {
+     "text": "Stifte mit Wasser und dem Essig in einen Topf geben, aufkochen und kurz kochen lassen. Der Essig sorgt dafür, dass sie dabei nicht zerfallen.",
+     "timer_min": 5
+    },
+    {
+     "text": "Unter fließendem Wasser abspülen und abtropfen lassen. Auf einem Küchentuch auf dem Blech verteilen, mit der anderen Tuchhälfte gut trocken tupfen und abkühlen lassen.",
+     "timer_min": 15
+    },
+    {
+     "text": "Fritteuse auf 150 °C heizen. Die Pommes in kleinen Portionen vorfrittieren und auf Küchenpapier abtropfen lassen.",
+     "timer_min": 4
+    },
+    {
+     "text": "Fritteuse auf 180 °C hochstellen und alle Portionen goldbraun und knusprig fertig frittieren.",
+     "timer_min": 8
+    },
+    {
+     "text": "In eine Schüssel geben und sofort mit Salz und Paprika oder Pommes-Gewürzsalz würzen."
+    }
+   ],
+   "tipps": [
+    "Ein Pommesschneider macht die Stifte gleichmäßig dick, dann werden alle gleichzeitig gar.",
+    "Gut abtrocknen ist wichtig: Nasse Pommes spritzen und werden nicht knusprig.",
+    "Nicht zu viele auf einmal frittieren, sonst kühlt das Fett ab und die Pommes saugen sich voll.",
+    "Das Vorfrittieren bei 150 °C kann man schon vorher erledigen. Erst kurz vor dem Essen bei 180 °C fertig frittieren.",
+    "Kalorien sind geschätzt, inklusive etwas aufgenommenem Frittierfett."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Gewürz",
+     "name": "Pommes-Gewürzsalz",
+     "id": "pommes-gewuerzsalz"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Schweinefilet aus Pfanne und Ofen",
+     "id": "schweinefilet-pfanne-ofen"
+    },
+    {
+     "typ": "Sauce",
+     "name": "Ketchup oder Mayonnaise"
+    }
+   ],
+   "hinzugefuegt": "2026-11-30",
+   "bild": "icons/icon-512.png",
+   "thumb": "icons/icon-512.png",
+   "kcal": 470,
+   "kcal_basis": "Portion"
   },
   {
    "id": "ramen-nudeln-fleischwolf",

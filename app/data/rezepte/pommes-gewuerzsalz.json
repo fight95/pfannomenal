@@ -125,7 +125,8 @@
   "passt_dazu": [
     {
       "typ": "Beilage",
-      "name": "Pommes frites"
+      "name": "Pommes selbst gemacht",
+      "id": "pommes-selbst-gemacht"
     },
     {
       "typ": "Beilage",
