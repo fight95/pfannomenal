@@ -222,19 +222,28 @@ h1.frage{font-size:24px;margin:-6px 0 4px}
 
 /* Washi-Papier (Canva) für die ganze App */
 html,body{background:#F4EEE1 url(../bilder/washi.jpg) 0 0/420px}
-/* Startseite: Bento-Raster */
-.lbl.kat .alle-link{order:3;font-size:11px;letter-spacing:.12em;color:var(--ink);text-decoration:none;white-space:nowrap}
-.bento{--u:48px;display:grid;gap:9px;grid-template-columns:repeat(4,1fr);grid-auto-rows:var(--u);grid-template-rows:repeat(8,var(--u));
-grid-template-areas:"h h s s" "h h s s" "h h sa ba" "h h sa ba" "sc be br de" "sc be br de" "ge gw pz gr" "ge gw pz gr"}
-.bk{background:#FAF6EC;border:1.5px solid rgba(31,53,80,.42);border-radius:11px;box-shadow:0 2px 0 rgba(31,53,80,.07),0 9px 16px -8px rgba(31,53,80,.32);text-decoration:none;overflow:hidden;position:relative;min-width:0}
-.bk:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(31,53,80,.07),0 4px 8px -4px rgba(31,53,80,.3)}
-.bk b{font-family:var(--fh);font-weight:400;line-height:1.05;white-space:nowrap}.bk small{font-size:11px;color:var(--muted)}
-.bk.gross{padding:12px 12px 8px;display:flex;flex-direction:column;justify-content:space-between}
-.bk.gross b{display:block;font-size:24px}.bk.gross img{align-self:flex-end;width:72%;max-height:62%;object-fit:contain}
-.bk.breit{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 6px 14px}.bk.breit b{display:block;font-size:20px}
-.bk.breit img{height:92%;width:auto;max-width:48%;object-fit:contain}
-.bk.klein{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px}
-.bk.klein img{height:48%;width:auto;max-width:78%;object-fit:contain}.bk.klein b{font-size:14px;letter-spacing:-.01em}.bk.klein small{font-size:10px}
+/* Startseite: Bento-Raster, Kacheln mit gemaltem Pinselrand (Canva) */
+.bento{--u:40px;display:grid;gap:10px;grid-template-columns:repeat(4,1fr);grid-auto-rows:var(--u);grid-auto-flow:dense}
+.bk{background:#FBF8F0;border:6px solid transparent;border-image:url(../bilder/muster/rahmen.png) 55 stretch;border-radius:16px;filter:drop-shadow(0 3px 5px rgba(31,53,80,.14));text-decoration:none;overflow:hidden;position:relative;min-width:0;transition:transform .12s}
+.bk:active{transform:translateY(1px)}
+.bk b{font-family:var(--fh);font-weight:400;line-height:1.05;white-space:nowrap;display:block}.bk small{font-size:11px;color:var(--muted)}
+.bk.alle{grid-column:span 4;grid-row:span 2;border:0;border-image:none;border-radius:14px;background:var(--ink);filter:drop-shadow(0 4px 6px rgba(31,53,80,.3));display:flex;align-items:center;gap:16px;padding:0 20px}
+.bk.alle::before{content:"";position:absolute;inset:0;background:url(../bilder/muster/seigaiha.jpg) right center/120px;opacity:.22;mix-blend-mode:screen;-webkit-mask:linear-gradient(90deg,transparent 40%,#000);mask:linear-gradient(90deg,transparent 40%,#000)}
+.bk.alle>*{position:relative}.bk.alle .kk{font:500 34px "Noto Serif JP",serif;color:var(--hanko)}.bk.alle div{flex:1}
+.bk.alle b{color:#F4EEE1;font-size:26px}.bk.alle small{color:rgba(244,238,225,.7);letter-spacing:.14em}.bk.alle .pf{color:#F4EEE1;font-size:24px}
+.bk.gross{grid-column:span 2;grid-row:span 4;padding:7px 7px 3px;display:flex;flex-direction:column;justify-content:space-between}
+.bk.gross b{font-size:clamp(19px,5.6vw,23px)}.bk.gross img{align-self:flex-end;width:74%;max-height:60%;object-fit:contain}
+.bk.breit{grid-column:span 2;grid-row:span 2;display:flex;align-items:center;justify-content:space-between;padding:0 4px 0 8px}.bk.breit b{font-size:19px}
+.bk.breit img{height:88%;width:auto;max-width:46%;object-fit:contain}
+.bk.klein{grid-row:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0}
+.bk.klein img{height:50%;width:auto;max-width:76%;object-fit:contain}.bk.klein b{font-size:clamp(11.5px,3.3vw,13.5px);letter-spacing:-.01em}.bk.klein small{font-size:10px}
+.bk.klein.lang b{font-size:clamp(10.5px,3vw,12.5px);letter-spacing:-.02em}
 .bk .kk{font:500 18px "Noto Serif JP",serif;color:var(--hanko)}
-.lbl.kat{color:var(--hanko)}.lbl.kat::after{order:2}
-.bk.klein b{font-size:clamp(12px,3.5vw,14px)}
+.lbl.kat{color:var(--hanko)}
+/* Seitenmuster: Seigaiha auf Start, Kategorie-Muster auf Unterseiten, blendet von unten ein */
+body{position:relative;z-index:0}
+body[data-muster="start"]::before,body[data-muster="seite"]::before,body[data-muster="rezept"]::before{content:"";position:fixed;left:0;right:0;bottom:0;height:42%;z-index:-1;pointer-events:none;-webkit-mask:linear-gradient(transparent,#000 80%);mask:linear-gradient(transparent,#000 80%)}
+body[data-muster="start"]::before{height:46%;background:url(../bilder/muster/seigaiha_bg.png) center bottom/150px;opacity:.13;-webkit-mask:linear-gradient(transparent,#000 75%);mask:linear-gradient(transparent,#000 75%)}
+body[data-muster="seite"]::before,body[data-muster="rezept"]::before{background:var(--muster) center bottom/170px;mix-blend-mode:multiply;filter:saturate(.8) contrast(1.15);opacity:.24}
+body[data-muster="rezept"]::before{opacity:.16;height:36%}
+@media print{body::before{display:none!important}}

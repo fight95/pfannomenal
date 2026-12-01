@@ -114,7 +114,7 @@ function vStart() {
     <form class="search" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat" autocomplete="off"></form>
     <div id="res"></div>
     <div id="home">
-    <div class="lbl kat" style="margin-top:0">Kategorien <span class="k">索引</span><a class="alle-link" href="#/register">Alle ${R.length} →</a></div>
+    <div class="lbl kat" style="margin-top:0">Kategorien <span class="k">索引</span></div>
     <div class="bento" id="kacheln">${katKacheln()}</div>
     ${heute.length ? `<div class="lbl">Heute im Plan <span class="k">今日</span></div>${heute.map(card).join('')}` : ''}
     <div class="lbl">Werkzeug <span class="k">道具</span></div>
@@ -135,26 +135,34 @@ function vStart() {
   $('#sf').addEventListener('submit', e => { e.preventDefault(); $('#q').blur(); });
   kachelnEinpassen(); document.fonts?.ready.then(kachelnEinpassen);
 }
-// Kategorie-Bento (4 Spalten): feste Plätze für bekannte Kategorien, neue Kategorien hängen sich als kleine Kacheln an
-const BENTO = { 'Hauptgerichte': ['h', 'gross'], 'Suppen': ['s', 'breit'], 'Salate': ['sa'], 'Backen': ['ba'], 'Saucen': ['sc'], 'Beilagen': ['be'], 'Brot': ['br'], 'Desserts': ['de'], 'Getränke': ['ge'], 'Gewürze': ['gw'], 'Pizza': ['pz'], 'Grundrezepte': ['gr'] };
+// Kategorie-Bento (4 Spalten): oben „Alle Rezepte“, darunter je mehr Rezepte desto größer die Kachel (ab 10 groß, ab 4 breit)
+const bentoTyp = n => n >= 10 ? 'gross' : n >= 4 ? 'breit' : 'klein';
 function katKacheln() {
-  const order = Object.keys(KAT);
-  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => {
-    const f = KATICON[k], n = R.filter(r => r.kategorie === k).length, [area, typ = 'klein'] = BENTO[k] || [null];
+  const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length;
+  const alle = `<a class="bk alle" href="#/register"><span class="kk">全</span><div><b>Alle Rezepte</b><small>A–Z · ${R.length}</small></div><span class="pf">→</span></a>`;
+  return alle + kats().sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => {
+    const f = KATICON[k], n = anz(k), typ = bentoTyp(n);
     const bild = f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`;
     const text = `<b>${esc(k)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small>`;
-    const stil = area ? `grid-area:${area}` : 'grid-row:span 2';
-    return typ === 'klein' ? `<a class="bk klein" style="${stil}" href="#/kategorie/${encodeURIComponent(k)}">${bild}${text}</a>`
-      : `<a class="bk ${typ}" style="${stil}" href="#/kategorie/${encodeURIComponent(k)}"><div>${text}</div>${bild}</a>`;
+    return typ === 'klein' ? `<a class="bk klein${k.length > 11 ? ' lang' : ''}" href="#/kategorie/${encodeURIComponent(k)}">${bild}${text}</a>`
+      : `<a class="bk ${typ}" href="#/kategorie/${encodeURIComponent(k)}"><div>${text}</div>${bild}</a>`;
   }).join('');
 }
 // Zeilenhöhe so wählen, dass das ganze Bento auf den ersten Bildschirm passt
 function kachelnEinpassen() {
   const g = $('#kacheln'); if (!g) return;
-  const extra = g.querySelectorAll('.bk:not([style*="grid-area"])').length, zeilen = 8 + Math.ceil(extra / 4) * 2, gap = 9;
+  const flaeche = kats().reduce((s, k) => s + { gross: 8, breit: 4, klein: 2 }[bentoTyp(R.filter(r => r.kategorie === k).length)], 0);
+  const zeilen = 2 + Math.ceil(flaeche / 4), gap = 10;
   const nav = $('#nav')?.getBoundingClientRect().height || 64;
   const frei = window.innerHeight - nav - (g.getBoundingClientRect().top + window.scrollY) - 14;
-  g.style.setProperty('--u', Math.max(36, Math.min(62, Math.floor((frei - gap * (zeilen - 1)) / zeilen))) + 'px');
+  g.style.setProperty('--u', Math.max(30, Math.min(62, Math.floor((frei - gap * (zeilen - 1)) / zeilen))) + 'px');
+}
+// Japanisches Muster je Kategorie als Seitenhintergrund (blendet von unten ein), Start: Seigaiha-Wellen
+const MUSTER = { 'Hauptgerichte': 'asanoha', 'Backen': 'sakura', 'Suppen': 'seigaiha', 'Saucen': 'nami', 'Beilagen': 'tatewaku', 'Brot': 'kikko', 'Salate': 'shippo', 'Desserts': 'ichimatsu', 'Getränke': 'yagasuri', 'Gewürze': 'uroko', 'Pizza': 'tsuru', 'Grundrezepte': 'sayagata', 'Frühstück': 'sakura' };
+function seitenMuster(kat, art) {
+  const m = kat && MUSTER[kat];
+  document.body.dataset.muster = m ? art : art === 'start' ? 'start' : '';
+  document.body.style.setProperty('--muster', m ? `url(${new URL(`bilder/muster/${m}.jpg`, location.href).href})` : 'none');
 }
 window.addEventListener('resize', kachelnEinpassen);
 
@@ -506,6 +514,7 @@ function route() {
   const tab = { '': 'Start', register: 'Start', kategorie: 'Start', rezept: 'Start', neu: 'Neues Rezept', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
   ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => b === 'umrechner' ? vUmrechner() : vPizza() }[a || ''] || vStart)();
+  seitenMuster(a === 'kategorie' ? decodeURIComponent(b) : a === 'rezept' ? byId(b)?.kategorie : null, !a || a === 'register' ? 'start' : a === 'rezept' ? 'rezept' : 'seite');
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
