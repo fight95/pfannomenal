@@ -8,6 +8,7 @@ TAB = [
     # 0 kcal / vernachlässigbar
     (r'^wasser|mineralwasser|eiswürfel|gurkenwasser|vegeta-wasser|lorbeer|zimtstange|sternanis|kardamom|vanilleschote|rosmarin|salbei|thymian|kaffirlimette|galgant|zitronengras|salz|pfeffer|muskat|glutamat|msg|natron|backpulver|küchengarn|kräutersalz|selleriesalz|oregano|kreuzkümmel|chilipulver|^curry$|^zimt', 0, 1, 7, 1),
     (r'paprikapulver|currypulver|zwiebelpulver|knoblauchpulver', 330, 1, 7, 1),
+    (r'^paprika', 30, 150, 15, 1), (r'sesamsamen|^sesam$', 570, 1, 9, 1),
     (r'currypaste', 120, 1, 16, 1), (r'misopaste', 200, 1, 18, 1), (r'tahin', 600, 1, 15, 1),
     # Fette & Öle
     (r'butterschmalz|schmalz', 900, 1, 13, .92), (r'halbfettmargarine', 360, 1, 14, 1),
@@ -19,7 +20,7 @@ TAB = [
     (r'kondensmilch', 320, 1, 15, 1), (r'vollmilch|^milch', 64, 1, 15, 1.03), (r'eierlikör', 280, 1, 15, 1),
     (r'^ei$|^eier', 155, 55, 15, 1), (r'mayonnaise', 680, 1, 15, 1),
     # Getreide, Mehl, Zucker
-    (r'mehl|weizenmehl', 350, 1, 9, 1), (r'mondamin|speisestärke|kartoffelstärke|saucenbinder', 350, 1, 9, 1),
+    (r'mehl|weizenmehl', 350, 1, 9, 1), (r'mondamin|maisstärke|speisestärke|kartoffelstärke|saucenbinder', 350, 1, 9, 1),
     (r'puddingpulver|vanillepudding', 350, 37, 9, 1), (r'vanillezucker', 400, 8, 12, 1),
     (r'puderzucker|traubenzucker|rohrzucker|palmzucker|^zucker', 400, 1, 15, 1), (r'xucker', 240, 1, 15, 1),
     (r'honig', 305, 1, 21, 1.4), (r'marmelade|konfitüre', 250, 1, 20, 1), (r'kuvertüre', 530, 1, 10, 1), (r'zitronenschale', 50, 1, 6, 1), (r'sirup', 300, 1, 20, 1.3), (r'kakaopulver', 360, 1, 7, 1),

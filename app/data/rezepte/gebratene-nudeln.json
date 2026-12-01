@@ -1,0 +1,200 @@
+{
+  "id": "gebratene-nudeln",
+  "titel": "Gebratene Nudeln",
+  "untertitel": "Reisnudeln mit knackigem Gemüse in würziger Soja-Ahorn-Sauce, ideal für Gemüsereste",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Asiatisch",
+    "Nudeln",
+    "Vegan",
+    "Schnell",
+    "Resteverwertung"
+  ],
+  "quelle": {
+    "name": "YAZIO",
+    "url": "https://applink.yazio.com/PRuR/kvb1knft"
+  },
+  "portionen": 2,
+  "zeiten": {
+    "arbeit": 18,
+    "kochen": 11,
+    "gesamt": 29
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 120,
+      "einheit": "g",
+      "name": "Reisnudeln",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "hinweis": "ca. 6 g",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Champignons",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Karotte",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 75,
+      "einheit": "g",
+      "name": "Paprika, rot",
+      "hinweis": "ca. ½ Schote",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 115,
+      "einheit": "g",
+      "name": "Zucchini",
+      "hinweis": "ca. ½ Zucchini",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Sesamöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Ingwer",
+      "hinweis": "gerieben",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Zwiebelpulver",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Paprikapulver",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "hinweis": "nach Belieben",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 80,
+      "einheit": "ml",
+      "name": "Gemüsebrühe",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Sauce"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Sojasauce",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Sauce"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Reisessig",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Sauce"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Ahornsirup",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Sauce"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Maisstärke",
+      "hinweis": "oder Speisestärke",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Sauce"
+    },
+    {
+      "menge": 20,
+      "einheit": "g",
+      "name": "Frühlingszwiebel",
+      "hinweis": "ca. 1 Stange",
+      "abteilung": "Obst & Gemüse",
+      "gruppe": "Zum Garnieren"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Sesamsamen",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Zum Garnieren"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Reisnudeln nach Packungsanweisung garen, aber lieber eine Minute kürzer, weil sie in der Pfanne noch nachziehen."
+    },
+    {
+      "text": "Knoblauch schälen und fein hacken. Champignons in Scheiben, Karotte, Paprika und Zucchini in dünne Streifen schneiden."
+    },
+    {
+      "text": "Sesamöl in einer großen Pfanne oder einem Wok erhitzen. Knoblauch und Ingwer darin unter Rühren anbraten.",
+      "timer_min": 2
+    },
+    {
+      "text": "Das Gemüse dazugeben und mitbraten, bis es Farbe hat, aber noch Biss. Mit Zwiebelpulver, Paprikapulver, Salz und Pfeffer würzen.",
+      "timer_min": 5
+    },
+    {
+      "text": "Für die Sauce Gemüsebrühe, Sojasauce, Reisessig, Ahornsirup und Stärke glatt verrühren, in die Pfanne gießen und kurz köcheln lassen, bis sie bindet.",
+      "timer_min": 1
+    },
+    {
+      "text": "Nudeln abgießen, in die Pfanne geben und alles gut vermengen. Unter gelegentlichem Rühren weiterbraten.",
+      "timer_min": 3
+    },
+    {
+      "text": "Frühlingszwiebel in Ringe schneiden und die Nudeln damit und mit Sesam bestreut servieren."
+    }
+  ],
+  "tipps": [
+    "Perfekt für Reste: Statt Champignons, Paprika und Zucchini geht fast jedes Gemüse, z. B. Brokkoli, Weißkohl, Pak Choi, Erbsen oder Sprossen. Insgesamt etwa 450 g Gemüse für 2 Portionen.",
+    "Erst alles schnippeln und die Sauce anrühren, dann geht es in der Pfanne ganz schnell und nichts brennt an.",
+    "Wenn die Pfanne nicht groß genug ist, das Gemüse in zwei Portionen braten, sonst dünstet es statt zu braten.",
+    "Für mehr Eiweiß: Hähnchenstreifen, Garnelen oder gewürfelten Tofu vor dem Gemüse anbraten und herausnehmen, oder am Ende ein bis zwei Eier unterrühren.",
+    "Statt Ahornsirup gehen auch Honig oder brauner Zucker, statt Reisessig ein Spritzer Limettensaft. Wer es scharf mag, gibt Chiliflocken oder Sriracha dazu.",
+    "Statt Reisnudeln schmecken auch Mie- oder Udon-Nudeln, oder die selbst gemachten Ramen-Nudeln."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Dazu",
+      "name": "Spiegelei oder Rührei"
+    },
+    {
+      "typ": "Alternative",
+      "name": "Fried Rice",
+      "id": "fried-rice"
+    },
+    {
+      "typ": "Nudeln",
+      "name": "Ramen-Nudeln aus dem Fleischwolf",
+      "id": "ramen-nudeln-fleischwolf"
+    }
+  ],
+  "hinzugefuegt": "2026-12-01"
+}
