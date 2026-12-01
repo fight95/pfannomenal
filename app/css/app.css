@@ -219,3 +219,22 @@ input[type=range]{width:100%;accent-color:var(--hanko);margin:8px 0}
 h1.frage{font-size:24px;margin:-6px 0 4px}
 .alle{display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:11px 14px;margin-bottom:10px;text-decoration:none}.alle b{font-family:var(--fh);font-weight:400;font-size:17px;flex:1}.alle span{font-size:12px;color:var(--muted)}.alle svg{color:var(--muted)}
 .chk .t small.pro,.vrow .t small.pro{line-height:1.5}.chk .t small.pro b,.vrow .t small.pro b{font-weight:500;color:var(--ink)}.vrow .t small.pro b{color:inherit}.vorrat{border-top:0;margin-top:10px;opacity:.75}.vorrat .lbl{margin-top:18px}
+
+/* Washi-Papier (Canva) für die ganze App */
+html,body{background:#F4EEE1 url(../bilder/washi.jpg) 0 0/420px}
+/* Startseite: Bento-Raster */
+.lbl.kat .alle-link{order:3;font-size:11px;letter-spacing:.12em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.bento{--u:48px;display:grid;gap:9px;grid-template-columns:repeat(4,1fr);grid-auto-rows:var(--u);grid-template-rows:repeat(8,var(--u));
+grid-template-areas:"h h s s" "h h s s" "h h sa ba" "h h sa ba" "sc be br de" "sc be br de" "ge gw pz gr" "ge gw pz gr"}
+.bk{background:#FAF6EC;border:1.5px solid rgba(31,53,80,.42);border-radius:11px;box-shadow:0 2px 0 rgba(31,53,80,.07),0 9px 16px -8px rgba(31,53,80,.32);text-decoration:none;overflow:hidden;position:relative;min-width:0}
+.bk:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(31,53,80,.07),0 4px 8px -4px rgba(31,53,80,.3)}
+.bk b{font-family:var(--fh);font-weight:400;line-height:1.05;white-space:nowrap}.bk small{font-size:11px;color:var(--muted)}
+.bk.gross{padding:12px 12px 8px;display:flex;flex-direction:column;justify-content:space-between}
+.bk.gross b{display:block;font-size:24px}.bk.gross img{align-self:flex-end;width:72%;max-height:62%;object-fit:contain}
+.bk.breit{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 6px 14px}.bk.breit b{display:block;font-size:20px}
+.bk.breit img{height:92%;width:auto;max-width:48%;object-fit:contain}
+.bk.klein{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px}
+.bk.klein img{height:48%;width:auto;max-width:78%;object-fit:contain}.bk.klein b{font-size:14px;letter-spacing:-.01em}.bk.klein small{font-size:10px}
+.bk .kk{font:500 18px "Noto Serif JP",serif;color:var(--hanko)}
+.lbl.kat{color:var(--hanko)}.lbl.kat::after{order:2}
+.bk.klein b{font-size:clamp(12px,3.5vw,14px)}

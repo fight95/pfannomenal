@@ -114,9 +114,8 @@ function vStart() {
     <form class="search" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat" autocomplete="off"></form>
     <div id="res"></div>
     <div id="home">
-    <div class="lbl" style="margin-top:0">Kategorien <span class="k">索引</span></div>
-    <a class="alle" href="#/register"><b>Alle Rezepte</b><span>A–Z · ${R.length}</span>${ic('chev', 16)}</a>
-    <div class="kacheln" id="kacheln">${katKacheln()}</div>
+    <div class="lbl kat" style="margin-top:0">Kategorien <span class="k">索引</span><a class="alle-link" href="#/register">Alle ${R.length} →</a></div>
+    <div class="bento" id="kacheln">${katKacheln()}</div>
     ${heute.length ? `<div class="lbl">Heute im Plan <span class="k">今日</span></div>${heute.map(card).join('')}` : ''}
     <div class="lbl">Werkzeug <span class="k">道具</span></div>
     <a class="item tool" href="#/werkzeug/umrechner"><div><b>Umrechner</b><small>ml ↔ Gramm, Löffel, Tassen, Unzen, °F</small></div><span class="go">${ic('chev')}</span></a>
@@ -136,18 +135,26 @@ function vStart() {
   $('#sf').addEventListener('submit', e => { e.preventDefault(); $('#q').blur(); });
   kachelnEinpassen(); document.fonts?.ready.then(kachelnEinpassen);
 }
-// Kategorie-Kacheln (3 Spalten); Höhe so, dass alle Kacheln auf den ersten Bildschirm passen
+// Kategorie-Bento (4 Spalten): feste Plätze für bekannte Kategorien, neue Kategorien hängen sich als kleine Kacheln an
+const BENTO = { 'Hauptgerichte': ['h', 'gross'], 'Suppen': ['s', 'breit'], 'Salate': ['sa'], 'Backen': ['ba'], 'Saucen': ['sc'], 'Beilagen': ['be'], 'Brot': ['br'], 'Desserts': ['de'], 'Getränke': ['ge'], 'Gewürze': ['gw'], 'Pizza': ['pz'], 'Grundrezepte': ['gr'] };
 function katKacheln() {
   const order = Object.keys(KAT);
-  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = KATICON[k]; return `<a class="kachel" href="#/kategorie/${encodeURIComponent(k)}">${f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`}<b>${esc(k)}</b><small>${R.filter(r => r.kategorie === k).length} ${R.filter(r => r.kategorie === k).length === 1 ? 'Rezept' : 'Rezepte'}</small></a>`; }).join('');
+  return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => {
+    const f = KATICON[k], n = R.filter(r => r.kategorie === k).length, [area, typ = 'klein'] = BENTO[k] || [null];
+    const bild = f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`;
+    const text = `<b>${esc(k)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small>`;
+    const stil = area ? `grid-area:${area}` : 'grid-row:span 2';
+    return typ === 'klein' ? `<a class="bk klein" style="${stil}" href="#/kategorie/${encodeURIComponent(k)}">${bild}${text}</a>`
+      : `<a class="bk ${typ}" style="${stil}" href="#/kategorie/${encodeURIComponent(k)}"><div>${text}</div>${bild}</a>`;
+  }).join('');
 }
+// Zeilenhöhe so wählen, dass das ganze Bento auf den ersten Bildschirm passt
 function kachelnEinpassen() {
   const g = $('#kacheln'); if (!g) return;
-  const zeilen = Math.ceil(g.children.length / 3), gap = 10;
+  const extra = g.querySelectorAll('.bk:not([style*="grid-area"])').length, zeilen = 8 + Math.ceil(extra / 4) * 2, gap = 9;
   const nav = $('#nav')?.getBoundingClientRect().height || 64;
   const frei = window.innerHeight - nav - (g.getBoundingClientRect().top + window.scrollY) - 14;
-  const hoehe = Math.max(74, Math.min(128, Math.floor((frei - gap * (zeilen - 1)) / zeilen)));
-  g.style.setProperty('--kh', hoehe + 'px');
+  g.style.setProperty('--u', Math.max(36, Math.min(62, Math.floor((frei - gap * (zeilen - 1)) / zeilen))) + 'px');
 }
 window.addEventListener('resize', kachelnEinpassen);
 

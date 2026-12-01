@@ -47,6 +47,7 @@ def main():
     kat = os.path.join(APP, 'icons', 'kat')
     if os.path.isdir(kat):
         bilder += sorted('icons/kat/' + f for f in os.listdir(kat) if f.endswith('.png'))
+    bilder.append('bilder/washi.jpg')
     version = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
     json.dump({'version': version, 'rezepte': rezepte}, open(os.path.join(APP, 'data', 'rezepte.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     sw = open(os.path.join(ROOT, 'werkzeuge', 'sw.template.js'), encoding='utf-8').read()
