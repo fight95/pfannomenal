@@ -509,7 +509,7 @@ const DOJO = [
   { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza' },
   { id: 'frei-5', t: '', k: '', platzhalter: true }]; // freies Buch, wird noch befüllt (Reserve-Einbände 6–10: werkzeuge/buecher_reserve)
 // Einbände aus dem gemalten Stapel (Canva): Seitenverhältnis, Etikett-Lage, natürlicher Versatz l/w (alles in %). Wechseln reihum.
-const EINBAND = [{n: "1", ratio: "800/134", el: 31.8, ew: 29.9, et: 15.2, eh: 67.9, l: 0.5, w: 99.1}, {n: "2", ratio: "800/130", el: 32.8, ew: 29.0, et: 17.0, eh: 64.5, l: 0.5, w: 99.0}, {n: "3", ratio: "800/135", el: 32.2, ew: 29.8, et: 18.9, eh: 62.2, l: 0.5, w: 99.0}, {n: "4", ratio: "800/128", el: 31.9, ew: 28.7, et: 15.8, eh: 66.5, l: 0.1, w: 99.7}, {n: "5", ratio: "800/116", el: 34.1, ew: 29.0, et: 15.7, eh: 66.5, l: 0.0, w: 100.0}];
+const EINBAND = [{n: "1", ratio: "800/134", el: 31.7, ew: 29.9, et: 15.2, eh: 67.9, l: 0.4, w: 99.3}, {n: "2", ratio: "800/133", el: 32.6, ew: 28.9, et: 17.6, eh: 64.5, l: 0.2, w: 99.5}, {n: "3", ratio: "800/136", el: 32.1, ew: 29.9, et: 19.5, eh: 61.8, l: 0.5, w: 98.9}, {n: "4", ratio: "800/130", el: 31.9, ew: 28.7, et: 16.3, eh: 66.1, l: 0.1, w: 99.8}, {n: "5", ratio: "800/116", el: 34.0, ew: 29.0, et: 15.8, eh: 66.8, l: 0.0, w: 100.0}];
 const ZAHL = ['壱', '弐', '参', '肆', '伍', '陸', '漆', '捌', '玖', '拾'], ORD = ['Erstes', 'Zweites', 'Drittes', 'Viertes', 'Fünftes', 'Sechstes', 'Siebtes', 'Achtes', 'Neuntes', 'Zehntes'];
 const dojoNr = i => ZAHL[i] || String(i + 1);
 const dojoEinband = i => EINBAND[i % EINBAND.length];
