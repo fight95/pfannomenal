@@ -49,6 +49,10 @@ def main():
         bilder += sorted('icons/kat/' + f for f in os.listdir(kat) if f.endswith('.png'))
     bilder.append('bilder/washi.jpg')
     bilder += sorted('bilder/muster/' + f for f in os.listdir(os.path.join(APP, 'bilder', 'muster')))
+    # Handwerk-Dōjō: Buchbilder (rekursiv) und Buchinhalte offline mitnehmen
+    for wurzel in ('bilder/dojo', 'data/dojo'):
+        for d, _, fs in os.walk(os.path.join(APP, wurzel)):
+            bilder += sorted(os.path.relpath(os.path.join(d, f), APP).replace(os.sep, '/') for f in fs)
     version = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
     json.dump({'version': version, 'rezepte': rezepte}, open(os.path.join(APP, 'data', 'rezepte.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     sw = open(os.path.join(ROOT, 'werkzeuge', 'sw.template.js'), encoding='utf-8').read()

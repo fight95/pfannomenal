@@ -247,3 +247,86 @@ body[data-muster="start"]::before{height:46%;background:url(../bilder/muster/sei
 body[data-muster="seite"]::before,body[data-muster="rezept"]::before{background:var(--muster) center bottom/170px;mix-blend-mode:multiply;filter:saturate(.8) contrast(1.15);opacity:.24}
 body[data-muster="rezept"]::before{opacity:.16;height:36%}
 @media print{body::before{display:none!important}}
+
+/* ---------- Handwerk 道場: Bücherstapel ---------- */
+.lbl.dojo{color:var(--hanko)}
+.stapel{position:relative;width:94%;margin:0 auto 6px;display:flex;flex-direction:column}
+.stapel .buch{position:relative;display:block;margin-top:-.25%;transition:transform .18s ease;-webkit-tap-highlight-color:transparent}
+.stapel .buch .ruecken{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 2px 2px rgba(40,25,10,.35))}
+.stapel .buch:active{transform:translateX(5px)}
+.stapel .buch.raus{transform:translate(14px,-4px);filter:drop-shadow(0 6px 6px rgba(0,0,0,.3))}
+.stapel .brett{position:relative;width:106%;max-width:none;aspect-ratio:900/140;object-fit:fill;margin:-5.5% 0 0 -3%;pointer-events:none;z-index:0;filter:drop-shadow(0 6px 6px rgba(40,25,10,.25))}
+.stapel .eti{position:absolute;display:flex;align-items:center;justify-content:center;gap:3px;padding:0 4%;box-sizing:border-box;color:#2A231C}
+.stapel .eti img{height:66%;max-width:34%;object-fit:contain;mix-blend-mode:multiply;opacity:.9;flex:none}
+.stapel .eti b{font:italic 400 clamp(13px,4.1vw,19px)/1 "IM Fell English",Georgia,serif;white-space:nowrap;letter-spacing:-.01em}
+/* Öffnen-Animation */
+.buchauf{position:fixed;inset:0;z-index:100;transform-origin:0 0;perspective:1400px;pointer-events:none}
+.buchauf .seite,.buchauf .deckel{position:absolute;inset:0}
+.buchauf .seite{background:linear-gradient(rgba(222,198,150,.45),rgba(222,198,150,.45)),url(../bilder/washi.jpg) center/400px;padding:18px}
+.buchauf .seite .rahmen{height:100%;box-sizing:border-box}
+.buchauf .deckel{transform-origin:left center;transform-style:preserve-3d}
+.buchauf .vorn,.buchauf .hinten{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.buchauf .vorn{background:var(--stoff) 0 0/340px;box-shadow:inset 0 0 60px rgba(0,0,0,.5)}
+.buchauf .hinten{transform:rotateY(180deg);background:linear-gradient(90deg,rgba(0,0,0,.25),transparent 30%),url(../bilder/washi.jpg) center/300px #E6D6B4}
+
+/* Themenbuch-Seite im Stil eines alten Edo-Buchs */
+.edo{--tusche:#2A231C;font-family:"IM Fell English",Georgia,serif;color:var(--tusche);margin:0 -6px}
+.edo .deckel{position:relative;height:150px;border-radius:3px 3px 0 0;background:var(--stoff) 0 0/300px;box-shadow:inset 0 0 30px rgba(0,0,0,.45),0 4px 10px -4px rgba(0,0,0,.4);overflow:hidden}
+.edo .deckel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent)}
+.edo .heft,.buchauf .heft{position:absolute;left:9px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:space-evenly}
+.edo .heft i,.buchauf .heft i{display:block;width:10px;height:3px;background:#EDE2C8;border-radius:1px;box-shadow:0 1px 1px rgba(0,0,0,.5)}
+.edo .daisen,.buchauf .daisen{position:absolute;left:40px;top:16px;bottom:16px;width:150px;background:url(../bilder/washi.jpg) center/300px,#EFE4CA;background-blend-mode:multiply;border:1px solid #5A4A38;box-shadow:inset 0 0 0 3px #EFE4CA,inset 0 0 0 4px #5A4A38,0 2px 4px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#2A231C}
+.edo .daisen img,.buchauf .daisen img{height:44px;mix-blend-mode:multiply;opacity:.85}
+.edo .daisen b,.buchauf .daisen b{font:italic 400 28px/1 "IM Fell English",serif}
+.edo .daisen small,.buchauf .daisen small{font:400 10px "IM Fell English SC",serif;letter-spacing:.14em;color:#6B5A45}
+.edo .stempel{position:absolute;right:16px;bottom:16px;width:40px;height:40px;border:2px solid #E9DCC0;color:#E9DCC0;border-radius:3px;font:700 15px/1 "Shippori Mincho",serif;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;opacity:.9}
+.edo .blatt{position:relative;background:radial-gradient(ellipse at center,transparent 55%,rgba(120,80,30,.22) 100%),linear-gradient(rgba(222,198,150,.45),rgba(222,198,150,.45)),url(../bilder/washi.jpg) center/400px;padding:22px 20px 26px;box-shadow:0 6px 14px -8px rgba(0,0,0,.45)}
+.edo .rahmen,.buchauf .rahmen{border:2.5px solid #2A231C;box-shadow:inset 0 0 0 3px transparent,inset 0 0 0 4px #2A231C;padding:20px 16px 22px;position:relative}
+.edo .hashira{position:absolute;right:-1px;top:-1px;bottom:-1px;width:30px;border-left:1px solid var(--tusche);display:flex;flex-direction:column;align-items:center;padding-top:14px;gap:8px}
+.edo .hashira span{writing-mode:vertical-rl;font:700 15px "Shippori Mincho",serif;letter-spacing:.25em}
+.edo .hashira .fisch{width:12px;height:14px;background:var(--tusche);clip-path:polygon(0 0,100% 0,100% 100%,50% 70%,0 100%)}
+.edo .text{margin-right:32px;min-height:220px}
+.edo .kopf{font:400 11px "IM Fell English SC",serif;letter-spacing:.22em;color:#7A2E1E;margin:0 0 4px}
+.edo h2{font:400 32px/1.05 "IM Fell English",serif;margin:0 0 12px}
+.edo p{font-size:16px;line-height:1.55;margin:0 0 12px;hyphens:auto;-webkit-hyphens:auto}
+.edo p.ein::first-letter{float:left;font:400 50px/.85 "IM Fell English",serif;margin:4px 6px 0 0;color:#7A2E1E}
+.edo .orn{text-align:center;color:#7A2E1E;letter-spacing:.6em;margin:14px 0;font-size:13px}
+.edo .mokuroku{border-top:1px solid var(--tusche);border-bottom:1px solid var(--tusche);padding:6px 0;margin:6px 0 16px}
+.edo .mokuroku .t{font:700 12px "Shippori Mincho",serif;letter-spacing:.4em;color:#7A2E1E;margin:2px 0 6px}
+.edo .mokuroku a{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--tusche);font-size:17px;padding:3px 0}
+.edo .mokuroku a i{flex:1;border-bottom:1px dotted rgba(42,35,28,.5);transform:translateY(-4px)}
+.edo .nr{font:700 14px "Shippori Mincho",serif;color:#F3E8D2;background:#9B3B26;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.edo h3{display:flex;align-items:center;gap:10px;font:400 23px "IM Fell English",serif;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid rgba(42,35,28,.35)}
+.edo figure{margin:6px 0 12px;border:1px solid var(--tusche);padding:4px;background:rgba(255,250,235,.35)}
+.edo figure img{width:100%;display:block;filter:sepia(.25) saturate(.85)}
+.edo figcaption{font:italic 13px "IM Fell English",serif;color:#5A4A38;padding:4px 2px 0}
+.edo .schritt{display:flex;gap:10px;margin:0 0 10px}.edo .schritt .k{font:700 18px/1.3 "Shippori Mincho",serif;color:#9B3B26;width:20px;flex:none}
+.edo .schritt p{margin:0;text-align:left}
+.buchauf .vorn .daisen{left:12%;top:7%;width:40%;height:42%;bottom:auto;gap:10px}
+.buchauf .vorn .daisen b{font-size:42px}.buchauf .vorn .daisen img{height:96px}.buchauf .vorn .daisen small{font-size:12px}
+.edo .siegel{position:absolute;right:46px;bottom:14px;width:46px;height:46px;background:#B23A26;color:#F6E9D3;border-radius:4px;font:700 14px/1.05 "Shippori Mincho",serif;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(4deg);opacity:.85;box-shadow:inset 0 0 6px rgba(0,0,0,.35)}
+.edo h4{font:400 12px "IM Fell English SC",serif;letter-spacing:.18em;color:#7A2E1E;margin:16px 0 6px}
+.edo .mokuroku a{cursor:pointer}
+.edo .bildfolge{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 14px}
+.edo .bildfolge figure{margin:0;display:flex;flex-direction:column}
+.edo .bildfolge img{aspect-ratio:4/3;object-fit:cover}
+.edo .bildfolge figure.ohne img{display:none}
+.edo .bildfolge figure.ohne{border-style:dashed}
+.edo .bildfolge figcaption{font:13px/1.35 "IM Fell English",serif;font-style:normal;color:#2A231C;padding:5px 3px 3px}
+.edo .bildfolge figcaption b{font:700 12px "Shippori Mincho",serif;color:#F3E8D2;background:#9B3B26;border-radius:2px;padding:0 4px;margin-right:3px}
+.edo .ezept{border:1px solid rgba(42,35,28,.55);outline:1px solid rgba(42,35,28,.25);outline-offset:3px;padding:12px 12px 6px;margin:12px 4px 16px;background:rgba(255,250,235,.3)}
+.edo .ezept .et{font:400 21px/1.15 "IM Fell English",serif}
+.edo .ezept .ez{font:italic 13px "IM Fell English",serif;color:#6B5A45;margin:2px 0 8px}
+.edo .ezept ul{margin:0 0 10px;padding:0;list-style:none}
+.edo .ezept li{font-size:14.5px;line-height:1.35;padding:2px 0 2px 12px;position:relative;break-inside:avoid}
+.edo .ezept li::before{content:"・";position:absolute;left:-2px;color:#9B3B26}
+.edo .ezept .hw{font-style:italic;font-size:14px;color:#5A4A38}
+.edo .tab{margin:4px 0 12px}
+.edo .tab div{display:flex;align-items:baseline;gap:6px;font-size:15px;padding:2px 0}
+.edo .tab i{flex:1;border-bottom:1px dotted rgba(42,35,28,.5);transform:translateY(-4px)}
+.edo .quelle{font:italic 12.5px "IM Fell English",serif;color:#6B5A45;text-align:center}
+.edo #rechner{font-family:var(--fb)}
+
+.edo .blatt{padding:16px 10px 20px}.edo .rahmen{padding:18px 12px 20px}.edo .text{margin-right:26px}.edo .hashira{width:26px}
+.edo .text{padding-bottom:52px}
+.edo .seg button.on{background:#2A231C;border-color:#2A231C}

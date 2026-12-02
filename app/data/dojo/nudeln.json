@@ -1,0 +1,564 @@
+{
+ "id": "nudeln",
+ "titel": "Nudeln",
+ "untertitel": "Vom Teig zur Nudel",
+ "kunst": "der Nudel",
+ "quelle": "Zusammengefasst nach TEUBNER Küchenpraxis, S. 511–517",
+ "einleitung": "Ob italienische Pasta aus Hartweizen oder chinesische Eiernudeln: Nudeln kennt und liebt man auf der ganzen Welt. Ob frisch oder getrocknet ist Geschmackssache. Wer Wert auf Qualität legt, macht sie selbst, und das ist leichter, als man denkt.",
+ "kapitel": [
+  {
+   "id": "wissen",
+   "titel": "Nudeln in Ost und West",
+   "kurz": "Wissen",
+   "abschnitte": [
+    {
+     "titel": "Wer hat sie erfunden?",
+     "text": [
+      "Marco Polo hat die Nudel nicht aus China mitgebracht. Schon die Römer kannten Teigwaren, und auch in China waren Nudeln zu seiner Zeit längst eine Kunst für sich. Erfunden wurden sie also in Ost und West unabhängig voneinander."
+     ]
+    },
+    {
+     "titel": "Mit Ei oder ohne?",
+     "text": [
+      "Bei den getrockneten Nudeln unterscheidet man vor allem zwei Arten: Eiernudeln, meist aus Weichweizen, und Pasta aus reinem Hartweizengrieß ohne Ei. In Italien ist Hartweizengrieß die Regel.",
+      "Daneben gibt es Vollkornnudeln, Nudeln mit anderen Mehlen, gefärbte oder gewürzte Sorten und glutenfreie Nudeln für eine weizenfreie Ernährung."
+     ]
+    },
+    {
+     "titel": "Italienische Pasta",
+     "text": [
+      "Italien ist das Traumland der Nudel: Nirgends gibt es mehr Formen und Farben. Gute Trockenpasta aus Hartweizengrieß steht frischer Pasta in nichts nach, wer nicht selbst macht, kann ruhig darauf zurückgreifen.",
+      "Wichtig ist, welche Form zu welcher Sauce passt. Breite Bandnudeln zu kräftigem Ragout, Spaghetti zu schlichter Öl-Knoblauch-Sauce, Tagliatelle zum Ragù alla bolognese, kurze, dicke Röhrennudeln zu Tomaten- oder Gemüsesauce. Gerillte Nudeln (rigate) halten mehr Sauce als glatte (lisce)."
+     ]
+    },
+    {
+     "titel": "Asiatische Nudeln",
+     "text": [
+      "In Asien isst man Nudeln zu jeder Tageszeit: zum Frühstück, als Imbiss, warm oder kalt. Sie werden nicht nur aus Weizen gemacht, sondern auch aus Reis-, Buchweizen- oder Mungbohnenmehl und aus Kartoffel- oder Süßkartoffelstärke, etwa für Glasnudeln.",
+      "Reisnudeln eignen sich gut zum Frittieren und Braten im Wok. In Japan sind dünne Weizennudeln (Somen) und Buchweizennudeln (Soba) beliebt, oft kalt mit einer Dipsauce oder in Dashi-Brühe."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teig",
+   "titel": "Der Teig",
+   "kurz": "Grundrezept",
+   "abschnitte": [
+    {
+     "titel": "Nudelteig herstellen",
+     "text": [
+      "Frische Nudeln schmecken unübertrefflich, brauchen aber etwas Arbeit: Der Teig muss so lange geknetet werden, bis er glatt und geschmeidig ist. Am besten gelingt er, wenn man zumindest zuletzt von Hand knetet.",
+      "Ob aus Weizenmehl, Hartweizenmehl oder Grieß, mit ganzen Eiern, mehr Eigelb oder nur Eigelb ist Geschmackssache. Alle Zutaten sollten Zimmertemperatur haben, dann wird der Teig schnell glatt.",
+      "Italienisches Mehl „farina bianca 00“ entspricht etwa unserer Type 405, „semola fine“ dem doppelgriffigen Mehl oder Dunst. Salz nur ganz feinkörnig verwenden, sonst bleiben weiße Pünktchen im Teig."
+     ]
+    },
+    {
+     "titel": "Schritt für Schritt",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/teig-a.jpg",
+       "text": "Mehl auf die Arbeitsfläche sieben und mit einem Löffel eine Mulde hineindrücken. Salz, Eier, Öl und je nach Rezept Wasser hineingeben."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/teig-b.jpg",
+       "text": "Alles in der Mulde mit einer Gabel verrühren und nach und nach etwas Mehl vom inneren Rand mit einrühren."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/teig-c.jpg",
+       "text": "Weiterrühren und immer mehr Mehl vom Rand aufnehmen, bis in der Mitte ein dickflüssiger Teig entsteht."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/teig-d.jpg",
+       "text": "Den Mehlrand mit beiden Händen von außen nach innen über den Teig schieben und das Mehl mit den Handflächen unter den Teig drücken."
+      },
+      {
+       "k": "e",
+       "bild": "bilder/dojo/nudeln/teig-e.jpg",
+       "text": "Das restliche Mehl einarbeiten. Beim Kneten den Teig mit den Handballen auseinanderdrücken, zusammenlegen und drehen."
+      },
+      {
+       "k": "f",
+       "bild": "bilder/dojo/nudeln/teig-f.jpg",
+       "text": "Ist der Teig zu hart und bröckelig, etwas Wasser einarbeiten. Zur Kugel formen, in Frischhaltefolie wickeln und 1 Stunde ruhen lassen."
+      }
+     ]
+    },
+    {
+     "titel": "Die Grundrezepte",
+     "rezepte": [
+      {
+       "titel": "Nudelteig (Grundrezept)",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "zutaten": [
+        "300 g Mehl (Type 405)",
+        "3 Eier",
+        "1 EL Olivenöl",
+        "½ TL feinkörniges Salz"
+       ],
+       "schritte": [
+        "Den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Nach Bedarf 1 EL Wasser einarbeiten und den Teig 1 Stunde ruhen lassen."
+       ],
+       "hinweis": "Ergibt ca. 400 g Teig. Der Standardteig für geschnittene Nudeln."
+      },
+      {
+       "titel": "Rustikaler Nudelteig",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "zutaten": [
+        "125 g Mehl (Type 405)",
+        "125 g Hartweizengrieß",
+        "2 Eier",
+        "1 Eigelb",
+        "½ TL feinkörniges Salz"
+       ],
+       "schritte": [
+        "Das Mehl mit dem Grieß vermischen und den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Dabei etwa 150 bis 200 ml lauwarmes Wasser einarbeiten."
+       ],
+       "hinweis": "Für Nudeln mit viel Biss."
+      },
+      {
+       "titel": "Ravioli-Nudelteig",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "zutaten": [
+        "300 g doppelgriffiges Mehl (Type 405)",
+        "2 Eier",
+        "4 Eigelbe",
+        "½ TL feinkörniges Salz"
+       ],
+       "schritte": [
+        "Den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben."
+       ],
+       "hinweis": "Der Standardteig für gefüllte Nudeln wie Ravioli oder Tortellini."
+      },
+      {
+       "titel": "Vollkorn-Nudelteig",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "zutaten": [
+        "250 g Weizenvollkornmehl",
+        "250 g Mehl (Type 405)",
+        "2 Eier",
+        "1 EL Öl",
+        "½ TL feinkörniges Salz"
+       ],
+       "schritte": [
+        "Den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Dabei 200 ml lauwarmes Wasser einarbeiten. Den Teig vor der Weiterverarbeitung 1 Stunde ruhen lassen."
+       ]
+      },
+      {
+       "titel": "Mais-Nudelteig",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "zutaten": [
+        "150 g Maismehl",
+        "150 g Mehl (Type 405)",
+        "1 Prise frisch geriebene Muskatnuss",
+        "3 Eier",
+        "3 Eigelbe",
+        "1 EL Olivenöl",
+        "½ TL Salz"
+       ],
+       "schritte": [
+        "Beide Mehlsorten in einer Schüssel mit Muskatnuss vermischen, auf die Arbeitsfläche geben und den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Den Teig 1 Stunde in Frischhaltefolie gewickelt ruhen lassen.",
+        "Der Teig hat eine etwas gröbere Struktur und einen angenehmen Biss. Er lässt sich leichter verarbeiten, weil er standfest ist, in Form bleibt und nicht klebt."
+       ]
+      }
+     ]
+    },
+    {
+     "titel": "Nudeln färben und aromatisieren",
+     "text": [
+      "Farbige Nudeln schmecken kaum anders als weiße, denn beim Kochen geht das Aroma von Spinat oder Tomate ins Wasser. Bei Kräutermustern geht es um die Optik, bei gewürzten Teigen dagegen um den Geschmack.",
+      "Für grüne Nudeln entzieht man dem Spinat zuerst das Blattgrün, die sogenannte Spinatmatte. Sie ist fast geschmacksneutral und färbt auch Saucen, Farcen und Süßspeisen. Nicht zu verwechseln mit Spinatnudeln aus fein püriertem Spinat, die durchaus nach Spinat schmecken."
+     ]
+    },
+    {
+     "titel": "Grünen Nudelteig herstellen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/gruen-a.jpg",
+       "text": "Für die Spinatmatte 200 g Blattspinat nach und nach mit 2 bis 3 EL Wasser sehr fein pürieren."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/gruen-b.jpg",
+       "text": "Das Püree in ein Passiertuch geben, kräftig zusammendrehen und den Saft auffangen."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/gruen-c.jpg",
+       "text": "Den Spinatsaft auf 65 °C erhitzen und das oben schwimmende Blattgrün („Spinatmatte“) mit einem Sieb abschöpfen."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/gruen-d.jpg",
+       "text": "160 g Mehl mit 5 Eigelben, der abgetropften Spinatmatte, 1 EL Öl und Salz zu einem glatten Teig kneten."
+      }
+     ]
+    },
+    {
+     "titel": "Nudelteig mit Kräuterblättchen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/kraeuter-a.jpg",
+       "text": "Den Nudelteig (Grundrezept) mit der Nudelmaschine zu sehr dünnen Streifen ausrollen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/kraeuter-b.jpg",
+       "text": "Ein Teigblatt gleichmäßig, nicht zu dicht, mit Kräuterblättchen nach Wahl belegen und das zweite Teigblatt bündig darauflegen."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/kraeuter-c.jpg",
+       "text": "Die doppelten Teigblätter in mehreren Durchgängen sehr dünn ausrollen, bis die Kräuter durchscheinen."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/kraeuter-d.jpg",
+       "text": "Die Teigblätter mit dem Kräutermuster leicht antrocknen lassen und weiterverarbeiten."
+      }
+     ]
+    },
+    {
+     "titel": "Farbige und gewürzte Teige",
+     "rezepte": [
+      {
+       "titel": "Safrannudeln",
+       "zeit": "ca. 1 Stunde 30 Minuten",
+       "zutaten": [
+        "5–10 Safranfäden",
+        "250 g Mehl (Type 405)",
+        "2 Eier",
+        "1 Eigelb",
+        "2 EL Öl (z. B. Olivenöl)",
+        "½ TL feinkörniges Salz"
+       ],
+       "schritte": [
+        "Den Safran im Mörser fein zerreiben und mit 2 EL Wasser anrühren. Dann den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben, dabei den Safran mitsamt Wasser in die Mehlmulde geben."
+       ]
+      },
+      {
+       "titel": "Tomatennudeln",
+       "zeit": "ca. 1 Stunde 30 Minuten",
+       "zutaten": [
+        "250 g Mehl (Type 405)",
+        "3–4 Eigelbe",
+        "½ TL feinkörniges Salz",
+        "50 g zerlassenes Butterschmalz",
+        "2 EL Tomatenmark"
+       ],
+       "schritte": [
+        "Den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Statt Öl das flüssige Butterschmalz sowie das Tomatenmark zugeben und nach Bedarf etwa 50 ml Wasser einarbeiten. Den Teig etwa 1 Stunde in Frischhaltefolie gewickelt ruhen lassen."
+       ]
+      },
+      {
+       "titel": "Schwarze Nudeln",
+       "zeit": "ca. 1 Stunde 30 Minuten",
+       "zutaten": [
+        "300 g Mehl (Type 405)",
+        "2 Eier",
+        "1 EL Olivenöl",
+        "½ TL feinkörniges Salz",
+        "etwa 2 EL Sepiatinte"
+       ],
+       "schritte": [
+        "Den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Statt des Wassers die Sepiatinte zugeben."
+       ],
+       "hinweis": "Sepiatinte ist fast geschmacksneutral. Die tiefschwarze Farbe bleibt beim Kochen erhalten, das Kochwasser bleibt klar."
+      },
+      {
+       "titel": "Steinpilznudeln",
+       "zeit": "ca. 1 Stunde 30 Minuten",
+       "zutaten": [
+        "10 g getrocknete Steinpilze",
+        "250 g Mehl (Type 405)",
+        "2 Eier",
+        "1 Eigelb",
+        "2 EL Olivenöl",
+        "½ TL feinkörniges Salz",
+        "1 EL fein gehackte Petersilie"
+       ],
+       "schritte": [
+        "Die getrockneten Steinpilze im Blitzhacker sehr fein zerkleinern. Dann den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Die Steinpilze dabei zusammen mit der Petersilie in die Mehlmulde geben und Wasser nach Bedarf verwenden."
+       ]
+      }
+     ]
+    },
+    {
+     "titel": "„Geschupfte“ Teignudeln",
+     "rezepte": [
+      {
+       "titel": "„Geschupfte“ Teignudeln",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "zutaten": [
+        "150 g Mehl (Type 405)",
+        "70 g Roggenmehl (Type 815)",
+        "1 Ei",
+        "1 TL feinkörniges Salz",
+        "50 g Butter"
+       ],
+       "schritte": [
+        "Beide Mehlsorten mit dem Ei, dem Salz und 50 ml Wasser in eine Schüssel geben und gründlich mischen. Auf der bemehlten Arbeitsfläche zu einem glatten, geschmeidigen Teig verkneten.",
+        "Eine Schüssel heiß ausspülen und den Teig etwa 15 Minuten darunter ruhen lassen. Dann Schupfnudeln formen wie unten gezeigt (Schritt a und b).",
+        "Die Nudeln 8 bis 10 Minuten in kochendem Salzwasser garen. In ein Sieb abgießen und kurz abtropfen lassen. Die Butter in einer Pfanne aufschäumen lassen, die Schupfnudeln darin schwenken und leicht Farbe nehmen lassen."
+       ]
+      }
+     ],
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/schupf-a.jpg",
+       "text": "Den Teig portionsweise verarbeiten: einige walnussgroße Stücke abtrennen, den Rest unter der warmen Schüssel lassen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/schupf-b.jpg",
+       "text": "Die Teigstücke auf der bemehlten Arbeitsfläche zu kleinen Würstchen rollen und bis zum Garen auf Mehl legen, damit sie nicht festkleben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ausrollen",
+   "titel": "Ausrollen & Schneiden",
+   "kurz": "Technik",
+   "abschnitte": [
+    {
+     "titel": "Nudelteig verarbeiten",
+     "text": [
+      "Vor dem Schneiden wird der Teig ausgerollt, mit dem Nudelholz oder der Nudelmaschine. Wichtig ist, dass er überall gleich dünn ist, sonst garen die Nudeln ungleichmäßig. Die Maschine schafft das ganz von selbst, von Hand braucht es etwas Übung.",
+      "Mit den Schneidewalzen der Maschine entstehen die gängigen Bandnudeln: Tagliolini und Taglierini sind 2 bis 3 mm breit, Tagliatelle 5 mm, Fettuccine 6 bis 8 mm, Pappardelle und Lasagnette 1,5 bis 2 cm. Die glatten Platten eignen sich auch für Lasagne oder gefüllte Nudeln."
+     ]
+    },
+    {
+     "titel": "Mit der Maschine",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/maschine-a.jpg",
+       "text": "Den Teig in mehreren Durchgängen dünn ausrollen und die Walzen dabei jedes Mal etwas enger stellen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/maschine-b.jpg",
+       "text": "Für Pappardelle oder Lasagnette 1,5 bis 2 cm breite Streifen schneiden und mit Mehl bestauben."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/maschine-c.jpg",
+       "text": "Tagliatelle (5 mm) oder Fettuccine (6 bis 8 mm) schneiden und zum Antrocknen zu lockeren Nestern legen."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/maschine-d.jpg",
+       "text": "Tagliolini oder Taglierini mit dem feinen Aufsatz 2 bis 3 mm breit schneiden."
+      }
+     ]
+    },
+    {
+     "titel": "Von Hand",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/hand-a.jpg",
+       "text": "Den Teig auf der bemehlten Arbeitsfläche mit dem Nudelholz abwechselnd in beide Richtungen ausrollen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/hand-b.jpg",
+       "text": "Für Bandnudeln die Teigplatte mit Mehl bestauben und zu mehrlagigen Streifen zusammenklappen."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/hand-c.jpg",
+       "text": "Für Pappardelle und Lasagnette 1,5 bis 2 cm breite Streifen schneiden und sofort auseinanderfalten, damit sie nicht kleben."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/hand-d.jpg",
+       "text": "Für dünne Bandnudeln 2 bis 3 mm breit schneiden. Dafür nicht zu viele Lagen übereinanderlegen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formen",
+   "titel": "Formen von Hand",
+   "kurz": "Technik",
+   "abschnitte": [
+    {
+     "titel": "Besondere Formen",
+     "text": [
+      "Den möglichst dünn ausgerollten Teig kann man in Rechtecke oder unregelmäßige Fleckerl schneiden. Etwas mehr Geschick brauchen Farfalle, Fusilli und Orecchiette, die man mit den Fingern formt."
+     ]
+    },
+    {
+     "titel": "Rechtecke und Fleckerl",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/fleckerl-a.jpg",
+       "text": "Für Farfalle und Teigtaschen den dünn ausgerollten Teig mit dem Teigrädchen in gleichmäßige Rechtecke schneiden."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/fleckerl-b.jpg",
+       "text": "Für Fleckerl, etwa als Suppeneinlage, bemehlte Teigblätter übereinanderlegen, in Streifen und dann in Quadrate schneiden."
+      }
+     ]
+    },
+    {
+     "titel": "Farfalle",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/farfalle-a.jpg",
+       "text": "Aus dem ausgerollten Teig Rechtecke von 1,5 × 3 bis 3 × 6 cm ausrädeln, am besten erst Quadrate schneiden und diese längs halbieren."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/farfalle-b.jpg",
+       "text": "Die Rechtecke in der Mitte mit Zeigefinger und Daumen zusammendrücken und vor dem Kochen etwas antrocknen lassen."
+      }
+     ]
+    },
+    {
+     "titel": "Fusilli",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/fusilli-a.jpg",
+       "text": "Aus einer ausgerollten Teigplatte etwa 2 mm breite und 8 cm lange Streifen schneiden."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/fusilli-b.jpg",
+       "text": "Die Streifen spiralförmig um ein Rundholz wickeln, das Holz herausziehen und die Nudeln kurz antrocknen lassen."
+      }
+     ]
+    },
+    {
+     "titel": "Orecchiette",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/orecchiette-a.jpg",
+       "text": "Den Teig zu Strängen von etwa 1 cm Durchmesser rollen und in etwa 1 cm große Stücke schneiden."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/orecchiette-b.jpg",
+       "text": "Die Stücke mit dem Daumen eindrücken und zu kleinen Öhrchen formen. Vor dem Kochen antrocknen lassen."
+      }
+     ]
+    },
+    {
+     "titel": "Pasta trocknen",
+     "text": [
+      "Frische Nudeln vor dem Kochen ein paar Stunden antrocknen lassen, dann behalten sie ihre Form und garen trotzdem schnell.",
+      "Kurze Nudeln und Nester auf ein bemehltes Küchentuch oder Blech legen. Lange Nudeln über einen Nudelständer, Kochlöffelstiele oder einfach einen Wäscheständer hängen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kochen",
+   "titel": "Richtig kochen",
+   "kurz": "Wissen",
+   "abschnitte": [
+    {
+     "titel": "Viel Wasser, großer Topf",
+     "text": [
+      "Der Topf muss groß und hoch genug sein. Faustregel: Für 100 g Nudeln mindestens 1 l Wasser, denn in viel Wasser bleibt die Temperatur beim Hineingeben konstant. Pro Liter 1 leicht gehäuften TL Salz.",
+      "Nach dem Hineingeben den Deckel kurz auflegen, bis das Wasser wieder kocht, dann zu etwa einem Drittel öffnen. Das Wasser soll sich deutlich bewegen, aber nicht mehr sprudeln. Ab und zu mit einem Holzlöffel umrühren, damit keine Nudelnester verkleben."
+     ]
+    },
+    {
+     "titel": "Schritt für Schritt",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/kochen-a.jpg",
+       "text": "Pro 100 g Nudeln 1 l Wasser aufkochen und salzen. Öl ist nur bei großen Teigplatten und frischen Nudeln nötig, die sonst zusammenkleben."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/kochen-b.jpg",
+       "text": "Die Nudeln ins sprudelnd kochende Wasser geben. Lange Nudeln wie Spaghetti dabei hineindrücken, bis sie weich werden und ganz im Topf sind."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/kochen-c.jpg",
+       "text": "Gelegentlich umrühren, damit das Wasser die Nudeln gleichmäßig umspült und sie nicht schon am Anfang zusammenkleben."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/kochen-d.jpg",
+       "text": "Den Deckel so auflegen, dass der Topf etwa zu zwei Dritteln bedeckt ist. So kann der Dampf abziehen und die Nudeln garen gleichmäßig."
+      },
+      {
+       "k": "e",
+       "bild": "bilder/dojo/nudeln/kochen-e.jpg",
+       "text": "Sobald die Nudeln „al dente“ sind, sofort in ein großes Sieb abgießen, abtropfen lassen und nach Rezept weiterverarbeiten."
+      },
+      {
+       "k": "f",
+       "bild": "bilder/dojo/nudeln/kochen-f.jpg",
+       "text": "Nur kalt abbrausen, wenn die Nudeln ohne Sauce als Beilage serviert werden. Dann in Butter schwenken."
+      }
+     ]
+    },
+    {
+     "titel": "„Al dente“ garen",
+     "text": [
+      "Immer wieder eine Nudel probieren. Al dente ist sie, wenn sie durchgegart ist, innen aber noch einen festen Kern hat, der nicht mehr nach Mehl schmeckt. Dann sofort abgießen.",
+      "Nicht abschrecken, wenn noch eine Sauce dazukommt: Die feine Stärkeschicht verbindet Nudeln und Sauce. Ein Rest Kochwasser gibt mancher Sauce genau die richtige Bindung. Zum Mischen eine vorgewärmte Schüssel bereitstellen und auf vorgewärmten Tellern servieren."
+     ]
+    },
+    {
+     "titel": "Richtwerte für Kochzeiten",
+     "text": [
+      "Kochzeiten sind immer nur Richtwerte, probieren entscheidet. Frische Nudeln garen sehr schnell, je nachdem, wie dick sie sind und wie lange sie getrocknet wurden. Bei Trockenware hilft die Angabe auf der Packung."
+     ],
+     "tabelle": [
+      [
+       "Frische Taglierini",
+       "ca. 1 Min."
+      ],
+      [
+       "Frische Tortellini",
+       "4–5 Min."
+      ],
+      [
+       "Japanische Fadennudeln",
+       "ca. 1 Min."
+      ],
+      [
+       "Glas- und Sobanudeln",
+       "3–4 Min."
+      ],
+      [
+       "Schmale Bandnudeln (trocken)",
+       "4–5 Min."
+      ],
+      [
+       "Lasagneblätter",
+       "7–9 Min."
+      ],
+      [
+       "Fusilli",
+       "ca. 11 Min."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
