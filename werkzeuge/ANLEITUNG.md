@@ -30,7 +30,7 @@
 - „Passt dazu“: Wenn das passende Gericht im Kochbuch ist, `id` setzen. Die App zeigt die Verknüpfung dann in beiden Rezepten.
 
 ## 3. Bild (Stil P5 „Wabi-Sabi“, immer gleich)
-fal-Konnektor, Modell `openai/gpt-image-2.6/flare/text-to-image`, `image_size` 1536 × 1152 (4:3), `quality: "low"`, `reasoning_effort: "low"`, JPEG. Reicht das Ergebnis nicht, einmal mit `quality: "medium"` erzeugen. Nano Banana Pro nur, wenn der User zugestimmt hat. Prompt-Vorlage:
+fal-Konnektor, Modell `meta/muse-image/text-to-image` (0,01 $ pro Bild), `aspect_ratio` "4:3", `output_format` "jpeg". Reicht das Ergebnis nicht, einmal mit `microsoft/mai-image-2.7/text-to-image` (`image_size` "landscape_4_3") erzeugen. Nano Banana Pro oder GPT Sunburst nur, wenn der User zugestimmt hat. Prompt-Vorlage:
 > `<Gericht mit kurzer Beschreibung>` in/auf einer rauen handgemachten graublauen Wabi-Sabi-Keramikschale (bzw. -teller), leicht schräg von der Seite fotografiert, vor einer cremefarbenen Lehmputzwand, warmes seitliches Licht, ruhige Stimmung, minimalistisch japanisch, realistisches Food-Foto, keine Schrift
 
 Die Bild-URL aus dem Ergebnis direkt mit `python werkzeuge/bild_einsetzen.py <id> "<url>"` einsetzen. Das Skript verkleinert das Bild auf 1200 × 900 und legt es als `app/bilder/rezepte/<id>.jpg` ab.
