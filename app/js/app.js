@@ -109,9 +109,8 @@ const kats = () => [...new Set(R.map(r => r.kategorie))];
 function vStart() {
   const heute = (planGet()[iso(new Date())] || []).map(x => byId(x.id)).filter(Boolean);
   const fav = favs().map(byId).filter(Boolean).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-  view().innerHTML = `<div class="wrap">${brand}
-    <h1 class="frage">Was kochen wir heute?</h1>
-    <form class="search" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat" autocomplete="off"></form>
+  view().innerHTML = `<div class="wrap start">
+    <form class="search suche" id="sf">${ic('search')}<input id="q" placeholder="Rezept oder Zutat suchen …" autocomplete="off" enterkeyhint="search"><span class="stamp">探</span></form>
     <div id="res"></div>
     <div id="home">
     <div class="lbl kat" style="margin-top:0">Kategorien <span class="k">索引</span></div>
@@ -150,12 +149,13 @@ function katKacheln() {
 }
 // Zeilenhöhe so wählen, dass das ganze Bento auf den ersten Bildschirm passt
 function kachelnEinpassen() {
-  const g = $('#kacheln'); if (!g) return;
-  const flaeche = kats().reduce((s, k) => s + { gross: 8, breit: 4, klein: 2 }[bentoTyp(R.filter(r => r.kategorie === k).length)], 0);
-  const zeilen = 2 + Math.ceil(flaeche / 4), gap = 10;
-  const nav = $('#nav')?.getBoundingClientRect().height || 64;
-  const frei = window.innerHeight - nav - (g.getBoundingClientRect().top + window.scrollY) - 14;
-  g.style.setProperty('--u', Math.max(30, Math.min(62, Math.floor((frei - gap * (zeilen - 1)) / zeilen))) + 'px');
+  const g = $('#kacheln'); if (!g || !g.offsetParent) return;
+  // Kacheln so groß wie möglich, aber vollständig über der Navigation (gemessen statt geschätzt)
+  const nav = $('#nav')?.getBoundingClientRect().top || window.innerHeight - 64;
+  const grenze = nav + window.scrollY - 12;
+  let u = 72;
+  g.style.setProperty('--u', u + 'px');
+  while (u > 30 && g.getBoundingClientRect().bottom + window.scrollY > grenze) { u -= 1; g.style.setProperty('--u', u + 'px'); }
 }
 // Japanisches Muster je Kategorie als Seitenhintergrund (blendet von unten ein), Start: Seigaiha-Wellen
 const MUSTER = { 'Hauptgerichte': 'asanoha', 'Backen': 'sakura', 'Suppen': 'seigaiha', 'Saucen': 'nami', 'Beilagen': 'tatewaku', 'Brot': 'kikko', 'Salate': 'shippo', 'Desserts': 'ichimatsu', 'Getränke': 'yagasuri', 'Gewürze': 'uroko', 'Pizza': 'tsuru', 'Grundrezepte': 'sayagata', 'Frühstück': 'sakura' };
@@ -508,14 +508,14 @@ const DOJO = [
   { id: 'saucen', t: 'Saucen', k: '汁', untertitel: 'Ansetzen, reduzieren, binden', kunst: 'der Sauce' },
   { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza' }];
 // Einbände aus dem gemalten Stapel (Canva): Seitenverhältnis, Etikett-Lage, natürlicher Versatz l/w (alles in %). Wechseln reihum.
-const EINBAND = [{n: "1", ratio: "2031/352", el: 31.9, ew: 29.6, et: 15.1, eh: 67.3, l: 0.15, w: 99.07}, {n: "2", ratio: "2050/365", el: 31.5, ew: 29.3, et: 17.0, eh: 65.8, l: 0.0, w: 100.0}, {n: "3", ratio: "2047/359", el: 31.6, ew: 29.2, et: 16.7, eh: 66.3, l: 0.05, w: 99.85}, {n: "4", ratio: "2034/361", el: 31.3, ew: 29.7, et: 18.6, eh: 63.4, l: 0.44, w: 99.22}];
+const EINBAND = [{n: "1", ratio: "800/123", el: 31.9, ew: 29.6, et: 10.6, eh: 76.1, l: 0.15, w: 99.07}, {n: "2", ratio: "800/126", el: 31.5, ew: 29.3, et: 12.8, eh: 74.2, l: 0.0, w: 100.0}, {n: "3", ratio: "800/124", el: 31.6, ew: 29.2, et: 12.4, eh: 74.9, l: 0.05, w: 99.85}, {n: "4", ratio: "800/126", el: 31.3, ew: 29.7, et: 14.6, eh: 71.5, l: 0.44, w: 99.22}];
 const ZAHL = ['壱', '弐', '参', '肆', '伍', '陸', '漆', '捌', '玖', '拾'], ORD = ['Erstes', 'Zweites', 'Drittes', 'Viertes', 'Fünftes', 'Sechstes', 'Siebtes', 'Achtes', 'Neuntes', 'Zehntes'];
 const dojoNr = i => ZAHL[i] || String(i + 1);
 const dojoEinband = i => EINBAND[i % EINBAND.length];
 const dojoBild = (d, art) => `bilder/dojo/${art}-${art === 'sym' ? d.id + '.png' : d + '.jpg'}`;
 function dojoStapel() {
-  const buch = (d, i) => { const e = dojoEinband(i), l = e.l, w = e.w;
-    return `<a class="buch" href="#/dojo/${d.id}" data-i="${i}" style="margin-left:${l}%;width:${w}%;aspect-ratio:${e.ratio};z-index:${DOJO.length - i}" aria-label="${d.t}">
+  const buch = (d, i) => { const e = dojoEinband(i), v = [0, 1.4, -0.6, 0.9, -1.1][i % 5], l = e.l + v + 1.1, w = e.w - 2.2;
+    return `<a class="buch" href="#/dojo/${d.id}" data-i="${i}" style="margin-left:${l}%;width:${w}%;aspect-ratio:${e.ratio};z-index:${i + 2}" aria-label="${d.t}">
     <img class="ruecken" src="bilder/dojo/buch-${e.n}.png" alt="">
     <span class="eti" style="left:${e.el}%;width:${e.ew}%;top:${e.et}%;height:${e.eh}%"><img src="${dojoBild(d, 'sym')}" alt="" onerror="this.remove()"><b>${d.t}</b></span></a>`; };
   return `<div class="lbl dojo">Handwerk <span class="k">道場</span></div>
