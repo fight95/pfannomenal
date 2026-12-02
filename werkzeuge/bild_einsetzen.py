@@ -1,4 +1,4 @@
-"""Lädt ein Canva-Export-JPG herunter und setzt es als Rezeptbild ein.
+"""Lädt ein erzeugtes Bild (fal-URL) herunter und setzt es als Rezeptbild ein.
 Aufruf: python werkzeuge/bild_einsetzen.py <rezept-id> <export-url>
 Speichert app/bilder/rezepte/<id>.jpg (1200x900) und eine 400px-Vorschau zum Prüfen im Scratchpad."""
 import sys, os, io, json, urllib.request

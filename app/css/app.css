@@ -330,3 +330,4 @@ body[data-muster="rezept"]::before{opacity:.16;height:36%}
 .edo .blatt{padding:16px 10px 20px}.edo .rahmen{padding:18px 12px 20px}.edo .text{margin-right:26px}.edo .hashira{width:26px}
 .edo .text{padding-bottom:52px}
 .edo .seg button.on{background:#2A231C;border-color:#2A231C}
+.edo .zumrezept{display:block;margin:4px 0 6px;font:italic 14px "IM Fell English",serif;color:#7A2E1E;text-decoration:none;border-top:1px dotted rgba(42,35,28,.4);padding-top:6px}

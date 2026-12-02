@@ -103,7 +103,8 @@
        "schritte": [
         "Den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Nach Bedarf 1 EL Wasser einarbeiten und den Teig 1 Stunde ruhen lassen."
        ],
-       "hinweis": "Ergibt ca. 400 g Teig. Der Standardteig für geschnittene Nudeln."
+       "hinweis": "Ergibt ca. 400 g Teig. Der Standardteig für geschnittene Nudeln.",
+       "id": "nudelteig-grundrezept"
       },
       {
        "titel": "Rustikaler Nudelteig",
@@ -306,7 +307,8 @@
         "Beide Mehlsorten mit dem Ei, dem Salz und 50 ml Wasser in eine Schüssel geben und gründlich mischen. Auf der bemehlten Arbeitsfläche zu einem glatten, geschmeidigen Teig verkneten.",
         "Eine Schüssel heiß ausspülen und den Teig etwa 15 Minuten darunter ruhen lassen. Dann Schupfnudeln formen wie unten gezeigt (Schritt a und b).",
         "Die Nudeln 8 bis 10 Minuten in kochendem Salzwasser garen. In ein Sieb abgießen und kurz abtropfen lassen. Die Butter in einer Pfanne aufschäumen lassen, die Schupfnudeln darin schwenken und leicht Farbe nehmen lassen."
-       ]
+       ],
+       "id": "geschupfte-teignudeln"
       }
      ],
      "schritte": [

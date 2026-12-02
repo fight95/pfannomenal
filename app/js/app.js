@@ -562,7 +562,7 @@ function dojoRezept(r) {
   return `<div class="ezept"><div class="et">${esc(r.titel)}</div><div class="ez">Zubereitungszeit ${esc(r.zeit)}</div>
     <ul>${r.zutaten.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
     ${r.schritte.map((s, k) => `<div class="schritt"><span class="k">${ZAHL[k]}</span><p>${esc(s)}</p></div>`).join('')}
-    ${r.hinweis ? `<p class="hw">${esc(r.hinweis)}</p>` : ''}</div>`;
+    ${r.hinweis ? `<p class="hw">${esc(r.hinweis)}</p>` : ''}${r.id && byId(r.id) ? `<a class="zumrezept" href="#/rezept/${r.id}">Als Rezept öffnen · Kochmodus &amp; Einkaufsliste →</a>` : ''}</div>`;
 }
 function dojoAbschnitt(a) {
   return `<h4>${esc(a.titel)}</h4>${dojoP(a.text)}

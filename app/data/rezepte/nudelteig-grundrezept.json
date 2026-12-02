@@ -1,0 +1,87 @@
+{
+  "id": "nudelteig-grundrezept",
+  "titel": "Nudelteig (Grundrezept)",
+  "untertitel": "Klassischer Eiernudelteig für Tagliatelle, Pappardelle, Lasagne und alle geschnittenen Nudeln",
+  "kategorie": "Grundrezepte",
+  "tags": [
+    "Nudeln",
+    "Pasta",
+    "Selbstgemacht",
+    "Italienisch",
+    "Teig"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 512–513 (Handwerk 道場 · Nudeln)"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 0,
+    "gesamt": 80
+  },
+  "schwierigkeit": "mittel",
+  "ergibt": "Ca. 400 g Teig, das reicht für 4 Portionen Bandnudeln.",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl (Type 405)",
+      "hinweis": "oder Tipo 00",
+      "abteilung": "Konserven & Vorrat",
+      "exakt": true
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "hinweis": "zimmerwarm",
+      "abteilung": "Kühlregal",
+      "exakt": true
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "hinweis": "feinkörnig",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Das Mehl auf die Arbeitsfläche sieben und mit einem Löffel eine Mulde hineindrücken. Eier, Öl und Salz in die Mulde geben."
+    },
+    {
+      "text": "Alles mit einer Gabel verrühren und dabei nach und nach Mehl vom inneren Rand einarbeiten, bis in der Mitte ein dickflüssiger Teig entsteht."
+    },
+    {
+      "text": "Den Mehlrand mit beiden Händen über den Teig schieben und alles zusammendrücken."
+    },
+    {
+      "text": "Kräftig kneten: mit den Handballen auseinanderdrücken, zusammenlegen, drehen. Ist der Teig bröckelig, bis zu 1 EL Wasser einarbeiten. Kneten, bis er glatt und geschmeidig ist.",
+      "timer_min": 10
+    },
+    {
+      "text": "Zur Kugel formen, in Frischhaltefolie wickeln und ruhen lassen. Danach ausrollen und schneiden.",
+      "timer_min": 60
+    }
+  ],
+  "tipps": [
+    "Alle Zutaten sollten Zimmertemperatur haben, dann wird der Teig schneller glatt.",
+    "Nur feinkörniges Salz verwenden, grobes hinterlässt weiße Pünktchen im Teig.",
+    "Ausrollen, Schneiden, Formen und Kochen Schritt für Schritt mit Bildern: im Handwerk-Buch „Nudeln“ auf der Startseite."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Nudeln",
+      "name": "„Geschupfte“ Teignudeln",
+      "id": "geschupfte-teignudeln"
+    }
+  ],
+  "hinzugefuegt": "2026-12-02"
+}
