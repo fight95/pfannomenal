@@ -506,15 +506,17 @@ const DOJO = [
   { id: 'nudeln', t: 'Nudeln', k: '麺', untertitel: 'Vom Teig zur Nudel', kunst: 'der Nudel', inhalt: true },
   { id: 'brot', t: 'Brot', k: '麦', untertitel: 'Teig, Gare, Kruste', kunst: 'des Brotes' },
   { id: 'saucen', t: 'Saucen', k: '汁', untertitel: 'Ansetzen, reduzieren, binden', kunst: 'der Sauce' },
-  { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza' }];
+  { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza' },
+  { id: 'frei-5', t: '', k: '', platzhalter: true }]; // freies Buch, wird noch befüllt (Reserve-Einbände 6–10: werkzeuge/buecher_reserve)
 // Einbände aus dem gemalten Stapel (Canva): Seitenverhältnis, Etikett-Lage, natürlicher Versatz l/w (alles in %). Wechseln reihum.
-const EINBAND = [{n: "1", ratio: "800/123", el: 31.9, ew: 29.6, et: 10.6, eh: 76.1, l: 0.15, w: 99.07}, {n: "2", ratio: "800/126", el: 31.5, ew: 29.3, et: 12.8, eh: 74.2, l: 0.0, w: 100.0}, {n: "3", ratio: "800/124", el: 31.6, ew: 29.2, et: 12.4, eh: 74.9, l: 0.05, w: 99.85}, {n: "4", ratio: "800/126", el: 31.3, ew: 29.7, et: 14.6, eh: 71.5, l: 0.44, w: 99.22}];
+const EINBAND = [{n: "1", ratio: "800/134", el: 31.8, ew: 29.9, et: 15.2, eh: 67.9, l: 0.5, w: 99.1}, {n: "2", ratio: "800/130", el: 32.8, ew: 29.0, et: 17.0, eh: 64.5, l: 0.5, w: 99.0}, {n: "3", ratio: "800/135", el: 32.2, ew: 29.8, et: 18.9, eh: 62.2, l: 0.5, w: 99.0}, {n: "4", ratio: "800/128", el: 31.9, ew: 28.7, et: 15.8, eh: 66.5, l: 0.1, w: 99.7}, {n: "5", ratio: "800/116", el: 34.1, ew: 29.0, et: 15.7, eh: 66.5, l: 0.0, w: 100.0}];
 const ZAHL = ['壱', '弐', '参', '肆', '伍', '陸', '漆', '捌', '玖', '拾'], ORD = ['Erstes', 'Zweites', 'Drittes', 'Viertes', 'Fünftes', 'Sechstes', 'Siebtes', 'Achtes', 'Neuntes', 'Zehntes'];
 const dojoNr = i => ZAHL[i] || String(i + 1);
 const dojoEinband = i => EINBAND[i % EINBAND.length];
 const dojoBild = (d, art) => `bilder/dojo/${art}-${art === 'sym' ? d.id + '.png' : d + '.jpg'}`;
 function dojoStapel() {
-  const buch = (d, i) => { const e = dojoEinband(i), v = [0, 1.4, -0.6, 0.9, -1.1][i % 5], l = e.l + v + 1.1, w = e.w - 2.2;
+  const buch = (d, i) => { const e = dojoEinband(i), w = e.w * [0.99, 0.955, 0.975, 0.94, 0.965][i % 5], l = (100 - w) / 2 + [0, 1.6, -0.9, 1.1, -1.3][i % 5];
+    if (d.platzhalter) return `<div class="buch leer" style="margin-left:${l}%;width:${w}%;aspect-ratio:${e.ratio};z-index:${i + 2}" aria-hidden="true"><img class="ruecken" src="bilder/dojo/buch-${e.n}.png" alt=""></div>`;
     return `<a class="buch" href="#/dojo/${d.id}" data-i="${i}" style="margin-left:${l}%;width:${w}%;aspect-ratio:${e.ratio};z-index:${i + 2}" aria-label="${d.t}">
     <img class="ruecken" src="bilder/dojo/buch-${e.n}.png" alt="">
     <span class="eti" style="left:${e.el}%;width:${e.ew}%;top:${e.et}%;height:${e.eh}%"><img src="${dojoBild(d, 'sym')}" alt="" onerror="this.remove()"><b>${d.t}</b></span></a>`; };
