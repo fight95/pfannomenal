@@ -266,12 +266,12 @@ body[data-muster="rezept"]::before{opacity:.16;height:36%}
 .buchauf .seite .rahmen{height:100%;box-sizing:border-box}
 .buchauf .deckel{transform-origin:left center;transform-style:preserve-3d}
 .buchauf .vorn,.buchauf .hinten{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.buchauf .vorn{background:var(--stoff) 0 0/340px;box-shadow:inset 0 0 60px rgba(0,0,0,.5)}
+.buchauf .vorn{background:var(--stoff) center/cover;box-shadow:inset 0 0 60px rgba(0,0,0,.5)}
 .buchauf .hinten{transform:rotateY(180deg);background:linear-gradient(90deg,rgba(0,0,0,.25),transparent 30%),url(../bilder/washi.jpg) center/300px #E6D6B4}
 
 /* Themenbuch-Seite im Stil eines alten Edo-Buchs */
 .edo{--tusche:#2A231C;font-family:"IM Fell English",Georgia,serif;color:var(--tusche);margin:0 -6px}
-.edo .deckel{position:relative;height:150px;border-radius:3px 3px 0 0;background:var(--stoff) 0 0/300px;box-shadow:inset 0 0 30px rgba(0,0,0,.45),0 4px 10px -4px rgba(0,0,0,.4);overflow:hidden}
+.edo .deckel{position:relative;height:150px;border-radius:3px 3px 0 0;background:var(--stoff) center/cover;box-shadow:inset 0 0 30px rgba(0,0,0,.45),0 4px 10px -4px rgba(0,0,0,.4);overflow:hidden}
 .edo .deckel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent)}
 .edo .heft,.buchauf .heft{position:absolute;left:9px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:space-evenly}
 .edo .heft i,.buchauf .heft i{display:block;width:10px;height:3px;background:#EDE2C8;border-radius:1px;box-shadow:0 1px 1px rgba(0,0,0,.5)}
