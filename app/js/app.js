@@ -632,6 +632,14 @@ function route() {
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
+// Parallax: Papier und Muster wandern langsamer als der Inhalt (Muster am langsamsten) → Tiefe
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let warte = false;
+  const setze = () => { const y = window.scrollY; document.body.style.setProperty('--pp', (-y * .45).toFixed(1) + 'px'); document.body.style.setProperty('--pm', (-y * .2).toFixed(1) + 'px'); warte = false; };
+  window.addEventListener('scroll', () => { if (!warte) { warte = true; requestAnimationFrame(setze); } }, { passive: true });
+  window.addEventListener('hashchange', () => requestAnimationFrame(setze));
+})();
 
 /* ---------- Schrift-Testmodus: ?font=Name&w=400 ---------- */
 (() => {

@@ -224,7 +224,7 @@ h1.frage{font-size:24px;margin:-6px 0 4px}
 /* Washi-Papier (Canva) für die ganze App */
 html,body{background:#F4EEE1}
 /* Washi-Papier als feste Ebene (wie das Muster), damit beim Scrollen Papier und Muster zusammen stehen bleiben */
-body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:url(../bilder/washi.jpg) 0 0/420px}
+body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:url(../bilder/washi.jpg) 0 var(--pp,0px)/420px}
 /* Startseite: Bento-Raster, Kacheln mit gemaltem Pinselrand (Canva) */
 .bento{--u:40px;display:grid;gap:10px;grid-template-columns:repeat(4,1fr);grid-auto-rows:var(--u);grid-auto-flow:dense}
 .bk{background:url(../bilder/heft/blatt.webp) center/100% 100% no-repeat;filter:drop-shadow(2px 2.5px 0 #E6DCC6) drop-shadow(1.5px 2px 0 #EFE7D6) drop-shadow(0 4px 5px rgba(60,40,20,.2));text-decoration:none;overflow:hidden;position:relative;min-width:0;transition:transform .12s}
@@ -249,8 +249,8 @@ body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;bac
 /* Seitenmuster: Seigaiha auf Start, Kategorie-Muster auf Unterseiten, blendet von unten ein */
 body{position:relative;z-index:0}
 body[data-muster="start"]::before,body[data-muster="seite"]::before,body[data-muster="rezept"]::before{content:"";position:fixed;left:0;right:0;bottom:0;height:42%;z-index:-1;pointer-events:none;-webkit-mask:linear-gradient(transparent,#000 80%);mask:linear-gradient(transparent,#000 80%)}
-body[data-muster="start"]::before{height:46%;background:url(../bilder/muster/seigaiha_bg.png) center bottom/150px;opacity:.13;-webkit-mask:linear-gradient(transparent,#000 75%);mask:linear-gradient(transparent,#000 75%)}
-body[data-muster="seite"]::before,body[data-muster="rezept"]::before{background:var(--muster) center bottom/170px;mix-blend-mode:multiply;filter:saturate(.8) contrast(1.15);opacity:.24}
+body[data-muster="start"]::before{height:46%;background:url(../bilder/muster/seigaiha_bg.png) center calc(100% + var(--pm,0px))/150px;opacity:.13;-webkit-mask:linear-gradient(transparent,#000 75%);mask:linear-gradient(transparent,#000 75%)}
+body[data-muster="seite"]::before,body[data-muster="rezept"]::before{background:var(--muster) center calc(100% + var(--pm,0px))/170px;mix-blend-mode:multiply;filter:saturate(.8) contrast(1.15);opacity:.24}
 body[data-muster="rezept"]::before{opacity:.16;height:36%}
 @media print{body::before{display:none!important}}
 
