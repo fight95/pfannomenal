@@ -93,11 +93,6 @@
   ],
   "passt_dazu": [
     {
-      "typ": "Pizza",
-      "name": "Pizza Napoletana",
-      "id": "pizza-napoletana"
-    },
-    {
       "typ": "Auflauf",
       "name": "Pasticcio",
       "id": "pasticcio-spinat-bueffelmozzarella"
