@@ -635,6 +635,8 @@ function route() {
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
+// iOS ignoriert user-scalable=no: Zoom-Gesten zusätzlich abfangen
+['gesturestart', 'gesturechange'].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
 
 /* ---------- Schrift-Testmodus: ?font=Name&w=400 ---------- */
 (() => {

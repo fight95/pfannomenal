@@ -223,6 +223,8 @@ h1.frage{font-size:24px;margin:-6px 0 4px}
 
 /* Washi-Papier (Canva) für die ganze App */
 html,body{background:#F4EEE1}
+/* Kein Zoomen per Zwei-Finger-Geste oder Doppeltipp (App-Gefühl) */
+html{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* Washi-Papier als feste Ebene (wie das Muster), damit beim Scrollen Papier und Muster zusammen stehen bleiben */
 body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:url(../bilder/washi.jpg) 0 0/420px}
 /* Startseite: Bento-Raster, Kacheln mit gemaltem Pinselrand (Canva) */
