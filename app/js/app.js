@@ -48,6 +48,8 @@ async function loadData() {
     const j = store.get('cache', { rezepte: [] });
     R = j.rezepte; DATA_VERSION = j.version || '';
   }
+  const weg = store.get('geloescht', []);
+  if (weg.length) R = R.filter(r => !weg.includes(r.id));
   R.sort((a, b) => (b.hinzugefuegt || '').localeCompare(a.hinzugefuegt || ''));
 }
 
@@ -226,6 +228,7 @@ function vRezept(id) {
     <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
     ${r.originalfoto ? `<div class="lbl">Originalrezept</div><div class="origfoto"><img src="${r.originalfoto}" alt="Originalfoto" loading="lazy"></div>` : ''}
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
+    <button class="del noprint" id="delBtn">Rezept löschen</button>
   </div>`;
   const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
@@ -235,6 +238,15 @@ function vRezept(id) {
   $('#planBtn').onclick = () => planPicker(id, port);
   $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
   view().querySelectorAll('.timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
+  $('#delBtn').onclick = () => {
+    if (!confirm(`„${r.titel}“ löschen?`)) return;
+    if (!confirm(`Wirklich endgültig löschen?
+„${r.titel}“ verschwindet aus dem Kochbuch, mit Foto.`)) return;
+    store.set('geloescht', [...store.get('geloescht', []), id]);
+    R = R.filter(x => x.id !== id);
+    window.open(`https://github.com/${REPO}/issues/new?labels=loeschen&title=${encodeURIComponent('Löschen: ' + r.titel)}&body=${encodeURIComponent('id: ' + id)}`, '_blank');
+    toast('Gelöscht'); location.hash = '#/';
+  };
 }
 function planPicker(id, port) {
   const days = weekDays(0).concat(weekDays(1));
