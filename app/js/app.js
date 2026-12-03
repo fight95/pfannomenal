@@ -134,12 +134,15 @@ function vStart() {
   $('#sf').addEventListener('submit', e => { e.preventDefault(); $('#q').blur(); });
   kachelnEinpassen(); document.fonts?.ready.then(kachelnEinpassen);
 }
+// Kategorien in Bento-Reihenfolge (meiste Rezepte zuerst); der Stoffrücken je Kategorie folgt dieser Reihenfolge
+const katsBento = () => { const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length; return kats().sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)); };
+const kanjiZahl = n => { const z = '〇一二三四五六七八九'; if (n < 10) return z[n]; const t = Math.floor(n / 10), e = n % 10; return (t > 1 ? z[t] : '') + '十' + (e ? z[e] : ''); };
 // Kategorie-Bento (4 Spalten): oben „Alle Rezepte“, darunter je mehr Rezepte desto größer die Kachel (ab 10 groß, ab 4 breit)
 const bentoTyp = n => n >= 10 ? 'gross' : n >= 4 ? 'breit' : 'klein';
 function katKacheln() {
   const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length;
   const alle = `<a class="bk alle" href="#/register"><span class="kk">全</span><div><b>Alle Rezepte</b><small>A–Z · ${R.length}</small></div><span class="pf">→</span></a>`;
-  return alle + kats().sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map((k, i) => {
+  return alle + katsBento().map((k, i) => {
     const f = KATICON[k], n = anz(k), typ = bentoTyp(n), r = ` r${i % 5 + 1}`;
     const bild = f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`;
     const text = `<b>${esc(k)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small>`;
@@ -170,17 +173,16 @@ function katListe() {
   const order = Object.keys(KAT);
   return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = KATICON[k]; return `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="kb">${f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`}</span><b>${esc(k)}</b><span class="kj">${kanji(k)}</span><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`; }).join('');
 }
+// Kategorie-/Registerseite als Edo-Buchseite (Variante B4): Doppelrahmen, Washi-Kanji-Leiste rechts, Rezepte als gerahmte Drucke
+const druck = (r, i) => `<a class="druck" href="#/rezept/${r.id}"><span class="bild">${r.bild ? `<img src="${r.bild}" alt="" loading="lazy">` : ''}</span><b>${esc(r.titel)}</b><small>${zeit(r)}${zeit(r) ? ' ' : ''}<i>${kanjiZahl(i + 1)}</i>${favs().includes(r.id) ? ` ${ic('heart', 11)}` : ''}</small></a>`;
+const buchseite = (titel, kj, list) => `<section class="buchseite"><div class="bs-inhalt"><h1>${esc(titel)}</h1><div class="mk">— 目録 — Inhalt · ${list.length} ${list.length === 1 ? 'Rezept' : 'Rezepte'} —</div>
+  ${list.length ? `<div class="drucke">${list.map(druck).join('')}</div>` : '<div class="empty">Noch leer.</div>'}</div>
+  <div class="hashira"><span>${kj}</span><span>${kj}</span></div></section>`;
 function vRegister(kat) {
-  if (kat) {
-    const list = R.filter(r => r.kategorie === kat).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-    view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a>
-      <div class="lbl" style="margin-top:0">Kategorie <span class="k">${kanji(kat)}</span></div><h1>${esc(kat)}</h1>
-      ${list.map(card).join('') || '<div class="empty">Noch leer.</div>'}</div>`;
-    return;
-  }
-  const az = [...R].sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-  view().innerHTML = `<div class="wrap"><a class="back plain" href="#/">${ic('back', 16)} Start</a><div class="lbl" style="margin-top:0">Von A bis Z <span class="k">全</span></div><h1>Alle Rezepte</h1><div class="sub">${R.length} Rezepte</div>
-    ${az.map(r => card(r)).join('')}</div>`;
+  const zurueck = `<a class="back plain" href="#/">${ic('back', 16)} Start</a>`;
+  const list = kat ? R.filter(r => r.kategorie === kat) : [...R];
+  list.sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
+  view().innerHTML = `<div class="wrap register">${zurueck}${buchseite(kat || 'Alle Rezepte', kat ? kanji(kat) : '全', list)}</div>`;
 }
 
 /* --- Rezept --- */
