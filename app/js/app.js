@@ -139,12 +139,12 @@ const bentoTyp = n => n >= 10 ? 'gross' : n >= 4 ? 'breit' : 'klein';
 function katKacheln() {
   const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length;
   const alle = `<a class="bk alle" href="#/register"><span class="kk">全</span><div><b>Alle Rezepte</b><small>A–Z · ${R.length}</small></div><span class="pf">→</span></a>`;
-  return alle + kats().sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => {
-    const f = KATICON[k], n = anz(k), typ = bentoTyp(n);
+  return alle + kats().sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map((k, i) => {
+    const f = KATICON[k], n = anz(k), typ = bentoTyp(n), r = ` r${i % 5 + 1}`;
     const bild = f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`;
     const text = `<b>${esc(k)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small>`;
-    return typ === 'klein' ? `<a class="bk klein${k.length > 11 ? ' lang' : ''}" href="#/kategorie/${encodeURIComponent(k)}">${bild}${text}</a>`
-      : `<a class="bk ${typ}" href="#/kategorie/${encodeURIComponent(k)}"><div>${text}</div>${bild}</a>`;
+    return typ === 'klein' ? `<a class="bk klein${k.length > 11 ? ' lang' : ''}${r}" href="#/kategorie/${encodeURIComponent(k)}">${bild}${text}</a>`
+      : `<a class="bk ${typ}${r}" href="#/kategorie/${encodeURIComponent(k)}"><div>${text}</div>${bild}</a>`;
   }).join('');
 }
 // Zeilenhöhe so wählen, dass das ganze Bento auf den ersten Bildschirm passt

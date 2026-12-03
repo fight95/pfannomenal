@@ -50,7 +50,7 @@ def main():
     bilder.append('bilder/washi.jpg')
     bilder += sorted('bilder/muster/' + f for f in os.listdir(os.path.join(APP, 'bilder', 'muster')))
     # Handwerk-Dōjō: Buchbilder (rekursiv) und Buchinhalte offline mitnehmen
-    for wurzel in ('bilder/dojo', 'data/dojo'):
+    for wurzel in ('bilder/dojo', 'data/dojo', 'bilder/heft'):
         for d, _, fs in os.walk(os.path.join(APP, wurzel)):
             bilder += sorted(os.path.relpath(os.path.join(d, f), APP).replace(os.sep, '/') for f in fs)
     version = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')

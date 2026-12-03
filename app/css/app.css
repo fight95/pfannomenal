@@ -224,20 +224,23 @@ h1.frage{font-size:24px;margin:-6px 0 4px}
 html,body{background:#F4EEE1 url(../bilder/washi.jpg) 0 0/420px}
 /* Startseite: Bento-Raster, Kacheln mit gemaltem Pinselrand (Canva) */
 .bento{--u:40px;display:grid;gap:10px;grid-template-columns:repeat(4,1fr);grid-auto-rows:var(--u);grid-auto-flow:dense}
-.bk{background:#FBF8F0;border:6px solid transparent;border-image:url(../bilder/muster/rahmen.png) 55 stretch;border-radius:16px;filter:drop-shadow(0 3px 5px rgba(31,53,80,.14));text-decoration:none;overflow:hidden;position:relative;min-width:0;transition:transform .12s}
+.bk{background:url(../bilder/heft/blatt.webp) center/100% 100% no-repeat;filter:drop-shadow(2px 2.5px 0 #E6DCC6) drop-shadow(1.5px 2px 0 #EFE7D6) drop-shadow(0 4px 5px rgba(60,40,20,.2));text-decoration:none;overflow:hidden;position:relative;min-width:0;transition:transform .12s}
+/* Heft: Stoffrücken mit roter Fadenbindung (yotsume-toji) links */
+.bk:not(.alle)::before{content:"";position:absolute;left:3px;top:3px;bottom:3px;width:clamp(13px,3.6vw,17px);background:var(--ruecken) center/100% 100% no-repeat;box-shadow:1px 0 2px rgba(40,25,10,.25)}
+.bk.r1{--ruecken:url(../bilder/heft/ruecken-1.webp)}.bk.r2{--ruecken:url(../bilder/heft/ruecken-2.webp)}.bk.r3{--ruecken:url(../bilder/heft/ruecken-3.webp)}.bk.r4{--ruecken:url(../bilder/heft/ruecken-4.webp)}.bk.r5{--ruecken:url(../bilder/heft/ruecken-5.webp)}
 .bk:active{transform:translateY(1px)}
 .bk b{font-family:var(--fh);font-weight:400;line-height:1.05;white-space:nowrap;display:block}.bk small{font-size:11px;color:var(--muted)}
 .bk.alle{grid-column:span 4;grid-row:span 2;border:0;border-image:none;border-radius:14px;background:var(--ink);filter:drop-shadow(0 4px 6px rgba(31,53,80,.3));display:flex;align-items:center;gap:16px;padding:0 20px}
 .bk.alle::before{content:"";position:absolute;inset:0;background:url(../bilder/muster/seigaiha.jpg) right center/120px;opacity:.22;mix-blend-mode:screen;-webkit-mask:linear-gradient(90deg,transparent 40%,#000);mask:linear-gradient(90deg,transparent 40%,#000)}
 .bk.alle>*{position:relative}.bk.alle .kk{font:500 34px "Noto Serif JP",serif;color:var(--hanko)}.bk.alle div{flex:1}
 .bk.alle b{color:#F4EEE1;font-size:26px}.bk.alle small{color:rgba(244,238,225,.7);letter-spacing:.14em}.bk.alle .pf{color:#F4EEE1;font-size:24px}
-.bk.gross{grid-column:span 2;grid-row:span 4;padding:7px 7px 3px;display:flex;flex-direction:column;justify-content:space-between}
+.bk.gross{grid-column:span 2;grid-row:span 4;padding:9px 9px 5px calc(clamp(13px,3.6vw,17px) + 12px);display:flex;flex-direction:column;justify-content:space-between}
 .bk.gross b{font-size:clamp(19px,5.6vw,23px)}.bk.gross img{align-self:flex-end;width:74%;max-height:60%;object-fit:contain}
-.bk.breit{grid-column:span 2;grid-row:span 2;display:flex;align-items:center;justify-content:space-between;padding:0 4px 0 8px}.bk.breit b{font-size:19px}
+.bk.breit{grid-column:span 2;grid-row:span 2;display:flex;align-items:center;justify-content:space-between;padding:0 6px 0 calc(clamp(13px,3.6vw,17px) + 12px)}.bk.breit b{font-size:19px}
 .bk.breit img{height:88%;width:auto;max-width:46%;object-fit:contain}
-.bk.klein{grid-row:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0}
+.bk.klein{grid-row:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 2px 0 clamp(13px,3.6vw,17px)}
 .bk.klein img{height:50%;width:auto;max-width:76%;object-fit:contain}.bk.klein b{font-size:clamp(11.5px,3.3vw,13.5px);letter-spacing:-.01em}.bk.klein small{font-size:10px}
-.bk.klein.lang b{font-size:clamp(10.5px,3vw,12.5px);letter-spacing:-.02em}
+.bk.klein.lang b{font-size:clamp(9.5px,2.7vw,11.5px);letter-spacing:-.03em}
 .bk .kk{font:500 18px "Noto Serif JP",serif;color:var(--hanko)}
 .lbl.kat{color:var(--hanko)}
 /* Seitenmuster: Seigaiha auf Start, Kategorie-Muster auf Unterseiten, blendet von unten ein */
