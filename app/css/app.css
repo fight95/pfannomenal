@@ -379,7 +379,9 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 .hashira span{writing-mode:vertical-rl;font:500 20px/1.1 "Noto Serif JP",serif;color:var(--hanko);letter-spacing:.15em}
 .drucke{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
 .druck{display:block;text-align:center;text-decoration:none;color:var(--ink);min-width:0}
-.druck .bild{display:block;padding:0;background:#FDFBF6;background-clip:padding-box;border:5px solid transparent;border-image:url(../bilder/heft/rahmen-bild.png) 13 stretch;filter:drop-shadow(0 3px 5px rgba(60,40,20,.14))}
+/* Foto läuft bis unter die gemalte Linie, der Rahmen liegt obendrauf → keine harte Kante */
+.druck .bild{display:block;position:relative;padding:1.5px;filter:drop-shadow(0 3px 5px rgba(60,40,20,.14))}
+.druck .bild::after{content:"";position:absolute;inset:0;border:6px solid transparent;border-image:url(../bilder/heft/rahmen-bild.png) 13 stretch;pointer-events:none}
 .druck .bild img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
 .druck b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-family:var(--fh);font-weight:var(--fhw);font-size:15px;line-height:1.22;min-height:2.44em;margin:6px 2px 2px;text-wrap:balance;hyphens:manual}
 .druck small{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--hanko)}
