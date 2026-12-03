@@ -92,7 +92,7 @@
   },
   {
    "id": "belag",
-   "titel": "Sugo & Napoletana",
+   "titel": "Tomatensugo",
    "kurz": "Rezepte",
    "abschnitte": [
     {
@@ -117,27 +117,6 @@
         "Tomaten und Basilikumstiele zugeben, offen 1 Stunde kochen. Dann den Sugo durch ein Sieb streichen und noch etwas einkochen lassen. Mit Salz, Pfeffer und 1 Prise Zucker abschmecken. Mit dem Basilikum verfeinern.",
         "Streichen Sie den Sugo auf den Teigboden und verteilen Sie darauf diverse Zutaten in beliebigen Kombinationen."
        ]
-      },
-      {
-       "titel": "Pizza Napoletana",
-       "zeit": "ca. 1 Stunde 40 Minuten",
-       "zutaten": [
-        "1 Grundrezept Pizzateig (2 Fladen)",
-        "Fett für die Bleche",
-        "800 g geschälte Tomaten",
-        "250 g Mozzarella",
-        "nach Belieben Sardellen, Kapern und Oliven",
-        "Salz",
-        "Pfeffer",
-        "Basilikumblätter",
-        "ca. 10 EL Olivenöl"
-       ],
-       "schritte": [
-        "Für Pizza Napoletana zwei Teigfladen auf gefettete Bleche geben. Die geschälten Tomaten grob zerkleinern. Die Teigböden damit belegen, dabei einen Rand frei lassen.",
-        "Den Mozzarella in Scheiben schneiden und auf den Tomaten verteilen. Nach Belieben Sardellen, Kapern und Oliven auf den Pizzen verteilen. Den Pizzabelag mit Salz und Pfeffer würzen und mit Basilikumblättern bestreuen.",
-        "Den Teig vor dem Backen noch 10 bis 15 Minuten gehen lassen. Über jeden Fladen etwa 5 EL Olivenöl träufeln. Im vorgeheizten Backofen (untere Schiene) bei 200 °C etwa 20 Minuten backen."
-       ],
-       "bild": "bilder/dojo/pizza/rezept-napoletana.jpg"
       }
      ]
     }
