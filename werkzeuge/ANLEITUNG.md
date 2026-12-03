@@ -10,7 +10,7 @@
 {
   "id": "kleinbuchstaben-mit-bindestrich",
   "titel": "…", "untertitel": "…",
-  "kategorie": "Hauptgerichte | Beilagen | Suppen | Salate | Saucen | Backen | Desserts | Frühstück | Pizza | Getränke | Grundrezepte",
+  "kategorie": "Hauptgerichte | Beilagen | Suppen | Salate | Saucen | Brot | Backen | Desserts | Frühstück | Getränke | Gewürze",
   "tags": ["…"],
   "quelle": { "name": "chefkoch.de (autor)", "url": "…", "bewertung": "4,8 / 5 (2427)" },
   "portionen": 4,

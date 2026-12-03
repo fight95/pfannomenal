@@ -135,7 +135,9 @@ function vStart() {
   kachelnEinpassen(); document.fonts?.ready.then(kachelnEinpassen);
 }
 // Kategorien in Bento-Reihenfolge (meiste Rezepte zuerst); der Stoffrücken je Kategorie folgt dieser Reihenfolge
-const katsBento = () => { const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length; return kats().sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)); };
+// Pizza gibt es nur noch als Handwerk-Buch, nicht als Kategorie-Heft
+const NUR_BUCH = ['Pizza'];
+const katsBento = () => { const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length; return kats().filter(k => !NUR_BUCH.includes(k)).sort((a, b) => anz(b) - anz(a) || (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)); };
 const kanjiZahl = n => { const z = '〇一二三四五六七八九'; if (n < 10) return z[n]; const t = Math.floor(n / 10), e = n % 10; return (t > 1 ? z[t] : '') + '十' + (e ? z[e] : ''); };
 // Kategorie-Bento (4 Spalten): oben „Alle Rezepte“, darunter je mehr Rezepte desto größer die Kachel (ab 10 groß, ab 4 breit)
 const bentoTyp = n => n >= 10 ? 'gross' : n >= 4 ? 'breit' : 'klein';

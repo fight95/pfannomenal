@@ -1,5 +1,5 @@
 {
- "version": "20261203-170259",
+ "version": "20261203-171002",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -3454,7 +3454,7 @@
    "id": "nudelteig-grundrezept",
    "titel": "Nudelteig (Grundrezept)",
    "untertitel": "Klassischer Eiernudelteig für Tagliatelle, Pappardelle, Lasagne und alle geschnittenen Nudeln",
-   "kategorie": "Grundrezepte",
+   "kategorie": "Beilagen",
    "tags": [
     "Nudeln",
     "Pasta",
@@ -3752,7 +3752,7 @@
   {
    "id": "omas-tortenboden",
    "titel": "Omas Tortenboden (Biskuit)",
-   "kategorie": "Grundrezepte",
+   "kategorie": "Backen",
    "tags": [
     "Biskuit",
     "Torte",
@@ -4883,7 +4883,7 @@
    "id": "ramen-nudeln-fleischwolf",
    "titel": "Ramen-Nudeln aus dem Fleischwolf",
    "untertitel": "Dicke, bissfeste Ramen-Nudeln mit gebackenem Natron, einfach durch die Lochscheibe gedrückt",
-   "kategorie": "Grundrezepte",
+   "kategorie": "Suppen",
    "tags": [
     "Ramen",
     "Nudeln",
@@ -6005,7 +6005,7 @@
   {
    "id": "sauerteig-fuettern",
    "titel": "Sauerteig füttern",
-   "kategorie": "Grundrezepte",
+   "kategorie": "Brot",
    "tags": [
     "Sauerteig",
     "Grundrezept"
@@ -6571,7 +6571,7 @@
    "id": "spaetzleteig-grundrezept",
    "titel": "Spätzleteig (Grundrezept)",
    "untertitel": "Eierreicher Teig für geschabte, gepresste oder gehobelte Spätzle",
-   "kategorie": "Grundrezepte",
+   "kategorie": "Beilagen",
    "tags": [
     "Spätzle",
     "Knöpfle",
