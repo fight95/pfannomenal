@@ -1,0 +1,97 @@
+{
+  "id": "weizenbrot-ueber-nacht",
+  "titel": "Einfaches Weizenbrot über Nacht",
+  "untertitel": "Ohne Kneten, mit Dehnen und Falten",
+  "kategorie": "Brot",
+  "tags": [
+    "Weißbrot",
+    "Hefe",
+    "Über Nacht"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 50,
+    "gesamt": 960
+  },
+  "schwierigkeit": "einfach",
+  "ergibt": "1 Laib à ca. 1150 g.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 585,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 812 (oder 1050)"
+    },
+    {
+      "menge": 65,
+      "einheit": "g",
+      "name": "Weizenvollkornmehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 455,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "ca. 35 °C"
+    },
+    {
+      "menge": 13,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 13,
+      "einheit": "ml",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 13,
+      "einheit": "g",
+      "name": "Honig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 6.5,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles in einer Schüssel nur so lange vermischen, bis kein trockenes Mehl mehr zu sehen ist. Teigtemperatur etwa 26 °C."
+    },
+    {
+      "text": "2 Stunden bei Raumtemperatur gehen lassen und dabei nach 30, 60 und 90 Minuten dehnen und falten: Teig an einer Seite hochziehen und zur Mitte legen, rundherum.",
+      "timer_min": 120
+    },
+    {
+      "text": "Abgedeckt 10–14 Stunden in den Kühlschrank (ca. 5 °C) stellen.",
+      "timer_min": 600
+    },
+    {
+      "text": "Auf die bemehlte Fläche geben, behutsam länglich formen und mit dem Schluss nach unten im Gärkörbchen gehen lassen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Mit dem Schluss nach oben auf Backpapier stürzen und bei 250 °C einschießen. Dampf geben, auf 210 °C reduzieren, nach 20 Minuten Dampf ablassen. Insgesamt 50 Minuten backen.",
+      "timer_min": 50
+    }
+  ],
+  "tipps": [
+    "Der Schluss oben reißt im Ofen von selbst auf, ein Einschneiden ist nicht nötig.",
+    "Die lange kalte Gare macht das Aroma: Die Hefe arbeitet langsam und der Teig entwickelt Geschmack und Bekömmlichkeit."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

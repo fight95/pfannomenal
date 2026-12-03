@@ -1,5 +1,5 @@
 {
- "version": "20261203-171002",
+ "version": "20261203-180910",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -713,6 +713,117 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "dinkelbrot-ueber-nacht",
+   "titel": "Dinkelbrot über Nacht",
+   "untertitel": "Mit Röstbrot für mehr Aroma",
+   "kategorie": "Brot",
+   "tags": [
+    "Dinkel",
+    "Über Nacht",
+    "Altbrot"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 25,
+    "kochen": 45,
+    "gesamt": 1050
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "1 Laib à ca. 750 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 265,
+     "einheit": "g",
+     "name": "Dinkelmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 1050"
+    },
+    {
+     "menge": 70,
+     "einheit": "g",
+     "name": "Dinkelvollkornmehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 335,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 28 °C"
+    },
+    {
+     "menge": 35,
+     "einheit": "g",
+     "name": "altes Brot",
+     "abteilung": "Brot & Backwaren",
+     "hinweis": "geröstet und fein gemahlen"
+    },
+    {
+     "menge": 7,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 35,
+     "einheit": "g",
+     "name": "Anstellgut",
+     "abteilung": "Kühlregal",
+     "hinweis": "Roggensauerteig, gern älter"
+    },
+    {
+     "menge": 3.5,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Acerolapulver",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "1 Messerspitze, optional"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten zu einem Teig vermischen, Teigtemperatur etwa 27 °C."
+    },
+    {
+     "text": "1½ Stunden warm gehen lassen, dabei nach 30, 60 und 90 Minuten dehnen und falten.",
+     "timer_min": 90
+    },
+    {
+     "text": "Abgedeckt 12 Stunden im Kühlschrank reifen lassen.",
+     "timer_min": 720
+    },
+    {
+     "text": "Auf eine kräftig bemehlte Fläche stürzen, rund einschlagen und mit dem Schluss nach unten ins Gärkörbchen legen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Minuten Dampf ablassen und insgesamt 45 Minuten backen.",
+     "timer_min": 45
+    }
+   ],
+   "tipps": [
+    "Geröstetes, gemahlenes Altbrot bringt Röstaroma in die Krume und bindet Wasser, so bleibt Dinkelbrot länger saftig.",
+    "Dinkel ist empfindlicher als Weizen: lieber zu kurz als zu lang kneten.",
+    "Etwas Vitamin C (Acerola) stärkt das Klebergerüst des Dinkels."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/dinkelbrot-ueber-nacht.jpg",
+   "thumb": "bilder/rezepte/dinkelbrot-ueber-nacht.thumb.jpg",
+   "kcal": 1390,
+   "kcal_basis": "gesamt"
+  },
+  {
    "id": "einfache-kekse",
    "titel": "Einfache Kekse",
    "kategorie": "Backen",
@@ -795,6 +906,127 @@
    "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg",
    "kcal": 30,
    "kcal_basis": "Keks"
+  },
+  {
+   "id": "einfaches-ciabatta",
+   "titel": "Einfaches Ciabatta",
+   "untertitel": "Mit Poolish und großen Poren",
+   "kategorie": "Brot",
+   "tags": [
+    "Weißbrot",
+    "Vorteig",
+    "Italienisch"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 25,
+    "gesamt": 930
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "3 Ciabatta à ca. 350 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 175,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 550",
+     "gruppe": "Vorteig (Poolish)"
+    },
+    {
+     "menge": 175,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "kalt",
+     "gruppe": "Vorteig (Poolish)"
+    },
+    {
+     "menge": 0.2,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal",
+     "hinweis": "ein erbsengroßes Krümelchen",
+     "gruppe": "Vorteig (Poolish)"
+    },
+    {
+     "menge": 410,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 550",
+     "gruppe": "Hauptteig"
+    },
+    {
+     "menge": 260,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "gruppe": "Hauptteig"
+    },
+    {
+     "menge": 12,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Hauptteig"
+    },
+    {
+     "menge": 12,
+     "einheit": "ml",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Hauptteig"
+    },
+    {
+     "menge": 6,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal",
+     "gruppe": "Hauptteig"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Für den Vorteig alles verrühren und abgedeckt 12 Stunden bei Raumtemperatur stehen lassen.",
+     "timer_min": 720
+    },
+    {
+     "text": "Mit den übrigen Zutaten kneten, bis der Teig den Fenstertest besteht. Teigtemperatur etwa 26 °C."
+    },
+    {
+     "text": "1½ Stunden gehen lassen, nach 30 Minuten einmal dehnen und falten.",
+     "timer_min": 90
+    },
+    {
+     "text": "Auf eine kräftig bemehlte Fläche gleiten lassen, ohne zu formen in 3 Stücke à ca. 350 g schneiden und auf ein bemehltes Tuch legen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Mit den Fingerspitzen bis zur halben Teighöhe Mulden eindrücken, aber das Gas nicht herausdrücken. Weitere 30 Minuten gehen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Umgedreht auf Backpapier legen, bei 270 °C mit Dampf einschießen, nach 5 Minuten auf 230 °C reduzieren, nach 10 Minuten Dampf ablassen. Insgesamt 25 Minuten backen.",
+     "timer_min": 25
+    }
+   ],
+   "tipps": [
+    "Der Teig wird nicht geformt. Jedes Zusammenschlagen würde die großen Blasen zerstören.",
+    "Der winzige Hefeanteil im Vorteig reicht völlig. Lange Zeit statt viel Hefe ergibt das typische Aroma."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/einfaches-ciabatta.jpg",
+   "thumb": "bilder/rezepte/einfaches-ciabatta.thumb.jpg",
+   "kcal": 2160,
+   "kcal_basis": "gesamt"
   },
   {
    "id": "fladenbrot",
@@ -1070,6 +1302,119 @@
    "thumb": "bilder/rezepte/fried-rice.thumb.jpg",
    "kcal": 520,
    "kcal_basis": "Portion"
+  },
+  {
+   "id": "fruehstuecks-broetchen",
+   "titel": "Frühstücks-Brötchen",
+   "untertitel": "Am Vorabend kneten, morgens backen",
+   "kategorie": "Brot",
+   "tags": [
+    "Brötchen",
+    "Über Nacht",
+    "Hefe"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 20,
+    "gesamt": 780
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "Ca. 9 Brötchen à 90 g.",
+   "stueck": [
+    9,
+    "Brötchen"
+   ],
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 355,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 550"
+    },
+    {
+     "menge": 95,
+     "einheit": "g",
+     "name": "Dinkelmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 630"
+    },
+    {
+     "menge": 25,
+     "einheit": "g",
+     "name": "Roggenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 997"
+    },
+    {
+     "menge": 305,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "kühl, ca. 18 °C"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 14,
+     "einheit": "ml",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2.5,
+     "einheit": "g",
+     "name": "Backmalz",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "aktiv, flüssig oder Pulver"
+    },
+    {
+     "menge": 4,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles kneten, bis der Teig den Fenstertest besteht. Teigtemperatur etwa 26 °C."
+    },
+    {
+     "text": "Abgedeckt 10–12 Stunden in den Kühlschrank stellen.",
+     "timer_min": 600
+    },
+    {
+     "text": "Morgens auf die bemehlte Fläche geben, sanft dehnen und zu einem Rechteck falten. Rechtecke à ca. 90 g abstechen."
+    },
+    {
+     "text": "Mit der Oberseite nach unten auf ein bemehltes Tuch legen und gehen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Umdrehen, mit einem Sägemesser tief schräg einschneiden und bei 250 °C mit Dampf einschießen. Auf 230 °C reduzieren, nach 10 Minuten Dampf ablassen, insgesamt 20 Minuten backen.",
+     "timer_min": 20
+    }
+   ],
+   "tipps": [
+    "Ein Sägemesser schneidet den weichen Teig sauberer als eine Klinge.",
+    "Das Backmalz sorgt für eine schöne Bräune und eine knusprige, rösche Kruste."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/fruehstuecks-broetchen.jpg",
+   "thumb": "bilder/rezepte/fruehstuecks-broetchen.thumb.jpg",
+   "kcal": 200,
+   "kcal_basis": "Brötchen"
   },
   {
    "id": "gebratene-nudeln",
@@ -5906,6 +6251,85 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "sauerteig-ansetzen",
+   "titel": "Roggensauerteig ansetzen",
+   "untertitel": "In 5 Stufen zum eigenen Anstellgut",
+   "kategorie": "Brot",
+   "tags": [
+    "Sauerteig",
+    "Grundrezept"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "gesamt": 4320
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "Ca. 100 g junges Anstellgut für den Kühlschrank.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Roggenvollkornmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "verteilt auf alle Stufen"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "40–45 °C warm"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Stufe 1: 50 g Roggenvollkornmehl mit 50–60 g Wasser (40 °C) verrühren. Abgedeckt bei 28–30 °C stehen lassen, bis sich Bläschen zeigen. Das dauert 24 bis 36 Stunden.",
+     "timer_min": 1440
+    },
+    {
+     "text": "Stufe 2: 100 g davon mit 50 g Mehl und 50–60 g warmem Wasser verrühren. Warten, bis sich die Masse verdoppelt hat (8–24 Stunden).",
+     "timer_min": 480
+    },
+    {
+     "text": "Stufe 3: 200 g davon wieder mit 50 g Mehl und 50–60 g Wasser auffrischen. Diese Stufe so oft wiederholen, bis der Teig sich in 2–12 Stunden verdoppelt und angenehm säuerlich riecht."
+    },
+    {
+     "text": "Stufe 4: Nur 10–50 g in ein frisches Glas geben und mit 50 g Mehl und 50–60 g Wasser verrühren. Verdoppeln lassen (3–12 Stunden).",
+     "timer_min": 180
+    },
+    {
+     "text": "Stufe 5: 5–10 g mit 50 g Mehl und 50–60 g Wasser verrühren. Sobald das Volumen um 50–70 % gewachsen ist, verschlossen in den Kühlschrank (3–5 °C) stellen."
+    }
+   ],
+   "tipps": [
+    "Nach 1–2 Tagen kann scheinbar gar nichts mehr passieren. Das ist normal, die Mikroben stellen sich gerade um. Erst wenn sich 72 Stunden lang nichts tut, neu anfangen.",
+    "Erwachsen ist der Sauerteig, wenn sich 5 g Anstellgut mit 50 g Mehl und 50 g Wasser bei 30 °C in 6–8 Stunden verdoppeln.",
+    "Wer nicht so lange warten will, gibt den ersten Broten noch 0,3–0,5 % Hefe (bezogen aufs Mehl) als Starthilfe dazu.",
+    "Ein zu junger Sauerteig macht klitschige, flache Brote. Geduld lohnt sich."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Pflege",
+     "name": "Sauerteig füttern",
+     "id": "sauerteig-fuettern"
+    },
+    {
+     "typ": "Verwendung",
+     "name": "Schlichtes Roggenbrot",
+     "id": "schlichtes-roggenbrot"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "ohne_kcal": true,
+   "bild": "bilder/rezepte/sauerteig-ansetzen.jpg",
+   "thumb": "bilder/rezepte/sauerteig-ansetzen.thumb.jpg"
+  },
+  {
    "id": "sauerteig-broetchen",
    "titel": "Sauerteig-Brötchen",
    "kategorie": "Brot",
@@ -6061,6 +6485,233 @@
    "ohne_kcal": true,
    "bild": "bilder/rezepte/sauerteig-fuettern.jpg",
    "thumb": "bilder/rezepte/sauerteig-fuettern.thumb.jpg"
+  },
+  {
+   "id": "schlichtes-roggenbrot",
+   "titel": "Schlichtes Roggenbrot",
+   "untertitel": "Reines Roggenvollkorn mit Sauerteig",
+   "kategorie": "Brot",
+   "tags": [
+    "Roggen",
+    "Sauerteig",
+    "Vollkorn"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 60,
+    "gesamt": 990
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "1 Laib à ca. 1150 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 180,
+     "einheit": "g",
+     "name": "Roggenvollkornmehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Sauerteig"
+    },
+    {
+     "menge": 210,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 50 °C",
+     "gruppe": "Sauerteig"
+    },
+    {
+     "menge": 36,
+     "einheit": "g",
+     "name": "Anstellgut",
+     "abteilung": "Kühlregal",
+     "hinweis": "Roggensauerteig aus dem Kühlschrank",
+     "gruppe": "Sauerteig"
+    },
+    {
+     "menge": 3.6,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Sauerteig"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "name": "Roggenvollkornmehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Hauptteig"
+    },
+    {
+     "menge": 310,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 55 °C",
+     "gruppe": "Hauptteig"
+    },
+    {
+     "menge": 8.4,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Hauptteig"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Für den Sauerteig alles verrühren und abgedeckt 12 Stunden bei etwa 20 °C reifen lassen.",
+     "timer_min": 720
+    },
+    {
+     "text": "Den reifen Sauerteig mit Mehl, heißem Wasser und Salz nur gut vermischen, nicht kneten. Der Teig sollte etwa 31 °C warm sein."
+    },
+    {
+     "text": "Eine Stunde ruhen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Mit nassen Händen rund formen und mit dem Schluss nach unten in ein bemehltes Gärkörbchen legen.",
+     "timer_min": 90
+    },
+    {
+     "text": "Auf Backpapier stürzen, bei 250 °C einschießen, Dampf geben und auf 210 °C reduzieren. Nach 20 Minuten Dampf ablassen und insgesamt 1 Stunde backen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Das Brot vor dem Anschneiden mindestens einen Tag ruhen lassen."
+    }
+   ],
+   "tipps": [
+    "Roggenteige werden nur gemischt, nie lange geknetet. Sie haben kein Klebergerüst, das man aufbauen könnte.",
+    "Glänzende Kruste: Körbchen mit Stärke ausstreuen, Schluss nach oben, vor dem Backen heiß abstreichen, kräftig bedampfen, schon nach 3–4 Minuten den Dampf nach und nach ablassen und nach dem Backen noch einmal abstreichen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Vorbereitung",
+     "name": "Roggensauerteig ansetzen",
+     "id": "sauerteig-ansetzen"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/schlichtes-roggenbrot.jpg",
+   "thumb": "bilder/rezepte/schlichtes-roggenbrot.thumb.jpg",
+   "kcal": 2110,
+   "kcal_basis": "gesamt"
+  },
+  {
+   "id": "schnelles-dinkelvollkornbrot",
+   "titel": "Schnelles Dinkelvollkornbrot",
+   "untertitel": "Mit Joghurt und gerösteten Sonnenblumenkernen",
+   "kategorie": "Brot",
+   "tags": [
+    "Dinkel",
+    "Vollkorn",
+    "Hefe",
+    "Schnell"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 45,
+    "gesamt": 240
+   },
+   "schwierigkeit": "einfach",
+   "ergibt": "2 Laibe à ca. 900 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 880,
+     "einheit": "g",
+     "name": "Dinkelvollkornmehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 390,
+     "einheit": "g",
+     "name": "Naturjoghurt",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 295,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 50 °C"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Roggenvollkornmehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Sonnenblumenkerne",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "geröstet"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Saaten",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "zum Ausstreuen der Körbchen"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Dinkelvollkornmehl, Joghurt und heißes Wasser verrühren und eine Stunde quellen lassen (Autolyse).",
+     "timer_min": 60
+    },
+    {
+     "text": "Salz, Hefe, Roggenvollkornmehl und die gerösteten Kerne dazugeben und kurz zu einem Teig verarbeiten. Teigtemperatur etwa 26 °C."
+    },
+    {
+     "text": "1½ Stunden warm gehen lassen, nach 30 und 60 Minuten dehnen und falten.",
+     "timer_min": 90
+    },
+    {
+     "text": "Halbieren, länglich formen und mit einem Rollholz quer mehrere Rillen und einmal längs eindrücken. In mit Saaten ausgestreute Körbchen legen.",
+     "timer_min": 45
+    },
+    {
+     "text": "Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Minuten Dampf ablassen. Insgesamt 45 Minuten backen.",
+     "timer_min": 45
+    }
+   ],
+   "tipps": [
+    "Die Autolyse mit heißem Wasser lässt das Vollkornmehl vorquellen. So wird der Teig geschmeidig und das Brot saftig, ohne lange Teigführung.",
+    "Kerne vorher trocken in der Pfanne rösten: Das Aroma wird deutlich nussiger."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/schnelles-dinkelvollkornbrot.jpg",
+   "thumb": "bilder/rezepte/schnelles-dinkelvollkornbrot.thumb.jpg",
+   "kcal": 4310,
+   "kcal_basis": "gesamt"
   },
   {
    "id": "schoko-tassenkuchen",
@@ -6566,6 +7217,132 @@
    "thumb": "bilder/rezepte/senf-honig-dressing.thumb.jpg",
    "kcal": 150,
    "kcal_basis": "Portion"
+  },
+  {
+   "id": "sonntags-mischbrot",
+   "titel": "Sonntags-Mischbrot",
+   "untertitel": "Weizen, Dinkel und Roggen",
+   "kategorie": "Brot",
+   "tags": [
+    "Mischbrot",
+    "Sauerteig",
+    "Hefe"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 70,
+    "gesamt": 260
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "1 großer Laib à ca. 2 kg.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 315,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 550"
+    },
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "Dinkelmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 1050"
+    },
+    {
+     "menge": 225,
+     "einheit": "g",
+     "name": "Dinkelvollkornmehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 115,
+     "einheit": "g",
+     "name": "Roggenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 1150"
+    },
+    {
+     "menge": 115,
+     "einheit": "g",
+     "name": "Schwarzroggenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "oder Roggenvollkornmehl"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 1050"
+    },
+    {
+     "menge": 770,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 30 °C"
+    },
+    {
+     "menge": 23,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 11,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 115,
+     "einheit": "g",
+     "name": "Anstellgut",
+     "abteilung": "Kühlregal",
+     "hinweis": "Roggensauerteig, gern älter"
+    },
+    {
+     "menge": 11,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles kneten, bis der Teig glatt ist. Teigtemperatur etwa 26 °C."
+    },
+    {
+     "text": "2 Stunden gehen lassen, nach 30 und 60 Minuten dehnen und falten.",
+     "timer_min": 120
+    },
+    {
+     "text": "Länglich einschlagen und dabei etwas Roggenmehl in den Schluss streuen, damit er beim Backen schön aufreißt. Mit dem Schluss nach unten ins Gärkörbchen legen.",
+     "timer_min": 50
+    },
+    {
+     "text": "Schluss oben auf Backpapier stürzen, bei 250 °C mit Dampf einschießen, auf 200 °C reduzieren, nach 20 Minuten Dampf ablassen und insgesamt 70 Minuten backen.",
+     "timer_min": 70
+    }
+   ],
+   "tipps": [
+    "Das Mehl im Schluss verhindert, dass er wieder zusammenklebt. So entsteht ein rustikaler, natürlicher Riss.",
+    "Älteres Anstellgut direkt aus dem Kühlschrank bringt hier vor allem Geschmack, die Hefe übernimmt die Lockerung."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/sonntags-mischbrot.jpg",
+   "thumb": "bilder/rezepte/sonntags-mischbrot.thumb.jpg",
+   "kcal": 4130,
+   "kcal_basis": "gesamt"
   },
   {
    "id": "spaetzleteig-grundrezept",
@@ -7425,6 +8202,217 @@
    "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg",
    "kcal": 460,
    "kcal_basis": "Waffel"
+  },
+  {
+   "id": "weisser-laib",
+   "titel": "Weißer Laib mit Joghurt",
+   "untertitel": "Weiches, glänzendes Weißbrot",
+   "kategorie": "Brot",
+   "tags": [
+    "Weißbrot",
+    "Hefe"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 25,
+    "kochen": 40,
+    "gesamt": 270
+   },
+   "schwierigkeit": "normal",
+   "ergibt": "2 Laibe à ca. 850 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 1010,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 550"
+    },
+    {
+     "menge": 405,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 35 °C"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Naturjoghurt",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 30,
+     "einheit": "ml",
+     "name": "Sonnenblumenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Kartoffelstärke",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "für das Gärkörbchen"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alle Zutaten mischen und so lange kneten, bis sich der Teig hauchdünn ausziehen lässt (Fenstertest). Die Teigtemperatur sollte bei etwa 26 °C liegen."
+    },
+    {
+     "text": "Den Teig abgedeckt bei Raumtemperatur ruhen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Halbieren, jede Hälfte straff länglich formen und mit dem Schluss nach oben in ein mit Kartoffelstärke ausgestreutes Gärkörbchen legen. Gehen lassen.",
+     "timer_min": 135
+    },
+    {
+     "text": "Den Ofen mit Backstein rechtzeitig auf 250 °C Ober-/Unterhitze vorheizen. Laibe auf Backpapier stürzen, mit Wasser besprühen und einschießen."
+    },
+    {
+     "text": "Sofort Dampf geben und auf 200 °C herunterschalten. Nach 20 Minuten den Dampf ablassen und insgesamt 35–40 Minuten backen.",
+     "timer_min": 40
+    },
+    {
+     "text": "Das heiße Brot direkt nach dem Backen nochmals mit Wasser besprühen, dann auskühlen lassen."
+    }
+   ],
+   "tipps": [
+    "Glanz entsteht aus drei Dingen: vor dem Backen besprühen, kräftig bedampfen und direkt nach dem Backen noch einmal besprühen.",
+    "Mit Dinkel statt Weizen: 5 % des Mehls als Mehlkochstück vorbereiten oder 1–2 % Flohsamenschalen zugeben, damit die Krume saftig bleibt.",
+    "Trockenhefe statt Frischhefe: ein Drittel der Menge nehmen."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/weisser-laib.jpg",
+   "thumb": "bilder/rezepte/weisser-laib.thumb.jpg",
+   "kcal": 4020,
+   "kcal_basis": "gesamt"
+  },
+  {
+   "id": "weizenbrot-ueber-nacht",
+   "titel": "Einfaches Weizenbrot über Nacht",
+   "untertitel": "Ohne Kneten, mit Dehnen und Falten",
+   "kategorie": "Brot",
+   "tags": [
+    "Weißbrot",
+    "Hefe",
+    "Über Nacht"
+   ],
+   "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+   },
+   "portionen": 1,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 50,
+    "gesamt": 960
+   },
+   "schwierigkeit": "einfach",
+   "ergibt": "1 Laib à ca. 1150 g.",
+   "skala": "faktor",
+   "zutaten": [
+    {
+     "menge": 585,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Type 812 (oder 1050)"
+    },
+    {
+     "menge": 65,
+     "einheit": "g",
+     "name": "Weizenvollkornmehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 455,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "ca. 35 °C"
+    },
+    {
+     "menge": 13,
+     "einheit": "g",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 13,
+     "einheit": "ml",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 13,
+     "einheit": "g",
+     "name": "Honig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 6.5,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Alles in einer Schüssel nur so lange vermischen, bis kein trockenes Mehl mehr zu sehen ist. Teigtemperatur etwa 26 °C."
+    },
+    {
+     "text": "2 Stunden bei Raumtemperatur gehen lassen und dabei nach 30, 60 und 90 Minuten dehnen und falten: Teig an einer Seite hochziehen und zur Mitte legen, rundherum.",
+     "timer_min": 120
+    },
+    {
+     "text": "Abgedeckt 10–14 Stunden in den Kühlschrank (ca. 5 °C) stellen.",
+     "timer_min": 600
+    },
+    {
+     "text": "Auf die bemehlte Fläche geben, behutsam länglich formen und mit dem Schluss nach unten im Gärkörbchen gehen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Mit dem Schluss nach oben auf Backpapier stürzen und bei 250 °C einschießen. Dampf geben, auf 210 °C reduzieren, nach 20 Minuten Dampf ablassen. Insgesamt 50 Minuten backen.",
+     "timer_min": 50
+    }
+   ],
+   "tipps": [
+    "Der Schluss oben reißt im Ofen von selbst auf, ein Einschneiden ist nicht nötig.",
+    "Die lange kalte Gare macht das Aroma: Die Hefe arbeitet langsam und der Teig entwickelt Geschmack und Bekömmlichkeit."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/weizenbrot-ueber-nacht.jpg",
+   "thumb": "bilder/rezepte/weizenbrot-ueber-nacht.thumb.jpg",
+   "kcal": 2440,
+   "kcal_basis": "gesamt"
   },
   {
    "id": "won-tans-mit-gefluegel",

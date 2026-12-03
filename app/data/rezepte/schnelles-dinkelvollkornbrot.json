@@ -1,0 +1,105 @@
+{
+  "id": "schnelles-dinkelvollkornbrot",
+  "titel": "Schnelles Dinkelvollkornbrot",
+  "untertitel": "Mit Joghurt und gerösteten Sonnenblumenkernen",
+  "kategorie": "Brot",
+  "tags": [
+    "Dinkel",
+    "Vollkorn",
+    "Hefe",
+    "Schnell"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 45,
+    "gesamt": 240
+  },
+  "schwierigkeit": "einfach",
+  "ergibt": "2 Laibe à ca. 900 g.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 880,
+      "einheit": "g",
+      "name": "Dinkelvollkornmehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 390,
+      "einheit": "g",
+      "name": "Naturjoghurt",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 295,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "ca. 50 °C"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Roggenvollkornmehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Sonnenblumenkerne",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "geröstet"
+    },
+    {
+      "menge": 20,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 15,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Saaten",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "zum Ausstreuen der Körbchen"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Dinkelvollkornmehl, Joghurt und heißes Wasser verrühren und eine Stunde quellen lassen (Autolyse).",
+      "timer_min": 60
+    },
+    {
+      "text": "Salz, Hefe, Roggenvollkornmehl und die gerösteten Kerne dazugeben und kurz zu einem Teig verarbeiten. Teigtemperatur etwa 26 °C."
+    },
+    {
+      "text": "1½ Stunden warm gehen lassen, nach 30 und 60 Minuten dehnen und falten.",
+      "timer_min": 90
+    },
+    {
+      "text": "Halbieren, länglich formen und mit einem Rollholz quer mehrere Rillen und einmal längs eindrücken. In mit Saaten ausgestreute Körbchen legen.",
+      "timer_min": 45
+    },
+    {
+      "text": "Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Minuten Dampf ablassen. Insgesamt 45 Minuten backen.",
+      "timer_min": 45
+    }
+  ],
+  "tipps": [
+    "Die Autolyse mit heißem Wasser lässt das Vollkornmehl vorquellen. So wird der Teig geschmeidig und das Brot saftig, ohne lange Teigführung.",
+    "Kerne vorher trocken in der Pfanne rösten: Das Aroma wird deutlich nussiger."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

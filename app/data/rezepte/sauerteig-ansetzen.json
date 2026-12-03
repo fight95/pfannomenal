@@ -1,0 +1,77 @@
+{
+  "id": "sauerteig-ansetzen",
+  "titel": "Roggensauerteig ansetzen",
+  "untertitel": "In 5 Stufen zum eigenen Anstellgut",
+  "kategorie": "Brot",
+  "tags": [
+    "Sauerteig",
+    "Grundrezept"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "gesamt": 4320
+  },
+  "schwierigkeit": "normal",
+  "ergibt": "Ca. 100 g junges Anstellgut für den Kühlschrank.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Roggenvollkornmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "verteilt auf alle Stufen"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "40–45 °C warm"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Stufe 1: 50 g Roggenvollkornmehl mit 50–60 g Wasser (40 °C) verrühren. Abgedeckt bei 28–30 °C stehen lassen, bis sich Bläschen zeigen. Das dauert 24 bis 36 Stunden.",
+      "timer_min": 1440
+    },
+    {
+      "text": "Stufe 2: 100 g davon mit 50 g Mehl und 50–60 g warmem Wasser verrühren. Warten, bis sich die Masse verdoppelt hat (8–24 Stunden).",
+      "timer_min": 480
+    },
+    {
+      "text": "Stufe 3: 200 g davon wieder mit 50 g Mehl und 50–60 g Wasser auffrischen. Diese Stufe so oft wiederholen, bis der Teig sich in 2–12 Stunden verdoppelt und angenehm säuerlich riecht."
+    },
+    {
+      "text": "Stufe 4: Nur 10–50 g in ein frisches Glas geben und mit 50 g Mehl und 50–60 g Wasser verrühren. Verdoppeln lassen (3–12 Stunden).",
+      "timer_min": 180
+    },
+    {
+      "text": "Stufe 5: 5–10 g mit 50 g Mehl und 50–60 g Wasser verrühren. Sobald das Volumen um 50–70 % gewachsen ist, verschlossen in den Kühlschrank (3–5 °C) stellen."
+    }
+  ],
+  "tipps": [
+    "Nach 1–2 Tagen kann scheinbar gar nichts mehr passieren. Das ist normal, die Mikroben stellen sich gerade um. Erst wenn sich 72 Stunden lang nichts tut, neu anfangen.",
+    "Erwachsen ist der Sauerteig, wenn sich 5 g Anstellgut mit 50 g Mehl und 50 g Wasser bei 30 °C in 6–8 Stunden verdoppeln.",
+    "Wer nicht so lange warten will, gibt den ersten Broten noch 0,3–0,5 % Hefe (bezogen aufs Mehl) als Starthilfe dazu.",
+    "Ein zu junger Sauerteig macht klitschige, flache Brote. Geduld lohnt sich."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Pflege",
+      "name": "Sauerteig füttern",
+      "id": "sauerteig-fuettern"
+    },
+    {
+      "typ": "Verwendung",
+      "name": "Schlichtes Roggenbrot",
+      "id": "schlichtes-roggenbrot"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "ohne_kcal": true
+}

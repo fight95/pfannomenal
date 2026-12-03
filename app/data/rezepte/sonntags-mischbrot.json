@@ -1,0 +1,122 @@
+{
+  "id": "sonntags-mischbrot",
+  "titel": "Sonntags-Mischbrot",
+  "untertitel": "Weizen, Dinkel und Roggen",
+  "kategorie": "Brot",
+  "tags": [
+    "Mischbrot",
+    "Sauerteig",
+    "Hefe"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 70,
+    "gesamt": 260
+  },
+  "schwierigkeit": "normal",
+  "ergibt": "1 großer Laib à ca. 2 kg.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 315,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 550"
+    },
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "Dinkelmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 1050"
+    },
+    {
+      "menge": 225,
+      "einheit": "g",
+      "name": "Dinkelvollkornmehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 115,
+      "einheit": "g",
+      "name": "Roggenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 1150"
+    },
+    {
+      "menge": 115,
+      "einheit": "g",
+      "name": "Schwarzroggenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "oder Roggenvollkornmehl"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 1050"
+    },
+    {
+      "menge": 770,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "ca. 30 °C"
+    },
+    {
+      "menge": 23,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 11,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 115,
+      "einheit": "g",
+      "name": "Anstellgut",
+      "abteilung": "Kühlregal",
+      "hinweis": "Roggensauerteig, gern älter"
+    },
+    {
+      "menge": 11,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles kneten, bis der Teig glatt ist. Teigtemperatur etwa 26 °C."
+    },
+    {
+      "text": "2 Stunden gehen lassen, nach 30 und 60 Minuten dehnen und falten.",
+      "timer_min": 120
+    },
+    {
+      "text": "Länglich einschlagen und dabei etwas Roggenmehl in den Schluss streuen, damit er beim Backen schön aufreißt. Mit dem Schluss nach unten ins Gärkörbchen legen.",
+      "timer_min": 50
+    },
+    {
+      "text": "Schluss oben auf Backpapier stürzen, bei 250 °C mit Dampf einschießen, auf 200 °C reduzieren, nach 20 Minuten Dampf ablassen und insgesamt 70 Minuten backen.",
+      "timer_min": 70
+    }
+  ],
+  "tipps": [
+    "Das Mehl im Schluss verhindert, dass er wieder zusammenklebt. So entsteht ein rustikaler, natürlicher Riss.",
+    "Älteres Anstellgut direkt aus dem Kühlschrank bringt hier vor allem Geschmack, die Hefe übernimmt die Lockerung."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

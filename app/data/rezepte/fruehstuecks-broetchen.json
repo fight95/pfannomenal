@@ -1,0 +1,109 @@
+{
+  "id": "fruehstuecks-broetchen",
+  "titel": "Frühstücks-Brötchen",
+  "untertitel": "Am Vorabend kneten, morgens backen",
+  "kategorie": "Brot",
+  "tags": [
+    "Brötchen",
+    "Über Nacht",
+    "Hefe"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 20,
+    "gesamt": 780
+  },
+  "schwierigkeit": "normal",
+  "ergibt": "Ca. 9 Brötchen à 90 g.",
+  "stueck": [
+    9,
+    "Brötchen"
+  ],
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 355,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 550"
+    },
+    {
+      "menge": 95,
+      "einheit": "g",
+      "name": "Dinkelmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 630"
+    },
+    {
+      "menge": 25,
+      "einheit": "g",
+      "name": "Roggenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 997"
+    },
+    {
+      "menge": 305,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "kühl, ca. 18 °C"
+    },
+    {
+      "menge": 10,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 14,
+      "einheit": "ml",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2.5,
+      "einheit": "g",
+      "name": "Backmalz",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "aktiv, flüssig oder Pulver"
+    },
+    {
+      "menge": 4,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alles kneten, bis der Teig den Fenstertest besteht. Teigtemperatur etwa 26 °C."
+    },
+    {
+      "text": "Abgedeckt 10–12 Stunden in den Kühlschrank stellen.",
+      "timer_min": 600
+    },
+    {
+      "text": "Morgens auf die bemehlte Fläche geben, sanft dehnen und zu einem Rechteck falten. Rechtecke à ca. 90 g abstechen."
+    },
+    {
+      "text": "Mit der Oberseite nach unten auf ein bemehltes Tuch legen und gehen lassen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Umdrehen, mit einem Sägemesser tief schräg einschneiden und bei 250 °C mit Dampf einschießen. Auf 230 °C reduzieren, nach 10 Minuten Dampf ablassen, insgesamt 20 Minuten backen.",
+      "timer_min": 20
+    }
+  ],
+  "tipps": [
+    "Ein Sägemesser schneidet den weichen Teig sauberer als eine Klinge.",
+    "Das Backmalz sorgt für eine schöne Bräune und eine knusprige, rösche Kruste."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

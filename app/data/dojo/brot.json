@@ -1,0 +1,490 @@
+{
+ "id": "brot",
+ "titel": "Brot",
+ "untertitel": "Teig, Gare, Kruste",
+ "kunst": "des Brotes",
+ "quelle": "Zusammengefasst nach dem Plötzblog von Lutz Geißler (ploetzblog.de), in eigenen Worten",
+ "einleitung": "Gutes Brot braucht nur Mehl, Wasser, Salz und Zeit. Den Unterschied machen Temperatur, Geduld und ein paar Handgriffe. Dieses Buch sammelt die Grundlagen, die wichtigsten Kniffe und Rezepte, mit denen ein Brot aus dem Haushaltsofen wie vom Bäcker wird.",
+ "kapitel": [
+  {
+   "id": "grundlagen",
+   "titel": "Die Grundlagen",
+   "kurz": "Wissen",
+   "abschnitte": [
+    {
+     "titel": "Alles wiegen",
+     "text": [
+      "Beim Brotbacken wird alles gewogen, auch Wasser und Milch. Für Hefe, Salz und Anstellgut lohnt sich eine Feinwaage, denn schon ein Gramm mehr oder weniger verändert die Gare spürbar.",
+      "Mehle nehmen unterschiedlich viel Wasser auf. Deshalb zuerst 5–10 % des Wassers zurückhalten und erst nachgießen, wenn der Teig es verträgt."
+     ]
+    },
+    {
+     "titel": "Temperatur ist eine Zutat",
+     "text": [
+      "Alle Zeiten in den Rezepten gelten nur für die angegebene Teigtemperatur. Wärmerer Teig reift schneller, kühlerer langsamer. Gesteuert wird die Temperatur über das Schüttwasser: Ist die Küche kalt, nimmt man wärmeres Wasser, im Sommer kälteres.",
+      "Die übrigen Zutaten sollten etwa Raumtemperatur haben (20 °C). Auch die Teigmenge spielt mit: Ein großer Teig hält die Wärme länger und reift schneller als ein kleiner."
+     ]
+    },
+    {
+     "titel": "Die Grundausstattung",
+     "text": [
+      "Mehr als eine große Schüssel, eine Küchen- und eine Feinwaage, ein Einstichthermometer und ein Gärkörbchen braucht es für den Anfang nicht. Ein Backstein oder Backstahl und ein Ofenthermometer machen den größten Unterschied bei der Kruste."
+     ]
+    },
+    {
+     "titel": "Die Fachwörter",
+     "tabelle": [
+      [
+       "Anstellgut",
+       "der Rest Sauerteig, mit dem man den nächsten ansetzt"
+      ],
+      [
+       "Vorteig",
+       "Teil des Mehls, der Stunden vorher mit wenig Hefe reift"
+      ],
+      [
+       "Autolyse",
+       "Mehl und Wasser quellen vor dem Kneten"
+      ],
+      [
+       "Stockgare",
+       "Gare des ganzen Teigs vor dem Formen"
+      ],
+      [
+       "Stückgare",
+       "Gare des geformten Laibs"
+      ],
+      [
+       "Schluss",
+       "die Naht, an der der Teig beim Formen zusammenkommt"
+      ],
+      [
+       "Einschießen",
+       "den Laib in den Ofen befördern"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauerteig",
+   "titel": "Der Sauerteig",
+   "kurz": "Ansetzen & Pflegen",
+   "abschnitte": [
+    {
+     "titel": "Warum Sauerteig?",
+     "text": [
+      "Sauerteig lockert, säuert und würzt. Für Roggenbrote ist er unverzichtbar, denn erst die Säure macht Roggenteig backfähig. In Weizen- und Dinkelbroten bringt schon ein kleiner Schuss älteres Anstellgut Tiefe in den Geschmack.",
+      "Gekaufte Trocken- oder Flüssigsauerteige können das nicht: Sie lockern nicht und schmecken flacher."
+     ]
+    },
+    {
+     "titel": "Ansetzen in fünf Stufen",
+     "text": [
+      "Roggenvollkornmehl und warmes Wasser werden über mehrere Tage immer wieder aufgefrischt, bis die Mischung sich zuverlässig verdoppelt und angenehm säuerlich riecht. Ein Stillstand nach 1–2 Tagen ist normal. Erst wenn sich 72 Stunden lang gar nichts tut, ist der Ansatz verloren."
+     ],
+     "rezepte": [
+      {
+       "titel": "Roggensauerteig ansetzen",
+       "zeit": "ca. 3 Tage",
+       "id": "sauerteig-ansetzen",
+       "zutaten": [
+        "250 g Roggenvollkornmehl (verteilt auf alle Stufen)",
+        "300 ml Wasser (40–45 °C warm)"
+       ],
+       "schritte": [
+        "Stufe 1: 50 g Roggenvollkornmehl mit 50–60 g Wasser (40 °C) verrühren. Abgedeckt bei 28–30 °C stehen lassen, bis sich Bläschen zeigen. Das dauert 24 bis 36 Stunden.",
+        "Stufe 2: 100 g davon mit 50 g Mehl und 50–60 g warmem Wasser verrühren. Warten, bis sich die Masse verdoppelt hat (8–24 Stunden).",
+        "Stufe 3: 200 g davon wieder mit 50 g Mehl und 50–60 g Wasser auffrischen. Diese Stufe so oft wiederholen, bis der Teig sich in 2–12 Stunden verdoppelt und angenehm säuerlich riecht.",
+        "Stufe 4: Nur 10–50 g in ein frisches Glas geben und mit 50 g Mehl und 50–60 g Wasser verrühren. Verdoppeln lassen (3–12 Stunden).",
+        "Stufe 5: 5–10 g mit 50 g Mehl und 50–60 g Wasser verrühren. Sobald das Volumen um 50–70 % gewachsen ist, verschlossen in den Kühlschrank (3–5 °C) stellen."
+       ],
+       "hinweis": "Ca. 100 g junges Anstellgut für den Kühlschrank."
+      }
+     ]
+    },
+    {
+     "titel": "Anstellgut pflegen",
+     "text": [
+      "Einmal pro Woche auffrischen, immer in einem sauberen Glas: 5–10 g altes Anstellgut mit 50 g Roggenmehl und 50 g warmem Wasser (ca. 45 °C) verrühren und 5–10 Stunden warm stehen lassen. Für den Kühlschrank reicht es, wenn das Volumen um die Hälfte gewachsen ist, zum Backen sollte es sich verdoppeln.",
+      "Nur wenig altes Anstellgut verwenden: Zu viel alte Säure bringt Fehlaromen.",
+      "Für den Sauerteig eines Brotes nimmt man das Anstellgut direkt kalt aus dem Kühlschrank."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teig",
+   "titel": "Der Teig",
+   "kurz": "Kneten & Falten",
+   "abschnitte": [
+    {
+     "titel": "Der Fenstertest",
+     "text": [
+      "Weizen- und Dinkelteig ist erst fertig geknetet, wenn sich ein Stück hauchdünn ausziehen lässt, ohne zu reißen, wie eine durchscheinende Haut. Ob sich der Teig von der Schüssel löst, sagt dagegen wenig.",
+      "Beim Kneten in der Maschine die Teigtemperatur im Blick behalten: Über 28 °C wird der Teig weich und schmierig. Dann lieber aufhören."
+     ]
+    },
+    {
+     "titel": "Roggen nur mischen",
+     "text": [
+      "Roggen hat kein Klebergerüst, das sich aufbauen ließe. Roggenteige werden deshalb nur gründlich vermischt, mit nassen Händen geformt und sind klebrig. Das ist richtig so."
+     ]
+    },
+    {
+     "titel": "Dehnen und Falten",
+     "text": [
+      "Statt lange zu kneten, kann man das Klebergerüst auch mit Zeit aufbauen: Während der Stockgare alle 30 Minuten den Teig rundherum an einer Seite hochziehen und zur Mitte falten. Das strafft den Teig, verteilt die Wärme und sorgt für eine offene, glänzende Krume."
+     ]
+    },
+    {
+     "titel": "Autolyse und Vorteig",
+     "text": [
+      "Bei der Autolyse quellen Mehl und Wasser 20–60 Minuten, bevor Salz und Hefe dazukommen. Der Teig wird dadurch schneller glatt und dehnbarer. Bei Vollkorn wirkt heißes Wasser zusätzlich: Die Schalen quellen besser und das Brot bleibt saftig.",
+      "Ein Vorteig wie Poolish (gleich viel Mehl und Wasser, eine Prise Hefe, 12 Stunden) bringt Aroma, das sonst nur sehr lange Teigführungen schaffen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gare",
+   "titel": "Die Gare",
+   "kurz": "Zeit & Kälte",
+   "abschnitte": [
+    {
+     "titel": "Stockgare und Stückgare",
+     "text": [
+      "Zuerst reift der ganze Teig (Stockgare), dann der geformte Laib (Stückgare). Für die Stückgare eignet sich ein Gärkörbchen mit Mehl oder Stärke. Der Laib liegt darin meist mit dem Schluss nach oben und wird zum Backen gestürzt."
+     ]
+    },
+    {
+     "titel": "Die kalte Gare",
+     "text": [
+      "Jeder Teig kann über Nacht im Kühlschrank reifen. Mit wenig Hefe und 4–6 °C arbeitet der Teig 10–14 Stunden langsam vor sich hin. Das Brot wird aromatischer und bekömmlicher, und der Zeitplan passt sich dem Alltag an: abends kneten, morgens backen."
+     ]
+    },
+    {
+     "titel": "Wann ist er reif?",
+     "text": [
+      "Mit dem Finger leicht eindrücken: Springt die Delle sofort zurück, braucht der Teig noch. Bleibt sie stehen und hebt sich langsam wieder, ist er reif. Bleibt sie ganz stehen, ist er übergar und läuft im Ofen breit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "backen",
+   "titel": "Das Backen",
+   "kurz": "Ofen & Dampf",
+   "abschnitte": [
+    {
+     "titel": "Richtig vorheizen",
+     "text": [
+      "Der Ofen mit Backstein im unteren Drittel braucht 45–60 Minuten, um wirklich heiß zu sein. Backstahl und Gusseisen speichern mehr Hitze, hier reichen 30 Minuten und eine um 20–30 °C niedrigere Temperatur.",
+      "Der Ofenanzeige nicht trauen: Ein einfaches Ofenthermometer zeigt, was wirklich drin ist."
+     ]
+    },
+    {
+     "titel": "Ober-/Unterhitze",
+     "text": [
+      "Umluft trocknet die Teighaut zu früh aus, das Brot reißt unschön und bleibt klein. Wer doch Umluft nutzt, backt 20–30 °C kühler."
+     ]
+    },
+    {
+     "titel": "Dampf geben",
+     "text": [
+      "Fast jedes Brot braucht in den ersten Minuten Dampf. Er hält die Oberfläche feucht und dehnbar, damit der Laib voll aufgehen kann, und lässt die Kruste glänzen. Im Haushaltsofen hilft eine Schale mit Wasser oder ein paar Eiswürfel auf einem mitgeheizten Blech.",
+      "Nach 10–20 Minuten die Ofentür kurz öffnen und den Dampf ablassen, dann wird die Kruste knusprig."
+     ]
+    },
+    {
+     "titel": "Im Gusseisentopf",
+     "text": [
+      "Der vorgeheizte Topf ist ein Ofen im Ofen: Der Laib erzeugt seinen Dampf selbst, zusätzliches Bedampfen ist nicht nötig. Der Teig sollte die Wände nicht berühren. Die letzte Backphase ohne Deckel für die Kruste."
+     ]
+    },
+    {
+     "titel": "Fallende Hitze",
+     "text": [
+      "Heiß einschießen und direkt herunterschalten. Die Anfangshitze lässt den Laib aufspringen, die niedrigere Temperatur backt ihn gleichmäßig durch, ohne zu verbrennen."
+     ]
+    },
+    {
+     "titel": "Wann ist es fertig?",
+     "tabelle": [
+      [
+       "Brot",
+       "95–98 °C Kerntemperatur"
+      ],
+      [
+       "Süße Teige",
+       "92–95 °C"
+      ],
+      [
+       "Klopfprobe",
+       "klingt hohl"
+      ],
+      [
+       "Roggenbrot",
+       "vor dem Anschneiden 1 Tag ruhen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tricks",
+   "titel": "Das gewisse Etwas",
+   "kurz": "Kniffe",
+   "abschnitte": [
+    {
+     "titel": "Für die Kruste",
+     "text": [
+      "Dunkel ausbacken: Eine kräftig gebräunte Kruste bringt mehr Aroma als eine blasse.",
+      "Für Glanz den Laib vor dem Backen mit Wasser besprühen, kräftig bedampfen und direkt nach dem Backen noch einmal besprühen oder heiß abstreichen.",
+      "Bei Roggen: Körbchen mit Stärke ausstreuen, Schluss nach oben, und den Dampf schon nach 3–4 Minuten schrittweise ablassen."
+     ]
+    },
+    {
+     "titel": "Für die Krume",
+     "text": [
+      "Geröstetes, gemahlenes Altbrot im Teig gibt Röstaroma und bindet Wasser. Das Brot bleibt länger frisch.",
+      "Ein Kochstück (ein Teil des Mehls mit Wasser kurz aufgekocht) oder ein paar Gramm Flohsamenschalen machen Dinkelbrote saftig.",
+      "Kerne und Saaten vorher trocken rösten oder in heißem Wasser quellen lassen, damit sie der Krume kein Wasser entziehen."
+     ]
+    },
+    {
+     "titel": "Für den Geschmack",
+     "text": [
+      "Wenig Hefe, viel Zeit: Die kalte Gare oder ein Vorteig über Nacht schlägt jede Abkürzung.",
+      "Ein Löffel älteres Anstellgut im Weizen- oder Dinkelteig gibt Tiefe, auch wenn die Hefe die Lockerung übernimmt.",
+      "Etwas Joghurt, Honig oder Backmalz sorgen für Bräune und eine zartere Krume."
+     ]
+    },
+    {
+     "titel": "Für die Form",
+     "text": [
+      "Mehl in den Schluss streuen, dann reißt er beim Backen von selbst rustikal auf und das Einschneiden entfällt.",
+      "Ciabatta nie formen, nur schneiden und mit den Fingerspitzen eindrücken, sonst gehen die großen Poren verloren.",
+      "Brötchen mit einem Sägemesser einschneiden, das zieht den weichen Teig nicht mit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rezepte",
+   "titel": "Die Rezepte",
+   "kurz": "Backstube",
+   "abschnitte": [
+    {
+     "titel": "Weizen und Dinkel",
+     "text": [
+      "Für den Einstieg: Brote mit Hefe und langer Gare, die fast von selbst gelingen."
+     ],
+     "rezepte": [
+      {
+       "titel": "Einfaches Weizenbrot über Nacht",
+       "zeit": "ca. 16 Stunden",
+       "id": "weizenbrot-ueber-nacht",
+       "zutaten": [
+        "585 g Weizenmehl (Type 812 (oder 1050))",
+        "65 g Weizenvollkornmehl",
+        "455 ml Wasser (ca. 35 °C)",
+        "13 g Salz",
+        "13 ml Olivenöl",
+        "13 g Honig",
+        "6,5 g Frischhefe"
+       ],
+       "schritte": [
+        "Alles in einer Schüssel nur so lange vermischen, bis kein trockenes Mehl mehr zu sehen ist. Teigtemperatur etwa 26 °C.",
+        "2 Stunden bei Raumtemperatur gehen lassen und dabei nach 30, 60 und 90 Minuten dehnen und falten: Teig an einer Seite hochziehen und zur Mitte legen, rundherum.",
+        "Abgedeckt 10–14 Stunden in den Kühlschrank (ca. 5 °C) stellen.",
+        "Auf die bemehlte Fläche geben, behutsam länglich formen und mit dem Schluss nach unten im Gärkörbchen gehen lassen.",
+        "Mit dem Schluss nach oben auf Backpapier stürzen und bei 250 °C einschießen. Dampf geben, auf 210 °C reduzieren, nach 20 Minuten Dampf ablassen. Insgesamt 50 Minuten backen."
+       ],
+       "hinweis": "1 Laib à ca. 1150 g."
+      },
+      {
+       "titel": "Weißer Laib mit Joghurt",
+       "zeit": "ca. 4 Stunden 30 Minuten",
+       "id": "weisser-laib",
+       "zutaten": [
+        "1010 g Weizenmehl (Type 550)",
+        "405 ml Wasser (ca. 35 °C)",
+        "200 g Naturjoghurt",
+        "30 ml Sonnenblumenöl",
+        "20 g Zucker",
+        "20 g Salz",
+        "10 g Frischhefe",
+        "Kartoffelstärke (für das Gärkörbchen)"
+       ],
+       "schritte": [
+        "Alle Zutaten mischen und so lange kneten, bis sich der Teig hauchdünn ausziehen lässt (Fenstertest). Die Teigtemperatur sollte bei etwa 26 °C liegen.",
+        "Den Teig abgedeckt bei Raumtemperatur ruhen lassen.",
+        "Halbieren, jede Hälfte straff länglich formen und mit dem Schluss nach oben in ein mit Kartoffelstärke ausgestreutes Gärkörbchen legen. Gehen lassen.",
+        "Den Ofen mit Backstein rechtzeitig auf 250 °C Ober-/Unterhitze vorheizen. Laibe auf Backpapier stürzen, mit Wasser besprühen und einschießen.",
+        "Sofort Dampf geben und auf 200 °C herunterschalten. Nach 20 Minuten den Dampf ablassen und insgesamt 35–40 Minuten backen.",
+        "Das heiße Brot direkt nach dem Backen nochmals mit Wasser besprühen, dann auskühlen lassen."
+       ],
+       "hinweis": "2 Laibe à ca. 850 g."
+      },
+      {
+       "titel": "Dinkelbrot über Nacht",
+       "zeit": "ca. 17 Stunden 30 Minuten",
+       "id": "dinkelbrot-ueber-nacht",
+       "zutaten": [
+        "265 g Dinkelmehl (Type 1050)",
+        "70 g Dinkelvollkornmehl",
+        "335 ml Wasser (ca. 28 °C)",
+        "35 g altes Brot (geröstet und fein gemahlen)",
+        "7 g Salz",
+        "35 g Anstellgut (Roggensauerteig, gern älter)",
+        "3,5 g Frischhefe",
+        "Acerolapulver (1 Messerspitze, optional)"
+       ],
+       "schritte": [
+        "Alle Zutaten zu einem Teig vermischen, Teigtemperatur etwa 27 °C.",
+        "1½ Stunden warm gehen lassen, dabei nach 30, 60 und 90 Minuten dehnen und falten.",
+        "Abgedeckt 12 Stunden im Kühlschrank reifen lassen.",
+        "Auf eine kräftig bemehlte Fläche stürzen, rund einschlagen und mit dem Schluss nach unten ins Gärkörbchen legen.",
+        "Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Minuten Dampf ablassen und insgesamt 45 Minuten backen."
+       ],
+       "hinweis": "1 Laib à ca. 750 g."
+      },
+      {
+       "titel": "Schnelles Dinkelvollkornbrot",
+       "zeit": "ca. 4 Stunden",
+       "id": "schnelles-dinkelvollkornbrot",
+       "zutaten": [
+        "880 g Dinkelvollkornmehl",
+        "390 g Naturjoghurt",
+        "295 ml Wasser (ca. 50 °C)",
+        "100 g Roggenvollkornmehl",
+        "100 g Sonnenblumenkerne (geröstet)",
+        "20 g Salz",
+        "15 g Frischhefe",
+        "Saaten (zum Ausstreuen der Körbchen)"
+       ],
+       "schritte": [
+        "Dinkelvollkornmehl, Joghurt und heißes Wasser verrühren und eine Stunde quellen lassen (Autolyse).",
+        "Salz, Hefe, Roggenvollkornmehl und die gerösteten Kerne dazugeben und kurz zu einem Teig verarbeiten. Teigtemperatur etwa 26 °C.",
+        "1½ Stunden warm gehen lassen, nach 30 und 60 Minuten dehnen und falten.",
+        "Halbieren, länglich formen und mit einem Rollholz quer mehrere Rillen und einmal längs eindrücken. In mit Saaten ausgestreute Körbchen legen.",
+        "Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Minuten Dampf ablassen. Insgesamt 45 Minuten backen."
+       ],
+       "hinweis": "2 Laibe à ca. 900 g."
+      }
+     ]
+    },
+    {
+     "titel": "Mit Roggen und Sauerteig",
+     "rezepte": [
+      {
+       "titel": "Schlichtes Roggenbrot",
+       "zeit": "ca. 16 Stunden 30 Minuten",
+       "id": "schlichtes-roggenbrot",
+       "zutaten": [
+        "Für den Sauerteig:",
+        "180 g Roggenvollkornmehl",
+        "210 ml Wasser (ca. 50 °C)",
+        "36 g Anstellgut (Roggensauerteig aus dem Kühlschrank)",
+        "3,6 g Salz",
+        "Für den Hauptteig:",
+        "400 g Roggenvollkornmehl",
+        "310 ml Wasser (ca. 55 °C)",
+        "8,4 g Salz"
+       ],
+       "schritte": [
+        "Für den Sauerteig alles verrühren und abgedeckt 12 Stunden bei etwa 20 °C reifen lassen.",
+        "Den reifen Sauerteig mit Mehl, heißem Wasser und Salz nur gut vermischen, nicht kneten. Der Teig sollte etwa 31 °C warm sein.",
+        "Eine Stunde ruhen lassen.",
+        "Mit nassen Händen rund formen und mit dem Schluss nach unten in ein bemehltes Gärkörbchen legen.",
+        "Auf Backpapier stürzen, bei 250 °C einschießen, Dampf geben und auf 210 °C reduzieren. Nach 20 Minuten Dampf ablassen und insgesamt 1 Stunde backen.",
+        "Das Brot vor dem Anschneiden mindestens einen Tag ruhen lassen."
+       ],
+       "hinweis": "1 Laib à ca. 1150 g."
+      },
+      {
+       "titel": "Sonntags-Mischbrot",
+       "zeit": "ca. 4 Stunden 20 Minuten",
+       "id": "sonntags-mischbrot",
+       "zutaten": [
+        "315 g Weizenmehl (Type 550)",
+        "225 g Dinkelmehl (Type 1050)",
+        "225 g Dinkelvollkornmehl",
+        "115 g Roggenmehl (Type 1150)",
+        "115 g Schwarzroggenmehl (oder Roggenvollkornmehl)",
+        "80 g Weizenmehl (Type 1050)",
+        "770 ml Wasser (ca. 30 °C)",
+        "23 g Salz",
+        "11 g Butter",
+        "115 g Anstellgut (Roggensauerteig, gern älter)",
+        "11 g Frischhefe"
+       ],
+       "schritte": [
+        "Alles kneten, bis der Teig glatt ist. Teigtemperatur etwa 26 °C.",
+        "2 Stunden gehen lassen, nach 30 und 60 Minuten dehnen und falten.",
+        "Länglich einschlagen und dabei etwas Roggenmehl in den Schluss streuen, damit er beim Backen schön aufreißt. Mit dem Schluss nach unten ins Gärkörbchen legen.",
+        "Schluss oben auf Backpapier stürzen, bei 250 °C mit Dampf einschießen, auf 200 °C reduzieren, nach 20 Minuten Dampf ablassen und insgesamt 70 Minuten backen."
+       ],
+       "hinweis": "1 großer Laib à ca. 2 kg."
+      }
+     ]
+    },
+    {
+     "titel": "Ciabatta und Brötchen",
+     "rezepte": [
+      {
+       "titel": "Einfaches Ciabatta",
+       "zeit": "ca. 15 Stunden 30 Minuten",
+       "id": "einfaches-ciabatta",
+       "zutaten": [
+        "Für den Vorteig (Poolish):",
+        "175 g Weizenmehl (Type 550)",
+        "175 ml Wasser (kalt)",
+        "0,2 g Frischhefe (ein erbsengroßes Krümelchen)",
+        "Für den Hauptteig:",
+        "410 g Weizenmehl (Type 550)",
+        "260 ml Wasser",
+        "12 g Salz",
+        "12 ml Olivenöl",
+        "6 g Frischhefe"
+       ],
+       "schritte": [
+        "Für den Vorteig alles verrühren und abgedeckt 12 Stunden bei Raumtemperatur stehen lassen.",
+        "Mit den übrigen Zutaten kneten, bis der Teig den Fenstertest besteht. Teigtemperatur etwa 26 °C.",
+        "1½ Stunden gehen lassen, nach 30 Minuten einmal dehnen und falten.",
+        "Auf eine kräftig bemehlte Fläche gleiten lassen, ohne zu formen in 3 Stücke à ca. 350 g schneiden und auf ein bemehltes Tuch legen.",
+        "Mit den Fingerspitzen bis zur halben Teighöhe Mulden eindrücken, aber das Gas nicht herausdrücken. Weitere 30 Minuten gehen lassen.",
+        "Umgedreht auf Backpapier legen, bei 270 °C mit Dampf einschießen, nach 5 Minuten auf 230 °C reduzieren, nach 10 Minuten Dampf ablassen. Insgesamt 25 Minuten backen."
+       ],
+       "hinweis": "3 Ciabatta à ca. 350 g."
+      },
+      {
+       "titel": "Frühstücks-Brötchen",
+       "zeit": "ca. 13 Stunden",
+       "id": "fruehstuecks-broetchen",
+       "zutaten": [
+        "355 g Weizenmehl (Type 550)",
+        "95 g Dinkelmehl (Type 630)",
+        "25 g Roggenmehl (Type 997)",
+        "305 ml Wasser (kühl, ca. 18 °C)",
+        "10 g Salz",
+        "14 ml Olivenöl",
+        "2,5 g Backmalz (aktiv, flüssig oder Pulver)",
+        "4 g Frischhefe"
+       ],
+       "schritte": [
+        "Alles kneten, bis der Teig den Fenstertest besteht. Teigtemperatur etwa 26 °C.",
+        "Abgedeckt 10–12 Stunden in den Kühlschrank stellen.",
+        "Morgens auf die bemehlte Fläche geben, sanft dehnen und zu einem Rechteck falten. Rechtecke à ca. 90 g abstechen.",
+        "Mit der Oberseite nach unten auf ein bemehltes Tuch legen und gehen lassen.",
+        "Umdrehen, mit einem Sägemesser tief schräg einschneiden und bei 250 °C mit Dampf einschießen. Auf 230 °C reduzieren, nach 10 Minuten Dampf ablassen, insgesamt 20 Minuten backen."
+       ],
+       "hinweis": "Ca. 9 Brötchen à 90 g."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

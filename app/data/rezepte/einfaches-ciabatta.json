@@ -1,0 +1,117 @@
+{
+  "id": "einfaches-ciabatta",
+  "titel": "Einfaches Ciabatta",
+  "untertitel": "Mit Poolish und großen Poren",
+  "kategorie": "Brot",
+  "tags": [
+    "Weißbrot",
+    "Vorteig",
+    "Italienisch"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 25,
+    "gesamt": 930
+  },
+  "schwierigkeit": "normal",
+  "ergibt": "3 Ciabatta à ca. 350 g.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 175,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 550",
+      "gruppe": "Vorteig (Poolish)"
+    },
+    {
+      "menge": 175,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "kalt",
+      "gruppe": "Vorteig (Poolish)"
+    },
+    {
+      "menge": 0.2,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal",
+      "hinweis": "ein erbsengroßes Krümelchen",
+      "gruppe": "Vorteig (Poolish)"
+    },
+    {
+      "menge": 410,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 550",
+      "gruppe": "Hauptteig"
+    },
+    {
+      "menge": 260,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "gruppe": "Hauptteig"
+    },
+    {
+      "menge": 12,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze",
+      "gruppe": "Hauptteig"
+    },
+    {
+      "menge": 12,
+      "einheit": "ml",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat",
+      "gruppe": "Hauptteig"
+    },
+    {
+      "menge": 6,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal",
+      "gruppe": "Hauptteig"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Für den Vorteig alles verrühren und abgedeckt 12 Stunden bei Raumtemperatur stehen lassen.",
+      "timer_min": 720
+    },
+    {
+      "text": "Mit den übrigen Zutaten kneten, bis der Teig den Fenstertest besteht. Teigtemperatur etwa 26 °C."
+    },
+    {
+      "text": "1½ Stunden gehen lassen, nach 30 Minuten einmal dehnen und falten.",
+      "timer_min": 90
+    },
+    {
+      "text": "Auf eine kräftig bemehlte Fläche gleiten lassen, ohne zu formen in 3 Stücke à ca. 350 g schneiden und auf ein bemehltes Tuch legen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Mit den Fingerspitzen bis zur halben Teighöhe Mulden eindrücken, aber das Gas nicht herausdrücken. Weitere 30 Minuten gehen lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Umgedreht auf Backpapier legen, bei 270 °C mit Dampf einschießen, nach 5 Minuten auf 230 °C reduzieren, nach 10 Minuten Dampf ablassen. Insgesamt 25 Minuten backen.",
+      "timer_min": 25
+    }
+  ],
+  "tipps": [
+    "Der Teig wird nicht geformt. Jedes Zusammenschlagen würde die großen Blasen zerstören.",
+    "Der winzige Hefeanteil im Vorteig reicht völlig. Lange Zeit statt viel Hefe ergibt das typische Aroma."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

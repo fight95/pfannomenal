@@ -1,0 +1,107 @@
+{
+  "id": "dinkelbrot-ueber-nacht",
+  "titel": "Dinkelbrot über Nacht",
+  "untertitel": "Mit Röstbrot für mehr Aroma",
+  "kategorie": "Brot",
+  "tags": [
+    "Dinkel",
+    "Über Nacht",
+    "Altbrot"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 25,
+    "kochen": 45,
+    "gesamt": 1050
+  },
+  "schwierigkeit": "normal",
+  "ergibt": "1 Laib à ca. 750 g.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 265,
+      "einheit": "g",
+      "name": "Dinkelmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 1050"
+    },
+    {
+      "menge": 70,
+      "einheit": "g",
+      "name": "Dinkelvollkornmehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 335,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "ca. 28 °C"
+    },
+    {
+      "menge": 35,
+      "einheit": "g",
+      "name": "altes Brot",
+      "abteilung": "Brot & Backwaren",
+      "hinweis": "geröstet und fein gemahlen"
+    },
+    {
+      "menge": 7,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 35,
+      "einheit": "g",
+      "name": "Anstellgut",
+      "abteilung": "Kühlregal",
+      "hinweis": "Roggensauerteig, gern älter"
+    },
+    {
+      "menge": 3.5,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Acerolapulver",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "1 Messerspitze, optional"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten zu einem Teig vermischen, Teigtemperatur etwa 27 °C."
+    },
+    {
+      "text": "1½ Stunden warm gehen lassen, dabei nach 30, 60 und 90 Minuten dehnen und falten.",
+      "timer_min": 90
+    },
+    {
+      "text": "Abgedeckt 12 Stunden im Kühlschrank reifen lassen.",
+      "timer_min": 720
+    },
+    {
+      "text": "Auf eine kräftig bemehlte Fläche stürzen, rund einschlagen und mit dem Schluss nach unten ins Gärkörbchen legen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Minuten Dampf ablassen und insgesamt 45 Minuten backen.",
+      "timer_min": 45
+    }
+  ],
+  "tipps": [
+    "Geröstetes, gemahlenes Altbrot bringt Röstaroma in die Krume und bindet Wasser, so bleibt Dinkelbrot länger saftig.",
+    "Dinkel ist empfindlicher als Weizen: lieber zu kurz als zu lang kneten.",
+    "Etwas Vitamin C (Acerola) stärkt das Klebergerüst des Dinkels."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

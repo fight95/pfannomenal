@@ -1,0 +1,106 @@
+{
+  "id": "weisser-laib",
+  "titel": "Weißer Laib mit Joghurt",
+  "untertitel": "Weiches, glänzendes Weißbrot",
+  "kategorie": "Brot",
+  "tags": [
+    "Weißbrot",
+    "Hefe"
+  ],
+  "quelle": {
+    "name": "nach Plötzblog (Lutz Geißler)",
+    "url": "https://www.ploetzblog.de/rezepte"
+  },
+  "portionen": 1,
+  "zeiten": {
+    "arbeit": 25,
+    "kochen": 40,
+    "gesamt": 270
+  },
+  "schwierigkeit": "normal",
+  "ergibt": "2 Laibe à ca. 850 g.",
+  "skala": "faktor",
+  "zutaten": [
+    {
+      "menge": 1010,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Type 550"
+    },
+    {
+      "menge": 405,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "ca. 35 °C"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Naturjoghurt",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 30,
+      "einheit": "ml",
+      "name": "Sonnenblumenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 20,
+      "einheit": "g",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 20,
+      "einheit": "g",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 10,
+      "einheit": "g",
+      "name": "Frischhefe",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Kartoffelstärke",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "für das Gärkörbchen"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Alle Zutaten mischen und so lange kneten, bis sich der Teig hauchdünn ausziehen lässt (Fenstertest). Die Teigtemperatur sollte bei etwa 26 °C liegen."
+    },
+    {
+      "text": "Den Teig abgedeckt bei Raumtemperatur ruhen lassen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Halbieren, jede Hälfte straff länglich formen und mit dem Schluss nach oben in ein mit Kartoffelstärke ausgestreutes Gärkörbchen legen. Gehen lassen.",
+      "timer_min": 135
+    },
+    {
+      "text": "Den Ofen mit Backstein rechtzeitig auf 250 °C Ober-/Unterhitze vorheizen. Laibe auf Backpapier stürzen, mit Wasser besprühen und einschießen."
+    },
+    {
+      "text": "Sofort Dampf geben und auf 200 °C herunterschalten. Nach 20 Minuten den Dampf ablassen und insgesamt 35–40 Minuten backen.",
+      "timer_min": 40
+    },
+    {
+      "text": "Das heiße Brot direkt nach dem Backen nochmals mit Wasser besprühen, dann auskühlen lassen."
+    }
+  ],
+  "tipps": [
+    "Glanz entsteht aus drei Dingen: vor dem Backen besprühen, kräftig bedampfen und direkt nach dem Backen noch einmal besprühen.",
+    "Mit Dinkel statt Weizen: 5 % des Mehls als Mehlkochstück vorbereiten oder 1–2 % Flohsamenschalen zugeben, damit die Krume saftig bleibt.",
+    "Trockenhefe statt Frischhefe: ein Drittel der Menge nehmen."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03"
+}

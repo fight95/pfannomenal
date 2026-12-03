@@ -25,7 +25,7 @@ TAB = [
     (r'puderzucker|traubenzucker|rohrzucker|palmzucker|^zucker', 400, 1, 15, 1), (r'xucker', 240, 1, 15, 1),
     (r'honig', 305, 1, 21, 1.4), (r'marmelade|konfitüre', 250, 1, 20, 1), (r'kuvertüre', 530, 1, 10, 1), (r'zitronenschale', 50, 1, 6, 1), (r'sirup', 300, 1, 20, 1.3), (r'kakaopulver', 360, 1, 7, 1),
     (r'schokostückchen', 530, 1, 10, 1), (r'walnüsse|haselnüsse|mandeln', 650, 1, 8, 1), (r'eigelb', 330, 18, 15, 1), (r'schokostreusel|streusel|glasur', 450, 1, 10, 1),
-    (r'hefe', 300, 7, 10, 1), (r'sauerteig', 220, 1, 20, 1),
+    (r'hefe', 300, 7, 10, 1), (r'sauerteig|anstellgut', 220, 1, 20, 1), (r'joghurt', 65, 1, 15, 1), (r'sonnenblumenkerne|kürbiskerne|saaten', 580, 1, 9, 1), (r'altes brot|paniermehl|semmelbrösel', 370, 1, 8, 1), (r'backmalz', 330, 1, 10, 1),
     (r'reisbandnudeln|reisnudeln', 360, 1, 10, 1), (r'lasagneplatten|^nudeln|ramen-nudeln', 350, 1, 10, 1),
     (r'^reis', 350, 1, 12, 1), (r'rote linsen|^linsen', 340, 1, 12, 1),
     # Fleisch & Fisch
