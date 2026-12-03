@@ -174,7 +174,8 @@ function katListe() {
   return kats().sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)).map(k => { const f = KATICON[k]; return `<a class="cat" href="#/kategorie/${encodeURIComponent(k)}"><span class="kb">${f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`}</span><b>${esc(k)}</b><span class="kj">${kanji(k)}</span><span class="dots"></span><small>${R.filter(r => r.kategorie === k).length}</small></a>`; }).join('');
 }
 // Kategorie-/Registerseite als Edo-Buchseite (Variante B4): Doppelrahmen, Washi-Kanji-Leiste rechts, Rezepte als gerahmte Drucke
-const druck = (r, i) => `<a class="druck" href="#/rezept/${r.id}"><span class="bild">${r.bild ? `<img src="${r.bild}" alt="" loading="lazy">` : ''}</span><b>${esc(r.titel)}</b><small>${zeit(r)}${zeit(r) ? ' ' : ''}<i>${kanjiZahl(i + 1)}</i>${favs().includes(r.id) ? ` ${ic('heart', 11)}` : ''}</small></a>`;
+const druckTitel = t => esc(t).replace(/(\d) (°C|°F|g|kg|ml|l|Min\.)/g, '$1 $2');
+const druck = r => `<a class="druck" href="#/rezept/${r.id}"><span class="bild">${r.bild ? `<img src="${r.bild}" alt="" loading="lazy">` : ''}</span><b>${druckTitel(r.titel)}</b><small>${[zeit(r), kcalText(r)].filter(Boolean).join(' · ')}${favs().includes(r.id) ? ` ${ic('heart', 11)}` : ''}</small></a>`;
 const buchseite = (titel, kj, list) => `<section class="buchseite"><div class="bs-inhalt"><h1>${esc(titel)}</h1><div class="mk">— 目録 — Inhalt · ${list.length} ${list.length === 1 ? 'Rezept' : 'Rezepte'} —</div>
   ${list.length ? `<div class="drucke">${list.map(druck).join('')}</div>` : '<div class="empty">Noch leer.</div>'}</div>
   <div class="hashira"><span>${kj}</span><span>${kj}</span></div></section>`;
