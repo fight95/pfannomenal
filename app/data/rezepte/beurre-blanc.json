@@ -1,0 +1,100 @@
+{
+  "id": "beurre-blanc",
+  "titel": "Beurre blanc",
+  "untertitel": "Weiße Buttersauce aus Weißweinreduktion, die Geheimwaffe zu Fisch und Gemüse",
+  "kategorie": "Saucen",
+  "tags": [
+    "Grundsauce",
+    "Fisch",
+    "Butter",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 20
+  },
+  "schwierigkeit": "mittel",
+  "zutaten": [
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Schalotten",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 150,
+      "einheit": "ml",
+      "name": "Weißwein",
+      "hinweis": "trocken",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Weißweinessig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "eiskalt, in Würfeln",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "name": "Salz und weißer Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "name": "Zitronensaft",
+      "hinweis": "nach Geschmack",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Schalotten mit Weißwein und Essig in einem kleinen Topf aufkochen und fast vollständig einkochen, bis kaum noch Flüssigkeit übrig ist.",
+      "timer_min": 8
+    },
+    {
+      "text": "Hitze stark reduzieren. Die kalte Butter Würfel für Würfel unterschlagen. Die Butter kühlt die Reduktion ab und verbindet sich mit ihr zu einer cremigen Sauce."
+    },
+    {
+      "text": "Die Sauce darf ab jetzt nicht mehr kochen, sonst trennen sich Fett und Wasser."
+    },
+    {
+      "text": "Mit Salz, Pfeffer, einer Prise Zucker und etwas Zitrone abschmecken. Die Schalotten absieben und die Sauce sofort servieren."
+    }
+  ],
+  "tipps": [
+    "Fett und Säure gleichen sich aus. Deshalb schmeckt die Sauce trotz der vielen Butter nicht schwer, genau wie Zitrone zum Schnitzel.",
+    "Warm halten, aber nicht kochen. Kalt wird sie wieder fest, zu heiß trennt sie sich.",
+    "Stabiler wird sie mit einem Schuss Brühe oder Fischfond und etwas Crème fraîche oder Crème double (Sauce Nantaise).",
+    "Varianten: frisch gehackte Kräuter wie Kerbel oder Petersilie unterrühren, für Festtage etwas Kaviar."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "gebratener Fisch"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Spargel oder grünes Gemüse"
+    }
+  ],
+  "bild": "bilder/rezepte/beurre-blanc.jpg",
+  "hinzugefuegt": "2026-12-03"
+}

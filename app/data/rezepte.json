@@ -1,5 +1,5 @@
 {
- "version": "20261203-201752",
+ "version": "20261203-202135",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -234,6 +234,230 @@
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg",
    "kcal": 210,
    "kcal_basis": "Scheibe"
+  },
+  {
+   "id": "bechamel",
+   "titel": "Béchamel",
+   "untertitel": "Die weiße Grundsauce für Lasagne, Aufläufe und Käsesauce",
+   "kategorie": "Saucen",
+   "tags": [
+    "Grundsauce",
+    "Vegetarisch",
+    "Lasagne",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+   },
+   "portionen": 4,
+   "ergibt": "ca. 1 Liter, genug für eine Lasagne",
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 25
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "kleine Zwiebel",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "hinweis": "zum Anschwitzen",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1000,
+     "einheit": "ml",
+     "name": "Milch oder Sahne",
+     "hinweis": "oder halb und halb",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Gewürznelken",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Lorbeerblatt",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "für die Mehlschwitze",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "name": "Salz und weißer Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Die Zwiebel in einem Topf mit 1 EL Butter bei kleiner Hitze glasig anschwitzen, ohne dass sie Farbe nimmt."
+    },
+    {
+     "text": "Milch oder Sahne angießen, Nelken und Lorbeer dazugeben. Kurz vor dem Kochen vom Herd nehmen und ziehen lassen.",
+     "timer_min": 10
+    },
+    {
+     "text": "In einem zweiten Topf 80 g Butter bei niedriger Hitze schmelzen. Das Mehl nach und nach einrühren und kurz anschwitzen, es soll hell bleiben."
+    },
+    {
+     "text": "Nelken und Lorbeer herausfischen. Die warme Milch nach und nach unter Rühren zur Mehlschwitze geben, bis alles glatt ist."
+    },
+    {
+     "text": "Bei niedriger Hitze leise köcheln lassen und gelegentlich rühren, bis der Mehlgeschmack verschwunden und die Sauce samtig und dick ist.",
+     "timer_min": 10
+    },
+    {
+     "text": "Mit Salz und weißem Pfeffer abschmecken. Weißer Pfeffer hält die Sauce hell."
+    }
+   ],
+   "tipps": [
+    "Käsesauce (Mornay): 150 g Käse nach Wahl, etwa Bergkäse oder Blauschimmelkäse, in der heißen Béchamel schmelzen. Tortellini darin kurz fertig garen, Petersilie drüber, fertig ist ein schnelles Abendessen.",
+    "Senfsauce für Senfeier: 2–3 EL Senf und eine Messerspitze Kurkuma für die Farbe einrühren.",
+    "Sauce Aurore: mit etwas Tomatenpüree verrühren, passt zu Fisch oder zum Überbacken.",
+    "Auch Croque Monsieur und viele französische Gratins bauen auf Béchamel auf."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Lisas Lasagne",
+     "id": "lisas-lasagne"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Pasticcio mit Spinat und Büffelmozzarella",
+     "id": "pasticcio-spinat-bueffelmozzarella"
+    }
+   ],
+   "bild": "bilder/rezepte/bechamel.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/bechamel.thumb.jpg",
+   "kcal": 420,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "beurre-blanc",
+   "titel": "Beurre blanc",
+   "untertitel": "Weiße Buttersauce aus Weißweinreduktion, die Geheimwaffe zu Fisch und Gemüse",
+   "kategorie": "Saucen",
+   "tags": [
+    "Grundsauce",
+    "Fisch",
+    "Butter",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 20
+   },
+   "schwierigkeit": "mittel",
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Schalotten",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "name": "Weißwein",
+     "hinweis": "trocken",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Weißweinessig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "eiskalt, in Würfeln",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "name": "Salz und weißer Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "name": "Zitronensaft",
+     "hinweis": "nach Geschmack",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Schalotten mit Weißwein und Essig in einem kleinen Topf aufkochen und fast vollständig einkochen, bis kaum noch Flüssigkeit übrig ist.",
+     "timer_min": 8
+    },
+    {
+     "text": "Hitze stark reduzieren. Die kalte Butter Würfel für Würfel unterschlagen. Die Butter kühlt die Reduktion ab und verbindet sich mit ihr zu einer cremigen Sauce."
+    },
+    {
+     "text": "Die Sauce darf ab jetzt nicht mehr kochen, sonst trennen sich Fett und Wasser."
+    },
+    {
+     "text": "Mit Salz, Pfeffer, einer Prise Zucker und etwas Zitrone abschmecken. Die Schalotten absieben und die Sauce sofort servieren."
+    }
+   ],
+   "tipps": [
+    "Fett und Säure gleichen sich aus. Deshalb schmeckt die Sauce trotz der vielen Butter nicht schwer, genau wie Zitrone zum Schnitzel.",
+    "Warm halten, aber nicht kochen. Kalt wird sie wieder fest, zu heiß trennt sie sich.",
+    "Stabiler wird sie mit einem Schuss Brühe oder Fischfond und etwas Crème fraîche oder Crème double (Sauce Nantaise).",
+    "Varianten: frisch gehackte Kräuter wie Kerbel oder Petersilie unterrühren, für Festtage etwas Kaviar."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "gebratener Fisch"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Spargel oder grünes Gemüse"
+    }
+   ],
+   "bild": "bilder/rezepte/beurre-blanc.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/beurre-blanc.thumb.jpg",
+   "kcal": 410,
+   "kcal_basis": "Portion"
   },
   {
    "id": "butterplaetzchen",
@@ -2147,6 +2371,132 @@
    "kcal_basis": "Stück"
   },
   {
+   "id": "hollandaise",
+   "titel": "Sauce Hollandaise",
+   "untertitel": "Aufgeschlagene Buttersauce über dem Wasserbad, ohne Angst vor dem Gerinnen",
+   "kategorie": "Saucen",
+   "tags": [
+    "Grundsauce",
+    "Spargel",
+    "Frühstück",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 15,
+    "gesamt": 25
+   },
+   "schwierigkeit": "mittel",
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "hinweis": "fein gewürfelt",
+     "gruppe": "Für die Reduktion",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "name": "Weißwein",
+     "gruppe": "Für die Reduktion",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Weißweinessig",
+     "gruppe": "Für die Reduktion",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eigelb",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "geschmolzen",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Wasser",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "name": "Salz und weißer Pfeffer",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Gewürze"
+    },
+    {
+     "name": "Worcestersauce",
+     "hinweis": "2–3 Spritzer",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "name": "Zitronensaft",
+     "hinweis": "nach Geschmack",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Schalotte mit Weißwein und Essig aufkochen und auf etwa 2 EL einkochen, dann absieben.",
+     "timer_min": 5
+    },
+    {
+     "text": "Einen Topf mit etwas Wasser erhitzen und eine Schüssel daraufsetzen, die das Wasser nicht berührt. Das Wasser soll nur leise sieden."
+    },
+    {
+     "text": "Eigelb mit der Reduktion in der Schüssel kräftig aufschlagen, bis die Masse hell, dicklich und luftig ist wie Pudding.",
+     "timer_min": 5
+    },
+    {
+     "text": "Die Schüssel vom Wasserbad nehmen. Die warme flüssige Butter erst tropfenweise, dann in dünnem Strahl unterschlagen, wie bei einer Mayonnaise."
+    },
+    {
+     "text": "Mit einem Schluck Wasser geschmeidig machen. Mit Salz, weißem Pfeffer, Worcestersauce und Zitronensaft abschmecken und sofort servieren."
+    }
+   ],
+   "tipps": [
+    "Das Wasserbad kontrolliert die Hitze. So stockt das Eigelb langsam, ohne krümelig zu werden.",
+    "Nur Eigelb verwenden, kein Eiweiß.",
+    "Sauce Béarnaise: Kerbel und Estragon fein gehackt unterrühren. Mit 1 TL Tomatenmark wird daraus eine Sauce Choron.",
+    "Nicht nur zu Spargel und Eggs Benedict, auch zu Steak und Fisch."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Spargel"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Eggs Benedict"
+    }
+   ],
+   "bild": "bilder/rezepte/hollandaise.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/hollandaise.thumb.jpg",
+   "kcal": 430,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "huehnerfrikassee",
    "titel": "Hühnerfrikassee",
    "untertitel": "Schnell, cremig und perfekt für Hähnchenreste",
@@ -2773,6 +3123,121 @@
    "bild": "bilder/rezepte/klassisches-kaesefondue.jpg",
    "thumb": "bilder/rezepte/klassisches-kaesefondue.thumb.jpg",
    "kcal": 670,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "kraeutersalsa-speck",
+   "titel": "Kräutersalsa mit Speck",
+   "untertitel": "Frische Grillsauce mit angegrillten Frühlingszwiebeln, Tomate, Zitrone und knusprigem Speck",
+   "kategorie": "Saucen",
+   "tags": [
+    "Grillen",
+    "Kräuter",
+    "Speck",
+    "Frisch"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 15,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Speck",
+     "hinweis": "in Würfeln",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "name": "Frühlingszwiebeln",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "name": "glatte Petersilie",
+     "hinweis": "gern auch Kerbel oder Estragon",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "hinweis": "fein gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Tomaten",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Bio-Zitrone",
+     "hinweis": "Saft und Abrieb",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "name": "grobes Meersalz und Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Den Speck in einer kalten Pfanne bei niedriger Hitze langsam auslassen, bis er knusprig ist. Das Fett aufheben.",
+     "timer_min": 12
+    },
+    {
+     "text": "Von den Frühlingszwiebeln nur die Wurzel abschneiden. In einem Sieb über der offenen Flamme oder auf dem Grill rundum angrillen, bis sie dunkle Stellen haben. Dann in kleine Stücke schneiden."
+    },
+    {
+     "text": "Petersilie samt den feinen Stielen fein hacken, die harten Strünke weglassen."
+    },
+    {
+     "text": "Kräuter, Frühlingszwiebeln, Knoblauch, Tomaten, Zitronensaft und -abrieb, Salz, Pfeffer und Olivenöl in einer Schüssel mischen. Einen kleinen Schluck Speckfett dazu."
+    },
+    {
+     "text": "Den Speck fein hacken und unterheben. Zu Gegrilltem servieren."
+    }
+   ],
+   "tipps": [
+    "Speck immer langsam auslassen: So schmilzt das Fett und der Speck frittiert im eigenen Fett knusprig.",
+    "Nur wenig Speckfett nehmen, sonst wird die Salsa schwer.",
+    "Ohne Fleisch: geröstete Sonnenblumenkerne oder gehackte Erdnüsse geben denselben Biss.",
+    "Halb Sauce, halb Salat: passt zu Steak, gegrilltem Fisch und allem vom Grill."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Steak vom Grill"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "gegrillter Fisch"
+    }
+   ],
+   "bild": "bilder/rezepte/kraeutersalsa-speck.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/kraeutersalsa-speck.thumb.jpg",
+   "kcal": 260,
    "kcal_basis": "Portion"
   },
   {
@@ -4281,146 +4746,218 @@
    "kategorie": "Hauptgerichte",
    "tags": [
     "Thai",
-    "Fisch",
-    "Nudeln"
+    "Nudeln",
+    "Garnelen",
+    "Wok"
    ],
    "quelle": {
-    "name": "Jackys Kochbuch, S. 36"
+    "name": "Jackys Kochbuch, S. 36, ergänzt nach deli:zioes (Bernd Zehner)",
+    "url": "https://www.youtube.com/watch?v=63_1VWyXRbA"
    },
    "portionen": 3,
    "zutaten": [
     {
      "menge": 45,
      "einheit": "g",
-     "name": "Tamarinde",
-     "abteilung": "Fleisch",
-     "gruppe": "Soße"
+     "name": "Tamarindenpaste",
+     "gruppe": "Soße",
+     "abteilung": "Konserven & Vorrat"
     },
     {
      "menge": 15,
      "einheit": "g",
      "name": "Palmzucker",
-     "abteilung": "Konserven & Vorrat",
-     "gruppe": "Soße"
+     "gruppe": "Soße",
+     "abteilung": "Konserven & Vorrat"
     },
     {
      "menge": 45,
      "einheit": "g",
      "name": "Fischsauce",
-     "abteilung": "Fisch",
-     "gruppe": "Soße"
+     "gruppe": "Soße",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Sojasauce",
+     "gruppe": "Soße",
+     "abteilung": "Konserven & Vorrat"
     },
     {
      "menge": 15,
      "einheit": "g",
      "name": "Chilisoße",
-     "abteilung": "Obst & Gemüse",
-     "gruppe": "Soße"
+     "gruppe": "Soße",
+     "abteilung": "Konserven & Vorrat"
     },
     {
      "menge": 45,
      "einheit": "g",
      "name": "Ketchup",
-     "abteilung": "Konserven & Vorrat",
-     "gruppe": "Soße"
+     "gruppe": "Soße",
+     "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": null,
-     "einheit": "",
      "name": "Salz",
-     "abteilung": "Gewürze",
-     "gruppe": "Soße"
+     "gruppe": "Soße",
+     "abteilung": "Gewürze"
     },
     {
-     "menge": null,
-     "einheit": "",
+     "menge": 250,
+     "einheit": "g",
      "name": "Reisnudeln",
-     "abteilung": "Konserven & Vorrat",
-     "gruppe": "Außerdem"
+     "hinweis": "breite, ca. 5 mm",
+     "gruppe": "Außerdem",
+     "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": null,
-     "einheit": "",
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Hähnchenbrust",
+     "hinweis": "nach Wunsch",
+     "gruppe": "Außerdem",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
      "name": "Garnelen",
-     "hinweis": "große und getrocknete",
-     "abteilung": "Fisch",
-     "gruppe": "Außerdem"
+     "hinweis": "große, roh; nach Wunsch dazu getrocknete",
+     "gruppe": "Außerdem",
+     "abteilung": "Fisch"
     },
     {
-     "menge": null,
-     "einheit": "",
-     "name": "Tofu",
-     "abteilung": "Kühlregal",
-     "gruppe": "Außerdem"
+     "menge": 150,
+     "einheit": "g",
+     "name": "Räuchertofu",
+     "hinweis": "grob gewürfelt",
+     "gruppe": "Außerdem",
+     "abteilung": "Kühlregal"
     },
     {
-     "menge": null,
-     "einheit": "",
+     "menge": 2,
+     "einheit": "Stk.",
      "name": "Eier",
-     "abteilung": "Kühlregal",
-     "gruppe": "Außerdem"
+     "gruppe": "Außerdem",
+     "abteilung": "Kühlregal"
     },
     {
-     "menge": null,
-     "einheit": "",
-     "name": "Knoblauch",
-     "abteilung": "Obst & Gemüse",
-     "gruppe": "Außerdem"
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "hinweis": "grob gehackt",
+     "gruppe": "Außerdem",
+     "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": null,
-     "einheit": "",
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ingwer",
+     "hinweis": "daumengroß, grob gehackt",
+     "gruppe": "Außerdem",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk.",
+     "name": "Karotte",
+     "hinweis": "in feinen Streifen",
+     "gruppe": "Außerdem",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "eingelegter süßer Rettich",
+     "hinweis": "Asialaden, gehackt",
+     "gruppe": "Außerdem",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Handvoll",
      "name": "Sojasprossen",
-     "abteilung": "Obst & Gemüse",
-     "gruppe": "Außerdem"
+     "gruppe": "Außerdem",
+     "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": null,
-     "einheit": "",
-     "name": "Schnittknoblauch",
-     "abteilung": "Obst & Gemüse",
-     "gruppe": "Außerdem"
+     "menge": 1,
+     "einheit": "Bund",
+     "name": "Schnittknoblauch oder Frühlingszwiebeln",
+     "hinweis": "in Stücken",
+     "gruppe": "Außerdem",
+     "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": null,
-     "einheit": "",
+     "menge": 2,
+     "einheit": "EL",
      "name": "Öl",
-     "abteilung": "Konserven & Vorrat",
-     "gruppe": "Außerdem"
+     "gruppe": "Außerdem",
+     "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": null,
-     "einheit": "",
-     "name": "Chili, Limette",
-     "abteilung": "Obst & Gemüse",
-     "gruppe": "Außerdem"
+     "menge": 3,
+     "einheit": "EL",
+     "name": "geröstete Erdnüsse",
+     "hinweis": "grob gehackt",
+     "gruppe": "Zum Servieren",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Limette",
+     "hinweis": "in Spalten",
+     "gruppe": "Zum Servieren",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "name": "Koriander",
+     "gruppe": "Zum Servieren",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "name": "Chili",
+     "hinweis": "frisch in Ringen oder als Pulver",
+     "gruppe": "Zum Servieren",
+     "abteilung": "Obst & Gemüse"
     }
    ],
    "schritte": [
     {
-     "text": "Reisnudeln in kochend heißem Wasser einweichen, bis sie weich sind, dann abgießen.",
-     "timer_min": 13
+     "text": "Reisnudeln in heißem Wasser einweichen, bis sie biegsam sind, abgießen und mit ein paar Tropfen Öl vermischen, damit sie nicht kleben.",
+     "timer_min": 10
     },
     {
-     "text": "Die Zutaten für die Soße verrühren."
+     "text": "Die Zutaten für die Soße verrühren, bis sich der Palmzucker gelöst hat."
     },
     {
-     "text": "Öl in der Pfanne stark erhitzen und den Knoblauch wenige Sekunden rühren."
+     "text": "Den Wok sehr heiß werden lassen, Öl hinein und die Hähnchenbrust in mundgerechten Stücken goldbraun anbraten.",
+     "timer_min": 4
     },
     {
-     "text": "Garnelen und Tofu kurz braten, dann Soße und Nudeln dazugeben und garen, bis die Nudeln die Soße aufgesogen haben.",
-     "timer_min": 1
+     "text": "Die Eier direkt in den Wok schlagen, leicht verrühren und stocken lassen, bis Fetzen von Eigelb und Eiweiß entstehen. Karottenstreifen dazugeben."
     },
     {
-     "text": "Ei dazugeben, kurz stocken lassen, dann Sprossen und Schnittknoblauch unterrühren."
+     "text": "Garnelen, Rettich, Knoblauch, Ingwer und Tofu dazugeben und bei voller Hitze unter Schwenken braten, bis die Garnelen rosa sind.",
+     "timer_min": 2
     },
     {
-     "text": "Mit Limette und Chili servieren."
+     "text": "Nudeln dazugeben, durchschwenken, dann die Soße darübergießen. Weiterschwenken, bis die Nudeln die Soße aufgesogen haben.",
+     "timer_min": 2
+    },
+    {
+     "text": "Sprossen und Schnittknoblauch kurz unterheben. Mit Erdnüssen, Koriander, Chili und Limettenspalten servieren und vor dem Essen kräftig Limette darüberpressen."
     }
    ],
    "tipps": [
-    "Aus dem Englischen übersetzt. Für Nudeln und Einlage stehen im Original keine Mengen.",
-    "Alles vorher bereitstellen, im Wok geht es dann sehr schnell."
+    "Das Ei kommt früh in den Wok, nicht am Ende. Sonst wird alles cremig statt mit schönen Eifetzen.",
+    "Räuchertofu hat mehr Biss als normaler Tofu. Eingelegter süßer Rettich aus dem Asialaden gibt den typischen Geschmack.",
+    "Pad Thai lebt vom Gleichgewicht aus süß, sauer, salzig und würzig: Palmzucker, Tamarinde, Fischsauce und zum Schluss frische Limette.",
+    "Alles vorher schneiden und bereitstellen, im Wok geht es dann in wenigen Minuten.",
+    "In Thailand isst man Pad Thai mit Löffel und Gabel, nicht mit Stäbchen.",
+    "Die Soße aus dem Buch enthält Ketchup und Chilisoße. Im Video wird sie schlichter mit 3 EL Palmzucker, 2 EL Fischsauce, 1½ EL Tamarindenpaste und 1 EL Sojasauce angerührt. Beides funktioniert."
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
@@ -4429,10 +4966,10 @@
     "kochen": 10,
     "gesamt": 35
    },
-   "kcal_manuell": 600,
+   "untertitel": "Thailands berühmtes Nudelgericht aus dem Wok, mit Garnelen, Räuchertofu und Ei",
    "bild": "bilder/rezepte/pad-thai.jpg",
    "thumb": "bilder/rezepte/pad-thai.thumb.jpg",
-   "kcal": 600,
+   "kcal": 900,
    "kcal_basis": "Portion"
   },
   {
@@ -8177,6 +8714,119 @@
    "bild": "bilder/rezepte/tom-yum-goong.jpg",
    "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg",
    "kcal": 240,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "tomatensauce-kirschtomaten",
+   "titel": "Tomatensauce mit Kirschtomaten",
+   "untertitel": "Die Tomatensauce, die jeder können sollte: Tomatenmark, Dosentomaten, Kräuterbündel",
+   "kategorie": "Saucen",
+   "tags": [
+    "Grundsauce",
+    "Vegetarisch",
+    "Pasta",
+    "Klassiker"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 35,
+    "gesamt": 45
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "hinweis": "gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "name": "Kirschtomaten aus der Dose",
+     "hinweis": "oder geschälte San-Marzano-Tomaten",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "name": "Kräuter",
+     "hinweis": "Oregano, Basilikum, Thymian, Rosmarin, zusammengebunden",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Reichlich Olivenöl in einem mittelgroßen Topf erhitzen, Zwiebel glasig dünsten und den Knoblauch kurz mitgaren."
+    },
+    {
+     "text": "Tomatenmark dazugeben und kurz mitrösten, bevor Zwiebel und Knoblauch zu dunkel werden."
+    },
+    {
+     "text": "Die Dosentomaten dazugeben (ganze Tomaten mit den Händen etwas zerdrücken) und das Kräuterbündel hineinlegen."
+    },
+    {
+     "text": "Bei niedriger Hitze mindestens 30 Minuten köcheln lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Kräuterbündel herausziehen. Mit Salz, Pfeffer und einer Prise Zucker gegen die Säure abschmecken."
+    },
+    {
+     "text": "Wer es glatt mag, die Sauce durch die Flotte Lotte drehen statt zu pürieren."
+    }
+   ],
+   "tipps": [
+    "Tomatenmark und gute Dosentomaten sind kein Notbehelf: Sie liefern mehr Geschmack als die meisten frischen Tomaten bei uns.",
+    "Kirschtomaten aus der Dose schmecken meist intensiver als große Tomaten.",
+    "Nicht mit dem Stabmixer pürieren, sonst wird die Sauce orange. Die Flotte Lotte hält sie rot und fängt die Schalen ab.",
+    "Spaghetti Pomodoro: Pasta kurz vor al dente in die Sauce geben und darin fertig garen, mit Parmesan, Basilikum und Olivenöl servieren."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Spaghetti"
+    }
+   ],
+   "bild": "bilder/rezepte/tomatensauce-kirschtomaten.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/tomatensauce-kirschtomaten.thumb.jpg",
+   "kcal": 200,
    "kcal_basis": "Portion"
   },
   {

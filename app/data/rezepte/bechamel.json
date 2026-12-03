@@ -1,0 +1,118 @@
+{
+  "id": "bechamel",
+  "titel": "Béchamel",
+  "untertitel": "Die weiße Grundsauce für Lasagne, Aufläufe und Käsesauce",
+  "kategorie": "Saucen",
+  "tags": [
+    "Grundsauce",
+    "Vegetarisch",
+    "Lasagne",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+  },
+  "portionen": 4,
+  "ergibt": "ca. 1 Liter, genug für eine Lasagne",
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 25
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "kleine Zwiebel",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Butter",
+      "hinweis": "zum Anschwitzen",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1000,
+      "einheit": "ml",
+      "name": "Milch oder Sahne",
+      "hinweis": "oder halb und halb",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Gewürznelken",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Lorbeerblatt",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "für die Mehlschwitze",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Weizenmehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "name": "Salz und weißer Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Die Zwiebel in einem Topf mit 1 EL Butter bei kleiner Hitze glasig anschwitzen, ohne dass sie Farbe nimmt."
+    },
+    {
+      "text": "Milch oder Sahne angießen, Nelken und Lorbeer dazugeben. Kurz vor dem Kochen vom Herd nehmen und ziehen lassen.",
+      "timer_min": 10
+    },
+    {
+      "text": "In einem zweiten Topf 80 g Butter bei niedriger Hitze schmelzen. Das Mehl nach und nach einrühren und kurz anschwitzen, es soll hell bleiben."
+    },
+    {
+      "text": "Nelken und Lorbeer herausfischen. Die warme Milch nach und nach unter Rühren zur Mehlschwitze geben, bis alles glatt ist."
+    },
+    {
+      "text": "Bei niedriger Hitze leise köcheln lassen und gelegentlich rühren, bis der Mehlgeschmack verschwunden und die Sauce samtig und dick ist.",
+      "timer_min": 10
+    },
+    {
+      "text": "Mit Salz und weißem Pfeffer abschmecken. Weißer Pfeffer hält die Sauce hell."
+    }
+  ],
+  "tipps": [
+    "Käsesauce (Mornay): 150 g Käse nach Wahl, etwa Bergkäse oder Blauschimmelkäse, in der heißen Béchamel schmelzen. Tortellini darin kurz fertig garen, Petersilie drüber, fertig ist ein schnelles Abendessen.",
+    "Senfsauce für Senfeier: 2–3 EL Senf und eine Messerspitze Kurkuma für die Farbe einrühren.",
+    "Sauce Aurore: mit etwas Tomatenpüree verrühren, passt zu Fisch oder zum Überbacken.",
+    "Auch Croque Monsieur und viele französische Gratins bauen auf Béchamel auf."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Lisas Lasagne",
+      "id": "lisas-lasagne"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Pasticcio mit Spinat und Büffelmozzarella",
+      "id": "pasticcio-spinat-bueffelmozzarella"
+    }
+  ],
+  "bild": "bilder/rezepte/bechamel.jpg",
+  "hinzugefuegt": "2026-12-03"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "hollandaise",
+  "titel": "Sauce Hollandaise",
+  "untertitel": "Aufgeschlagene Buttersauce über dem Wasserbad, ohne Angst vor dem Gerinnen",
+  "kategorie": "Saucen",
+  "tags": [
+    "Grundsauce",
+    "Spargel",
+    "Frühstück",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 15,
+    "gesamt": 25
+  },
+  "schwierigkeit": "mittel",
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte",
+      "hinweis": "fein gewürfelt",
+      "gruppe": "Für die Reduktion",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 60,
+      "einheit": "ml",
+      "name": "Weißwein",
+      "gruppe": "Für die Reduktion",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Weißweinessig",
+      "gruppe": "Für die Reduktion",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eigelb",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Butter",
+      "hinweis": "geschmolzen",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Wasser",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "name": "Salz und weißer Pfeffer",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Gewürze"
+    },
+    {
+      "name": "Worcestersauce",
+      "hinweis": "2–3 Spritzer",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "name": "Zitronensaft",
+      "hinweis": "nach Geschmack",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Schalotte mit Weißwein und Essig aufkochen und auf etwa 2 EL einkochen, dann absieben.",
+      "timer_min": 5
+    },
+    {
+      "text": "Einen Topf mit etwas Wasser erhitzen und eine Schüssel daraufsetzen, die das Wasser nicht berührt. Das Wasser soll nur leise sieden."
+    },
+    {
+      "text": "Eigelb mit der Reduktion in der Schüssel kräftig aufschlagen, bis die Masse hell, dicklich und luftig ist wie Pudding.",
+      "timer_min": 5
+    },
+    {
+      "text": "Die Schüssel vom Wasserbad nehmen. Die warme flüssige Butter erst tropfenweise, dann in dünnem Strahl unterschlagen, wie bei einer Mayonnaise."
+    },
+    {
+      "text": "Mit einem Schluck Wasser geschmeidig machen. Mit Salz, weißem Pfeffer, Worcestersauce und Zitronensaft abschmecken und sofort servieren."
+    }
+  ],
+  "tipps": [
+    "Das Wasserbad kontrolliert die Hitze. So stockt das Eigelb langsam, ohne krümelig zu werden.",
+    "Nur Eigelb verwenden, kein Eiweiß.",
+    "Sauce Béarnaise: Kerbel und Estragon fein gehackt unterrühren. Mit 1 TL Tomatenmark wird daraus eine Sauce Choron.",
+    "Nicht nur zu Spargel und Eggs Benedict, auch zu Steak und Fisch."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Spargel"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Eggs Benedict"
+    }
+  ],
+  "bild": "bilder/rezepte/hollandaise.jpg",
+  "hinzugefuegt": "2026-12-03"
+}

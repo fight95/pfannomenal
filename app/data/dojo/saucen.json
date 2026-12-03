@@ -3,8 +3,8 @@
  "titel": "Saucen",
  "untertitel": "Ansetzen, reduzieren, binden",
  "kunst": "der Sauce",
- "quelle": "Zusammengefasst nach dem Video „1 Technik, 1000 Saucen“ von Tim Armann (Brot mit Ei), in eigenen Worten",
- "einleitung": "Eine gute Pfannensauce braucht kein Rezept, sondern eine Reihenfolge. Wer sie kennt, macht aus dem Bratensatz von Steak, Huhn oder Gemüse in wenigen Minuten eine Sauce, die nach Restaurant schmeckt.",
+ "quelle": "Zusammengefasst nach den Videos „1 Technik, 1000 Saucen“ und „Saucen, die jeder Koch in der Ausbildung lernen muss“ von Tim Armann (Brot mit Ei), in eigenen Worten",
+ "einleitung": "Eine gute Sauce braucht kein Rezept, sondern eine Reihenfolge. Dieses Buch zeigt die Formel für Pfannensaucen aus dem Bratensatz und die klassischen Grundsaucen, aus denen sich Dutzende weitere ableiten lassen.",
  "kapitel": [
   {
    "id": "formel",
@@ -95,6 +95,12 @@
      ]
     },
     {
+     "titel": "Fett braucht Säure",
+     "text": [
+      "Fett und Säure gleichen sich gegenseitig aus. Darum schmeckt eine Buttersauce mit etwas Wein, Essig oder Zitrone leicht und nicht schwer, und darum gehört Zitrone zum Schnitzel."
+     ]
+    },
+    {
      "titel": "Kalte Butter zum Schluss",
      "text": [
       "Ein paar Flocken kalte Butter, vom Herd weg eingerührt, binden eine leichte Sauce und lassen sie glänzen."
@@ -116,7 +122,7 @@
   },
   {
    "id": "rezepte",
-   "titel": "Die Rezepte",
+   "titel": "Die Pfannensaucen",
    "kurz": "Pfanne",
    "abschnitte": [
     {
@@ -209,6 +215,169 @@
         "Mit Muskat, geräuchertem Paprika, Zitronensaft, Salz und Pfeffer abschmecken. Nudeln oder Knödel darin kurz durchziehen lassen."
        ],
        "hinweis": "Für 2 Personen, passt zu Bandnudeln, Spätzle oder Knödeln."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "klassiker",
+   "titel": "Die Klassiker",
+   "kurz": "Grundsaucen",
+   "abschnitte": [
+    {
+     "titel": "Eine Sauce, viele Ableitungen",
+     "text": [
+      "Jeder Koch lernt die französischen Grundsaucen. Das System dahinter geht auf Auguste Escoffier zurück, der um 1900 die Rezepte und Abläufe der Profiküche erstmals ordnete und aufschrieb.",
+      "Das Schöne daran: Wer eine Grundsauce kann, kann gleich mehrere. Mit einer Zutat mehr wird daraus eine neue Sauce."
+     ],
+     "tabelle": [
+      [
+       "Mornay",
+       "Béchamel mit geschmolzenem Käse"
+      ],
+      [
+       "Senfsauce",
+       "Béchamel mit Senf und etwas Kurkuma"
+      ],
+      [
+       "Aurore",
+       "Béchamel mit Tomatenpüree"
+      ],
+      [
+       "Nantaise",
+       "Beurre blanc mit Brühe und Crème fraîche"
+      ],
+      [
+       "Béarnaise",
+       "Hollandaise mit Kerbel und Estragon"
+      ],
+      [
+       "Choron",
+       "Béarnaise mit 1 TL Tomatenmark"
+      ]
+     ]
+    },
+    {
+     "titel": "Die Rezepte",
+     "rezepte": [
+      {
+       "titel": "Béchamel",
+       "zeit": "ca. 25 Minuten",
+       "id": "bechamel",
+       "zutaten": [
+        "1 kleine Zwiebel (fein gewürfelt)",
+        "1 EL Butter (zum Anschwitzen)",
+        "1000 ml Milch oder Sahne (oder halb und halb)",
+        "2 Gewürznelken",
+        "1 Lorbeerblatt",
+        "80 g Butter (für die Mehlschwitze)",
+        "80 g Weizenmehl",
+        "Salz und weißer Pfeffer"
+       ],
+       "schritte": [
+        "Die Zwiebel in einem Topf mit 1 EL Butter bei kleiner Hitze glasig anschwitzen, ohne dass sie Farbe nimmt.",
+        "Milch oder Sahne angießen, Nelken und Lorbeer dazugeben. Kurz vor dem Kochen vom Herd nehmen und ziehen lassen.",
+        "In einem zweiten Topf 80 g Butter bei niedriger Hitze schmelzen. Das Mehl nach und nach einrühren und kurz anschwitzen, es soll hell bleiben.",
+        "Nelken und Lorbeer herausfischen. Die warme Milch nach und nach unter Rühren zur Mehlschwitze geben, bis alles glatt ist.",
+        "Bei niedriger Hitze leise köcheln lassen und gelegentlich rühren, bis der Mehlgeschmack verschwunden und die Sauce samtig und dick ist.",
+        "Mit Salz und weißem Pfeffer abschmecken. Weißer Pfeffer hält die Sauce hell."
+       ],
+       "hinweis": "Ergibt ca. 1 Liter, genug für eine Lasagne."
+      },
+      {
+       "titel": "Beurre blanc",
+       "zeit": "ca. 20 Minuten",
+       "id": "beurre-blanc",
+       "zutaten": [
+        "2 Schalotten (fein gewürfelt)",
+        "150 ml Weißwein (trocken)",
+        "2 EL Weißweinessig",
+        "200 g Butter (eiskalt, in Würfeln)",
+        "1 Prise Zucker",
+        "Salz und weißer Pfeffer",
+        "Zitronensaft (nach Geschmack)"
+       ],
+       "schritte": [
+        "Schalotten mit Weißwein und Essig in einem kleinen Topf aufkochen und fast vollständig einkochen, bis kaum noch Flüssigkeit übrig ist.",
+        "Hitze stark reduzieren. Die kalte Butter Würfel für Würfel unterschlagen. Die Butter kühlt die Reduktion ab und verbindet sich mit ihr zu einer cremigen Sauce.",
+        "Die Sauce darf ab jetzt nicht mehr kochen, sonst trennen sich Fett und Wasser.",
+        "Mit Salz, Pfeffer, einer Prise Zucker und etwas Zitrone abschmecken. Die Schalotten absieben und die Sauce sofort servieren."
+       ],
+       "hinweis": "Für 4 Personen. Sofort servieren."
+      },
+      {
+       "titel": "Tomatensauce mit Kirschtomaten",
+       "zeit": "ca. 45 Minuten",
+       "id": "tomatensauce-kirschtomaten",
+       "zutaten": [
+        "4 EL Olivenöl",
+        "1 Zwiebel (fein gewürfelt)",
+        "2 Knoblauchzehen (gehackt)",
+        "2 EL Tomatenmark",
+        "800 g Kirschtomaten aus der Dose (oder geschälte San-Marzano-Tomaten)",
+        "1 Bund Kräuter (Oregano, Basilikum, Thymian, Rosmarin, zusammengebunden)",
+        "1 Prise Zucker",
+        "Salz und Pfeffer"
+       ],
+       "schritte": [
+        "Reichlich Olivenöl in einem mittelgroßen Topf erhitzen, Zwiebel glasig dünsten und den Knoblauch kurz mitgaren.",
+        "Tomatenmark dazugeben und kurz mitrösten, bevor Zwiebel und Knoblauch zu dunkel werden.",
+        "Die Dosentomaten dazugeben (ganze Tomaten mit den Händen etwas zerdrücken) und das Kräuterbündel hineinlegen.",
+        "Bei niedriger Hitze mindestens 30 Minuten köcheln lassen.",
+        "Kräuterbündel herausziehen. Mit Salz, Pfeffer und einer Prise Zucker gegen die Säure abschmecken.",
+        "Wer es glatt mag, die Sauce durch die Flotte Lotte drehen statt zu pürieren."
+       ],
+       "hinweis": "Für 4 Personen, reicht für 500 g Pasta."
+      },
+      {
+       "titel": "Kräutersalsa mit Speck",
+       "zeit": "ca. 30 Minuten",
+       "id": "kraeutersalsa-speck",
+       "zutaten": [
+        "100 g Speck (in Würfeln)",
+        "1 Bund Frühlingszwiebeln",
+        "1 Bund glatte Petersilie (gern auch Kerbel oder Estragon)",
+        "1 Knoblauchzehe (fein gehackt)",
+        "2 Tomaten (fein gewürfelt)",
+        "1 Bio-Zitrone (Saft und Abrieb)",
+        "4 EL Olivenöl",
+        "grobes Meersalz und Pfeffer"
+       ],
+       "schritte": [
+        "Den Speck in einer kalten Pfanne bei niedriger Hitze langsam auslassen, bis er knusprig ist. Das Fett aufheben.",
+        "Von den Frühlingszwiebeln nur die Wurzel abschneiden. In einem Sieb über der offenen Flamme oder auf dem Grill rundum angrillen, bis sie dunkle Stellen haben. Dann in kleine Stücke schneiden.",
+        "Petersilie samt den feinen Stielen fein hacken, die harten Strünke weglassen.",
+        "Kräuter, Frühlingszwiebeln, Knoblauch, Tomaten, Zitronensaft und -abrieb, Salz, Pfeffer und Olivenöl in einer Schüssel mischen. Einen kleinen Schluck Speckfett dazu.",
+        "Den Speck fein hacken und unterheben. Zu Gegrilltem servieren."
+       ],
+       "hinweis": "Für 4 Personen, zu allem vom Grill."
+      },
+      {
+       "titel": "Sauce Hollandaise",
+       "zeit": "ca. 25 Minuten",
+       "id": "hollandaise",
+       "zutaten": [
+        "Für die Reduktion:",
+        "1 Schalotte (fein gewürfelt)",
+        "60 ml Weißwein",
+        "1 EL Weißweinessig",
+        "Für die Sauce:",
+        "3 Eigelb",
+        "200 g Butter (geschmolzen)",
+        "1 EL Wasser",
+        "Salz und weißer Pfeffer",
+        "Worcestersauce (2–3 Spritzer)",
+        "Zitronensaft (nach Geschmack)"
+       ],
+       "schritte": [
+        "Schalotte mit Weißwein und Essig aufkochen und auf etwa 2 EL einkochen, dann absieben.",
+        "Einen Topf mit etwas Wasser erhitzen und eine Schüssel daraufsetzen, die das Wasser nicht berührt. Das Wasser soll nur leise sieden.",
+        "Eigelb mit der Reduktion in der Schüssel kräftig aufschlagen, bis die Masse hell, dicklich und luftig ist wie Pudding.",
+        "Die Schüssel vom Wasserbad nehmen. Die warme flüssige Butter erst tropfenweise, dann in dünnem Strahl unterschlagen, wie bei einer Mayonnaise.",
+        "Mit einem Schluck Wasser geschmeidig machen. Mit Salz, weißem Pfeffer, Worcestersauce und Zitronensaft abschmecken und sofort servieren."
+       ],
+       "hinweis": "Für 4 Personen. Sofort servieren."
       }
      ]
     }

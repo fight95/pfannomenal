@@ -1,0 +1,112 @@
+{
+  "id": "kraeutersalsa-speck",
+  "titel": "Kräutersalsa mit Speck",
+  "untertitel": "Frische Grillsauce mit angegrillten Frühlingszwiebeln, Tomate, Zitrone und knusprigem Speck",
+  "kategorie": "Saucen",
+  "tags": [
+    "Grillen",
+    "Kräuter",
+    "Speck",
+    "Frisch"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 15,
+    "gesamt": 30
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Speck",
+      "hinweis": "in Würfeln",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 1,
+      "einheit": "Bund",
+      "name": "Frühlingszwiebeln",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Bund",
+      "name": "glatte Petersilie",
+      "hinweis": "gern auch Kerbel oder Estragon",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "hinweis": "fein gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Tomaten",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Bio-Zitrone",
+      "hinweis": "Saft und Abrieb",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 4,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "name": "grobes Meersalz und Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Den Speck in einer kalten Pfanne bei niedriger Hitze langsam auslassen, bis er knusprig ist. Das Fett aufheben.",
+      "timer_min": 12
+    },
+    {
+      "text": "Von den Frühlingszwiebeln nur die Wurzel abschneiden. In einem Sieb über der offenen Flamme oder auf dem Grill rundum angrillen, bis sie dunkle Stellen haben. Dann in kleine Stücke schneiden."
+    },
+    {
+      "text": "Petersilie samt den feinen Stielen fein hacken, die harten Strünke weglassen."
+    },
+    {
+      "text": "Kräuter, Frühlingszwiebeln, Knoblauch, Tomaten, Zitronensaft und -abrieb, Salz, Pfeffer und Olivenöl in einer Schüssel mischen. Einen kleinen Schluck Speckfett dazu."
+    },
+    {
+      "text": "Den Speck fein hacken und unterheben. Zu Gegrilltem servieren."
+    }
+  ],
+  "tipps": [
+    "Speck immer langsam auslassen: So schmilzt das Fett und der Speck frittiert im eigenen Fett knusprig.",
+    "Nur wenig Speckfett nehmen, sonst wird die Salsa schwer.",
+    "Ohne Fleisch: geröstete Sonnenblumenkerne oder gehackte Erdnüsse geben denselben Biss.",
+    "Halb Sauce, halb Salat: passt zu Steak, gegrilltem Fisch und allem vom Grill."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Steak vom Grill"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "gegrillter Fisch"
+    }
+  ],
+  "bild": "bilder/rezepte/kraeutersalsa-speck.jpg",
+  "hinzugefuegt": "2026-12-03"
+}

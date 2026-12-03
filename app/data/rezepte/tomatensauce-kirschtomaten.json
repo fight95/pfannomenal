@@ -1,0 +1,110 @@
+{
+  "id": "tomatensauce-kirschtomaten",
+  "titel": "Tomatensauce mit Kirschtomaten",
+  "untertitel": "Die Tomatensauce, die jeder können sollte: Tomatenmark, Dosentomaten, Kräuterbündel",
+  "kategorie": "Saucen",
+  "tags": [
+    "Grundsauce",
+    "Vegetarisch",
+    "Pasta",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=yR5JzkcjYRc"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 35,
+    "gesamt": 45
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 4,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "hinweis": "gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 800,
+      "einheit": "g",
+      "name": "Kirschtomaten aus der Dose",
+      "hinweis": "oder geschälte San-Marzano-Tomaten",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Bund",
+      "name": "Kräuter",
+      "hinweis": "Oregano, Basilikum, Thymian, Rosmarin, zusammengebunden",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Reichlich Olivenöl in einem mittelgroßen Topf erhitzen, Zwiebel glasig dünsten und den Knoblauch kurz mitgaren."
+    },
+    {
+      "text": "Tomatenmark dazugeben und kurz mitrösten, bevor Zwiebel und Knoblauch zu dunkel werden."
+    },
+    {
+      "text": "Die Dosentomaten dazugeben (ganze Tomaten mit den Händen etwas zerdrücken) und das Kräuterbündel hineinlegen."
+    },
+    {
+      "text": "Bei niedriger Hitze mindestens 30 Minuten köcheln lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Kräuterbündel herausziehen. Mit Salz, Pfeffer und einer Prise Zucker gegen die Säure abschmecken."
+    },
+    {
+      "text": "Wer es glatt mag, die Sauce durch die Flotte Lotte drehen statt zu pürieren."
+    }
+  ],
+  "tipps": [
+    "Tomatenmark und gute Dosentomaten sind kein Notbehelf: Sie liefern mehr Geschmack als die meisten frischen Tomaten bei uns.",
+    "Kirschtomaten aus der Dose schmecken meist intensiver als große Tomaten.",
+    "Nicht mit dem Stabmixer pürieren, sonst wird die Sauce orange. Die Flotte Lotte hält sie rot und fängt die Schalen ab.",
+    "Spaghetti Pomodoro: Pasta kurz vor al dente in die Sauce geben und darin fertig garen, mit Parmesan, Basilikum und Olivenöl servieren."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Spaghetti"
+    }
+  ],
+  "bild": "bilder/rezepte/tomatensauce-kirschtomaten.jpg",
+  "hinzugefuegt": "2026-12-03"
+}

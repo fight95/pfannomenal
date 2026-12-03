@@ -4,146 +4,218 @@
   "kategorie": "Hauptgerichte",
   "tags": [
     "Thai",
-    "Fisch",
-    "Nudeln"
+    "Nudeln",
+    "Garnelen",
+    "Wok"
   ],
   "quelle": {
-    "name": "Jackys Kochbuch, S. 36"
+    "name": "Jackys Kochbuch, S. 36, ergänzt nach deli:zioes (Bernd Zehner)",
+    "url": "https://www.youtube.com/watch?v=63_1VWyXRbA"
   },
   "portionen": 3,
   "zutaten": [
     {
       "menge": 45,
       "einheit": "g",
-      "name": "Tamarinde",
-      "abteilung": "Fleisch",
-      "gruppe": "Soße"
+      "name": "Tamarindenpaste",
+      "gruppe": "Soße",
+      "abteilung": "Konserven & Vorrat"
     },
     {
       "menge": 15,
       "einheit": "g",
       "name": "Palmzucker",
-      "abteilung": "Konserven & Vorrat",
-      "gruppe": "Soße"
+      "gruppe": "Soße",
+      "abteilung": "Konserven & Vorrat"
     },
     {
       "menge": 45,
       "einheit": "g",
       "name": "Fischsauce",
-      "abteilung": "Fisch",
-      "gruppe": "Soße"
+      "gruppe": "Soße",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Sojasauce",
+      "gruppe": "Soße",
+      "abteilung": "Konserven & Vorrat"
     },
     {
       "menge": 15,
       "einheit": "g",
       "name": "Chilisoße",
-      "abteilung": "Obst & Gemüse",
-      "gruppe": "Soße"
+      "gruppe": "Soße",
+      "abteilung": "Konserven & Vorrat"
     },
     {
       "menge": 45,
       "einheit": "g",
       "name": "Ketchup",
-      "abteilung": "Konserven & Vorrat",
-      "gruppe": "Soße"
+      "gruppe": "Soße",
+      "abteilung": "Konserven & Vorrat"
     },
     {
-      "menge": null,
-      "einheit": "",
       "name": "Salz",
-      "abteilung": "Gewürze",
-      "gruppe": "Soße"
+      "gruppe": "Soße",
+      "abteilung": "Gewürze"
     },
     {
-      "menge": null,
-      "einheit": "",
+      "menge": 250,
+      "einheit": "g",
       "name": "Reisnudeln",
-      "abteilung": "Konserven & Vorrat",
-      "gruppe": "Außerdem"
+      "hinweis": "breite, ca. 5 mm",
+      "gruppe": "Außerdem",
+      "abteilung": "Konserven & Vorrat"
     },
     {
-      "menge": null,
-      "einheit": "",
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Hähnchenbrust",
+      "hinweis": "nach Wunsch",
+      "gruppe": "Außerdem",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
       "name": "Garnelen",
-      "hinweis": "große und getrocknete",
-      "abteilung": "Fisch",
-      "gruppe": "Außerdem"
+      "hinweis": "große, roh; nach Wunsch dazu getrocknete",
+      "gruppe": "Außerdem",
+      "abteilung": "Fisch"
     },
     {
-      "menge": null,
-      "einheit": "",
-      "name": "Tofu",
-      "abteilung": "Kühlregal",
-      "gruppe": "Außerdem"
+      "menge": 150,
+      "einheit": "g",
+      "name": "Räuchertofu",
+      "hinweis": "grob gewürfelt",
+      "gruppe": "Außerdem",
+      "abteilung": "Kühlregal"
     },
     {
-      "menge": null,
-      "einheit": "",
+      "menge": 2,
+      "einheit": "Stk.",
       "name": "Eier",
-      "abteilung": "Kühlregal",
-      "gruppe": "Außerdem"
+      "gruppe": "Außerdem",
+      "abteilung": "Kühlregal"
     },
     {
-      "menge": null,
-      "einheit": "",
-      "name": "Knoblauch",
-      "abteilung": "Obst & Gemüse",
-      "gruppe": "Außerdem"
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "hinweis": "grob gehackt",
+      "gruppe": "Außerdem",
+      "abteilung": "Obst & Gemüse"
     },
     {
-      "menge": null,
-      "einheit": "",
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ingwer",
+      "hinweis": "daumengroß, grob gehackt",
+      "gruppe": "Außerdem",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Stk.",
+      "name": "Karotte",
+      "hinweis": "in feinen Streifen",
+      "gruppe": "Außerdem",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "eingelegter süßer Rettich",
+      "hinweis": "Asialaden, gehackt",
+      "gruppe": "Außerdem",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Handvoll",
       "name": "Sojasprossen",
-      "abteilung": "Obst & Gemüse",
-      "gruppe": "Außerdem"
+      "gruppe": "Außerdem",
+      "abteilung": "Obst & Gemüse"
     },
     {
-      "menge": null,
-      "einheit": "",
-      "name": "Schnittknoblauch",
-      "abteilung": "Obst & Gemüse",
-      "gruppe": "Außerdem"
+      "menge": 1,
+      "einheit": "Bund",
+      "name": "Schnittknoblauch oder Frühlingszwiebeln",
+      "hinweis": "in Stücken",
+      "gruppe": "Außerdem",
+      "abteilung": "Obst & Gemüse"
     },
     {
-      "menge": null,
-      "einheit": "",
+      "menge": 2,
+      "einheit": "EL",
       "name": "Öl",
-      "abteilung": "Konserven & Vorrat",
-      "gruppe": "Außerdem"
+      "gruppe": "Außerdem",
+      "abteilung": "Konserven & Vorrat"
     },
     {
-      "menge": null,
-      "einheit": "",
-      "name": "Chili, Limette",
-      "abteilung": "Obst & Gemüse",
-      "gruppe": "Außerdem"
+      "menge": 3,
+      "einheit": "EL",
+      "name": "geröstete Erdnüsse",
+      "hinweis": "grob gehackt",
+      "gruppe": "Zum Servieren",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Limette",
+      "hinweis": "in Spalten",
+      "gruppe": "Zum Servieren",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "name": "Koriander",
+      "gruppe": "Zum Servieren",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "name": "Chili",
+      "hinweis": "frisch in Ringen oder als Pulver",
+      "gruppe": "Zum Servieren",
+      "abteilung": "Obst & Gemüse"
     }
   ],
   "schritte": [
     {
-      "text": "Reisnudeln in kochend heißem Wasser einweichen, bis sie weich sind, dann abgießen.",
-      "timer_min": 13
+      "text": "Reisnudeln in heißem Wasser einweichen, bis sie biegsam sind, abgießen und mit ein paar Tropfen Öl vermischen, damit sie nicht kleben.",
+      "timer_min": 10
     },
     {
-      "text": "Die Zutaten für die Soße verrühren."
+      "text": "Die Zutaten für die Soße verrühren, bis sich der Palmzucker gelöst hat."
     },
     {
-      "text": "Öl in der Pfanne stark erhitzen und den Knoblauch wenige Sekunden rühren."
+      "text": "Den Wok sehr heiß werden lassen, Öl hinein und die Hähnchenbrust in mundgerechten Stücken goldbraun anbraten.",
+      "timer_min": 4
     },
     {
-      "text": "Garnelen und Tofu kurz braten, dann Soße und Nudeln dazugeben und garen, bis die Nudeln die Soße aufgesogen haben.",
-      "timer_min": 1
+      "text": "Die Eier direkt in den Wok schlagen, leicht verrühren und stocken lassen, bis Fetzen von Eigelb und Eiweiß entstehen. Karottenstreifen dazugeben."
     },
     {
-      "text": "Ei dazugeben, kurz stocken lassen, dann Sprossen und Schnittknoblauch unterrühren."
+      "text": "Garnelen, Rettich, Knoblauch, Ingwer und Tofu dazugeben und bei voller Hitze unter Schwenken braten, bis die Garnelen rosa sind.",
+      "timer_min": 2
     },
     {
-      "text": "Mit Limette und Chili servieren."
+      "text": "Nudeln dazugeben, durchschwenken, dann die Soße darübergießen. Weiterschwenken, bis die Nudeln die Soße aufgesogen haben.",
+      "timer_min": 2
+    },
+    {
+      "text": "Sprossen und Schnittknoblauch kurz unterheben. Mit Erdnüssen, Koriander, Chili und Limettenspalten servieren und vor dem Essen kräftig Limette darüberpressen."
     }
   ],
   "tipps": [
-    "Aus dem Englischen übersetzt. Für Nudeln und Einlage stehen im Original keine Mengen.",
-    "Alles vorher bereitstellen, im Wok geht es dann sehr schnell."
+    "Das Ei kommt früh in den Wok, nicht am Ende. Sonst wird alles cremig statt mit schönen Eifetzen.",
+    "Räuchertofu hat mehr Biss als normaler Tofu. Eingelegter süßer Rettich aus dem Asialaden gibt den typischen Geschmack.",
+    "Pad Thai lebt vom Gleichgewicht aus süß, sauer, salzig und würzig: Palmzucker, Tamarinde, Fischsauce und zum Schluss frische Limette.",
+    "Alles vorher schneiden und bereitstellen, im Wok geht es dann in wenigen Minuten.",
+    "In Thailand isst man Pad Thai mit Löffel und Gabel, nicht mit Stäbchen.",
+    "Die Soße aus dem Buch enthält Ketchup und Chilisoße. Im Video wird sie schlichter mit 3 EL Palmzucker, 2 EL Fischsauce, 1½ EL Tamarindenpaste und 1 EL Sojasauce angerührt. Beides funktioniert."
   ],
   "passt_dazu": [],
   "hinzugefuegt": "2026-11-27",
@@ -152,5 +224,5 @@
     "kochen": 10,
     "gesamt": 35
   },
-  "kcal_manuell": 600
+  "untertitel": "Thailands berühmtes Nudelgericht aus dem Wok, mit Garnelen, Räuchertofu und Ei"
 }
