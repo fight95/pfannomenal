@@ -146,7 +146,7 @@ function katKacheln() {
     const f = KATICON[k], n = anz(k), typ = bentoTyp(n), r = ` r${i % 5 + 1}`;
     const bild = f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`;
     const text = `<b>${esc(k)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small>`;
-    const papier = '<span class="seiten" aria-hidden="true"></span><span class="deckel" aria-hidden="true"></span>';
+    const papier = '<span class="seiten s2" aria-hidden="true"></span><span class="seiten" aria-hidden="true"></span><span class="deckel" aria-hidden="true"></span>';
     return typ === 'klein' ? `<a class="bk klein${k.length > 11 ? ' lang' : ''}${r}" href="#/kategorie/${encodeURIComponent(k)}">${papier}${bild}${text}</a>`
       : `<a class="bk ${typ}${r}" href="#/kategorie/${encodeURIComponent(k)}">${papier}<div>${text}</div>${bild}</a>`;
   }).join('');
