@@ -65,11 +65,6 @@
       "typ": "Pflege",
       "name": "Sauerteig füttern",
       "id": "sauerteig-fuettern"
-    },
-    {
-      "typ": "Verwendung",
-      "name": "Schlichtes Roggenbrot",
-      "id": "schlichtes-roggenbrot"
     }
   ],
   "hinzugefuegt": "2026-12-03",

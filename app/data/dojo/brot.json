@@ -379,31 +379,6 @@
      "titel": "Mit Roggen und Sauerteig",
      "rezepte": [
       {
-       "titel": "Schlichtes Roggenbrot",
-       "zeit": "ca. 16 Stunden 30 Minuten",
-       "id": "schlichtes-roggenbrot",
-       "zutaten": [
-        "Für den Sauerteig:",
-        "180 g Roggenvollkornmehl",
-        "210 ml Wasser (ca. 50 °C)",
-        "36 g Anstellgut (Roggensauerteig aus dem Kühlschrank)",
-        "3,6 g Salz",
-        "Für den Hauptteig:",
-        "400 g Roggenvollkornmehl",
-        "310 ml Wasser (ca. 55 °C)",
-        "8,4 g Salz"
-       ],
-       "schritte": [
-        "Für den Sauerteig alles verrühren und abgedeckt 12 Stunden bei etwa 20 °C reifen lassen.",
-        "Den reifen Sauerteig mit Mehl, heißem Wasser und Salz nur gut vermischen, nicht kneten. Der Teig sollte etwa 31 °C warm sein.",
-        "Eine Stunde ruhen lassen.",
-        "Mit nassen Händen rund formen und mit dem Schluss nach unten in ein bemehltes Gärkörbchen legen.",
-        "Auf Backpapier stürzen, bei 250 °C einschießen, Dampf geben und auf 210 °C reduzieren. Nach 20 Minuten Dampf ablassen und insgesamt 1 Stunde backen.",
-        "Das Brot vor dem Anschneiden mindestens einen Tag ruhen lassen."
-       ],
-       "hinweis": "1 Laib à ca. 1150 g."
-      },
-      {
        "titel": "Sonntags-Mischbrot",
        "zeit": "ca. 4 Stunden 20 Minuten",
        "id": "sonntags-mischbrot",
