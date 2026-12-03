@@ -1,0 +1,83 @@
+{
+  "id": "spaetzleteig-grundrezept",
+  "titel": "Spätzleteig (Grundrezept)",
+  "untertitel": "Eierreicher Teig für geschabte, gepresste oder gehobelte Spätzle",
+  "kategorie": "Grundrezepte",
+  "tags": [
+    "Spätzle",
+    "Knöpfle",
+    "Schwäbisch",
+    "Nudeln",
+    "Selbstgemacht",
+    "Vegetarisch"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 534"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 25,
+    "kochen": 10,
+    "gesamt": 60
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Mehl (Type 405)",
+      "abteilung": "Konserven & Vorrat",
+      "exakt": true
+    },
+    {
+      "menge": 5,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "75–100 ml, je nach Mehl und Eiergröße"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Mehl in eine Schüssel geben, eine Mulde hineindrücken, Eier hineinschlagen und das Salz dazugeben."
+    },
+    {
+      "text": "Etwa 50 ml Wasser zugießen und alles mit einem Kochlöffel glatt rühren."
+    },
+    {
+      "text": "Den Teig kräftig schlagen, bis er in dicken Tropfen vom Löffel fällt. Bei Bedarf bis zu 50 ml Wasser nachgeben. Dann ruhen lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Reichlich Salzwasser aufkochen. Den Teig portionsweise schaben, pressen oder hobeln, damit die Spätzle Platz zum Aufgehen haben und nicht verkleben."
+    },
+    {
+      "text": "Sobald die Spätzle oben schwimmen, sind sie gar: mit dem Schaumlöffel herausheben. Als Beilage warm abbrausen oder in Butter schwenken, für Kässpätzle nur kurz abtropfen lassen.",
+      "timer_min": 3
+    }
+  ],
+  "tipps": [
+    "Die genaue Wassermenge lässt sich nicht festlegen: Sie hängt davon ab, wie stark das Mehl quillt und wie groß die Eier sind.",
+    "Schaben, Pressen und Hobeln mit Bildern: im Handwerk-Buch „Nudeln“, Kapitel „Spätzle und Knöpfle“."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Allgäuer Kässpätzle",
+      "id": "allgaeuer-kaesspaetzle"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03"
+}

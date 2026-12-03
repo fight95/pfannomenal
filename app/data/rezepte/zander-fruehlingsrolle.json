@@ -1,0 +1,142 @@
+{
+  "id": "zander-fruehlingsrolle",
+  "titel": "Knusprige Zander-Frühlingsrolle",
+  "untertitel": "Zanderfilet mit Glasnudel-Gemüse in Frühlingsrollenteig, goldbraun frittiert",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Asiatisch",
+    "Fisch",
+    "Zander",
+    "Frühlingsrolle",
+    "Frittiert"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 529"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 50,
+    "kochen": 15,
+    "gesamt": 90
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 8,
+      "einheit": "Stk.",
+      "name": "Frühlingsrollenteig",
+      "abteilung": "Tiefkühl",
+      "hinweis": "Blätter, tiefgekühlt"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Shiitake-Pilze",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 160,
+      "einheit": "g",
+      "name": "Möhren",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "2 Stück"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Lauch",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "½ Stange"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Sojasprossen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "TL",
+      "name": "Sesamöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 160,
+      "einheit": "g",
+      "name": "Glasnudeln",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "gekocht und erkaltet"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Meerrettich",
+      "abteilung": "Kühlregal",
+      "hinweis": "gerieben"
+    },
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Honig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Cayennepfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Zanderfilet",
+      "abteilung": "Fisch",
+      "hinweis": "ohne Haut"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Öl zum Frittieren",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Teigblätter auftauen lassen. Pilze putzen und klein schneiden. Möhren schälen, Lauch putzen, beides in feine Streifen schneiden."
+    },
+    {
+      "text": "Pilze, Möhren und Sojasprossen im Sesamöl bei großer Hitze anbraten. Lauch und Glasnudeln dazugeben, mit Meerrettich, Honig, Cayenne, Pfeffer und Salz abschmecken und abkühlen lassen."
+    },
+    {
+      "text": "Den Zander entgräten, in vier Stücke schneiden und salzen."
+    },
+    {
+      "text": "4 Teigblätter auslegen, die Gemüsemasse darauf verteilen und rundum 2 cm Rand frei lassen. Je ein Stück Zander darauflegen."
+    },
+    {
+      "text": "Den Teigrand mit Wasser bestreichen, die Seiten einschlagen und aufrollen. Jede Rolle noch einmal in ein zweites Teigblatt wickeln."
+    },
+    {
+      "text": "In der Fritteuse bei 150–160 °C goldbraun frittieren.",
+      "timer_min": 7
+    }
+  ],
+  "tipps": [
+    "Die aufgetauten Teigblätter immer unter einem feuchten Tuch halten, sie trocknen sehr schnell aus."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Dazu",
+      "name": "Won Tans mit Geflügel",
+      "id": "won-tans-mit-gefluegel"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 500
+}

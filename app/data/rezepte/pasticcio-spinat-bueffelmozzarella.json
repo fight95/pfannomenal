@@ -1,0 +1,153 @@
+{
+  "id": "pasticcio-spinat-bueffelmozzarella",
+  "titel": "Pasticcio mit Spinat und Büffelmozzarella",
+  "untertitel": "Geschichtete Nudelplatten mit Spinat, Pinienkernen und Rosinen, knusprig überbacken",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Nudeln",
+    "Auflauf",
+    "Lasagne",
+    "Vegetarisch",
+    "Italienisch",
+    "Spinat"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 523"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 60,
+    "kochen": 20,
+    "gesamt": 200
+  },
+  "schwierigkeit": "anspruchsvoll",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl (Type 405)",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "für 1 Grundrezept Nudelteig, plus Mehl zum Ausrollen"
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "für Teig, Nudelplatten und Form"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Rosinen",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 90,
+      "einheit": "g",
+      "name": "Büffelmozzarella",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Blattspinat",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "frisch"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Pfeffer und Muskatnuss",
+      "abteilung": "Gewürze",
+      "hinweis": "frisch"
+    },
+    {
+      "menge": 200,
+      "einheit": "ml",
+      "name": "Tomatensauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 200,
+      "einheit": "ml",
+      "name": "Béchamelsauce",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2.5,
+      "einheit": "EL",
+      "name": "Pinienkerne",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "geröstet"
+    },
+    {
+      "menge": 3.5,
+      "einheit": "EL",
+      "name": "Parmesan",
+      "abteilung": "Kühlregal",
+      "hinweis": "frisch gerieben"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Den Nudelteig zubereiten und auf bemehlter Fläche zu 4 hauchdünnen Platten von etwa 30 × 20 cm ausrollen. In Salzwasser blanchieren, abschrecken, trocken tupfen und mit etwas Olivenöl beträufeln, damit sie nicht kleben."
+    },
+    {
+      "text": "Eine Auflaufform dünn mit Olivenöl auspinseln. Die Rosinen in Wasser einweichen."
+    },
+    {
+      "text": "Mozzarella in feine Scheiben schneiden, leicht salzen und Wasser ziehen lassen.",
+      "timer_min": 10
+    },
+    {
+      "text": "Spinat verlesen, waschen und trocken schleudern. Knoblauch andrücken, in Olivenöl angehen lassen, Spinat zugeben, mit Salz, Pfeffer und Muskat würzen und unter Rühren zusammenfallen lassen."
+    },
+    {
+      "text": "Mozzarella trocken tupfen. Erste Nudelplatte in die Form legen, mit etwas Tomaten- und Béchamelsauce bestreichen, ein Drittel Spinat und Mozzarella darauf verteilen, mit Pinienkernen und ausgedrückten Rosinen bestreuen. Zweimal wiederholen."
+    },
+    {
+      "text": "Mit der letzten Nudelplatte abschließen, mit der restlichen Béchamel bestreichen, mit Parmesan bestreuen und kalt stellen, damit sich die Schichten verbinden.",
+      "timer_min": 120
+    },
+    {
+      "text": "Im vorgeheizten Ofen bei 180 °C (mittlere Schiene) knusprig backen.",
+      "timer_min": 18
+    }
+  ],
+  "tipps": [
+    "Die Kühlzeit ist wichtig: Danach lässt sich das Pasticcio sauber schneiden."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Sauce",
+      "name": "Tomatensugo",
+      "id": "tomatensugo"
+    },
+    {
+      "typ": "Grundrezept",
+      "name": "Nudelteig (Grundrezept)",
+      "id": "nudelteig-grundrezept"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 620
+}

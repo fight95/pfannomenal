@@ -1,0 +1,198 @@
+{
+  "id": "schwaebische-maultaschen",
+  "titel": "Schwäbische Maultaschen",
+  "untertitel": "Nudelteigtaschen mit Spinat, Speck und Brät, in Kalbsfond gegart",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Maultaschen",
+    "Nudeln",
+    "Schwäbisch",
+    "Selbstgemacht",
+    "Spinat"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 527"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 60,
+    "kochen": 15,
+    "gesamt": 105
+  },
+  "schwierigkeit": "anspruchsvoll",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Mehl (Type 405)",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "plus Mehl für die Arbeitsfläche",
+      "exakt": true
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal",
+      "hinweis": "für den Teig"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Eiweiß",
+      "abteilung": "Kühlregal",
+      "hinweis": "zum Bestreichen"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Blattspinat",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Brötchen",
+      "abteilung": "Brot & Backwaren",
+      "hinweis": "altbacken, vom Vortag"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Speck",
+      "abteilung": "Fleisch",
+      "hinweis": "durchwachsen, geräuchert"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Zwiebeln",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "1–2 Stück, für die Füllung"
+    },
+    {
+      "menge": 3,
+      "einheit": "TL",
+      "name": "Butter",
+      "abteilung": "Kühlregal",
+      "hinweis": "für die Füllung"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal",
+      "hinweis": "für die Füllung"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Bratwurstbrät",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Majoran",
+      "abteilung": "Gewürze",
+      "hinweis": "gerebelt"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Petersilie",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "gehackt"
+    },
+    {
+      "menge": 1000,
+      "einheit": "ml",
+      "name": "Kalbsfond",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "hell, oder aus dem Glas"
+    },
+    {
+      "menge": 70,
+      "einheit": "g",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "1 Stück, zum Garnieren"
+    },
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal",
+      "hinweis": "zum Garnieren"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Schnittlauch",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "in Röllchen"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Aus Mehl, 3 Eiern, Öl und Salz einen Nudelteig kneten (wie Nudelteig-Grundrezept), bei Bedarf 1 EL Wasser einarbeiten. In Folie gewickelt ruhen lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Spinat verlesen, waschen, kurz blanchieren, gut ausdrücken und fein hacken. Brötchen in 1–2 cm große Würfel schneiden, in der leicht erwärmten Milch einweichen und ausdrücken."
+    },
+    {
+      "text": "Speck ohne Schwarte klein würfeln, Zwiebeln fein würfeln und beides in der Butter glasig dünsten. Mit Spinat, Brötchen, 2 Eiern und Brät mischen und kräftig mit Salz, Pfeffer, Majoran und Petersilie würzen."
+    },
+    {
+      "text": "Den Teig auf bemehlter Fläche oder mit der Nudelmaschine gleichmäßig dünn ausrollen. Mit Lineal und Teigrädchen Rechtecke von etwa 6 × 12 cm markieren und ausrädeln."
+    },
+    {
+      "text": "Füllung auf die Rechtecke setzen, die Ränder mit Eiweiß bestreichen, zusammenklappen und gut andrücken."
+    },
+    {
+      "text": "Den Kalbsfond aufkochen, Hitze reduzieren, die Maultaschen einlegen und gar ziehen lassen.",
+      "timer_min": 12
+    },
+    {
+      "text": "Inzwischen die Zwiebel fein würfeln und in Butter leicht bräunen. Maultaschen mit dem Schaumlöffel herausheben, mit etwas Fond anrichten und mit Zwiebeln und Schnittlauch bestreuen."
+    }
+  ],
+  "tipps": [
+    "Der Fond darf nur noch sieden, nicht sprudeln, sonst platzen die Taschen.",
+    "Mit Bildern zum Herstellen: im Handwerk-Buch „Nudeln“, Kapitel „Gefüllte Nudeln“."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Grundrezept",
+      "name": "Nudelteig (Grundrezept)",
+      "id": "nudelteig-grundrezept"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 860
+}

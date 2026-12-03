@@ -1,0 +1,146 @@
+{
+ "id": "pizza",
+ "titel": "Pizza",
+ "quelle": "Zusammengefasst nach TEUBNER Küchenpraxis, S. 530 · Teig-Rechner nach pizzapastabros.ch",
+ "kapitel": [
+  {
+   "id": "wissen",
+   "titel": "Pizza zubereiten",
+   "kurz": "Wissen",
+   "abschnitte": [
+    {
+     "titel": "Aus Neapel in die Welt",
+     "text": [
+      "Pizza ist ein mit Belag gebackener, meist pikanter Fladen auf Hefeteigbasis. Die typische Margherita mit Tomaten, Oregano oder Basilikum und Mozzarella zeigt die italienischen Nationalfarben Rot, Grün und Weiß. Sie entstand im 19. Jahrhundert zum Besuch der Königin Margherita in Neapel.",
+      "Neapel ist auch die Heimat der Napoletana, die besonders pikant belegt wird. Rund um die Stadt nimmt man dafür bis heute nur längliche San-Marzano-Flaschentomaten und echten Büffelmozzarella."
+     ]
+    },
+    {
+     "titel": "Teig, Sugo und Belag",
+     "text": [
+      "Grundlage aller Varianten ist ein Hefeteig. Wichtig ist, dass er kräftig geknetet wird und an einem warmen, zugfreien Ort so lange gehen kann, bis sich sein Volumen verdoppelt hat.",
+      "Klassiker sind die Pizza „aglio e olio“ mit Knoblauch, Olivenöl und Oregano und die Margherita. Nach dem Backen kann man sie noch mit Rucola belegen, den man vorher mit Zitronensaft, Olivenöl, Salz und Pfeffer mariniert.",
+      "Statt frischer Tomaten kommt oft ein Tomatensugo auf den Boden, selbst gemacht oder fertig gekauft. Darauf verteilt man beliebige Zutaten in allen Kombinationen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teig",
+   "titel": "Pizzateig von Hand",
+   "kurz": "Grundrezept",
+   "abschnitte": [
+    {
+     "titel": "Pizzateig herstellen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/pizza/teig-a.jpg",
+       "text": "300 g Mehl mit 1 TL Salz in einer großen Schüssel mischen. In einer separaten Schüssel 20 g zerbröckelte Hefe in 75 ml lauwarmem Wasser auflösen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/pizza/teig-b.jpg",
+       "text": "In die Mehl-Salz-Mischung eine Mulde machen, die Hefelösung hineingeben und mit ganz wenig Mehl vom Innenrand der Mulde verrühren."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/pizza/teig-c.jpg",
+       "text": "2 EL Öl sowie nach Bedarf 75 bis 90 ml Wasser zugeben und alles mit immer mehr Mehl verrühren, bis der Teig allmählich beginnt, fester zu werden."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/pizza/teig-d.jpg",
+       "text": "Den Teig aus der Schüssel auf eine bemehlte Arbeitsfläche geben und mit den Händen weiterbearbeiten: den Teig mindestens 5 Minuten durchkneten."
+      },
+      {
+       "k": "e",
+       "bild": "bilder/dojo/pizza/teig-e.jpg",
+       "text": "So lange mit den Handballen kneten, bis der Teig glatt und elastisch ist. Man darf ihn dabei ruhig auch mehrmals kräftig auf die Arbeitsfläche schlagen."
+      },
+      {
+       "k": "f",
+       "bild": "bilder/dojo/pizza/teig-f.jpg",
+       "text": "Den Teig in eine Schüssel legen. Abgedeckt an einem warmen Ort 30 Minuten gehen lassen. Vor dem Ausrollen zu 2 Pizzafladen erneut kräftig durchkneten."
+      }
+     ]
+    },
+    {
+     "titel": "Das Grundrezept",
+     "rezepte": [
+      {
+       "titel": "Pizzateig (Grundrezept)",
+       "zeit": "ca. 1 Stunde",
+       "hinweis": "Ergibt 2 Fladen in Blechgröße. Für Pizza mit langer Gare: der Teig-Rechner am Anfang dieses Buches.",
+       "zutaten": [
+        "300 g Mehl",
+        "1 TL Salz",
+        "20 g frische Hefe",
+        "75 ml lauwarmes Wasser",
+        "2 EL Öl",
+        "75–90 ml Wasser"
+       ],
+       "schritte": [
+        "Den Teig zubereiten, wie in Schritt a bis f gezeigt.",
+        "Den Teig in Größe des Blechs oder rund ausrollen, auf ein vorgeheiztes Backblech geben, belegen und im vorgeheizten Backofen (untere Schiene) bei 200 °C etwa 20 Minuten backen."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "belag",
+   "titel": "Sugo & Napoletana",
+   "kurz": "Rezepte",
+   "abschnitte": [
+    {
+     "titel": "Rezepte",
+     "rezepte": [
+      {
+       "titel": "Tomatensugo",
+       "zeit": "ca. 1 Stunde 20 Minuten",
+       "id": "tomatensugo",
+       "zutaten": [
+        "1 kg aromatische Tomaten",
+        "2 Stängel Basilikum",
+        "1 Zwiebel",
+        "1 Knoblauchzehe",
+        "2 EL Olivenöl",
+        "Salz",
+        "Pfeffer",
+        "1 Prise Zucker"
+       ],
+       "schritte": [
+        "Die Tomaten waschen und klein schneiden. Die Blätter vom Basilikum abzupfen. Zwiebel und Knoblauchzehe schälen und grob zerkleinert in 2 EL Olivenöl 5 Minuten andünsten, ohne dass sie Farbe nehmen.",
+        "Tomaten und Basilikumstiele zugeben, offen 1 Stunde kochen. Dann den Sugo durch ein Sieb streichen und noch etwas einkochen lassen. Mit Salz, Pfeffer und 1 Prise Zucker abschmecken. Mit dem Basilikum verfeinern.",
+        "Streichen Sie den Sugo auf den Teigboden und verteilen Sie darauf diverse Zutaten in beliebigen Kombinationen."
+       ]
+      },
+      {
+       "titel": "Pizza Napoletana",
+       "zeit": "ca. 1 Stunde 40 Minuten",
+       "id": "pizza-napoletana",
+       "zutaten": [
+        "1 Grundrezept Pizzateig (2 Fladen)",
+        "Fett für die Bleche",
+        "800 g geschälte Tomaten",
+        "250 g Mozzarella",
+        "nach Belieben Sardellen, Kapern und Oliven",
+        "Salz",
+        "Pfeffer",
+        "Basilikumblätter",
+        "ca. 10 EL Olivenöl"
+       ],
+       "schritte": [
+        "Für Pizza Napoletana zwei Teigfladen auf gefettete Bleche geben. Die geschälten Tomaten grob zerkleinern. Die Teigböden damit belegen, dabei einen Rand frei lassen.",
+        "Den Mozzarella in Scheiben schneiden und auf den Tomaten verteilen. Nach Belieben Sardellen, Kapern und Oliven auf den Pizzen verteilen. Den Pizzabelag mit Salz und Pfeffer würzen und mit Basilikumblättern bestreuen.",
+        "Den Teig vor dem Backen noch 10 bis 15 Minuten gehen lassen. Über jeden Fladen etwa 5 EL Olivenöl träufeln. Im vorgeheizten Backofen (untere Schiene) bei 200 °C etwa 20 Minuten backen."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

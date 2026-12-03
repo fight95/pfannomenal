@@ -1,0 +1,113 @@
+{
+  "id": "allgaeuer-kaesspaetzle",
+  "titel": "Allgäuer Kässpätzle",
+  "untertitel": "Gehobelte Spätzle, schichtweise mit Bergkäse und Romadur, mit braunen Zwiebeln",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Spätzle",
+    "Käse",
+    "Allgäu",
+    "Vegetarisch",
+    "Schwäbisch"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 535"
+  },
+  "portionen": 5,
+  "zeiten": {
+    "arbeit": 40,
+    "kochen": 15,
+    "gesamt": 75
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 500,
+      "einheit": "g",
+      "name": "Mehl (Type 405)",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "für den Spätzleteig"
+    },
+    {
+      "menge": 5,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke",
+      "hinweis": "75–100 ml"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Bergkäse",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 125,
+      "einheit": "g",
+      "name": "Romadur",
+      "abteilung": "Kühlregal",
+      "hinweis": "reif"
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Zwiebeln",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "2–3 Stück"
+    },
+    {
+      "menge": 80,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Den Spätzleteig nach dem Grundrezept anrühren und ruhen lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Inzwischen den Bergkäse entrinden und reiben, den Romadur in dünne Scheiben schneiden."
+    },
+    {
+      "text": "Die Zwiebeln schälen, in Ringe schneiden und in der Butter braun braten.",
+      "timer_min": 10
+    },
+    {
+      "text": "Den Teig mit dem Spätzlehobel ins sprudelnd kochende Salzwasser hobeln, das Wasser nur noch simmern lassen und die Spätzle herausheben, sobald sie schwimmen."
+    },
+    {
+      "text": "In einer vorgewärmten Schüssel abwechselnd Spätzle und Käse einschichten, bis alles verbraucht ist. Mit den Zwiebeln bestreuen und sofort servieren."
+    }
+  ],
+  "tipps": [
+    "Für Kässpätzle die Spätzle nur kurz abtropfen lassen, nicht abbrausen, dann verbindet sich der Käse besser.",
+    "Ergibt 4 bis 6 Portionen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Grundrezept",
+      "name": "Spätzleteig (Grundrezept)",
+      "id": "spaetzleteig-grundrezept"
+    },
+    {
+      "typ": "Salat",
+      "name": "Grüner Salat"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 730
+}

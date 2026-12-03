@@ -3,7 +3,7 @@
  "titel": "Nudeln",
  "untertitel": "Vom Teig zur Nudel",
  "kunst": "der Nudel",
- "quelle": "Zusammengefasst nach TEUBNER Küchenpraxis, S. 511–517",
+ "quelle": "Zusammengefasst nach TEUBNER Küchenpraxis, S. 511–535",
  "einleitung": "Ob italienische Pasta aus Hartweizen oder chinesische Eiernudeln: Nudeln kennt und liebt man auf der ganzen Welt. Ob frisch oder getrocknet ist Geschmackssache. Wer Wert auf Qualität legt, macht sie selbst, und das ist leichter, als man denkt.",
  "kapitel": [
   {
@@ -387,6 +387,41 @@
        "text": "Für dünne Bandnudeln 2 bis 3 mm breit schneiden. Dafür nicht zu viele Lagen übereinanderlegen."
       }
      ]
+    },
+    {
+     "titel": "Aus Teigplatten: Pasticcio",
+     "text": [
+      "Hauchdünn ausgerollte Nudelplatten werden kurz blanchiert und dann wie eine Lasagne geschichtet. Nach dem Kaltstellen verbinden sich die Schichten, und das Pasticcio lässt sich sauber schneiden."
+     ],
+     "rezepte": [
+      {
+       "titel": "Pasticcio mit Spinat und Büffelmozzarella",
+       "zeit": "ca. 1 Stunde 20 Minuten · Kühlzeit ca. 2 Stunden",
+       "id": "pasticcio-spinat-bueffelmozzarella",
+       "zutaten": [
+        "1 Grundrezept Nudelteig",
+        "Mehl zum Ausrollen",
+        "Salz",
+        "Olivenöl für die Nudelplatten und die Auflaufform",
+        "1–2 EL Rosinen",
+        "90 g Büffelmozzarella",
+        "500 g frischer Blattspinat",
+        "1 Knoblauchzehe",
+        "1 EL Olivenöl",
+        "frisch gemahlener Pfeffer",
+        "frisch geriebene Muskatnuss",
+        "200 ml Tomatensauce",
+        "200 ml Béchamelsauce",
+        "2–3 EL geröstete Pinienkerne",
+        "3–4 EL frisch geriebener Parmesan"
+       ],
+       "schritte": [
+        "Den Nudelteig auf einer bemehlten Arbeitsfläche zu 4 hauchdünnen Platten (je 30 × 20 cm groß) ausrollen, die Nudelplatten in Salzwasser blanchieren, anschließend abschrecken und trocken tupfen. Mit etwas Olivenöl beträufeln, sodass sie nicht kleben. Pinseln Sie eine Auflaufform dünn mit etwas Olivenöl aus. Die Rosinen in Wasser einweichen.",
+        "Den Mozzarella in feine Scheiben schneiden, leicht salzen und 10 Minuten stehen lassen, sodass er etwas Feuchtigkeit verliert. In der Zwischenzeit den Spinat verlesen, waschen und trocken schleudern. Den Knoblauch in der Schale andrücken. In einer Pfanne das Olivenöl erhitzen und den Knoblauch darin angehen lassen, dann den Spinat beigeben, mit Salz, Pfeffer und Muskatnuss würzen und den Spinat unter ständigem Rühren zusammenfallen lassen.",
+        "Tupfen Sie den Mozzarella trocken. Die erste Nudelplatte in die Form legen, mit etwas Tomaten- und Béchamelsauce bestreichen. Ein Drittel des Spinats und des Mozzarellas darauf verteilen, mit Pinienkernen und den ausgedrückten Rosinen bestreuen. Diesen Vorgang noch zweimal wiederholen, die letzte Schicht mit der Nudelplatte abschließen und mit der verbleibenden Béchamelsauce bestreichen. Bestreuen Sie das Pasticcio mit Parmesan und stellen Sie es etwa 2 Stunden kalt, damit sich die Schichten besser miteinander verbinden. Den Backofen auf 180 °C vorheizen und im vorgeheizten Ofen (mittlere Schiene) 15 bis 20 Minuten knusprig backen."
+       ]
+      }
+     ]
     }
    ]
   },
@@ -466,6 +501,413 @@
      "text": [
       "Frische Nudeln vor dem Kochen ein paar Stunden antrocknen lassen, dann behalten sie ihre Form und garen trotzdem schnell.",
       "Kurze Nudeln und Nester auf ein bemehltes Küchentuch oder Blech legen. Lange Nudeln über einen Nudelständer, Kochlöffelstiele oder einfach einen Wäscheständer hängen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gefuellt",
+   "titel": "Gefüllte Nudeln",
+   "kurz": "Technik",
+   "abschnitte": [
+    {
+     "titel": "Füllen und verschließen",
+     "text": [
+      "Für Tortellini, Ravioli und Maultaschen nimmt man am besten den Ravioli-Nudelteig aus dem Kapitel „Der Teig“ und rollt ihn so dünn wie möglich aus. Die Füllung immer sparsam setzen.",
+      "Die Teigränder mit Eiweiß oder Wasser bestreichen und gründlich andrücken, damit die Taschen beim Kochen nicht aufgehen. Gefüllte Nudeln in sprudelnd kochendem Salzwasser garen, bis sie an die Oberfläche steigen."
+     ]
+    },
+    {
+     "titel": "Tortellini herstellen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/tortellini-a.jpg",
+       "text": "Den Nudelteig ausrollen und in 4 cm große Quadrate schneiden. Wenig Füllung in die Mitte geben, den Teig zu Dreiecken falten, die Ränder zusammendrücken."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/tortellini-b.jpg",
+       "text": "Die Dreiecke mit der Spitze Richtung Hand zeigend um den Finger schlingen. Die Teigenden übereinanderlegen und sehr gut festdrücken."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/tortellini-c.jpg",
+       "text": "Die Teigspitzen umklappen, die Tortellini vorsichtig vom Finger ziehen. In sprudelnd kochendem Salzwasser garen, bis sie an die Oberfläche steigen."
+      }
+     ]
+    },
+    {
+     "titel": "Ravioli herstellen (einfache Art)",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/ravioli-einfach-a.jpg",
+       "text": "Für Ravioli den Nudelteig zu dünnen Bahnen ausrollen, die Füllung in kleinen Häufchen seitlich daraufsetzen und die Teigränder mit Eiweiß bestreichen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/ravioli-einfach-b.jpg",
+       "text": "Die unbelegte Teiglängsseite über die Füllung klappen und den Nudelteig zunächst an den Außenrändern sehr gut aufeinanderdrücken."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/ravioli-einfach-c.jpg",
+       "text": "Dann den Teig zwischen der Füllung mit einem Kochlöffelstiel andrücken und die Ravioli mit einem Teigrädchen oder einem Stempel voneinander trennen."
+      }
+     ]
+    },
+    {
+     "titel": "Ravioli herstellen (gefaltete Art)",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/ravioli-gefaltet-a.jpg",
+       "text": "Den frischen Nudelteig dünn ausrollen und mit einem Stempel gezackte Kreise von 6 bis 7 cm Durchmesser ausstechen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/ravioli-gefaltet-b.jpg",
+       "text": "Den Teig rings um die Kreise entfernen und jeweils in die Mitte der Nudelteigkreise eine kleine Portion Füllung setzen."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/ravioli-gefaltet-c.jpg",
+       "text": "Die Ränder mit einem Pinsel dünn mit Wasser befeuchten, die Kreise auf die Hälfte klappen, sodass die Ränder exakt aufeinanderliegen, und mit den Fingern gut zusammendrücken."
+      }
+     ]
+    },
+    {
+     "titel": "Schwäbische Maultaschen",
+     "rezepte": [
+      {
+       "titel": "Schwäbische Maultaschen",
+       "zeit": "ca. 1 Stunde 45 Minuten",
+       "id": "schwaebische-maultaschen",
+       "zutaten": [
+        "Für den Nudelteig:",
+        "300 g Mehl (Type 405)",
+        "3 Eier",
+        "1 EL Olivenöl",
+        "½ TL Salz",
+        "Mehl für die Arbeitsfläche",
+        "1 Eiweiß zum Bestreichen",
+        "Für die Füllung:",
+        "200 g Blattspinat",
+        "2 altbackene Brötchen (vom Vortag)",
+        "100 ml Milch",
+        "80 g durchwachsener geräucherter Speck",
+        "1–2 Zwiebeln (100 g)",
+        "2–3 TL Butter",
+        "2 Eier",
+        "200 g Bratwurstbrät",
+        "Salz",
+        "frisch gemahlener Pfeffer",
+        "1 TL gerebelter Majoran",
+        "2 EL gehackte Petersilie",
+        "Zum Garen und Garnieren:",
+        "1 l heller Kalbsfond (oder Glas)",
+        "1 Zwiebel (70 g)",
+        "50 g Butter",
+        "Schnittlauchröllchen"
+       ],
+       "schritte": [
+        "Den Nudelteig zubereiten, wie im Grundrezept (Kapitel „Der Teig“) beschrieben, dabei nach Bedarf 1 EL Wasser einarbeiten. Den Teig in Frischhaltefolie gewickelt etwa 30 Minuten ruhen lassen. Inzwischen für die Füllung den Spinat verlesen, putzen und gründlich waschen. Anschließend blanchieren, gut ausdrücken und fein hacken. Schneiden Sie die Brötchen in 1 bis 2 cm große Würfel. Die Milch leicht erwärmen, die Brötchenwürfel darin einweichen und gut ausdrücken.",
+        "Die Schwarte entfernen, den Speck klein würfeln. Die Zwiebeln schälen, fein würfeln und in der Butter glasig anschwitzen. In einer Schüssel den gehackten Spinat, die Brötchen, den Speck und die Zwiebeln mit den Eiern und dem Bratwurstbrät mischen, mit Salz, Pfeffer, Majoran und Petersilie kräftig würzen (Schritt a).",
+        "Den Nudelteig auf einer bemehlten Arbeitsfläche (oder auch mit der Nudelmaschine) gleichmäßig dünn ausrollen. Mit Lineal und Teigrädchen Rechtecke von etwa 6 × 12 cm Größe markieren und ausrädeln. Die Füllung darauf verteilen (Schritt b). Die Teigränder mit Eiweiß bestreichen, die Rechtecke zusammenklappen und die Ränder gut andrücken. In einem Topf den Kalbsfond zum Kochen bringen. Sobald der Fond kocht, die Hitze reduzieren, die Maultaschen einlegen und 10 bis 15 Minuten in der Flüssigkeit gar ziehen lassen.",
+        "Während die Maultaschen garen, die Zwiebel für die Garnierung schälen und fein würfeln. Die Butter in einer Pfanne zerlassen und die Zwiebelwürfel darin leicht bräunen. Die Maultaschen mit einem Schaumlöffel aus dem Fond heben (Schritt c), auf Tellern anrichten und nach Belieben mit etwas Fond übergießen. Die gebräunten Zwiebelwürfel und die Schnittlauchröllchen darüberstreuen."
+       ]
+      }
+     ]
+    },
+    {
+     "titel": "Maultaschen herstellen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/maultaschen-a.jpg",
+       "text": "Für die Füllung Spinat, Brotwürfel, Speck und Zwiebeln mischen. Das Bratwurstbrät und die Eier untermischen und zuletzt die Masse abschmecken."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/maultaschen-b.jpg",
+       "text": "Die Füllung auf dem Nudelteig verteilen, die Teigränder mit Eiweiß bestreichen, die Rechtecke zusammenklappen und die Ränder gut andrücken."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/maultaschen-c.jpg",
+       "text": "Die Maultaschen in den kochenden Fond einlegen, die Hitze reduzieren und 10 bis 15 Minuten gar ziehen lassen. Mit einem Schaumlöffel herausheben und mit gebräunten Zwiebeln und Schnittlauch garnieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spaetzle",
+   "titel": "Spätzle und Knöpfle",
+   "kurz": "Schwaben",
+   "abschnitte": [
+    {
+     "titel": "Schwäbische Teigwaren",
+     "text": [
+      "Spätzle sind die wohl bekannteste regionale Nudel außerhalb Italiens. Ihre Heimat ist das schwäbische Kernland; ähnliche Teigwaren kennt man in der Schweiz, in Tirol und im Engadin als „Knöpfli“, „Spatzlen“ oder „Pizokel“. Frisch gemacht gehen sie dank der vielen Eier locker auf und sind die perfekte Beilage zu allem, was mit Sauce auf den Tisch kommt.",
+      "Über die richtige Konsistenz entscheidet das bisschen Wasser, und dafür gibt es keine exakte Menge: Je nachdem, wie stark das Mehl quillt und wie groß die Eier sind, braucht der Grundteig 75 bis 100 ml."
+     ]
+    },
+    {
+     "titel": "Spätzleteig herstellen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/spaetzle-a.jpg",
+       "text": "Das Mehl in eine Schüssel geben, eine Vertiefung hineindrücken, die Eier hineinschlagen und das Salz dazugeben."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/spaetzle-b.jpg",
+       "text": "Zunächst die Hälfte des Wassers (etwa 50 ml) zugeben und alles mit einem Kochlöffel zu einem glatten Teig verrühren."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/spaetzle-c.jpg",
+       "text": "Den Teig schlagen, bis er in dicken Tropfen vom Löffel fällt. Dabei nach Bedarf bis maximal 50 ml Wasser zufügen."
+      }
+     ]
+    },
+    {
+     "titel": "Das Grundrezept",
+     "rezepte": [
+      {
+       "titel": "Spätzleteig (Grundrezept)",
+       "zeit": "ca. 1 Stunde",
+       "id": "spaetzleteig-grundrezept",
+       "zutaten": [
+        "500 g Mehl (Type 405)",
+        "5 Eier",
+        "1 TL Salz",
+        "75–100 ml Wasser"
+       ],
+       "schritte": [
+        "Den Teig wie gezeigt zubereiten (Schritt a bis c), 30 Minuten ruhen lassen und nach Belieben durch Schaben, Hobeln oder Pressen portionsweise in reichlich kochendes Salzwasser geben, sodass die Spätzle aufgehen können, ohne zu verkleben.",
+        "Sobald die Spätzle an der Oberfläche schwimmen, sind sie gar. Heben Sie sie mit einem Schaumlöffel heraus. Werden sie als Beilage verwendet, die Spätzle warm abbrausen oder in Butter schwenken. Für Kässpätzle lässt man sie nur kurz abtropfen."
+       ]
+      }
+     ]
+    },
+    {
+     "titel": "Geschabt, gedrückt oder gehobelt",
+     "text": [
+      "Welche Methode man wählt, ist Geschmackssache. Zum Schaben braucht man ein Spätzlebrett und eine Palette: Auf das angefeuchtete Brett kommt eine Portion Teig, die in längliche Spätzle direkt ins kochende Wasser geschabt wird.",
+      "Besonders gleichmäßige Spätzle liefert die Handpresse, der „Spätzleschwob“, mit 2 mm großen Löchern. Gehobelte Spätzle haben Tropfenform und heißen deshalb Knöpfle. Früher drückte man den Teig durch ein Knöpflesieb, heute nimmt man den Spätzlehobel: ein längliches Lochblech mit einem Teigbehälter, der wie ein Schlitten hin- und hergeschoben wird."
+     ]
+    },
+    {
+     "titel": "Spätzle von Hand schaben",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/schaben-a.jpg",
+       "text": "Ein an der Vorderseite abgeflachtes Brett ins Wasser tauchen, eine Portion Spätzleteig daraufgeben und stückchenweise mit einer Palette ins kochende Wasser schaben."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/schaben-b.jpg",
+       "text": "Die Spätzle sollen gleichmäßig stark sein, damit sie gleichzeitig gar werden. Wenn sie an der Oberfläche schwimmen, sind sie gar."
+      }
+     ]
+    },
+    {
+     "titel": "Spätzle mit der Presse",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/presse-a.jpg",
+       "text": "Hier wird der Teig mit dem „Spätzleschwob“ in das kochende Wasser gedrückt. Die Unterseite dieser Presse hat 2 mm große Löcher, durch die der Teig gepresst wird."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/presse-b.jpg",
+       "text": "Die fadenartig langen „Nudeln“ sollen den typischen Biss haben: außen weich, mit leichtem Kern im Inneren."
+      }
+     ]
+    },
+    {
+     "titel": "Knöpfle hobeln",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/knoepfle-a.jpg",
+       "text": "Allgäuer Spätzle, die auch „Knöpfle“ heißen, unterscheiden sich von Spätzle durch die typische Tropfenform. Sie rührt von der Verwendung eines Spätzlehobels her."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/knoepfle-b.jpg",
+       "text": "Der Teig tropft durch die Löcher und wird vom „Schlitten“ sofort wieder abgeschnitten, sodass Teigtropfen in das kochende Wasser fallen."
+      }
+     ]
+    },
+    {
+     "titel": "Spätzle-Rezepte",
+     "rezepte": [
+      {
+       "titel": "Allgäuer Kässpätzle",
+       "zeit": "ca. 1 Stunde 15 Minuten",
+       "id": "allgaeuer-kaesspaetzle",
+       "hinweis": "Für 4 bis 6 Personen.",
+       "zutaten": [
+        "100 g Bergkäse",
+        "125 g reifer Romadur",
+        "1 Grundrezept Spätzleteig",
+        "Salz",
+        "2–3 Zwiebeln (200 g)",
+        "80 g Butter"
+       ],
+       "schritte": [
+        "Den Bergkäse entrinden und reiben, den Romadur in dünne Scheiben schneiden. Den Spätzleteig zubereiten (Schritt a bis c) und 30 Minuten ruhen lassen. Inzwischen die Zwiebeln schälen, in Ringe schneiden und in Butter braun braten.",
+        "Den Teig durch den Spätzlehobel in sprudelnd kochendes Salzwasser schaben (Knöpfle, Schritt a), das Wasser simmern lassen, bis die Spätzle schwimmen, dann mit dem Schaumlöffel herausheben (Schritt b). Den ersten Löffel Spätzle in einer vorgewärmten Schüssel verteilen und darauf eine Schicht Käse geben. Abwechselnd Spätzle und Käse einschichten, bis alle Zutaten verbraucht sind. Mit den Zwiebeln bestreuen."
+       ]
+      },
+      {
+       "titel": "Buchweizenspätzle mit Speck",
+       "zeit": "ca. 1 Stunde 30 Minuten",
+       "id": "buchweizenspaetzle-mit-speck",
+       "zutaten": [
+        "150 g Buchweizenmehl",
+        "100 g Weizenmehl",
+        "3 Eier",
+        "4 TL Öl",
+        "½ TL Salz",
+        "frisch geriebene Muskatnuss",
+        "250 g frischer Blattspinat",
+        "120 g durchwachsener Speck",
+        "1 EL fein gehackte Petersilie",
+        "250 g Sahne",
+        "50 g kalte Butterstücke"
+       ],
+       "schritte": [
+        "Die Mehlsorten in eine Schüssel sieben und vermischen. Die Eier mit 50 ml Wasser und 2 TL Öl verrühren, dann rasch unter das Mehl arbeiten. Wenn nötig, wenig Wasser zugeben, der Teig soll zäh und dickflüssig sein. Würzen Sie mit Salz und Muskatnuss. Den Teig 30 Minuten ruhen lassen.",
+        "Den Spinat verlesen, waschen, abtropfen lassen, grobe Stiele entfernen, dann fein hacken. Den Speck fein würfeln, in einer Kasserolle im restlichen Öl anbraten, Petersilie und Sahne zugeben und alles 3 bis 4 Minuten kochen lassen. Mit dem Schneebesen die Butter unterschlagen und den Spinat unterziehen.",
+        "In der Zwischenzeit den Teig entweder mit dem Messer vom Brett in das kochende Wasser schaben oder mit einem Spätzlehobel hineinpressen. Sobald die Spätzle an der Oberfläche schwimmen, sind sie gar. Nehmen Sie sie mit dem Schaumlöffel heraus und mischen Sie die Spätzle in einer vorgewärmten Schüssel mit der Sauce. Sofort servieren."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asien",
+   "titel": "Won Tan & Reispapier",
+   "kurz": "Asien",
+   "abschnitte": [
+    {
+     "titel": "Teigvielfalt auf Getreidebasis",
+     "text": [
+      "Aus Mehl entsteht weit mehr als Nudeln: Pizza, Strudel, Blätterteigpasteten, Frühlings- und Reispapierrollen, Won Tans und Yufkataschen. Manche Teige, etwa für Reispapier oder Won Tans, bestehen kaum aus mehr als gemahlenem Getreide (oder Stärke) und Wasser.",
+      "Fertigen Won-Tan-Teig gibt es gekühlt im Asia-Laden, getrocknete Reispapierblätter inzwischen auch im Supermarkt. Selbst gemacht schmecken die Teige aber noch besser."
+     ]
+    },
+    {
+     "titel": "Fertigteige verarbeiten",
+     "text": [
+      "Getrocknetes Reispapier muss eingeweicht werden, damit es die Füllung geschmeidig umschließt. Als Füllung eignen sich Kopfsalat, Minze, Koriander, Garnelen und Fadennudeln. Das Blatt vorsichtig vom Tuch heben, es reißt leicht, und weder zu locker noch zu fest rollen, sonst platzt es. Das Teigende klebt nach leichtem Andrücken von selbst fest. Die Röllchen roh mit Dip servieren (Glücksrollen) oder wie Frühlingsrollen dämpfen oder frittieren.",
+      "Tiefgekühlte Teige wie Frühlingsrollen-, Hefe- oder Blätterteig auftauen lassen und dann wie frischen Teig verarbeiten. Frühlingsrollenteig dabei immer unter einem feuchten Tuch halten. Ein Blatt mit der Spitze nach unten legen, Füllung in die untere Hälfte, die Spitze darüberlegen, die Seiten zur Mitte schlagen und nach oben aufrollen. Ist der Teig feucht genug, klebt die obere Ecke von selbst, sonst mit Wasser oder Eiweiß festkleben.",
+      "Yufka (türkisch) und Filoteig (griechisch) sind dem Strudelteig sehr ähnlich: Mehl, Wasser, Salz und mancherorts Öl oder Hefe, wie Blätterteig mehrfach zusammengefaltet. Beide trocknen schnell aus, deshalb die Teigplatten beim Arbeiten mit einem feuchten Tuch abdecken."
+     ]
+    },
+    {
+     "titel": "Reispapierblätter verarbeiten",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/reispapier-a.jpg",
+       "text": "Jedes Reispapierblatt einzeln für 1 Minute in kaltes Wasser legen, dann herausnehmen, auf ein Tuch legen und die vorbereitete Füllung daraufgeben."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/reispapier-b.jpg",
+       "text": "Die linke und die rechte Seite nach innen klappen. Die untere Seite über die Füllung klappen und das Reispapierblatt aufrollen. Die Teigenden festdrücken."
+      }
+     ]
+    },
+    {
+     "titel": "Won Tans herstellen",
+     "schritte": [
+      {
+       "k": "a",
+       "bild": "bilder/dojo/nudeln/wonton-a.jpg",
+       "text": "Je 2 dünne Won-Tan-Blätter (selbst gemacht oder Asia-Laden) übereinanderlegen und die Füllung aufsetzen."
+      },
+      {
+       "k": "b",
+       "bild": "bilder/dojo/nudeln/wonton-b.jpg",
+       "text": "Die Teigblätter von der unteren Spitze her zu zwei Dritteln aufrollen, sodass die Füllung vollständig umhüllt ist."
+      },
+      {
+       "k": "c",
+       "bild": "bilder/dojo/nudeln/wonton-c.jpg",
+       "text": "Die seitlichen Enden der gefüllten Teigrolle mit Eiweiß bepinseln, übereinanderlegen und zusammendrücken."
+      },
+      {
+       "k": "d",
+       "bild": "bilder/dojo/nudeln/wonton-d.jpg",
+       "text": "Die Spitzen der beiden Teigblätter auseinanderziehen. Die Won Tans frittieren und als Suppeneinlage reichen."
+      }
+     ]
+    },
+    {
+     "titel": "Rezepte",
+     "rezepte": [
+      {
+       "titel": "Won Tans mit Geflügel",
+       "zeit": "ca. 1 Stunde 45 Minuten",
+       "id": "won-tans-mit-gefluegel",
+       "zutaten": [
+        "Für den Won-Tan-Teig:",
+        "50 g Reismehl (Asia-Laden oder Reformhaus)",
+        "½ TL Salz",
+        "150 g Mehl",
+        "Mehl zum Ausrollen",
+        "Für die Hähnchen-Füllung:",
+        "200 g Hähnchenbrustfilet",
+        "1 Schalotte",
+        "1 EL gehacktes Koriandergrün",
+        "3 EL Kokosnussmark (Fertigprodukt; Asia-Laden)",
+        "1 Msp. gemahlener Koriander",
+        "Salz",
+        "frisch gemahlener Pfeffer",
+        "½ l Öl zum Frittieren"
+       ],
+       "schritte": [
+        "Für den Won-Tan-Teig das Reismehl mit dem Salz sowie mit 150 ml kochendem Wasser verrühren und etwa 20 Minuten zugedeckt quellen lassen. Rühren Sie dann das Mehl unter und lassen Sie den Teig etwa 30 Minuten in Frischhaltefolie gewickelt ruhen.",
+        "Für die Füllung die Hähnchenbrust sehr fein hacken. Die Schalotten schälen und fein würfeln. Verrühren Sie dann das Fleisch mit den Schalotten, dem Koriandergrün und dem Kokosnussmark und schmecken Sie mit Koriander, Salz und Pfeffer ab.",
+        "Rollen Sie den Teig auf einer leicht bemehlten Arbeitsfläche aus und schneiden Sie ihn in 8 × 8 cm große Stücke. Anschließend weiterverfahren wie oben beschrieben (Won Tans herstellen, Schritt a bis d). Das Öl erhitzen und die Won Tans darin etwa 3 bis 4 Minuten frittieren, herausheben und auf Küchenpapier entfetten. Heiß servieren, dazu passt ein süßsaurer Chilidip oder Mangochutney."
+       ]
+      },
+      {
+       "titel": "Knusprige Zander-Frühlingsrolle",
+       "zeit": "ca. 1 Stunde 30 Minuten",
+       "id": "zander-fruehlingsrolle",
+       "zutaten": [
+        "8 Blatt tiefgekühlter Frühlingsrollenteig",
+        "150 g Shiitake-Pilze",
+        "2 Möhren (160 g)",
+        "½ Stange Lauch (80 g)",
+        "80 g Sojasprossen",
+        "2 TL Sesamöl",
+        "160 g gekochte, erkaltete Glasnudeln",
+        "2 EL geriebener Meerrettich",
+        "50 g Honig",
+        "Cayennepfeffer",
+        "frisch gemahlener Pfeffer",
+        "Salz",
+        "500 g Zanderfilet, ohne Haut",
+        "Öl zum Frittieren"
+       ],
+       "schritte": [
+        "Die Teigblätter auftauen. Pilze putzen und klein schneiden. Möhren schälen, Lauch putzen und beides in feine Streifen (Julienne) schneiden. Braten Sie die Pilze, Möhrenstreifen und Sojasprossen in Sesamöl bei großer Hitze an. Die Lauchstreifen sowie Glasnudeln hinzugeben und mit Meerrettich, Honig, Cayennepfeffer, Pfeffer und Salz abschmecken. Die Gemüse-Glasnudel-Masse abkühlen lassen.",
+        "Den Zander entgräten, in vier Stücke schneiden und salzen. 4 Teigblätter auslegen und die Gemüse-Glasnudel-Masse darauf verteilen, dabei einen 2 cm breiten Rand frei lassen. Legen Sie den Zander auf die Füllung. Den Teigrand mit Wasser einstreichen, die Seiten einschlagen und den Teig einrollen. Die Rollen dann noch einmal in Frühlingsrollenteig einpacken und in der Fritteuse in 150 bis 160 °C heißem Öl etwa 5 bis 8 Minuten goldbraun frittieren."
+       ]
+      }
      ]
     }
    ]

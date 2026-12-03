@@ -1,0 +1,100 @@
+{
+  "id": "klassisches-kaesefondue",
+  "titel": "Klassisches Käsefondue",
+  "untertitel": "Mehrere Käsesorten in Weißwein geschmolzen, mit Kirschwasser abgeschmeckt",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Fondue",
+    "Käse",
+    "Schweiz",
+    "Vegetarisch",
+    "Geselligkeit",
+    "Winter"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 251"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 20,
+    "gesamt": 60
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 600,
+      "einheit": "g",
+      "name": "Käse, gemischt",
+      "abteilung": "Kühlregal",
+      "hinweis": "z. B. Emmentaler, Greyerzer, Sbrinz, Vacherin, Cantal, Comté"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Weißwein",
+      "abteilung": "Getränke",
+      "hinweis": "trocken"
+    },
+    {
+      "menge": 2,
+      "einheit": "TL",
+      "name": "Speisestärke",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Pfeffer",
+      "abteilung": "Gewürze",
+      "hinweis": "frisch gemahlen"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Muskatnuss",
+      "abteilung": "Gewürze",
+      "hinweis": "frisch gerieben"
+    },
+    {
+      "menge": 20,
+      "einheit": "ml",
+      "name": "Kirschwasser",
+      "abteilung": "Getränke",
+      "hinweis": "2 cl"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Den Käse entrinden und jede Sorte getrennt reiben, grob raffeln oder sehr klein würfeln, damit er gleichmäßig und langsam schmilzt."
+    },
+    {
+      "text": "Knoblauch halbieren und den Fonduetopf damit ausreiben. Den Wein hineingießen."
+    },
+    {
+      "text": "Die härteren Käsesorten (etwa die Hälfte) in den Wein geben und unter Rühren langsam erhitzen."
+    },
+    {
+      "text": "Wenn der Käse fast geschmolzen ist, die weicheren Sorten zugeben und bei schwacher Hitze unter Rühren schmelzen. Das Fondue darf nur leicht köcheln."
+    },
+    {
+      "text": "Die Stärke mit wenig kaltem Wasser anrühren, einrühren und kräftig rühren, bis die Käsemasse glatt ist."
+    },
+    {
+      "text": "Mit Pfeffer, Muskat und Kirschwasser abschmecken, auf ein Rechaud stellen und leicht köchelnd servieren."
+    }
+  ],
+  "tipps": [
+    "Zum Eintauchen: Weißbrotwürfel mit Kruste, kleine Pellkartoffeln, Gemüse.",
+    "Nie stark kochen lassen, sonst trennt sich der Käse und wird fädig."
+  ],
+  "passt_dazu": [],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 670
+}

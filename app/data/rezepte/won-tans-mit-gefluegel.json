@@ -1,0 +1,137 @@
+{
+  "id": "won-tans-mit-gefluegel",
+  "titel": "Won Tans mit Geflügel",
+  "untertitel": "Knusprig frittierte Teigtaschen mit Hähnchen, Koriander und Kokos",
+  "kategorie": "Hauptgerichte",
+  "tags": [
+    "Asiatisch",
+    "Won Tan",
+    "Frittiert",
+    "Hähnchen",
+    "Fingerfood",
+    "Vorspeise"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 528–529"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 60,
+    "kochen": 15,
+    "gesamt": 105
+  },
+  "schwierigkeit": "anspruchsvoll",
+  "zutaten": [
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Reismehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Asia-Laden oder Reformhaus",
+      "exakt": true
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "plus Mehl zum Ausrollen",
+      "exakt": true
+    },
+    {
+      "menge": 200,
+      "einheit": "g",
+      "name": "Hähnchenbrustfilet",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Koriandergrün",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "gehackt"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Kokosnussmark",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "Fertigprodukt, Asia-Laden"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Koriander",
+      "abteilung": "Gewürze",
+      "hinweis": "gemahlen, 1 Messerspitze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 500,
+      "einheit": "ml",
+      "name": "Öl zum Frittieren",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Eiweiß",
+      "abteilung": "Kühlregal",
+      "hinweis": "zum Bestreichen"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Reismehl und Salz mit 150 ml kochendem Wasser verrühren und zugedeckt quellen lassen.",
+      "timer_min": 20
+    },
+    {
+      "text": "Das Mehl unterkneten und den Teig in Frischhaltefolie gewickelt ruhen lassen.",
+      "timer_min": 30
+    },
+    {
+      "text": "Für die Füllung die Hähnchenbrust sehr fein hacken, die Schalotte fein würfeln. Beides mit Koriandergrün und Kokosnussmark verrühren und mit Koriander, Salz und Pfeffer abschmecken."
+    },
+    {
+      "text": "Den Teig auf leicht bemehlter Fläche dünn ausrollen und in 8 × 8 cm große Stücke schneiden."
+    },
+    {
+      "text": "Je 2 Teigblätter übereinanderlegen, Füllung daraufsetzen, von der unteren Spitze her zu zwei Dritteln aufrollen. Die Enden mit Eiweiß bestreichen, übereinanderlegen und andrücken, dann die beiden Spitzen auseinanderziehen."
+    },
+    {
+      "text": "Das Öl erhitzen und die Won Tans darin goldbraun frittieren, auf Küchenpapier abtropfen lassen und heiß servieren.",
+      "timer_min": 4
+    }
+  ],
+  "tipps": [
+    "Dazu passt ein süßsaurer Chilidip oder Mango-Chutney.",
+    "Statt selbst gemachtem Teig gehen auch fertige Won-Tan-Blätter aus dem Asia-Laden.",
+    "Won Tans passen auch als Einlage in eine klare Suppe."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Dazu",
+      "name": "Knusprige Zander-Frühlingsrolle",
+      "id": "zander-fruehlingsrolle"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 420
+}

@@ -1,0 +1,107 @@
+{
+  "id": "tomatensugo",
+  "titel": "Tomatensugo",
+  "untertitel": "Aus frischen Tomaten eine Stunde gekocht und passiert, für Pizza und Pasta",
+  "kategorie": "Saucen",
+  "tags": [
+    "Tomate",
+    "Sauce",
+    "Pizza",
+    "Pasta",
+    "Vegan",
+    "Italienisch",
+    "Vorrat"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 530"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 70,
+    "gesamt": 85
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1000,
+      "einheit": "g",
+      "name": "Tomaten",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "aromatisch, reif"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Basilikum",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "Stängel"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Tomaten waschen und klein schneiden. Basilikumblätter abzupfen, die Stiele aufheben."
+    },
+    {
+      "text": "Zwiebel und Knoblauch schälen, grob zerkleinern und im Olivenöl andünsten, ohne dass sie Farbe nehmen.",
+      "timer_min": 5
+    },
+    {
+      "text": "Tomaten und Basilikumstiele zugeben und offen kochen lassen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Den Sugo durch ein Sieb streichen und noch etwas einkochen lassen."
+    },
+    {
+      "text": "Mit Salz, Pfeffer und einer Prise Zucker abschmecken und mit den Basilikumblättern verfeinern."
+    }
+  ],
+  "tipps": [
+    "Für Pizza dünn auf den Teigboden streichen und dann beliebig belegen.",
+    "Hält im Schraubglas einige Tage im Kühlschrank und lässt sich gut einfrieren."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Pizza",
+      "name": "Pizza Napoletana",
+      "id": "pizza-napoletana"
+    },
+    {
+      "typ": "Auflauf",
+      "name": "Pasticcio",
+      "id": "pasticcio-spinat-bueffelmozzarella"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03"
+}

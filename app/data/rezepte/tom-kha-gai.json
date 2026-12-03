@@ -1,0 +1,138 @@
+{
+  "id": "tom-kha-gai",
+  "titel": "Tom Kha Gai mit Hähnchenfleisch",
+  "untertitel": "Thailändische Kokossuppe mit Galgant, Zitronengras und Kaffirlimette",
+  "kategorie": "Suppen",
+  "tags": [
+    "Thailändisch",
+    "Asiatisch",
+    "Suppe",
+    "Kokos",
+    "Hähnchen",
+    "Schnell"
+  ],
+  "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 119"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 20,
+    "gesamt": 40
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Hähnchenbrust",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Galgant",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "4–5 cm"
+    },
+    {
+      "menge": 4,
+      "einheit": "Stk.",
+      "name": "Zitronengras",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "Stängel"
+    },
+    {
+      "menge": 130,
+      "einheit": "g",
+      "name": "Champignons",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 8,
+      "einheit": "Stk.",
+      "name": "Koriandergrün",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "Stängel"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "rote Chilischoten",
+      "abteilung": "Obst & Gemüse",
+      "hinweis": "frisch"
+    },
+    {
+      "menge": 6,
+      "einheit": "Stk.",
+      "name": "Kaffirlimettenblätter",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 500,
+      "einheit": "ml",
+      "name": "Kokosmilch",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 2.5,
+      "einheit": "TL",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "2–3 TL"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Fischsauce",
+      "abteilung": "Konserven & Vorrat",
+      "hinweis": "1–2 EL"
+    },
+    {
+      "menge": 50,
+      "einheit": "ml",
+      "name": "Limettensaft",
+      "abteilung": "Obst & Gemüse"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Hähnchen in etwa 5 mm dünne Streifen schneiden. Galgant dünn schälen und leicht flach klopfen."
+    },
+    {
+      "text": "Zitronengras putzen: Wurzelende abschneiden, äußere trockene Blätter entfernen. In 5 cm lange Stücke schneiden und flach klopfen."
+    },
+    {
+      "text": "Champignons putzen, große halbieren. Koriander waschen und die Blätter abzupfen. Chilis halbieren und entkernen."
+    },
+    {
+      "text": "200 ml Kokosmilch mit 150 ml Wasser, Galgant, Zitronengras, Limettenblättern, Salz, Zucker, Fischsauce, Limettensaft und Champignons in einem breiten Topf aufkochen. Vom Herd nehmen und zugedeckt ziehen lassen.",
+      "timer_min": 10
+    },
+    {
+      "text": "Wieder aufkochen, das Hähnchen hineingeben und je nach Größe gar ziehen lassen.",
+      "timer_min": 4
+    },
+    {
+      "text": "Restliche Kokosmilch einrühren und abschmecken. Galgant, Zitronengras und Limettenblätter nach Belieben herausnehmen. Mit Koriander und Chili bestreut servieren."
+    }
+  ],
+  "tipps": [
+    "Vom Zitronengras nur den hellen unteren Teil verwenden, die grünen Blattteile oben sind holzig.",
+    "Zitronengras lässt sich auch in feine Ringe schneiden und im Mörser zerstampfen, dann kann man es mitessen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Jasminreis"
+    }
+  ],
+  "hinzugefuegt": "2026-12-03",
+  "kcal_manuell": 330
+}

@@ -320,6 +320,8 @@ body[data-muster="rezept"]::before{opacity:.16;height:36%}
 .edo .ezept ul{margin:0 0 10px;padding:0;list-style:none}
 .edo .ezept li{font-size:14.5px;line-height:1.35;padding:2px 0 2px 12px;position:relative;break-inside:avoid}
 .edo .ezept li::before{content:"・";position:absolute;left:-2px;color:#9B3B26}
+.edo .ezept li.zk{padding:8px 0 2px;font:italic 14px "IM Fell English",serif;color:#7A2E1E;column-span:all}
+.edo .ezept li.zk::before{content:none}
 .edo .ezept .hw{font-style:italic;font-size:14px;color:#5A4A38}
 .edo .tab{margin:4px 0 12px}
 .edo .tab div{display:flex;align-items:baseline;gap:6px;font-size:15px;padding:2px 0}

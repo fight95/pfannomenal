@@ -1,6 +1,123 @@
 {
- "version": "20261202-230501",
+ "version": "20261203-062841",
  "rezepte": [
+  {
+   "id": "allgaeuer-kaesspaetzle",
+   "titel": "Allgäuer Kässpätzle",
+   "untertitel": "Gehobelte Spätzle, schichtweise mit Bergkäse und Romadur, mit braunen Zwiebeln",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Spätzle",
+    "Käse",
+    "Allgäu",
+    "Vegetarisch",
+    "Schwäbisch"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 535"
+   },
+   "portionen": 5,
+   "zeiten": {
+    "arbeit": 40,
+    "kochen": 15,
+    "gesamt": 75
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Mehl (Type 405)",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "für den Spätzleteig"
+    },
+    {
+     "menge": 5,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "75–100 ml"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Bergkäse",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 125,
+     "einheit": "g",
+     "name": "Romadur",
+     "abteilung": "Kühlregal",
+     "hinweis": "reif"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Zwiebeln",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "2–3 Stück"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Den Spätzleteig nach dem Grundrezept anrühren und ruhen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Inzwischen den Bergkäse entrinden und reiben, den Romadur in dünne Scheiben schneiden."
+    },
+    {
+     "text": "Die Zwiebeln schälen, in Ringe schneiden und in der Butter braun braten.",
+     "timer_min": 10
+    },
+    {
+     "text": "Den Teig mit dem Spätzlehobel ins sprudelnd kochende Salzwasser hobeln, das Wasser nur noch simmern lassen und die Spätzle herausheben, sobald sie schwimmen."
+    },
+    {
+     "text": "In einer vorgewärmten Schüssel abwechselnd Spätzle und Käse einschichten, bis alles verbraucht ist. Mit den Zwiebeln bestreuen und sofort servieren."
+    }
+   ],
+   "tipps": [
+    "Für Kässpätzle die Spätzle nur kurz abtropfen lassen, nicht abbrausen, dann verbindet sich der Käse besser.",
+    "Ergibt 4 bis 6 Portionen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Grundrezept",
+     "name": "Spätzleteig (Grundrezept)",
+     "id": "spaetzleteig-grundrezept"
+    },
+    {
+     "typ": "Salat",
+     "name": "Grüner Salat"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 730,
+   "bild": "bilder/rezepte/allgaeuer-kaesspaetzle.jpg",
+   "thumb": "bilder/rezepte/allgaeuer-kaesspaetzle.thumb.jpg",
+   "kcal": 730,
+   "kcal_basis": "Portion"
+  },
   {
    "id": "bananenbrot",
    "titel": "Einfaches Bananenbrot",
@@ -117,6 +234,138 @@
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg",
    "kcal": 210,
    "kcal_basis": "Scheibe"
+  },
+  {
+   "id": "buchweizenspaetzle-mit-speck",
+   "titel": "Buchweizenspätzle mit Speck",
+   "untertitel": "Nussige Spätzle in Speck-Sahne-Sauce mit frischem Spinat",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Spätzle",
+    "Buchweizen",
+    "Spinat",
+    "Speck",
+    "Schwäbisch"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 535"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 40,
+    "kochen": 20,
+    "gesamt": 90
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Buchweizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "exakt": true
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Weizenmehl",
+     "abteilung": "Konserven & Vorrat",
+     "exakt": true
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 4,
+     "einheit": "TL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Muskatnuss",
+     "abteilung": "Gewürze",
+     "hinweis": "frisch gerieben"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Blattspinat",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "frisch"
+    },
+    {
+     "menge": 120,
+     "einheit": "g",
+     "name": "Speck",
+     "abteilung": "Fleisch",
+     "hinweis": "durchwachsen"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Petersilie",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "fein gehackt"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Sahne",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal",
+     "hinweis": "kalt, in Stücken"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Beide Mehle in eine Schüssel sieben und mischen. Eier mit 50 ml Wasser und 2 TL Öl verquirlen und zügig unter das Mehl arbeiten. Nur wenn nötig noch etwas Wasser zugeben: Der Teig soll zäh und dickflüssig sein. Mit Salz und Muskat würzen und ruhen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Spinat verlesen, waschen, abtropfen lassen, grobe Stiele entfernen und fein hacken."
+    },
+    {
+     "text": "Den Speck fein würfeln und im restlichen Öl in einer Kasserolle anbraten. Petersilie und Sahne zugeben und kochen lassen.",
+     "timer_min": 4
+    },
+    {
+     "text": "Die kalte Butter mit dem Schneebesen unterschlagen und den Spinat unterziehen."
+    },
+    {
+     "text": "Den Teig vom Brett ins kochende Salzwasser schaben oder mit dem Spätzlehobel hineinpressen. Sobald die Spätzle schwimmen, herausheben, in einer vorgewärmten Schüssel mit der Sauce mischen und sofort servieren."
+    }
+   ],
+   "tipps": [
+    "Der Buchweizen macht den Teig dunkler und etwas nussig im Geschmack."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Grundrezept",
+     "name": "Spätzleteig (Grundrezept)",
+     "id": "spaetzleteig-grundrezept"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/buchweizenspaetzle-mit-speck.jpg",
+   "thumb": "bilder/rezepte/buchweizenspaetzle-mit-speck.thumb.jpg",
+   "kcal": 720,
+   "kcal_basis": "Portion"
   },
   {
    "id": "butterplaetzchen",
@@ -2210,6 +2459,110 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "klassisches-kaesefondue",
+   "titel": "Klassisches Käsefondue",
+   "untertitel": "Mehrere Käsesorten in Weißwein geschmolzen, mit Kirschwasser abgeschmeckt",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Fondue",
+    "Käse",
+    "Schweiz",
+    "Vegetarisch",
+    "Geselligkeit",
+    "Winter"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 251"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 20,
+    "gesamt": 60
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 600,
+     "einheit": "g",
+     "name": "Käse, gemischt",
+     "abteilung": "Kühlregal",
+     "hinweis": "z. B. Emmentaler, Greyerzer, Sbrinz, Vacherin, Cantal, Comté"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "name": "Weißwein",
+     "abteilung": "Getränke",
+     "hinweis": "trocken"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "name": "Speisestärke",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Pfeffer",
+     "abteilung": "Gewürze",
+     "hinweis": "frisch gemahlen"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Muskatnuss",
+     "abteilung": "Gewürze",
+     "hinweis": "frisch gerieben"
+    },
+    {
+     "menge": 20,
+     "einheit": "ml",
+     "name": "Kirschwasser",
+     "abteilung": "Getränke",
+     "hinweis": "2 cl"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Den Käse entrinden und jede Sorte getrennt reiben, grob raffeln oder sehr klein würfeln, damit er gleichmäßig und langsam schmilzt."
+    },
+    {
+     "text": "Knoblauch halbieren und den Fonduetopf damit ausreiben. Den Wein hineingießen."
+    },
+    {
+     "text": "Die härteren Käsesorten (etwa die Hälfte) in den Wein geben und unter Rühren langsam erhitzen."
+    },
+    {
+     "text": "Wenn der Käse fast geschmolzen ist, die weicheren Sorten zugeben und bei schwacher Hitze unter Rühren schmelzen. Das Fondue darf nur leicht köcheln."
+    },
+    {
+     "text": "Die Stärke mit wenig kaltem Wasser anrühren, einrühren und kräftig rühren, bis die Käsemasse glatt ist."
+    },
+    {
+     "text": "Mit Pfeffer, Muskat und Kirschwasser abschmecken, auf ein Rechaud stellen und leicht köchelnd servieren."
+    }
+   ],
+   "tipps": [
+    "Zum Eintauchen: Weißbrotwürfel mit Kruste, kleine Pellkartoffeln, Gemüse.",
+    "Nie stark kochen lassen, sonst trennt sich der Käse und wird fädig."
+   ],
+   "passt_dazu": [],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 670,
+   "bild": "bilder/rezepte/klassisches-kaesefondue.jpg",
+   "thumb": "bilder/rezepte/klassisches-kaesefondue.thumb.jpg",
+   "kcal": 670,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "kuerbiscremesuppe",
    "titel": "Kürbiscremesuppe",
    "kategorie": "Suppen",
@@ -3870,6 +4223,163 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "pasticcio-spinat-bueffelmozzarella",
+   "titel": "Pasticcio mit Spinat und Büffelmozzarella",
+   "untertitel": "Geschichtete Nudelplatten mit Spinat, Pinienkernen und Rosinen, knusprig überbacken",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Nudeln",
+    "Auflauf",
+    "Lasagne",
+    "Vegetarisch",
+    "Italienisch",
+    "Spinat"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 523"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 60,
+    "kochen": 20,
+    "gesamt": 200
+   },
+   "schwierigkeit": "anspruchsvoll",
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Mehl (Type 405)",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "für 1 Grundrezept Nudelteig, plus Mehl zum Ausrollen"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "für Teig, Nudelplatten und Form"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Rosinen",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 90,
+     "einheit": "g",
+     "name": "Büffelmozzarella",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Blattspinat",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "frisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Pfeffer und Muskatnuss",
+     "abteilung": "Gewürze",
+     "hinweis": "frisch"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Tomatensauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Béchamelsauce",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2.5,
+     "einheit": "EL",
+     "name": "Pinienkerne",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "geröstet"
+    },
+    {
+     "menge": 3.5,
+     "einheit": "EL",
+     "name": "Parmesan",
+     "abteilung": "Kühlregal",
+     "hinweis": "frisch gerieben"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Den Nudelteig zubereiten und auf bemehlter Fläche zu 4 hauchdünnen Platten von etwa 30 × 20 cm ausrollen. In Salzwasser blanchieren, abschrecken, trocken tupfen und mit etwas Olivenöl beträufeln, damit sie nicht kleben."
+    },
+    {
+     "text": "Eine Auflaufform dünn mit Olivenöl auspinseln. Die Rosinen in Wasser einweichen."
+    },
+    {
+     "text": "Mozzarella in feine Scheiben schneiden, leicht salzen und Wasser ziehen lassen.",
+     "timer_min": 10
+    },
+    {
+     "text": "Spinat verlesen, waschen und trocken schleudern. Knoblauch andrücken, in Olivenöl angehen lassen, Spinat zugeben, mit Salz, Pfeffer und Muskat würzen und unter Rühren zusammenfallen lassen."
+    },
+    {
+     "text": "Mozzarella trocken tupfen. Erste Nudelplatte in die Form legen, mit etwas Tomaten- und Béchamelsauce bestreichen, ein Drittel Spinat und Mozzarella darauf verteilen, mit Pinienkernen und ausgedrückten Rosinen bestreuen. Zweimal wiederholen."
+    },
+    {
+     "text": "Mit der letzten Nudelplatte abschließen, mit der restlichen Béchamel bestreichen, mit Parmesan bestreuen und kalt stellen, damit sich die Schichten verbinden.",
+     "timer_min": 120
+    },
+    {
+     "text": "Im vorgeheizten Ofen bei 180 °C (mittlere Schiene) knusprig backen.",
+     "timer_min": 18
+    }
+   ],
+   "tipps": [
+    "Die Kühlzeit ist wichtig: Danach lässt sich das Pasticcio sauber schneiden."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Sauce",
+     "name": "Tomatensugo",
+     "id": "tomatensugo"
+    },
+    {
+     "typ": "Grundrezept",
+     "name": "Nudelteig (Grundrezept)",
+     "id": "nudelteig-grundrezept"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 620,
+   "bild": "bilder/rezepte/pasticcio-spinat-bueffelmozzarella.jpg",
+   "thumb": "bilder/rezepte/pasticcio-spinat-bueffelmozzarella.thumb.jpg",
+   "kcal": 620,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "pater-pius-butterplaetzchen",
    "titel": "Pater-Pius-Butterplätzchen",
    "untertitel": "Klosterrezept für die mürbesten Ausstechplätzchen, mit Eigelb und bunten Streuseln",
@@ -4173,6 +4683,159 @@
    "bild": "bilder/rezepte/pho-bo.jpg",
    "thumb": "bilder/rezepte/pho-bo.thumb.jpg",
    "kcal": 460,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "pizza-napoletana",
+   "titel": "Pizza Napoletana",
+   "untertitel": "Vom Blech: geschälte Tomaten, Mozzarella, Sardellen, Kapern und Oliven",
+   "kategorie": "Pizza",
+   "tags": [
+    "Pizza",
+    "Italienisch",
+    "Neapel",
+    "Hefeteig",
+    "Blech"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 530"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 40,
+    "kochen": 20,
+    "gesamt": 100
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "plus Mehl für die Arbeitsfläche",
+     "exakt": true
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "name": "Hefe",
+     "abteilung": "Kühlregal",
+     "hinweis": "frisch"
+    },
+    {
+     "menge": 160,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "lauwarm, 150–165 ml"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Öl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "für den Teig"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "name": "Tomaten, geschält",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Dose"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Mozzarella",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Sardellen, Kapern, Oliven",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "nach Belieben"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Basilikum",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "Blätter"
+    },
+    {
+     "menge": 10,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "zum Beträufeln"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Mehl und Salz in einer großen Schüssel mischen. Die Hefe in 75 ml lauwarmem Wasser auflösen, in eine Mulde im Mehl gießen und mit etwas Mehl vom Rand verrühren."
+    },
+    {
+     "text": "Öl und nach und nach 75–90 ml Wasser zugeben und alles mit immer mehr Mehl verrühren, bis der Teig fester wird."
+    },
+    {
+     "text": "Auf bemehlter Fläche mindestens 5 Minuten kräftig kneten, bis der Teig glatt und elastisch ist. Ruhig ein paar Mal auf die Arbeitsfläche schlagen.",
+     "timer_min": 5
+    },
+    {
+     "text": "Abgedeckt an einem warmen Ort gehen lassen, bis sich das Volumen verdoppelt hat.",
+     "timer_min": 30
+    },
+    {
+     "text": "Nochmals kräftig durchkneten, halbieren und zu zwei Fladen in Blechgröße ausrollen. Auf gefettete Bleche legen. Ofen auf 200 °C vorheizen."
+    },
+    {
+     "text": "Tomaten grob zerkleinern und auf den Teig geben, einen Rand frei lassen. Mozzarella in Scheiben darauf verteilen, nach Belieben Sardellen, Kapern und Oliven. Salzen, pfeffern und mit Basilikum bestreuen."
+    },
+    {
+     "text": "Noch einmal gehen lassen, dann jeden Fladen mit etwa 5 EL Olivenöl beträufeln.",
+     "timer_min": 12
+    },
+    {
+     "text": "Auf der unteren Schiene backen.",
+     "timer_min": 20
+    }
+   ],
+   "tipps": [
+    "In Neapel nimmt man dafür San-Marzano-Tomaten und echten Büffelmozzarella.",
+    "Statt Tomatenstücken geht auch selbst gemachter Tomatensugo.",
+    "Für dünne neapolitanische Pizza mit langer Gare: Pizzateig mit Teigrechner im Handwerk-Buch „Pizza“."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Sauce",
+     "name": "Tomatensugo",
+     "id": "tomatensugo"
+    },
+    {
+     "typ": "Teig",
+     "name": "Pizzateig",
+     "id": "pizzateig"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 840,
+   "bild": "bilder/rezepte/pizza-napoletana.jpg",
+   "thumb": "bilder/rezepte/pizza-napoletana.thumb.jpg",
+   "kcal": 840,
    "kcal_basis": "Portion"
   },
   {
@@ -5780,6 +6443,208 @@
    "kcal_basis": "Stück"
   },
   {
+   "id": "schwaebische-maultaschen",
+   "titel": "Schwäbische Maultaschen",
+   "untertitel": "Nudelteigtaschen mit Spinat, Speck und Brät, in Kalbsfond gegart",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Maultaschen",
+    "Nudeln",
+    "Schwäbisch",
+    "Selbstgemacht",
+    "Spinat"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 527"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 60,
+    "kochen": 15,
+    "gesamt": 105
+   },
+   "schwierigkeit": "anspruchsvoll",
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Mehl (Type 405)",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "plus Mehl für die Arbeitsfläche",
+     "exakt": true
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal",
+     "hinweis": "für den Teig"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Eiweiß",
+     "abteilung": "Kühlregal",
+     "hinweis": "zum Bestreichen"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Blattspinat",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Brötchen",
+     "abteilung": "Brot & Backwaren",
+     "hinweis": "altbacken, vom Vortag"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Speck",
+     "abteilung": "Fleisch",
+     "hinweis": "durchwachsen, geräuchert"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Zwiebeln",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "1–2 Stück, für die Füllung"
+    },
+    {
+     "menge": 3,
+     "einheit": "TL",
+     "name": "Butter",
+     "abteilung": "Kühlregal",
+     "hinweis": "für die Füllung"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal",
+     "hinweis": "für die Füllung"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Bratwurstbrät",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Majoran",
+     "abteilung": "Gewürze",
+     "hinweis": "gerebelt"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Petersilie",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "gehackt"
+    },
+    {
+     "menge": 1000,
+     "einheit": "ml",
+     "name": "Kalbsfond",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "hell, oder aus dem Glas"
+    },
+    {
+     "menge": 70,
+     "einheit": "g",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "1 Stück, zum Garnieren"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal",
+     "hinweis": "zum Garnieren"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Schnittlauch",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "in Röllchen"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Aus Mehl, 3 Eiern, Öl und Salz einen Nudelteig kneten (wie Nudelteig-Grundrezept), bei Bedarf 1 EL Wasser einarbeiten. In Folie gewickelt ruhen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Spinat verlesen, waschen, kurz blanchieren, gut ausdrücken und fein hacken. Brötchen in 1–2 cm große Würfel schneiden, in der leicht erwärmten Milch einweichen und ausdrücken."
+    },
+    {
+     "text": "Speck ohne Schwarte klein würfeln, Zwiebeln fein würfeln und beides in der Butter glasig dünsten. Mit Spinat, Brötchen, 2 Eiern und Brät mischen und kräftig mit Salz, Pfeffer, Majoran und Petersilie würzen."
+    },
+    {
+     "text": "Den Teig auf bemehlter Fläche oder mit der Nudelmaschine gleichmäßig dünn ausrollen. Mit Lineal und Teigrädchen Rechtecke von etwa 6 × 12 cm markieren und ausrädeln."
+    },
+    {
+     "text": "Füllung auf die Rechtecke setzen, die Ränder mit Eiweiß bestreichen, zusammenklappen und gut andrücken."
+    },
+    {
+     "text": "Den Kalbsfond aufkochen, Hitze reduzieren, die Maultaschen einlegen und gar ziehen lassen.",
+     "timer_min": 12
+    },
+    {
+     "text": "Inzwischen die Zwiebel fein würfeln und in Butter leicht bräunen. Maultaschen mit dem Schaumlöffel herausheben, mit etwas Fond anrichten und mit Zwiebeln und Schnittlauch bestreuen."
+    }
+   ],
+   "tipps": [
+    "Der Fond darf nur noch sieden, nicht sprudeln, sonst platzen die Taschen.",
+    "Mit Bildern zum Herstellen: im Handwerk-Buch „Nudeln“, Kapitel „Gefüllte Nudeln“."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Grundrezept",
+     "name": "Nudelteig (Grundrezept)",
+     "id": "nudelteig-grundrezept"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 860,
+   "bild": "bilder/rezepte/schwaebische-maultaschen.jpg",
+   "thumb": "bilder/rezepte/schwaebische-maultaschen.thumb.jpg",
+   "kcal": 860,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "schweinefilet-pfanne-ofen",
    "titel": "Schweinefilet aus Pfanne und Ofen",
    "untertitel": "Scharf anbraten und im Ofen sanft fertig garen, damit es saftig und leicht rosa bleibt",
@@ -5988,6 +6853,93 @@
    "kcal_basis": "Portion"
   },
   {
+   "id": "spaetzleteig-grundrezept",
+   "titel": "Spätzleteig (Grundrezept)",
+   "untertitel": "Eierreicher Teig für geschabte, gepresste oder gehobelte Spätzle",
+   "kategorie": "Grundrezepte",
+   "tags": [
+    "Spätzle",
+    "Knöpfle",
+    "Schwäbisch",
+    "Nudeln",
+    "Selbstgemacht",
+    "Vegetarisch"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 534"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 25,
+    "kochen": 10,
+    "gesamt": 60
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Mehl (Type 405)",
+     "abteilung": "Konserven & Vorrat",
+     "exakt": true
+    },
+    {
+     "menge": 5,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke",
+     "hinweis": "75–100 ml, je nach Mehl und Eiergröße"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Mehl in eine Schüssel geben, eine Mulde hineindrücken, Eier hineinschlagen und das Salz dazugeben."
+    },
+    {
+     "text": "Etwa 50 ml Wasser zugießen und alles mit einem Kochlöffel glatt rühren."
+    },
+    {
+     "text": "Den Teig kräftig schlagen, bis er in dicken Tropfen vom Löffel fällt. Bei Bedarf bis zu 50 ml Wasser nachgeben. Dann ruhen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Reichlich Salzwasser aufkochen. Den Teig portionsweise schaben, pressen oder hobeln, damit die Spätzle Platz zum Aufgehen haben und nicht verkleben."
+    },
+    {
+     "text": "Sobald die Spätzle oben schwimmen, sind sie gar: mit dem Schaumlöffel herausheben. Als Beilage warm abbrausen oder in Butter schwenken, für Kässpätzle nur kurz abtropfen lassen.",
+     "timer_min": 3
+    }
+   ],
+   "tipps": [
+    "Die genaue Wassermenge lässt sich nicht festlegen: Sie hängt davon ab, wie stark das Mehl quillt und wie groß die Eier sind.",
+    "Schaben, Pressen und Hobeln mit Bildern: im Handwerk-Buch „Nudeln“, Kapitel „Spätzle und Knöpfle“."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Allgäuer Kässpätzle",
+     "id": "allgaeuer-kaesspaetzle"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/spaetzleteig-grundrezept.jpg",
+   "thumb": "bilder/rezepte/spaetzleteig-grundrezept.thumb.jpg",
+   "kcal": 540,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "taco-gewuerz",
    "titel": "Taco-Gewürz (Nachbau Santa Maria)",
    "kategorie": "Gewürze",
@@ -6102,6 +7054,148 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/taco-gewuerz.jpg",
    "thumb": "bilder/rezepte/taco-gewuerz.thumb.jpg"
+  },
+  {
+   "id": "tom-kha-gai",
+   "titel": "Tom Kha Gai mit Hähnchenfleisch",
+   "untertitel": "Thailändische Kokossuppe mit Galgant, Zitronengras und Kaffirlimette",
+   "kategorie": "Suppen",
+   "tags": [
+    "Thailändisch",
+    "Asiatisch",
+    "Suppe",
+    "Kokos",
+    "Hähnchen",
+    "Schnell"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 119"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 20,
+    "gesamt": 40
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Hähnchenbrust",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Galgant",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "4–5 cm"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk.",
+     "name": "Zitronengras",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "Stängel"
+    },
+    {
+     "menge": 130,
+     "einheit": "g",
+     "name": "Champignons",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 8,
+     "einheit": "Stk.",
+     "name": "Koriandergrün",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "Stängel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "rote Chilischoten",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "frisch"
+    },
+    {
+     "menge": 6,
+     "einheit": "Stk.",
+     "name": "Kaffirlimettenblätter",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "name": "Kokosmilch",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 2.5,
+     "einheit": "TL",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "2–3 TL"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Fischsauce",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "1–2 EL"
+    },
+    {
+     "menge": 50,
+     "einheit": "ml",
+     "name": "Limettensaft",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Hähnchen in etwa 5 mm dünne Streifen schneiden. Galgant dünn schälen und leicht flach klopfen."
+    },
+    {
+     "text": "Zitronengras putzen: Wurzelende abschneiden, äußere trockene Blätter entfernen. In 5 cm lange Stücke schneiden und flach klopfen."
+    },
+    {
+     "text": "Champignons putzen, große halbieren. Koriander waschen und die Blätter abzupfen. Chilis halbieren und entkernen."
+    },
+    {
+     "text": "200 ml Kokosmilch mit 150 ml Wasser, Galgant, Zitronengras, Limettenblättern, Salz, Zucker, Fischsauce, Limettensaft und Champignons in einem breiten Topf aufkochen. Vom Herd nehmen und zugedeckt ziehen lassen.",
+     "timer_min": 10
+    },
+    {
+     "text": "Wieder aufkochen, das Hähnchen hineingeben und je nach Größe gar ziehen lassen.",
+     "timer_min": 4
+    },
+    {
+     "text": "Restliche Kokosmilch einrühren und abschmecken. Galgant, Zitronengras und Limettenblätter nach Belieben herausnehmen. Mit Koriander und Chili bestreut servieren."
+    }
+   ],
+   "tipps": [
+    "Vom Zitronengras nur den hellen unteren Teil verwenden, die grünen Blattteile oben sind holzig.",
+    "Zitronengras lässt sich auch in feine Ringe schneiden und im Mörser zerstampfen, dann kann man es mitessen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Jasminreis"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 330,
+   "bild": "bilder/rezepte/tom-kha-gai.jpg",
+   "thumb": "bilder/rezepte/tom-kha-gai.thumb.jpg",
+   "kcal": 330,
+   "kcal_basis": "Portion"
   },
   {
    "id": "tom-yum-goong",
@@ -6290,6 +7384,117 @@
    "bild": "bilder/rezepte/tom-yum-goong.jpg",
    "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg",
    "kcal": 240,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "tomatensugo",
+   "titel": "Tomatensugo",
+   "untertitel": "Aus frischen Tomaten eine Stunde gekocht und passiert, für Pizza und Pasta",
+   "kategorie": "Saucen",
+   "tags": [
+    "Tomate",
+    "Sauce",
+    "Pizza",
+    "Pasta",
+    "Vegan",
+    "Italienisch",
+    "Vorrat"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 530"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 70,
+    "gesamt": 85
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Tomaten",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "aromatisch, reif"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Basilikum",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "Stängel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Tomaten waschen und klein schneiden. Basilikumblätter abzupfen, die Stiele aufheben."
+    },
+    {
+     "text": "Zwiebel und Knoblauch schälen, grob zerkleinern und im Olivenöl andünsten, ohne dass sie Farbe nehmen.",
+     "timer_min": 5
+    },
+    {
+     "text": "Tomaten und Basilikumstiele zugeben und offen kochen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Den Sugo durch ein Sieb streichen und noch etwas einkochen lassen."
+    },
+    {
+     "text": "Mit Salz, Pfeffer und einer Prise Zucker abschmecken und mit den Basilikumblättern verfeinern."
+    }
+   ],
+   "tipps": [
+    "Für Pizza dünn auf den Teigboden streichen und dann beliebig belegen.",
+    "Hält im Schraubglas einige Tage im Kühlschrank und lässt sich gut einfrieren."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Pizza",
+     "name": "Pizza Napoletana",
+     "id": "pizza-napoletana"
+    },
+    {
+     "typ": "Auflauf",
+     "name": "Pasticcio",
+     "id": "pasticcio-spinat-bueffelmozzarella"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "bild": "bilder/rezepte/tomatensugo.jpg",
+   "thumb": "bilder/rezepte/tomatensugo.thumb.jpg",
+   "kcal": 120,
    "kcal_basis": "Portion"
   },
   {
@@ -6510,6 +7715,293 @@
    "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg",
    "kcal": 460,
    "kcal_basis": "Waffel"
+  },
+  {
+   "id": "won-tans-mit-gefluegel",
+   "titel": "Won Tans mit Geflügel",
+   "untertitel": "Knusprig frittierte Teigtaschen mit Hähnchen, Koriander und Kokos",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Asiatisch",
+    "Won Tan",
+    "Frittiert",
+    "Hähnchen",
+    "Fingerfood",
+    "Vorspeise"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 528–529"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 60,
+    "kochen": 15,
+    "gesamt": 105
+   },
+   "schwierigkeit": "anspruchsvoll",
+   "zutaten": [
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Reismehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Asia-Laden oder Reformhaus",
+     "exakt": true
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "plus Mehl zum Ausrollen",
+     "exakt": true
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Hähnchenbrustfilet",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Koriandergrün",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "gehackt"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Kokosnussmark",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "Fertigprodukt, Asia-Laden"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Koriander",
+     "abteilung": "Gewürze",
+     "hinweis": "gemahlen, 1 Messerspitze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "name": "Öl zum Frittieren",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Eiweiß",
+     "abteilung": "Kühlregal",
+     "hinweis": "zum Bestreichen"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Reismehl und Salz mit 150 ml kochendem Wasser verrühren und zugedeckt quellen lassen.",
+     "timer_min": 20
+    },
+    {
+     "text": "Das Mehl unterkneten und den Teig in Frischhaltefolie gewickelt ruhen lassen.",
+     "timer_min": 30
+    },
+    {
+     "text": "Für die Füllung die Hähnchenbrust sehr fein hacken, die Schalotte fein würfeln. Beides mit Koriandergrün und Kokosnussmark verrühren und mit Koriander, Salz und Pfeffer abschmecken."
+    },
+    {
+     "text": "Den Teig auf leicht bemehlter Fläche dünn ausrollen und in 8 × 8 cm große Stücke schneiden."
+    },
+    {
+     "text": "Je 2 Teigblätter übereinanderlegen, Füllung daraufsetzen, von der unteren Spitze her zu zwei Dritteln aufrollen. Die Enden mit Eiweiß bestreichen, übereinanderlegen und andrücken, dann die beiden Spitzen auseinanderziehen."
+    },
+    {
+     "text": "Das Öl erhitzen und die Won Tans darin goldbraun frittieren, auf Küchenpapier abtropfen lassen und heiß servieren.",
+     "timer_min": 4
+    }
+   ],
+   "tipps": [
+    "Dazu passt ein süßsaurer Chilidip oder Mango-Chutney.",
+    "Statt selbst gemachtem Teig gehen auch fertige Won-Tan-Blätter aus dem Asia-Laden.",
+    "Won Tans passen auch als Einlage in eine klare Suppe."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Dazu",
+     "name": "Knusprige Zander-Frühlingsrolle",
+     "id": "zander-fruehlingsrolle"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 420,
+   "bild": "bilder/rezepte/won-tans-mit-gefluegel.jpg",
+   "thumb": "bilder/rezepte/won-tans-mit-gefluegel.thumb.jpg",
+   "kcal": 420,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "zander-fruehlingsrolle",
+   "titel": "Knusprige Zander-Frühlingsrolle",
+   "untertitel": "Zanderfilet mit Glasnudel-Gemüse in Frühlingsrollenteig, goldbraun frittiert",
+   "kategorie": "Hauptgerichte",
+   "tags": [
+    "Asiatisch",
+    "Fisch",
+    "Zander",
+    "Frühlingsrolle",
+    "Frittiert"
+   ],
+   "quelle": {
+    "name": "TEUBNER Küchenpraxis, S. 529"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 50,
+    "kochen": 15,
+    "gesamt": 90
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 8,
+     "einheit": "Stk.",
+     "name": "Frühlingsrollenteig",
+     "abteilung": "Tiefkühl",
+     "hinweis": "Blätter, tiefgekühlt"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "name": "Shiitake-Pilze",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 160,
+     "einheit": "g",
+     "name": "Möhren",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "2 Stück"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Lauch",
+     "abteilung": "Obst & Gemüse",
+     "hinweis": "½ Stange"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Sojasprossen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "name": "Sesamöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 160,
+     "einheit": "g",
+     "name": "Glasnudeln",
+     "abteilung": "Konserven & Vorrat",
+     "hinweis": "gekocht und erkaltet"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Meerrettich",
+     "abteilung": "Kühlregal",
+     "hinweis": "gerieben"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Honig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Cayennepfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Zanderfilet",
+     "abteilung": "Fisch",
+     "hinweis": "ohne Haut"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Öl zum Frittieren",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Teigblätter auftauen lassen. Pilze putzen und klein schneiden. Möhren schälen, Lauch putzen, beides in feine Streifen schneiden."
+    },
+    {
+     "text": "Pilze, Möhren und Sojasprossen im Sesamöl bei großer Hitze anbraten. Lauch und Glasnudeln dazugeben, mit Meerrettich, Honig, Cayenne, Pfeffer und Salz abschmecken und abkühlen lassen."
+    },
+    {
+     "text": "Den Zander entgräten, in vier Stücke schneiden und salzen."
+    },
+    {
+     "text": "4 Teigblätter auslegen, die Gemüsemasse darauf verteilen und rundum 2 cm Rand frei lassen. Je ein Stück Zander darauflegen."
+    },
+    {
+     "text": "Den Teigrand mit Wasser bestreichen, die Seiten einschlagen und aufrollen. Jede Rolle noch einmal in ein zweites Teigblatt wickeln."
+    },
+    {
+     "text": "In der Fritteuse bei 150–160 °C goldbraun frittieren.",
+     "timer_min": 7
+    }
+   ],
+   "tipps": [
+    "Die aufgetauten Teigblätter immer unter einem feuchten Tuch halten, sie trocknen sehr schnell aus."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Dazu",
+     "name": "Won Tans mit Geflügel",
+     "id": "won-tans-mit-gefluegel"
+    }
+   ],
+   "hinzugefuegt": "2026-12-03",
+   "kcal_manuell": 500,
+   "bild": "bilder/rezepte/zander-fruehlingsrolle.jpg",
+   "thumb": "bilder/rezepte/zander-fruehlingsrolle.thumb.jpg",
+   "kcal": 500,
+   "kcal_basis": "Portion"
   },
   {
    "id": "zimtschnecken-plaetzchen",

@@ -506,7 +506,7 @@ const DOJO = [
   { id: 'nudeln', t: 'Nudeln', k: '麺', untertitel: 'Vom Teig zur Nudel', kunst: 'der Nudel', inhalt: true },
   { id: 'brot', t: 'Brot', k: '麦', untertitel: 'Teig, Gare, Kruste', kunst: 'des Brotes' },
   { id: 'saucen', t: 'Saucen', k: '汁', untertitel: 'Ansetzen, reduzieren, binden', kunst: 'der Sauce' },
-  { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza' },
+  { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza', inhalt: true },
   { id: 'frei-5', t: '', k: '', platzhalter: true }]; // freies Buch, wird noch befüllt (Reserve-Einbände 6–10: werkzeuge/buecher_reserve)
 // Einbände aus dem gemalten Stapel (Canva): Seitenverhältnis, Etikett-Lage, natürlicher Versatz l/w (alles in %). Wechseln reihum.
 const EINBAND = [{n: "1", ratio: "800/134", el: 31.8, ew: 29.9, et: 15.2, eh: 67.9, l: 0.4, w: 99.2}, {n: "2", ratio: "800/131", el: 32.7, ew: 29.0, et: 17.0, eh: 64.9, l: 0.5, w: 99.0}, {n: "3", ratio: "800/136", el: 32.2, ew: 29.8, et: 18.4, eh: 62.2, l: 0.5, w: 99.0}, {n: "4", ratio: "800/128", el: 32.1, ew: 28.7, et: 15.8, eh: 66.7, l: 0.0, w: 100.0}, {n: "5", ratio: "800/117", el: 34.1, ew: 29.1, et: 16.4, eh: 65.6, l: 0.0, w: 100.0}];
@@ -562,7 +562,7 @@ function dojoRahmen(d, i, innen) {
 const dojoP = xs => (xs || []).map(x => `<p>${esc(x)}</p>`).join('');
 function dojoRezept(r) {
   return `<div class="ezept"><div class="et">${esc(r.titel)}</div><div class="ez">Zubereitungszeit ${esc(r.zeit)}</div>
-    <ul>${r.zutaten.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
+    <ul>${r.zutaten.map(z => z.endsWith(':') ? `<li class="zk">${esc(z.slice(0, -1))}</li>` : `<li>${esc(z)}</li>`).join('')}</ul>
     ${r.schritte.map((s, k) => `<div class="schritt"><span class="k">${ZAHL[k]}</span><p>${esc(s)}</p></div>`).join('')}
     ${r.hinweis ? `<p class="hw">${esc(r.hinweis)}</p>` : ''}${r.id && byId(r.id) ? `<a class="zumrezept" href="#/rezept/${r.id}">Als Rezept öffnen · Kochmodus &amp; Einkaufsliste →</a>` : ''}</div>`;
 }
@@ -575,24 +575,26 @@ function dojoAbschnitt(a) {
 async function vDojo(id) {
   const i = DOJO.findIndex(x => x.id === id), d = DOJO[i];
   if (!d) { location.hash = '#/'; return; }
-  if (d.werkzeug === 'pizza') {
-    view().innerHTML = dojoRahmen(d, i, `<p class="ein">Wie viel Mehl, Wasser, Hefe und Salz für wie viele Pizzen? Hier rechnet das Buch für dich, nach dem Pizzateig-Rechner von pizzapastabros.ch.</p>
-      <div class="orn">❦ ❦ ❦</div><h3><span class="nr">一</span>Der Teig-Rechner</h3><div id="rechner">${pizzaHTML(pizzaState())}</div>
-      <h3><span class="nr">二</span>Das Rezept</h3><a class="item tool" href="#/rezept/pizzateig"><div><b>Pizzateig</b><small>Zubereitung, Tipps, Kochmodus und Einkaufsliste</small></div><span class="go">${ic('chev')}</span></a>`);
-    pizzaBind($('#rechner'));
-    return;
-  }
+  // Werkzeug-Kapitel (z. B. Pizza-Rechner) stehen vor den Buchkapiteln
+  const wz = d.werkzeug === 'pizza' ? [{ id: 'rechner', titel: 'Der Teig-Rechner', kurz: 'Werkzeug', html: `<div id="rechner">${pizzaHTML(pizzaState())}</div>
+      <a class="item tool" href="#/rezept/pizzateig"><div><b>Pizzateig mit langer Gare</b><small>Zubereitung, Tipps, Kochmodus und Einkaufsliste</small></div><span class="go">${ic('chev')}</span></a>` }] : [];
+  const ein = d.werkzeug === 'pizza' ? 'Wie viel Mehl, Wasser, Hefe und Salz für wie viele Pizzen? Hier rechnet das Buch für dich, nach dem Pizzateig-Rechner von pizzapastabros.ch. Danach folgen Teig von Hand, Sugo und Belag Schritt für Schritt.' : '';
   const leer = `<p class="ein">Dieses Buch wird gerade geschrieben. Bald steht hier alles Wissen zum Thema ${esc(d.t)}: Grundlagen, Techniken Schritt für Schritt mit Bildern und die passenden Rezepte.</p><div class="orn">❦ ❦ ❦</div>`;
-  if (!d.inhalt) { view().innerHTML = dojoRahmen(d, i, leer); return; }
-  view().innerHTML = dojoRahmen(d, i, '<p class="ein">…</p>');
+  const zeige = b => {
+    const kap = [...wz, ...((b && b.kapitel) || [])];
+    if (!kap.length) { view().innerHTML = dojoRahmen(d, i, leer); return; }
+    view().innerHTML = dojoRahmen(d, i, `<p class="ein">${esc(ein || (b && b.einleitung) || '')}</p>
+    <div class="mokuroku"><div class="t">目録 · INHALT</div>${kap.map((k, n) => `<a data-kap="${k.id}"><span class="nr">${KAP_NR[n]}</span>${esc(k.titel)}<i></i>${esc(k.kurz || '')}</a>`).join('')}</div>
+    ${kap.map((k, n) => `<div class="orn">❦ ❦ ❦</div><h3 id="kap-${k.id}"><span class="nr">${KAP_NR[n]}</span>${esc(k.titel)}</h3>${k.html || k.abschnitte.map(dojoAbschnitt).join('')}`).join('')}
+    <div class="orn">❦ ❦ ❦</div>${b && b.quelle ? `<p class="quelle">${esc(b.quelle)}</p>` : ''}`);
+    view().querySelectorAll('.mokuroku a').forEach(a => a.onclick = () => $('#kap-' + a.dataset.kap).scrollIntoView({ behavior: 'smooth' }));
+    if ($('#rechner')) pizzaBind($('#rechner'));
+  };
+  if (!d.inhalt) { zeige(null); return; }
+  if (wz.length) zeige(null); else view().innerHTML = dojoRahmen(d, i, '<p class="ein">…</p>');
   const b = await fetch(`data/dojo/${d.id}.json`).then(r => r.json()).catch(() => null);
   if (location.hash !== `#/dojo/${id}`) return;
-  if (!b) { view().innerHTML = dojoRahmen(d, i, leer); return; }
-  view().innerHTML = dojoRahmen(d, i, `<p class="ein">${esc(b.einleitung)}</p>
-    <div class="mokuroku"><div class="t">目録 · INHALT</div>${b.kapitel.map((k, n) => `<a data-kap="${k.id}"><span class="nr">${KAP_NR[n]}</span>${esc(k.titel)}<i></i>${esc(k.kurz || '')}</a>`).join('')}</div>
-    ${b.kapitel.map((k, n) => `<div class="orn">❦ ❦ ❦</div><h3 id="kap-${k.id}"><span class="nr">${KAP_NR[n]}</span>${esc(k.titel)}</h3>${k.abschnitte.map(dojoAbschnitt).join('')}`).join('')}
-    <div class="orn">❦ ❦ ❦</div><p class="quelle">${esc(b.quelle || '')}</p>`);
-  view().querySelectorAll('.mokuroku a').forEach(a => a.onclick = () => $('#kap-' + a.dataset.kap).scrollIntoView({ behavior: 'smooth' }));
+  if (b) zeige(b);
 }
 
 /* ---------- Router ---------- */
