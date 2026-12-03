@@ -371,17 +371,17 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 /* Kategorie- und Registerseiten: Edo-Buchseite (B4) */
 .register .back.plain{display:flex;justify-content:center;margin-bottom:10px}
 .wrap.register{padding-left:8px;padding-right:8px}
-.buchseite{position:relative;margin:0 0 6px;border:14px solid transparent;border-image:url(../bilder/heft/rahmen-seite.png) 17 stretch;background:rgba(255,253,247,.55);background-clip:padding-box}
+.buchseite{position:relative;margin:0 0 6px;border:14px solid transparent;border-image:url(../bilder/heft/rahmen-seite.svg) 17 stretch;background:rgba(255,253,247,.55);background-clip:padding-box}
 .bs-inhalt{padding:16px 42px 16px 2px}
 .buchseite h1{text-align:center;font-size:clamp(28px,8.4vw,36px);margin:0 0 6px;hyphens:auto}
 .buchseite .mk{text-align:center;font-size:12px;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
-.hashira{position:absolute;top:0;bottom:0;right:0;width:32px;border-left:6px solid transparent;border-image:url(../bilder/heft/rahmen-bild.png) 0 0 0 13 stretch;background:linear-gradient(rgba(240,228,204,.28),rgba(240,228,204,.28)),url(../bilder/heft/washi-alt.webp) center top/72px auto repeat-y;background-clip:padding-box;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:16px 0}
-.hashira span{writing-mode:vertical-rl;font:500 20px/1.1 "Noto Serif JP",serif;color:var(--hanko);letter-spacing:.15em}
+.buchseite .hashira{position:absolute;top:-3.5px;bottom:-3.5px;right:-6px;width:34px;border-left:5px solid transparent;border-image:url(../bilder/heft/rahmen-bild.svg) 13 0 13 13 / 0 0 0 5px stretch;background:linear-gradient(rgba(240,228,204,.28),rgba(240,228,204,.28)),url(../bilder/heft/washi-alt.webp) center top/72px auto repeat-y;background-clip:padding-box;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:16px 0}
+.buchseite .hashira span{writing-mode:vertical-rl;font:500 20px/1.1 "Noto Serif JP",serif;color:var(--hanko);letter-spacing:.15em}
 .drucke{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
 .druck{display:block;text-align:center;text-decoration:none;color:var(--ink);min-width:0}
 /* Foto läuft bis unter die gemalte Linie, der Rahmen liegt obendrauf → keine harte Kante */
 .druck .bild{display:block;position:relative;padding:1.5px;filter:drop-shadow(0 3px 5px rgba(60,40,20,.14))}
-.druck .bild::after{content:"";position:absolute;inset:0;border:6px solid transparent;border-image:url(../bilder/heft/rahmen-bild.png) 13 stretch;pointer-events:none}
+.druck .bild::after{content:"";position:absolute;inset:0;border:6px solid transparent;border-image:url(../bilder/heft/rahmen-bild.svg) 13 stretch;pointer-events:none}
 .druck .bild img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
 .druck b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-family:var(--fh);font-weight:var(--fhw);font-size:15px;line-height:1.22;min-height:2.44em;margin:6px 2px 2px;text-wrap:balance;hyphens:manual}
 .druck small{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--hanko)}
