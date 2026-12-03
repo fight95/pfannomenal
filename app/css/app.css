@@ -343,3 +343,17 @@ body[data-muster="rezept"]::before{opacity:.16;height:36%}
 .search.suche input{font-size:16px}
 .search.suche input::placeholder{color:var(--muted)}
 .search.suche .stamp{width:30px;height:30px;border-radius:50%;font-size:14px}
+
+/* Heft-Animation (Kategorie öffnen) */
+.heftauf{position:fixed;inset:0;z-index:100;transform-origin:0 0;perspective:1600px;pointer-events:none}
+.heftauf .seite,.heftauf .deckel,.heftauf .vorn,.heftauf .hinten{position:absolute;inset:0}
+.heftauf .seite{background:url(../bilder/heft/blatt.webp) center/100% 100%;display:flex;align-items:center;justify-content:center}
+.heftauf .seite .kj{font:500 120px "Noto Serif JP",serif;color:var(--hanko);opacity:.12}
+.heftauf .deckel{left:34px;transform-origin:left center;transform-style:preserve-3d}
+.heftauf .vorn,.heftauf .hinten{backface-visibility:hidden;-webkit-backface-visibility:hidden;background:url(../bilder/heft/blatt.webp) center/100% 100%}
+.heftauf .vorn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:inset 18px 0 24px -16px rgba(60,40,20,.35)}
+.heftauf .vorn img{width:46%;max-width:240px}
+.heftauf .vorn b{font:400 44px/1 var(--fh);color:var(--ink)}.heftauf .vorn small{font-size:14px;letter-spacing:.14em;color:var(--muted)}
+.heftauf .hinten{transform:rotateY(180deg);filter:brightness(.94)}
+.heftauf .ruecken{position:absolute;left:0;top:0;bottom:0;width:34px;background:var(--ruecken) center/100% 100%;box-shadow:2px 0 6px rgba(40,25,10,.35);z-index:2}
+.heftauf .ruecken.r1{--ruecken:url(../bilder/heft/ruecken-1.webp)}.heftauf .ruecken.r2{--ruecken:url(../bilder/heft/ruecken-2.webp)}.heftauf .ruecken.r3{--ruecken:url(../bilder/heft/ruecken-3.webp)}.heftauf .ruecken.r4{--ruecken:url(../bilder/heft/ruecken-4.webp)}.heftauf .ruecken.r5{--ruecken:url(../bilder/heft/ruecken-5.webp)}

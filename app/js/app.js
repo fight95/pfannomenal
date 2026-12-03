@@ -543,6 +543,30 @@ function dojoOeffnen(a) {
     o.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, fill: 'both' }).finished.then(() => o.remove());
   });
 }
+// Heft-Kachel: wächst auf Bildschirmgröße, Washi-Deckel klappt am Stoffrücken auf, dann Kategorie
+function heftOeffnen(a) {
+  const ziel = a.getAttribute('href');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body.animate) { location.hash = ziel; return; }
+  const r = a.getBoundingClientRect(), W = innerWidth, H = innerHeight, rn = (a.className.match(/ r(\d)/) || [, 1])[1];
+  const img = a.querySelector('img')?.getAttribute('src'), titel = a.querySelector('b')?.textContent || '', klein = a.querySelector('small')?.textContent || '';
+  const o = document.createElement('div'); o.className = 'heftauf';
+  o.innerHTML = `<div class="seite"><span class="kj">${esc(kanji(titel))}</span></div>
+    <div class="deckel"><div class="vorn">${img ? `<img src="${img}" alt="">` : ''}<b>${esc(titel)}</b><small>${esc(klein)}</small></div><div class="hinten"></div></div>
+    <div class="ruecken r${rn}"></div>`;
+  document.body.append(o);
+  const wachsen = o.animate([{ transform: `translate(${r.left}px,${r.top}px) scale(${r.width / W},${r.height / H})`, opacity: .7 }, { transform: 'none', opacity: 1 }],
+    { duration: 380, easing: 'cubic-bezier(.3,.7,.2,1)', fill: 'both' });
+  wachsen.finished.then(() => o.querySelector('.deckel').animate([{ transform: 'rotateY(0)' }, { transform: 'rotateY(-172deg)' }],
+    { duration: 560, easing: 'cubic-bezier(.45,.05,.25,1)', fill: 'both' }).finished).then(() => {
+    location.hash = ziel;
+    o.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, fill: 'both' }).finished.then(() => o.remove());
+  });
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('.bento .bk:not(.alle)');
+  if (!a || e.ctrlKey || e.metaKey) return;
+  e.preventDefault(); heftOeffnen(a);
+});
 document.addEventListener('click', e => {
   const a = e.target.closest('.stapel .buch');
   if (!a || e.ctrlKey || e.metaKey) return;
