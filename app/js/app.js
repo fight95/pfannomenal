@@ -591,7 +591,8 @@ function dojoRahmen(d, i, innen) {
 }
 const dojoP = xs => (xs || []).map(x => `<p>${esc(x)}</p>`).join('');
 function dojoRezept(r) {
-  return `<div class="ezept"><div class="et">${esc(r.titel)}</div><div class="ez">Zubereitungszeit ${esc(r.zeit)}</div>
+  const foto = r.bild || (r.id && byId(r.id)?.bild);
+  return `<div class="ezept">${foto ? `<div class="ef"><img src="${foto}" alt="" loading="lazy"></div>` : ''}<div class="et">${esc(r.titel)}</div><div class="ez">Zubereitungszeit ${esc(r.zeit)}</div>
     <ul>${r.zutaten.map(z => z.endsWith(':') ? `<li class="zk">${esc(z.slice(0, -1))}</li>` : `<li>${esc(z)}</li>`).join('')}</ul>
     ${r.schritte.map((s, k) => `<div class="schritt"><span class="k">${ZAHL[k]}</span><p>${esc(s)}</p></div>`).join('')}
     ${r.hinweis ? `<p class="hw">${esc(r.hinweis)}</p>` : ''}${r.id && byId(r.id) ? `<a class="zumrezept" href="#/rezept/${r.id}">Als Rezept öffnen · Kochmodus &amp; Einkaufsliste →</a>` : ''}</div>`;

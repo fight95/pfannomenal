@@ -119,7 +119,8 @@
        "schritte": [
         "Das Mehl mit dem Grieß vermischen und den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Dabei etwa 150 bis 200 ml lauwarmes Wasser einarbeiten."
        ],
-       "hinweis": "Für Nudeln mit viel Biss."
+       "hinweis": "Für Nudeln mit viel Biss.",
+       "bild": "bilder/dojo/nudeln/rezept-rustikal.jpg"
       },
       {
        "titel": "Ravioli-Nudelteig",
@@ -133,7 +134,8 @@
        "schritte": [
         "Den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben."
        ],
-       "hinweis": "Der Standardteig für gefüllte Nudeln wie Ravioli oder Tortellini."
+       "hinweis": "Der Standardteig für gefüllte Nudeln wie Ravioli oder Tortellini.",
+       "bild": "bilder/dojo/nudeln/rezept-ravioliteig.jpg"
       },
       {
        "titel": "Vollkorn-Nudelteig",
@@ -147,7 +149,8 @@
        ],
        "schritte": [
         "Den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Dabei 200 ml lauwarmes Wasser einarbeiten. Den Teig vor der Weiterverarbeitung 1 Stunde ruhen lassen."
-       ]
+       ],
+       "bild": "bilder/dojo/nudeln/rezept-vollkorn.jpg"
       },
       {
        "titel": "Mais-Nudelteig",
@@ -164,7 +167,8 @@
        "schritte": [
         "Beide Mehlsorten in einer Schüssel mit Muskatnuss vermischen, auf die Arbeitsfläche geben und den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Den Teig 1 Stunde in Frischhaltefolie gewickelt ruhen lassen.",
         "Der Teig hat eine etwas gröbere Struktur und einen angenehmen Biss. Er lässt sich leichter verarbeiten, weil er standfest ist, in Form bleibt und nicht klebt."
-       ]
+       ],
+       "bild": "bilder/dojo/nudeln/rezept-mais.jpg"
       }
      ]
     },
@@ -241,7 +245,8 @@
        ],
        "schritte": [
         "Den Safran im Mörser fein zerreiben und mit 2 EL Wasser anrühren. Dann den Nudelteig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben, dabei den Safran mitsamt Wasser in die Mehlmulde geben."
-       ]
+       ],
+       "bild": "bilder/dojo/nudeln/rezept-safran.jpg"
       },
       {
        "titel": "Tomatennudeln",
@@ -255,7 +260,8 @@
        ],
        "schritte": [
         "Den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Statt Öl das flüssige Butterschmalz sowie das Tomatenmark zugeben und nach Bedarf etwa 50 ml Wasser einarbeiten. Den Teig etwa 1 Stunde in Frischhaltefolie gewickelt ruhen lassen."
-       ]
+       ],
+       "bild": "bilder/dojo/nudeln/rezept-tomate.jpg"
       },
       {
        "titel": "Schwarze Nudeln",
@@ -270,7 +276,8 @@
        "schritte": [
         "Den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Statt des Wassers die Sepiatinte zugeben."
        ],
-       "hinweis": "Sepiatinte ist fast geschmacksneutral. Die tiefschwarze Farbe bleibt beim Kochen erhalten, das Kochwasser bleibt klar."
+       "hinweis": "Sepiatinte ist fast geschmacksneutral. Die tiefschwarze Farbe bleibt beim Kochen erhalten, das Kochwasser bleibt klar.",
+       "bild": "bilder/dojo/nudeln/rezept-schwarz.jpg"
       },
       {
        "titel": "Steinpilznudeln",
@@ -286,7 +293,8 @@
        ],
        "schritte": [
         "Die getrockneten Steinpilze im Blitzhacker sehr fein zerkleinern. Dann den Teig zubereiten, wie im Kapitel „Der Teig“ (Schritt a bis f) beschrieben. Die Steinpilze dabei zusammen mit der Petersilie in die Mehlmulde geben und Wasser nach Bedarf verwenden."
-       ]
+       ],
+       "bild": "bilder/dojo/nudeln/rezept-steinpilz.jpg"
       }
      ]
     },
@@ -787,7 +795,8 @@
         "Die Mehlsorten in eine Schüssel sieben und vermischen. Die Eier mit 50 ml Wasser und 2 TL Öl verrühren, dann rasch unter das Mehl arbeiten. Wenn nötig, wenig Wasser zugeben, der Teig soll zäh und dickflüssig sein. Würzen Sie mit Salz und Muskatnuss. Den Teig 30 Minuten ruhen lassen.",
         "Den Spinat verlesen, waschen, abtropfen lassen, grobe Stiele entfernen, dann fein hacken. Den Speck fein würfeln, in einer Kasserolle im restlichen Öl anbraten, Petersilie und Sahne zugeben und alles 3 bis 4 Minuten kochen lassen. Mit dem Schneebesen die Butter unterschlagen und den Spinat unterziehen.",
         "In der Zwischenzeit den Teig entweder mit dem Messer vom Brett in das kochende Wasser schaben oder mit einem Spätzlehobel hineinpressen. Sobald die Spätzle an der Oberfläche schwimmen, sind sie gar. Nehmen Sie sie mit dem Schaumlöffel heraus und mischen Sie die Spätzle in einer vorgewärmten Schüssel mit der Sauce. Sofort servieren."
-       ]
+       ],
+       "bild": "bilder/dojo/nudeln/rezept-buchweizenspaetzle.jpg"
       }
      ]
     }
