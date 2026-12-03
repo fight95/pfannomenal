@@ -1,0 +1,218 @@
+{
+ "id": "saucen",
+ "titel": "Saucen",
+ "untertitel": "Ansetzen, reduzieren, binden",
+ "kunst": "der Sauce",
+ "quelle": "Zusammengefasst nach dem Video „1 Technik, 1000 Saucen“ von Tim Armann (Brot mit Ei), in eigenen Worten",
+ "einleitung": "Eine gute Pfannensauce braucht kein Rezept, sondern eine Reihenfolge. Wer sie kennt, macht aus dem Bratensatz von Steak, Huhn oder Gemüse in wenigen Minuten eine Sauce, die nach Restaurant schmeckt.",
+ "kapitel": [
+  {
+   "id": "formel",
+   "titel": "Die Formel",
+   "kurz": "Grundgerüst",
+   "abschnitte": [
+    {
+     "titel": "Fünf Bausteine in fester Reihenfolge",
+     "text": [
+      "Jede Pfannensauce folgt demselben Ablauf. Die Zutaten wechseln, die Reihenfolge bleibt. So lässt sich jede Sauce frei zusammenstellen, passend zu dem, was gerade in der Pfanne liegt."
+     ],
+     "tabelle": [
+      [
+       "1 · Anbraten",
+       "Fleisch, Fisch oder Gemüse kräftig bräunen, der Bratensatz ist die Basis"
+      ],
+      [
+       "2 · Aromaten",
+       "Zwiebel oder Schalotte und Knoblauch kurz anschwitzen"
+      ],
+      [
+       "3 · Ablöschen",
+       "Wein, Fond, Saft, Kapernwasser oder einfach Wasser"
+      ],
+      [
+       "4 · Fett",
+       "Butter, Sahne, Crème fraîche oder Öl geben Körper"
+      ],
+      [
+       "5 · Geschmack",
+       "Senf, Sojasauce, Gewürze, Kräuter, Zitrone"
+      ],
+      [
+       "Optional · Binden",
+       "Stärke, Xanthan oder Gelatine, meist unnötig"
+      ]
+     ]
+    },
+    {
+     "titel": "Das Werkzeug",
+     "text": [
+      "Am besten eignet sich eine Pfanne aus Edelstahl oder Eisen, die richtig heiß werden kann. In beschichteten Pfannen entsteht kaum Bratensatz, und ohne Bratensatz fehlt der Sauce das Fundament."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bratensatz",
+   "titel": "Der Bratensatz",
+   "kurz": "Anbraten",
+   "abschnitte": [
+    {
+     "titel": "Früh salzen, trocken tupfen",
+     "text": [
+      "Fleisch schon einige Stunden vor dem Braten salzen, damit das Salz einziehen kann. Kurz vor dem Braten gründlich trocken tupfen: Was nass ist, kocht statt zu bräunen, und es entstehen keine Röstaromen."
+     ]
+    },
+    {
+     "titel": "Heiß, flach, Haut zuerst",
+     "text": [
+      "Die Pfanne erst sehr heiß werden lassen, dann die Hitze etwas zurücknehmen und Öl hineingeben. Das Fleisch mit einem Topf leicht beschweren, damit es mit der ganzen Fläche aufliegt.",
+      "Alles mit Haut, ob Hähnchen oder Fisch, kommt immer zuerst mit der Hautseite in die Pfanne. Dickere Stücke im Ofen bei 140–150 °C fertig garen, so bleibt die Pfanne frei für die Sauce."
+     ]
+    },
+    {
+     "titel": "Nichts anbrennen lassen",
+     "text": [
+      "Eine Flocke Butter zusammen mit Zwiebel und Knoblauch löst den Satz und schützt vor dem Verbrennen. Bevor der Knoblauch dunkel und bitter wird, wird abgelöscht. Wird der Satz schon beim Braten zu dunkel, einfach einen Schuss Flüssigkeit dazugeben."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kniffe",
+   "titel": "Das gewisse Etwas",
+   "kurz": "Kniffe",
+   "abschnitte": [
+    {
+     "titel": "Reduzieren statt binden",
+     "text": [
+      "Alkohol beim Ablöschen ganz einkochen lassen. Nach Fond und Sahne die Sauce etwa um die Hälfte reduzieren. Dann ist sie meist sämig genug, und ein Bindemittel ist überflüssig."
+     ]
+    },
+    {
+     "titel": "Ablöschen ohne Alkohol",
+     "text": [
+      "Kapern- oder Gurkenwasser ersetzen Wein hervorragend und bringen gleich Säure mit. Für vegetarische Saucen passt kräftiger Gemüsefond oder Pilzbrühe."
+     ]
+    },
+    {
+     "titel": "Kalte Butter zum Schluss",
+     "text": [
+      "Ein paar Flocken kalte Butter, vom Herd weg eingerührt, binden eine leichte Sauce und lassen sie glänzen."
+     ]
+    },
+    {
+     "titel": "Geschmack in Schichten",
+     "text": [
+      "Eine Würze allein reicht selten. Bei der Pfeffersauce etwa schwarzer und grüner Pfeffer plus Senf. Kräuterstiele mitkochen, gerade bei Petersilie steckt dort viel Aroma. Etwas scharfes Paprikapulver weckt die ganze Sauce auf."
+     ]
+    },
+    {
+     "titel": "Der Fleischsaft gehört hinein",
+     "text": [
+      "Was beim Ruhen aus Steak oder Huhn austritt, kommt immer zum Schluss in die Sauce."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rezepte",
+   "titel": "Die Rezepte",
+   "kurz": "Pfanne",
+   "abschnitte": [
+    {
+     "titel": "Drei Saucen, eine Technik",
+     "text": [
+      "Dreimal dieselbe Formel: mit Fleisch, mit Geflügel und ganz ohne Fleisch."
+     ],
+     "rezepte": [
+      {
+       "titel": "Steak mit Pfefferrahmsauce",
+       "zeit": "ca. 30 Minuten",
+       "id": "pfefferrahmsauce",
+       "zutaten": [
+        "Für das Fleisch:",
+        "2 Steaks (z. B. Ribeye, je ca. 200 g)",
+        "1 EL Öl",
+        "Für die Sauce:",
+        "1 Schalotte (fein gewürfelt)",
+        "1 Knoblauchzehe (fein gehackt)",
+        "1 EL Butter (plus 2–3 Flocken zum Schluss)",
+        "60 ml Portwein",
+        "1 TL schwarze Pfefferkörner (grob zerstoßen)",
+        "1 TL grüner Pfeffer (eingelegt)",
+        "100 ml Rinderfond",
+        "100 ml Crème fraîche oder Sahne",
+        "1 TL Senf",
+        "1 Prise Paprikapulver",
+        "Salz (nach Geschmack)"
+       ],
+       "schritte": [
+        "Die Steaks am besten schon einige Stunden vorher salzen. Vor dem Braten gründlich trocken tupfen, denn nur trockenes Fleisch bräunt.",
+        "Eine Edelstahlpfanne sehr heiß werden lassen, Hitze etwas zurückdrehen, Öl hinein und die Steaks einlegen. Mit einem kleinen Topf beschweren, damit sie flach aufliegen. Von jeder Seite 2–3 Minuten braten, dann im warmen Ofen ruhen lassen.",
+        "Pfanne nicht spülen: Der Bratensatz ist die Basis der Sauce. Butter, Schalotte und Knoblauch hineingeben und kurz anschwitzen, dabei den Satz lösen. Der Knoblauch darf nicht dunkel werden.",
+        "Mit Portwein ablöschen und fast vollständig einkochen. Den zerstoßenen schwarzen Pfeffer kurz mitrösten.",
+        "Rinderfond angießen und aufkochen. Crème fraîche oder Sahne einrühren und alles etwa um die Hälfte einkochen.",
+        "In der Zwischenzeit abschmecken: grüner Pfeffer, Senf, frisch gemahlener Pfeffer, eine Prise Paprika und Salz. Zum Schluss 2–3 Flocken Butter einschwenken.",
+        "Den Fleischsaft der ruhenden Steaks in die Sauce gießen und alles zusammen servieren."
+       ],
+       "hinweis": "Für 2 Personen."
+      },
+      {
+       "titel": "Hähnchen mit Zitronen-Kapern-Butter",
+       "zeit": "ca. 35 Minuten",
+       "id": "zitronen-kapern-butter-sauce",
+       "zutaten": [
+        "Für das Fleisch:",
+        "2 Hähnchenbrüste mit Haut (am besten am Knochen)",
+        "1 EL Öl",
+        "Für die Sauce:",
+        "1 Schalotte (fein gewürfelt)",
+        "1 Knoblauchzehe (fein gehackt)",
+        "2 EL Kapernwasser (plus 1 EL Kapern)",
+        "2 EL Butter (kalt, plus 1 Flocke zum Anschwitzen)",
+        "½ Bund Estragon oder Petersilie (gehackt)",
+        "Zitronenabrieb (von ½ Bio-Zitrone)",
+        "Salz und Pfeffer"
+       ],
+       "schritte": [
+        "Die Hähnchenbrüste einige Stunden vorher salzen und vor dem Braten trocken tupfen. Backofen auf 140–150 °C vorheizen.",
+        "Pfanne stark erhitzen, Öl hinein und das Fleisch mit der Hautseite nach unten einlegen, beschweren und braten, bis die Haut goldbraun und knusprig ist.",
+        "Wenden, kurz anbraten und im Ofen etwa 10 Minuten fertig garen. Wird der Bratensatz in der Pfanne zu dunkel, einen Schuss Kapernwasser dazugeben.",
+        "Hitze reduzieren, Schalotte, Knoblauch und eine Flocke Butter in die Pfanne geben und den Bratensatz dabei freikratzen.",
+        "Mit dem Kapernwasser ablöschen, die Kapern dazugeben und kurz einkochen.",
+        "Die Pfanne vom Herd ziehen und die kalte Butter in Stücken einrühren, bis die Sauce glänzt und leicht bindet. Mit Pfeffer, Kräutern und Zitronenabrieb abschmecken, Fleischsaft dazugießen."
+       ],
+       "hinweis": "Für 2 Personen."
+      },
+      {
+       "titel": "Pilz-Lauch-Rahmsauce",
+       "zeit": "ca. 25 Minuten",
+       "id": "pilz-lauch-rahmsauce",
+       "zutaten": [
+        "300 g gemischte Pilze (geachtelt)",
+        "1 Lauchstange (in Halbringen)",
+        "1 Schalotte (fein gewürfelt)",
+        "1 Knoblauchzehe (fein gehackt)",
+        "1 EL Butter",
+        "100 ml Gemüsefond (oder Weißwein, Sherry, Pilzbrühe)",
+        "100 ml Crème fraîche oder Sahne",
+        "½ Bund Petersilie oder Kerbel (mit Stielen gehackt)",
+        "1 TL Zitronensaft",
+        "Muskat, geräuchertes Paprikapulver (nach Geschmack)",
+        "Salz und Pfeffer"
+       ],
+       "schritte": [
+        "Pfanne sehr heiß werden lassen und die Pilze ohne Fett hineingeben. Etwa 2 Minuten rösten, bis sie Farbe bekommen.",
+        "Erst jetzt die Butter dazugeben, dann den Lauch, danach Schalotte und Knoblauch kurz mitbraten.",
+        "Mit Gemüsefond ablöschen, den Bodensatz lösen und etwa auf die Hälfte einkochen.",
+        "Crème fraîche oder Sahne angießen und leise köcheln lassen. Die gehackten Kräuter samt Stielen schon jetzt dazugeben, damit sie ihr Aroma abgeben.",
+        "Mit Muskat, geräuchertem Paprika, Zitronensaft, Salz und Pfeffer abschmecken. Nudeln oder Knödel darin kurz durchziehen lassen."
+       ],
+       "hinweis": "Für 2 Personen, passt zu Bandnudeln, Spätzle oder Knödeln."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

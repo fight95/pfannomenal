@@ -30,7 +30,8 @@ TAB = [
     (r'^reis', 350, 1, 12, 1), (r'rote linsen|^linsen', 340, 1, 12, 1),
     # Fleisch & Fisch
     (r'roastbeef|rinderfilet', 130, 1, 15, 1), (r'schweinefilet', 110, 1, 15, 1), (r'rinderrouladen', 130, 180, 15, 1), (r'rindfleisch', 150, 1, 15, 1),
-    (r'hackfleisch', 250, 1, 15, 1), (r'hähnchenschlegel', 180, 200, 15, 1), (r'hähnchenfleisch', 160, 1, 15, 1),
+    (r'hackfleisch', 250, 1, 15, 1), (r'hähnchenschlegel', 180, 200, 15, 1), (r'hähnchenfleisch', 160, 1, 15, 1), (r'steak', 250, 200, 15, 1), (r'hähnchenbrust|hähnchenbrüste', 190, 220, 15, 1),
+    (r'kapernwasser|gurkenwasser', 0, 1, 15, 1), (r'pilze', 22, 1, 15, 1), (r'lauch', 30, 200, 15, 1), (r'crème fraîche', 290, 1, 15, 1),
     (r'speck', 400, 20, 15, 1), (r'putenschinken', 110, 15, 15, 1), (r'wiener würstchen', 270, 50, 15, 1),
     (r'garnelen', 85, 15, 15, 1), (r'tofu', 120, 1, 15, 1),
     # Saucen & Würzen

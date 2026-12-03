@@ -523,7 +523,7 @@ function vUmrechner() {
 const DOJO = [
   { id: 'nudeln', t: 'Nudeln', k: '麺', untertitel: 'Vom Teig zur Nudel', kunst: 'der Nudel', inhalt: true },
   { id: 'brot', t: 'Brot', k: '麦', untertitel: 'Teig, Gare, Kruste', kunst: 'des Brotes', inhalt: true },
-  { id: 'saucen', t: 'Saucen', k: '汁', untertitel: 'Ansetzen, reduzieren, binden', kunst: 'der Sauce' },
+  { id: 'saucen', t: 'Saucen', k: '汁', untertitel: 'Ansetzen, reduzieren, binden', kunst: 'der Sauce', inhalt: true },
   { id: 'pizza', t: 'Pizza', k: '窯', untertitel: 'Teig, Gare, Ofen', kunst: 'der Pizza', werkzeug: 'pizza', inhalt: true },
   { id: 'frei-5', t: '', k: '', platzhalter: true }]; // freies Buch, wird noch befüllt (Reserve-Einbände 6–10: werkzeuge/buecher_reserve)
 // Einbände aus dem gemalten Stapel (Canva): Seitenverhältnis, Etikett-Lage, natürlicher Versatz l/w (alles in %). Wechseln reihum.

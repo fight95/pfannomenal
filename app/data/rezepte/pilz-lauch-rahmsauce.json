@@ -1,0 +1,131 @@
+{
+  "id": "pilz-lauch-rahmsauce",
+  "titel": "Pilz-Lauch-Rahmsauce",
+  "untertitel": "Vegetarische Pfannensauce in einem Durchgang, mit Lauch, Gemüsefond und viel Petersilie",
+  "kategorie": "Saucen",
+  "tags": [
+    "Vegetarisch",
+    "Pilze",
+    "Pfannensauce",
+    "25 Minuten"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=lG7W2jOV-qU"
+  },
+  "portionen": 2,
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 15,
+    "gesamt": 25
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "gemischte Pilze",
+      "hinweis": "geachtelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Lauchstange",
+      "hinweis": "in Halbringen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte",
+      "hinweis": "fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "hinweis": "fein gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Gemüsefond",
+      "hinweis": "oder Weißwein, Sherry, Pilzbrühe",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Crème fraîche oder Sahne",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Petersilie oder Kerbel",
+      "hinweis": "mit Stielen gehackt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Zitronensaft",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "name": "Muskat, geräuchertes Paprikapulver",
+      "hinweis": "nach Geschmack",
+      "abteilung": "Gewürze"
+    },
+    {
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Pfanne sehr heiß werden lassen und die Pilze ohne Fett hineingeben. Etwa 2 Minuten rösten, bis sie Farbe bekommen.",
+      "timer_min": 2
+    },
+    {
+      "text": "Erst jetzt die Butter dazugeben, dann den Lauch, danach Schalotte und Knoblauch kurz mitbraten."
+    },
+    {
+      "text": "Mit Gemüsefond ablöschen, den Bodensatz lösen und etwa auf die Hälfte einkochen.",
+      "timer_min": 3
+    },
+    {
+      "text": "Crème fraîche oder Sahne angießen und leise köcheln lassen. Die gehackten Kräuter samt Stielen schon jetzt dazugeben, damit sie ihr Aroma abgeben.",
+      "timer_min": 5
+    },
+    {
+      "text": "Mit Muskat, geräuchertem Paprika, Zitronensaft, Salz und Pfeffer abschmecken. Nudeln oder Knödel darin kurz durchziehen lassen."
+    }
+  ],
+  "tipps": [
+    "Pilze zuerst trocken rösten: Mit Fett von Anfang an saugen sie sich voll und braten nicht.",
+    "Lauch ist bei vegetarischen Saucen ein unterschätzter Geschmacksgeber.",
+    "Etwas gemahlene getrocknete Steinpilze verstärken das Pilzaroma, eine Prise scharfes Paprikapulver weckt alles auf."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Bandnudeln oder Spätzle"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Semmelknödel"
+    }
+  ],
+  "bild": "bilder/rezepte/pilz-lauch-rahmsauce.jpg",
+  "hinzugefuegt": "2026-12-03"
+}

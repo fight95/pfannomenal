@@ -1,5 +1,5 @@
 {
- "version": "20261203-195315",
+ "version": "20261203-201752",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -490,7 +490,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/champignon-rahmsauce-parmesan.jpg",
    "thumb": "bilder/rezepte/champignon-rahmsauce-parmesan.thumb.jpg",
-   "kcal": 310,
+   "kcal": 330,
    "kcal_basis": "Portion"
   },
   {
@@ -638,7 +638,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/champignon-rahmsauce.jpg",
    "thumb": "bilder/rezepte/champignon-rahmsauce.thumb.jpg",
-   "kcal": 460,
+   "kcal": 480,
    "kcal_basis": "Portion"
   },
   {
@@ -1617,7 +1617,7 @@
    "hinzugefuegt": "2026-12-01",
    "bild": "bilder/rezepte/gebratene-nudeln.jpg",
    "thumb": "bilder/rezepte/gebratene-nudeln.thumb.jpg",
-   "kcal": 430,
+   "kcal": 480,
    "kcal_basis": "Portion"
   },
   {
@@ -2668,7 +2668,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/kartoffelgratin.jpg",
    "thumb": "bilder/rezepte/kartoffelgratin.thumb.jpg",
-   "kcal": 490,
+   "kcal": 500,
    "kcal_basis": "Portion"
   },
   {
@@ -3162,7 +3162,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/linsensuppe-kokos-curry.jpg",
    "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg",
-   "kcal": 370,
+   "kcal": 390,
    "kcal_basis": "Portion"
   },
   {
@@ -4727,6 +4727,173 @@
    "kcal_basis": "Plätzchen"
   },
   {
+   "id": "pfefferrahmsauce",
+   "titel": "Steak mit Pfefferrahmsauce",
+   "untertitel": "Pfannensauce aus dem Bratensatz, mit Portwein, zweierlei Pfeffer und Senf",
+   "kategorie": "Saucen",
+   "tags": [
+    "Rind",
+    "Pfannensauce",
+    "Sahne",
+    "30 Minuten"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=lG7W2jOV-qU"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+   },
+   "schwierigkeit": "mittel",
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Steaks",
+     "hinweis": "z. B. Ribeye, je ca. 200 g",
+     "gruppe": "Für das Fleisch",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Öl",
+     "gruppe": "Für das Fleisch",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "hinweis": "fein gewürfelt",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "hinweis": "fein gehackt",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "hinweis": "plus 2–3 Flocken zum Schluss",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "name": "Portwein",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "schwarze Pfefferkörner",
+     "hinweis": "grob zerstoßen",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "grüner Pfeffer",
+     "hinweis": "eingelegt",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Rinderfond",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Crème fraîche oder Sahne",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Senf",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Paprikapulver",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Gewürze"
+    },
+    {
+     "name": "Salz",
+     "hinweis": "nach Geschmack",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Die Steaks am besten schon einige Stunden vorher salzen. Vor dem Braten gründlich trocken tupfen, denn nur trockenes Fleisch bräunt."
+    },
+    {
+     "text": "Eine Edelstahlpfanne sehr heiß werden lassen, Hitze etwas zurückdrehen, Öl hinein und die Steaks einlegen. Mit einem kleinen Topf beschweren, damit sie flach aufliegen. Von jeder Seite 2–3 Minuten braten, dann im warmen Ofen ruhen lassen.",
+     "timer_min": 3
+    },
+    {
+     "text": "Pfanne nicht spülen: Der Bratensatz ist die Basis der Sauce. Butter, Schalotte und Knoblauch hineingeben und kurz anschwitzen, dabei den Satz lösen. Der Knoblauch darf nicht dunkel werden.",
+     "timer_min": 1
+    },
+    {
+     "text": "Mit Portwein ablöschen und fast vollständig einkochen. Den zerstoßenen schwarzen Pfeffer kurz mitrösten."
+    },
+    {
+     "text": "Rinderfond angießen und aufkochen. Crème fraîche oder Sahne einrühren und alles etwa um die Hälfte einkochen.",
+     "timer_min": 6
+    },
+    {
+     "text": "In der Zwischenzeit abschmecken: grüner Pfeffer, Senf, frisch gemahlener Pfeffer, eine Prise Paprika und Salz. Zum Schluss 2–3 Flocken Butter einschwenken."
+    },
+    {
+     "text": "Den Fleischsaft der ruhenden Steaks in die Sauce gießen und alles zusammen servieren."
+    }
+   ],
+   "tipps": [
+    "Zweierlei Pfeffer macht die Sauce vielschichtig: Schwarzer bringt Schärfe und Röstaroma, grüner ist blumig und milder. Senf schärft zusätzlich nach.",
+    "Wer keinen kräftigen Fond hat, gibt etwas Sojasauce oder Worcestersauce für mehr Tiefe dazu.",
+    "Um die Hälfte eingekocht ist die Sauce meist sämig genug, Stärke braucht es dann nicht."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Bratkartoffeln oder Pommes"
+    },
+    {
+     "typ": "Beilage",
+     "name": "grüne Bohnen"
+    }
+   ],
+   "bild": "bilder/rezepte/pfefferrahmsauce.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/pfefferrahmsauce.thumb.jpg",
+   "kcal": 850,
+   "kcal_basis": "Portion"
+  },
+  {
    "id": "pho-bo",
    "titel": "Phở Bò",
    "kategorie": "Suppen",
@@ -4895,7 +5062,141 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/pho-bo.jpg",
    "thumb": "bilder/rezepte/pho-bo.thumb.jpg",
-   "kcal": 460,
+   "kcal": 490,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "pilz-lauch-rahmsauce",
+   "titel": "Pilz-Lauch-Rahmsauce",
+   "untertitel": "Vegetarische Pfannensauce in einem Durchgang, mit Lauch, Gemüsefond und viel Petersilie",
+   "kategorie": "Saucen",
+   "tags": [
+    "Vegetarisch",
+    "Pilze",
+    "Pfannensauce",
+    "25 Minuten"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=lG7W2jOV-qU"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 15,
+    "gesamt": 25
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "gemischte Pilze",
+     "hinweis": "geachtelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Lauchstange",
+     "hinweis": "in Halbringen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "hinweis": "fein gewürfelt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "hinweis": "fein gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Gemüsefond",
+     "hinweis": "oder Weißwein, Sherry, Pilzbrühe",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Crème fraîche oder Sahne",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Petersilie oder Kerbel",
+     "hinweis": "mit Stielen gehackt",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Zitronensaft",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "name": "Muskat, geräuchertes Paprikapulver",
+     "hinweis": "nach Geschmack",
+     "abteilung": "Gewürze"
+    },
+    {
+     "name": "Salz und Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Pfanne sehr heiß werden lassen und die Pilze ohne Fett hineingeben. Etwa 2 Minuten rösten, bis sie Farbe bekommen.",
+     "timer_min": 2
+    },
+    {
+     "text": "Erst jetzt die Butter dazugeben, dann den Lauch, danach Schalotte und Knoblauch kurz mitbraten."
+    },
+    {
+     "text": "Mit Gemüsefond ablöschen, den Bodensatz lösen und etwa auf die Hälfte einkochen.",
+     "timer_min": 3
+    },
+    {
+     "text": "Crème fraîche oder Sahne angießen und leise köcheln lassen. Die gehackten Kräuter samt Stielen schon jetzt dazugeben, damit sie ihr Aroma abgeben.",
+     "timer_min": 5
+    },
+    {
+     "text": "Mit Muskat, geräuchertem Paprika, Zitronensaft, Salz und Pfeffer abschmecken. Nudeln oder Knödel darin kurz durchziehen lassen."
+    }
+   ],
+   "tipps": [
+    "Pilze zuerst trocken rösten: Mit Fett von Anfang an saugen sie sich voll und braten nicht.",
+    "Lauch ist bei vegetarischen Saucen ein unterschätzter Geschmacksgeber.",
+    "Etwas gemahlene getrocknete Steinpilze verstärken das Pilzaroma, eine Prise scharfes Paprikapulver weckt alles auf."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Bandnudeln oder Spätzle"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Semmelknödel"
+    }
+   ],
+   "bild": "bilder/rezepte/pilz-lauch-rahmsauce.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/pilz-lauch-rahmsauce.thumb.jpg",
+   "kcal": 310,
    "kcal_basis": "Portion"
   },
   {
@@ -5915,7 +6216,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/roastbeef-80-grad.jpg",
    "thumb": "bilder/rezepte/roastbeef-80-grad.thumb.jpg",
-   "kcal": 800,
+   "kcal": 850,
    "kcal_basis": "Portion"
   },
   {
@@ -6064,7 +6365,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/rotwein-rosmarin-jus.jpg",
    "thumb": "bilder/rezepte/rotwein-rosmarin-jus.thumb.jpg",
-   "kcal": 130,
+   "kcal": 150,
    "kcal_basis": "Portion"
   },
   {
@@ -6247,7 +6548,7 @@
    "hinzugefuegt": "2026-11-27",
    "bild": "bilder/rezepte/sarma.jpg",
    "thumb": "bilder/rezepte/sarma.thumb.jpg",
-   "kcal": 680,
+   "kcal": 700,
    "kcal_basis": "Portion"
   },
   {
@@ -7135,7 +7436,7 @@
    "hinzugefuegt": "2026-11-29",
    "bild": "bilder/rezepte/schweinefilet-pfanne-ofen.jpg",
    "thumb": "bilder/rezepte/schweinefilet-pfanne-ofen.thumb.jpg",
-   "kcal": 410,
+   "kcal": 470,
    "kcal_basis": "Portion"
   },
   {
@@ -7981,7 +8282,7 @@
    "hinzugefuegt": "2026-12-03",
    "bild": "bilder/rezepte/tomatensugo.jpg",
    "thumb": "bilder/rezepte/tomatensugo.thumb.jpg",
-   "kcal": 120,
+   "kcal": 140,
    "kcal_basis": "Portion"
   },
   {
@@ -8845,6 +9146,139 @@
    "thumb": "bilder/rezepte/zimtschnecken-plaetzchen.thumb.jpg",
    "kcal": 50,
    "kcal_basis": "Plätzchen"
+  },
+  {
+   "id": "zitronen-kapern-butter-sauce",
+   "titel": "Hähnchen mit Zitronen-Kapern-Butter",
+   "untertitel": "Leichte Pfannensauce ohne Alkohol, mit Kapernwasser abgelöscht und mit kalter Butter gebunden",
+   "kategorie": "Saucen",
+   "tags": [
+    "Hähnchen",
+    "Pfannensauce",
+    "Ohne Alkohol",
+    "30 Minuten"
+   ],
+   "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=lG7W2jOV-qU"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 25,
+    "gesamt": 35
+   },
+   "schwierigkeit": "mittel",
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Hähnchenbrüste mit Haut",
+     "hinweis": "am besten am Knochen",
+     "gruppe": "Für das Fleisch",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Öl",
+     "gruppe": "Für das Fleisch",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "hinweis": "fein gewürfelt",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehe",
+     "hinweis": "fein gehackt",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Kapernwasser",
+     "hinweis": "plus 1 EL Kapern",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Butter",
+     "hinweis": "kalt, plus 1 Flocke zum Anschwitzen",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Estragon oder Petersilie",
+     "hinweis": "gehackt",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "name": "Zitronenabrieb",
+     "hinweis": "von ½ Bio-Zitrone",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "name": "Salz und Pfeffer",
+     "gruppe": "Für die Sauce",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Die Hähnchenbrüste einige Stunden vorher salzen und vor dem Braten trocken tupfen. Backofen auf 140–150 °C vorheizen."
+    },
+    {
+     "text": "Pfanne stark erhitzen, Öl hinein und das Fleisch mit der Hautseite nach unten einlegen, beschweren und braten, bis die Haut goldbraun und knusprig ist.",
+     "timer_min": 6
+    },
+    {
+     "text": "Wenden, kurz anbraten und im Ofen etwa 10 Minuten fertig garen. Wird der Bratensatz in der Pfanne zu dunkel, einen Schuss Kapernwasser dazugeben.",
+     "timer_min": 10
+    },
+    {
+     "text": "Hitze reduzieren, Schalotte, Knoblauch und eine Flocke Butter in die Pfanne geben und den Bratensatz dabei freikratzen."
+    },
+    {
+     "text": "Mit dem Kapernwasser ablöschen, die Kapern dazugeben und kurz einkochen."
+    },
+    {
+     "text": "Die Pfanne vom Herd ziehen und die kalte Butter in Stücken einrühren, bis die Sauce glänzt und leicht bindet. Mit Pfeffer, Kräutern und Zitronenabrieb abschmecken, Fleischsaft dazugießen."
+    }
+   ],
+   "tipps": [
+    "Kapern- oder Gurkenwasser ersetzt den Wein beim Ablöschen und bringt die Säure gleich mit. Deshalb kommt nur Zitronenabrieb hinein, kein Saft.",
+    "Alles mit Haut, also Huhn oder Fisch, immer zuerst auf der Hautseite braten.",
+    "Italienische Variante: gehackte Tomaten, gegrillte Paprika oder getrocknete Tomaten mit in die Sauce geben."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Beilage",
+     "name": "Reis oder Kartoffelpüree"
+    },
+    {
+     "typ": "Beilage",
+     "name": "Blattspinat"
+    }
+   ],
+   "bild": "bilder/rezepte/zitronen-kapern-butter-sauce.jpg",
+   "hinzugefuegt": "2026-12-03",
+   "thumb": "bilder/rezepte/zitronen-kapern-butter-sauce.thumb.jpg",
+   "kcal": 630,
+   "kcal_basis": "Portion"
   }
  ]
 }

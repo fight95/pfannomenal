@@ -1,0 +1,164 @@
+{
+  "id": "pfefferrahmsauce",
+  "titel": "Steak mit Pfefferrahmsauce",
+  "untertitel": "Pfannensauce aus dem Bratensatz, mit Portwein, zweierlei Pfeffer und Senf",
+  "kategorie": "Saucen",
+  "tags": [
+    "Rind",
+    "Pfannensauce",
+    "Sahne",
+    "30 Minuten"
+  ],
+  "quelle": {
+    "name": "nach Tim Armann (Brot mit Ei)",
+    "url": "https://www.youtube.com/watch?v=lG7W2jOV-qU"
+  },
+  "portionen": 2,
+  "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+  },
+  "schwierigkeit": "mittel",
+  "zutaten": [
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Steaks",
+      "hinweis": "z. B. Ribeye, je ca. 200 g",
+      "gruppe": "Für das Fleisch",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Öl",
+      "gruppe": "Für das Fleisch",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte",
+      "hinweis": "fein gewürfelt",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehe",
+      "hinweis": "fein gehackt",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Butter",
+      "hinweis": "plus 2–3 Flocken zum Schluss",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 60,
+      "einheit": "ml",
+      "name": "Portwein",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "schwarze Pfefferkörner",
+      "hinweis": "grob zerstoßen",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "grüner Pfeffer",
+      "hinweis": "eingelegt",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Rinderfond",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Crème fraîche oder Sahne",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Senf",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Paprikapulver",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Gewürze"
+    },
+    {
+      "name": "Salz",
+      "hinweis": "nach Geschmack",
+      "gruppe": "Für die Sauce",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Die Steaks am besten schon einige Stunden vorher salzen. Vor dem Braten gründlich trocken tupfen, denn nur trockenes Fleisch bräunt."
+    },
+    {
+      "text": "Eine Edelstahlpfanne sehr heiß werden lassen, Hitze etwas zurückdrehen, Öl hinein und die Steaks einlegen. Mit einem kleinen Topf beschweren, damit sie flach aufliegen. Von jeder Seite 2–3 Minuten braten, dann im warmen Ofen ruhen lassen.",
+      "timer_min": 3
+    },
+    {
+      "text": "Pfanne nicht spülen: Der Bratensatz ist die Basis der Sauce. Butter, Schalotte und Knoblauch hineingeben und kurz anschwitzen, dabei den Satz lösen. Der Knoblauch darf nicht dunkel werden.",
+      "timer_min": 1
+    },
+    {
+      "text": "Mit Portwein ablöschen und fast vollständig einkochen. Den zerstoßenen schwarzen Pfeffer kurz mitrösten."
+    },
+    {
+      "text": "Rinderfond angießen und aufkochen. Crème fraîche oder Sahne einrühren und alles etwa um die Hälfte einkochen.",
+      "timer_min": 6
+    },
+    {
+      "text": "In der Zwischenzeit abschmecken: grüner Pfeffer, Senf, frisch gemahlener Pfeffer, eine Prise Paprika und Salz. Zum Schluss 2–3 Flocken Butter einschwenken."
+    },
+    {
+      "text": "Den Fleischsaft der ruhenden Steaks in die Sauce gießen und alles zusammen servieren."
+    }
+  ],
+  "tipps": [
+    "Zweierlei Pfeffer macht die Sauce vielschichtig: Schwarzer bringt Schärfe und Röstaroma, grüner ist blumig und milder. Senf schärft zusätzlich nach.",
+    "Wer keinen kräftigen Fond hat, gibt etwas Sojasauce oder Worcestersauce für mehr Tiefe dazu.",
+    "Um die Hälfte eingekocht ist die Sauce meist sämig genug, Stärke braucht es dann nicht."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Beilage",
+      "name": "Bratkartoffeln oder Pommes"
+    },
+    {
+      "typ": "Beilage",
+      "name": "grüne Bohnen"
+    }
+  ],
+  "bild": "bilder/rezepte/pfefferrahmsauce.jpg",
+  "hinzugefuegt": "2026-12-03"
+}
