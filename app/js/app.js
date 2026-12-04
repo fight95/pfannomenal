@@ -146,8 +146,11 @@ const bentoTyp = n => n >= 10 ? 'gross' : n >= 4 ? 'breit' : 'klein';
 function katKacheln() {
   const order = Object.keys(KAT), anz = k => R.filter(r => r.kategorie === k).length;
   const alle = `<a class="bk alle" href="#/register"><span class="kk">全</span><div><b>Alle Rezepte</b><small>A–Z · ${R.length}</small></div><span class="pf">→</span></a>`;
+  const ns = katsBento().map(anz), lo = Math.min(...ns), hi = Math.max(...ns);
+  // Papierstapel je nach Rezeptzahl: halb so dick (wenigste) bis anderthalbmal so dick (meiste)
+  const dicke = n => hi > lo ? (0.5 + (n - lo) / (hi - lo)).toFixed(2) : 1;
   return alle + katsBento().map((k, i) => {
-    const f = KATICON[k], n = anz(k), typ = bentoTyp(n), r = ` r${i % 5 + 1}`;
+    const f = KATICON[k], n = anz(k), typ = bentoTyp(n), r = ` r${i % 5 + 1}" style="--d:${dicke(n)}`;
     const bild = f ? `<img src="icons/kat/${f}.png" alt="">` : `<span class="kk">${kanji(k)}</span>`;
     const text = `<b>${esc(k)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small>`;
     const papier = '<span class="seiten s2" aria-hidden="true"></span><span class="seiten" aria-hidden="true"></span><span class="deckel" aria-hidden="true"></span>';

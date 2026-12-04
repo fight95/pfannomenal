@@ -236,12 +236,12 @@ body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;bac
 .bk .deckel,.bk .seiten,.bk .seiten::before,.bk .seiten::after{content:"";position:absolute;inset:0;z-index:-1;background:url(../bilder/heft/blatt.webp) center/100% 100% no-repeat;pointer-events:none}
 /* sechs Blätter unter dem Deckel: jedes ein Stück weiter nach rechts unten, leicht schief, mit feiner Papierkante */
 .bk .seiten,.bk .seiten::before,.bk .seiten::after{filter:brightness(var(--h,.96)) sepia(.1) drop-shadow(0 0 .5px rgba(110,85,50,.6))}
-.bk .seiten{transform:translate(1.2px,1.4px) rotate(.25deg);--h:.985}
-.bk .seiten::before{transform:translate(1.1px,1.3px) rotate(-.35deg);--h:.97}
-.bk .seiten::after{transform:translate(2.4px,2.6px) rotate(.3deg);--h:.96}
-.bk .seiten.s2{transform:translate(4.6px,5px) rotate(-.2deg);--h:.95}
-.bk .seiten.s2::before{transform:translate(1.2px,1.2px) rotate(.45deg);--h:.94}
-.bk .seiten.s2::after{transform:translate(2.6px,2.8px) rotate(-.4deg);--h:.92}
+.bk .seiten{transform:translate(calc(1.2px * var(--d,1)),calc(1.4px * var(--d,1))) rotate(.25deg);--h:.985}
+.bk .seiten::before{transform:translate(calc(1.1px * var(--d,1)),calc(1.3px * var(--d,1))) rotate(-.35deg);--h:.97}
+.bk .seiten::after{transform:translate(calc(2.4px * var(--d,1)),calc(2.6px * var(--d,1))) rotate(.3deg);--h:.96}
+.bk .seiten.s2{transform:translate(calc(4.6px * var(--d,1)),calc(5px * var(--d,1))) rotate(-.2deg);--h:.95}
+.bk .seiten.s2::before{transform:translate(calc(1.2px * var(--d,1)),calc(1.2px * var(--d,1))) rotate(.45deg);--h:.94}
+.bk .seiten.s2::after{transform:translate(calc(2.6px * var(--d,1)),calc(2.8px * var(--d,1))) rotate(-.4deg);--h:.92}
 .bk .deckel{filter:drop-shadow(0 0 .6px rgba(110,85,50,.45)) drop-shadow(1px 1.5px 1.5px rgba(60,40,20,.18))}
 .bk.alle .deckel,.bk.alle .seiten{display:none}
 /* Heft: Stoffrücken mit roter Fadenbindung (yotsume-toji) links */
