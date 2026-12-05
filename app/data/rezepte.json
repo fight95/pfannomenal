@@ -1,5 +1,5 @@
 {
- "version": "20261204-181702",
+ "version": "20261205-111036",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -2871,6 +2871,127 @@
    "bild": "bilder/rezepte/kaiserschmarrn.jpg",
    "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg",
    "kcal": 260,
+   "kcal_basis": "Portion"
+  },
+  {
+   "id": "kartoffel-brokkoli-suppe",
+   "titel": "Kartoffel-Brokkoli-Suppe",
+   "untertitel": "Cremige Gemüsesuppe mit Kokosmilch, in gut 30 Minuten fertig",
+   "kategorie": "Suppen",
+   "tags": [
+    "Vegan",
+    "Glutenfrei",
+    "Schnell",
+    "Gemüse"
+   ],
+   "quelle": {
+    "name": "YAZIO"
+   },
+   "portionen": 2,
+   "zeiten": {
+    "arbeit": 12,
+    "kochen": 20,
+    "gesamt": 32
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Zwiebel",
+     "hinweis": "ca. 1 kleine",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 6,
+     "einheit": "g",
+     "name": "Knoblauch",
+     "hinweis": "ca. 2 Zehen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 270,
+     "einheit": "g",
+     "name": "Brokkoli",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 320,
+     "einheit": "ml",
+     "name": "Gemüsebrühe",
+     "hinweis": "glutenfrei",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Kokosmilch",
+     "hinweis": "aus der Dose",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Salz, Pfeffer",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": "",
+     "name": "Muskatnuss",
+     "hinweis": "frisch gerieben",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Zwiebel und Knoblauch schälen und klein würfeln."
+    },
+    {
+     "text": "Olivenöl in einem Topf erhitzen und die Zwiebel bei mittlerer Hitze glasig anschwitzen.",
+     "timer_min": 3
+    },
+    {
+     "text": "Inzwischen die Kartoffeln schälen und würfeln, den Brokkoli in Röschen zerteilen."
+    },
+    {
+     "text": "Knoblauch kurz mitbraten, dann mit Gemüsebrühe und Kokosmilch ablöschen."
+    },
+    {
+     "text": "Kartoffeln und Brokkoli dazugeben, mit Salz, Pfeffer und Muskat würzen und köcheln lassen, bis alles weich ist.",
+     "timer_min": 20
+    },
+    {
+     "text": "Fein pürieren, abschmecken und servieren."
+    }
+   ],
+   "tipps": [
+    "Den Strunk vom Brokkoli nicht wegwerfen: schälen, würfeln und einfach mitkochen.",
+    "Laut YAZIO ca. 431 kcal pro Portion."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Brot",
+     "name": "Schnelles Dinkelvollkornbrot",
+     "id": "schnelles-dinkelvollkornbrot"
+    }
+   ],
+   "hinzugefuegt": "2026-12-05",
+   "bild": "bilder/rezepte/kartoffel-brokkoli-suppe.jpg",
+   "thumb": "bilder/rezepte/kartoffel-brokkoli-suppe.thumb.jpg",
+   "kcal": 350,
    "kcal_basis": "Portion"
   },
   {
