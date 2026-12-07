@@ -86,8 +86,9 @@ def main():
             elif e['schluessel'] == 'oft' and isinstance(w, dict):
                 texte |= {str(k).strip() for k in w}
         wb = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'app', 'data', 'einkauf.json')
-        bekannt = {k.lower() for k in json.load(open(wb, encoding='utf-8'))['produkte']}
-        print(json.dumps(sorted(t for t in texte if t and t.lower() not in bekannt), ensure_ascii=False))
+        kompakt = lambda x: ''.join(c for c in x.lower() if c not in ' -.')
+        d = json.load(open(wb, encoding='utf-8')); bekannt = {kompakt(k) for k in list(d['produkte']) + list(d['namen'])}
+        print(json.dumps(sorted(t for t in texte if t and kompakt(t) not in bekannt), ensure_ascii=False))
     else:
         sys.exit(__doc__)
 

@@ -35,7 +35,7 @@ const KAT = { 'Frühstück': '朝食', 'Suppen': '汁物', 'Salate': '野菜', '
 const KATICON = { 'Suppen': 'suppen', 'Salate': 'salate', 'Hauptgerichte': 'hauptgerichte', 'Pizza': 'pizza', 'Beilagen': 'beilagen', 'Saucen': 'saucen', 'Brot': 'brot', 'Backen': 'backen', 'Desserts': 'desserts', 'Getränke': 'getraenke', 'Gewürze': 'gewuerze', 'Grundrezepte': 'grundrezepte' };
 const kanji = k => KAT[k] || '料';
 const WT = [['月', 'Mo'], ['火', 'Di'], ['水', 'Mi'], ['木', 'Do'], ['金', 'Fr'], ['土', 'Sa'], ['日', 'So']];
-const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Süßes & Snacks', 'Getränke', 'Drogerie', 'Haushalt', 'Sonstiges'];
+const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Süßes & Snacks', 'Getränke', 'Drogerie', 'Baby', 'Haushalt', 'Sonstiges'];
 
 /* ---------- Daten ---------- */
 let R = [], DATA_VERSION = '';
@@ -422,10 +422,14 @@ const normName = n => { const k = n.toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ')
 const sauber = n => !/[,(]/.test(n) && !/^(kleine?|große?|mittelgroße?)\s/i.test(n);
 // Einkaufs-Wörterbuch (data/einkauf.json): Produkte mit Abteilung, Vorrat, Packung; Rezept-Zutat -> Produkt
 let EK = { produkte: {}, namen: {} }, EK_LC = {};
-const ekIndex = () => { EK_LC = {}; Object.keys(EK.produkte).forEach(n => EK_LC[n.toLowerCase()] = n); };
-const produkt = n => EK_LC[(n || '').trim().toLowerCase()] || EK_LC[normName(n || '')] || null;
+const kompakt = n => (n || '').toLowerCase().replace(/[\s\-.]/g, ''); // „Käse aufschnitt“ = „Käseaufschnitt“
+const ekIndex = () => { EK_LC = {}; Object.keys(EK.produkte).forEach(n => EK_LC[kompakt(n)] = n); };
+const produkt = n => EK_LC[kompakt(n)] || EK_LC[kompakt(normName(n || ''))] || null;
 const ziele = n => Object.hasOwn(EK.namen, n) ? [].concat(EK.namen[n] ?? []) : [produkt(n)];
-const abteilungVon = t => { const n = (t || '').trim(), m = Object.keys(EK.namen).find(k => k.toLowerCase() === n.toLowerCase()), z = m ? [].concat(EK.namen[m] ?? [])[0] : null; return EK.produkte[produkt(n) || z]?.a; };
+// Eingetippten Text auf das Produkt im Wörterbuch bringen, auch bei Tippfehlern („Joguhrt“ → „Joghurt“)
+const kanonisch = t => { const n = (t || '').trim(), p = produkt(n); if (p) return p; const m = Object.keys(EK.namen).find(k => kompakt(k) === kompakt(n)), z = m && EK.namen[m];
+  return typeof z === 'string' && EK.produkte[z] ? z : null; };
+const abteilungVon = t => EK.produkte[kanonisch(t)]?.a;
 // Einheiten in Grundeinheit: g, ml, TL (1 EL = 3 TL), sonst die Einheit selbst
 const basis = (m, e) => e === 'kg' ? [m * 1000, 'g'] : e === 'l' ? [m * 1000, 'ml'] : e === 'EL' ? [m * 3, 'TL'] : [m, e || ''];
 function mengeText(m, e, exakt) {
@@ -497,7 +501,7 @@ function kaufText(x) {
     return mengeText(m, e, false);
   }).join(' + ');
 }
-const ABT_KJ = { 'Obst & Gemüse': '青', Fleisch: '肉', Fisch: '魚', Kühlregal: '冷', Tiefkühl: '氷', 'Brot & Backwaren': '麦', 'Konserven & Vorrat': '缶', Gewürze: '香', 'Süßes & Snacks': '菓', Getränke: '飲', Drogerie: '薬', Haushalt: '家', Sonstiges: '他' };
+const ABT_KJ = { 'Obst & Gemüse': '青', Fleisch: '肉', Fisch: '魚', Kühlregal: '冷', Tiefkühl: '氷', 'Brot & Backwaren': '麦', 'Konserven & Vorrat': '缶', Gewürze: '香', 'Süßes & Snacks': '菓', Getränke: '飲', Drogerie: '薬', Baby: '児', Haushalt: '家', Sonstiges: '他' };
 const FARBEN = ['#c8432b', '#d9a441', '#4f9a5c', '#3d6fa8', '#8a5aa8', '#2f8f8a', '#b5651d', '#6b7a8f'];
 let listeFokus = null, wagenAuf = false, ekNeu = null;
 function listeDaten() {
@@ -516,7 +520,10 @@ function vListe() {
   if (listeFokus && !ids.includes(listeFokus)) listeFokus = null;
   const drin = liste.filter(x => x.drin), pct = liste.length ? Math.round(drin.length / liste.length * 100) : 0;
   const oft = store.get('oft', {}), hat = new Set(all.filter(x => x.manual).map(x => x.name.toLowerCase()));
-  const sug = Object.entries(oft).filter(([t]) => !hat.has(t.toLowerCase())).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([t]) => t);
+  // Schnellvorschläge: eigene häufige Einträge, aufgefüllt mit den Dauerbrennern aus dem Wörterbuch
+  const auf = new Set(all.map(x => x.name.toLowerCase()));
+  const sug = [...new Set([...Object.entries(oft).sort((a, b) => b[1] - a[1]).map(([t]) => t), ...Object.entries(EK.produkte).filter(([, d]) => d.h).sort((a, b) => b[1].h - a[1].h).map(([t]) => t)])]
+    .filter(t => !hat.has(t.toLowerCase()) && !auf.has(t.toLowerCase())).slice(0, 5);
   const punkte = x => `<span class="dots">${(x.ids || []).map(id => `<i style="background:${farbe[id]}"></i>`).join('')}</span>`;
   const zeile = x => { const f = listeFokus ? ((x.ids || []).includes(listeFokus) ? ' hi' : ' dim') : '';
     return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><span class="bx"></span><span class="n">${esc(x.name)}</span><button class="mz" data-info="${esc(x.key)}" aria-label="Details">${punkte(x)}<span class="m">${esc(x.kauf)}</span></button></div>`; };
@@ -542,7 +549,7 @@ function vListe() {
   view().querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { const d = store.get('diesmal', {}); d[b.dataset.dm] = 1; store.set('diesmal', d); toast('Diesmal auf der Liste'); neu(); });
   const dazu = t => { const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); const o = store.get('oft', {}); o[t] = (o[t] || 0) + 1; store.set('oft', o); neu(); };
   view().querySelectorAll('[data-sug]').forEach(b => b.onclick = () => dazu(b.dataset.sug));
-  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (t) dazu(produkt(t) || t); };
+  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (t) dazu(kanonisch(t) || t); };
   // Vorschläge beim Tippen: Wörterbuch und eigene häufige Einträge, Wortanfänge zuerst
   $('#ai').oninput = e => {
     const q = e.target.value.trim().toLowerCase(), vs = $('#vs');
