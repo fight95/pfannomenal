@@ -418,46 +418,34 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 .fotovorschau{display:flex;gap:6px;flex-wrap:wrap;margin:-6px 0 12px}
 .fotovorschau img{width:64px;height:64px;object-fit:cover;border-radius:4px;border:1px solid var(--rule)}
 /* Neues Rezept (Holzschnitt-Karten) */
-.karten{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:10px;margin:6px 0 4px}
+.karten{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 6px}
 .karte{position:relative;display:block;padding:0;border:0;background:none;cursor:pointer;border-radius:7px;overflow:hidden;filter:drop-shadow(0 3px 4px rgba(60,40,20,.22));transition:transform .12s}
 .karte:active{transform:translateY(1px) scale(.99)}
-.karte.gross{grid-row:span 2}
 .karte img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transform:scale(1.015)}
-.karte span{position:absolute;left:17%;right:17%;bottom:9.5%;height:13%;display:flex;align-items:center;justify-content:center;font:700 clamp(10px,3.1vw,13px)/1 "Shippori Mincho",serif;color:#2A231C;letter-spacing:.02em}
-.karte.gross span{font-size:clamp(15px,4.6vw,19px);bottom:9%;height:14%}
-.karte.l span{bottom:8%}
-.neu .feld{margin:6px 0 4px}
+.karte span{position:absolute;left:17%;right:17%;bottom:9%;height:14%;display:flex;align-items:center;justify-content:center;font:700 clamp(11px,3.4vw,15px)/1 "Shippori Mincho",serif;color:#2A231C;letter-spacing:.02em}
+#kg span{bottom:9.5%;height:13%}
+.neu h1{margin-bottom:4px}
+.neu .feld{margin:4px 0}
 .neu .feld.zeile{display:flex;gap:8px;align-items:flex-end}
 .neu .feld input,.neu .feld textarea{flex:1;width:100%;border:0;border-bottom:1px solid var(--rule2);background:transparent;padding:8px 0;font:inherit;font-size:15px;outline:0;color:var(--ink)}
-.neu .feld textarea{border:1px solid var(--rule);background:rgba(255,253,247,.6);padding:10px;border-radius:2px;resize:none;margin-top:10px}
+.neu .feld textarea{border:1px solid var(--rule);background:rgba(255,253,247,.6);padding:9px 10px;border-radius:2px;resize:none;margin-top:8px}
 .mini{border:1px solid var(--ink);background:transparent;padding:6px 10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;border-radius:2px;white-space:nowrap;color:var(--ink);cursor:pointer}
-.seiten-f{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 10px;margin-top:6px}
-.seiten-f .druck{position:relative}
-.seiten-f .druck small{color:var(--muted)}
-.seiten-f .x{position:absolute;top:-7px;right:-7px;z-index:2;width:24px;height:24px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.seiten-f .neu{border:0;background:none;padding:0;font:inherit;cursor:pointer}
-.seiten-f .neu .bild{aspect-ratio:1;border:1.5px dashed var(--rule2);display:flex;align-items:center;justify-content:center;color:var(--hanko);filter:none}
-.seiten-f .neu .bild::after{display:none}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
-.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule2);border-radius:99px;padding:5px 11px 5px 6px;font:inherit;font-size:12.5px;background:rgba(255,253,247,.6);color:var(--ink);cursor:pointer}
-.chip i{font:normal 500 11px "Noto Serif JP",serif;color:var(--hanko);width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center}
-.chip.on{background:var(--ink);color:var(--on);border-color:var(--ink)}.chip.on i{color:#f3c9bd}
-.senden{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin:22px 0 6px;padding:15px;border:0;background:var(--hanko);color:#fff;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;border-radius:2px;box-shadow:0 3px 0 rgba(120,30,15,.35);cursor:pointer}
+.seiten-f{display:flex;gap:8px;align-items:center;overflow-x:auto;padding:8px 2px 2px}
+.seiten-f .s{position:relative;flex:none;width:54px;height:54px;padding:0;border:0;background:none}
+.seiten-f .s img{width:100%;height:100%;object-fit:cover;border-radius:3px;box-shadow:0 2px 4px rgba(60,40,20,.2)}
+.seiten-f .x{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.seiten-f .plus{border:1.5px dashed var(--rule2);border-radius:3px;color:var(--hanko);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.seiten-f small{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.senden{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin:12px 0 4px;padding:13px;border:0;background:var(--hanko);color:#fff;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;border-radius:2px;box-shadow:0 3px 0 rgba(120,30,15,.35);cursor:pointer}
 .senden b{font-weight:500}.senden:disabled{opacity:.7}
-.senden .st{font:500 15px "Noto Serif JP",serif;border:1.5px solid rgba(255,255,255,.85);width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;border-radius:3px;letter-spacing:0}
-.stand{display:grid;margin:2px 0 8px;border:1px solid var(--rule);background:rgba(255,253,247,.55)}
-.stand>div{display:grid;grid-template-columns:30px 1fr;column-gap:10px;padding:9px 12px;border-bottom:1px solid var(--rule)}
-.stand>div:last-child{border-bottom:0}
-.stand .sk{grid-row:span 2;align-self:center;font:500 13px "Noto Serif JP",serif;color:var(--hanko);border:1px solid var(--hanko);width:26px;height:26px;display:flex;align-items:center;justify-content:center;border-radius:3px}
-.stand b{font-size:13px;font-weight:500}.stand small{font-size:11.5px;color:var(--muted)}
-.eingang .e{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--rule)}
-.eingang .e img{width:46px;height:46px;object-fit:cover;filter:drop-shadow(0 2px 3px rgba(60,40,20,.15))}
-.eingang .e .t{flex:1;min-width:0}.eingang .e b{display:block;font-family:var(--fh);font-size:16px;font-weight:var(--fhw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.eingang .e small{font-size:11.5px;color:var(--muted)}
-.eingang .e a{display:block;font-size:11.5px;color:var(--hanko);text-decoration:none;margin-top:2px}
-.hk{font:500 15px "Noto Serif JP",serif;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border:2px solid;border-radius:50%;transform:rotate(-8deg);flex:none}
-.hk.w{color:#9aa1ab;border-color:#b8bec7}.hk.d{color:var(--hanko);border-color:var(--hanko);opacity:.9}
-.wer{display:inline-block;font-size:10px;letter-spacing:.08em;border:1px solid var(--rule2);border-radius:99px;padding:0 6px;margin-left:2px;color:var(--ink)}
+.senden .st{font:500 14px "Noto Serif JP",serif;border:1.5px solid rgba(255,255,255,.85);width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;border-radius:3px;letter-spacing:0}
+.eingang .lbl{margin-top:14px}
+.eingang .e{display:flex;gap:9px;align-items:center;padding:6px 0;border-bottom:1px solid var(--rule);font-size:13px;color:var(--ink);text-decoration:none}
+.eingang .e i{flex:none;width:8px;height:8px;border-radius:50%;background:#b8bec7}
+.eingang .e.h i{background:#d9a441}.eingang .e.d i{background:#4f9a5c}
+.eingang .e b{flex:1;min-width:0;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.eingang .e small{flex:none;font-size:11.5px;color:var(--muted)}
+.eingang a.e small{color:var(--hanko)}
 
 /* Nur Hochformat: auf Handys im Querformat (iPhone kann nicht sperren) einen Hinweis zeigen */
 @media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) {
