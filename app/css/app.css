@@ -600,3 +600,25 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 .zl{padding-left:0;gap:6px}
 .zl .hk{flex:none;align-self:stretch;display:flex;align-items:center;justify-content:center;width:46px;border:0;background:none;padding:0;cursor:pointer}
 .ek .zl .hk{width:54px;margin-left:-12px}
+/* Zeile wischbar: roter Streifen dahinter */
+.kar .zl{display:block;position:relative;padding:0;min-height:0;background:var(--hanko);overflow:hidden}
+.kar .zl::after{content:'Löschen';position:absolute;right:18px;top:50%;transform:translateY(-50%);color:#fff;font-size:13px;font-weight:600;letter-spacing:.04em;z-index:0}
+.kar .zl.los::after{content:'Loslassen = löschen'}
+.kar .zl .zi{position:relative;z-index:1;display:flex;align-items:center;gap:6px;min-height:44px;background:#fbf8f0;transition:transform .17s ease;touch-action:pan-y}
+.kar .zl.dim .zi{opacity:.35}.kar .zl.dim{opacity:1;background:transparent}
+.zl .mz i{font-style:normal;font-weight:400;font-size:12px;color:var(--muted)}
+.zl .vh{flex:none;border:0;background:none;color:var(--muted);padding:10px 12px 10px 2px;cursor:pointer;display:flex;align-items:center;align-self:stretch}
+.zl .vh0{width:10px;flex:none}
+.zl .mz{padding-right:6px}
+.whint{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.4}
+/* Drehrad */
+.raeder{position:relative;display:flex;gap:10px;height:220px;margin:10px 0 4px}
+.raeder .band{position:absolute;left:0;right:0;top:88px;height:44px;border-radius:10px;background:rgba(31,53,80,.08);border:1px solid var(--rule2);pointer-events:none}
+.rad{flex:1;height:220px;overflow-y:auto;scroll-snap-type:y mandatory;padding:88px 0;box-sizing:border-box;scrollbar-width:none;-webkit-mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent);overscroll-behavior:contain}
+.rad::-webkit-scrollbar{display:none}
+.rad div{height:44px;line-height:44px;text-align:center;scroll-snap-align:center;font-size:19px;color:var(--muted);cursor:pointer;transition:color .1s,font-size .1s}
+.rad div.on{color:var(--ink);font-weight:700;font-size:23px}
+.ld .bt button.ja{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600}
+.kar .zl{background:transparent;border-bottom:0}.kar .zl.zieht{background:var(--hanko)}
+.kar .zl .zi{border-bottom:1px solid var(--rule)}.kar .zl:last-child .zi{border-bottom:0}
+.kar .zl::after{display:none}.kar .zl.zieht::after{display:block}

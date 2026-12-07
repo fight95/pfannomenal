@@ -414,7 +414,6 @@ function rezeptWahl(k) {
 
 /* --- Einkaufsliste --- */
 // Suppengrün: Möhren, Sellerie, Lauch usw. kauft der User immer als Bund
-const SUPPENGRUEN = /^(karotten?|möhren?|mohrrüben?|knollensellerie|sellerie|lauch|porree|petersilienwurzeln?|suppengemüse|suppengrün)$/i;
 // Gleiche Zutaten zusammenfassen (Einzahl/Mehrzahl und Schreibweisen vereinheitlichen)
 const GLEICH = { 'ei': 'eier', 'knoblauchzehen': 'knoblauchzehe', 'zwiebeln': 'zwiebel', 'tomate': 'tomaten', 'kartoffel': 'kartoffeln', 'schalotten': 'schalotte', 'lorbeerblätter': 'lorbeerblatt', 'zitronen': 'zitrone', 'limetten': 'limette', 'bananen': 'banane', 'chilis': 'chili', 'frühlingszwiebeln': 'frühlingszwiebel', 'sojasauce': 'sojasoße', 'vollmilch': 'milch', 'schlagsahne': 'sahne', 'champignons, weiß': 'champignons', 'gemüsebrühe': 'brühe', 'mungobohnensprossen': 'sprossen', 'mungbohnensprossen': 'sprossen', 'sojasprossen': 'sprossen' };
 // Größen- und Sortenangaben weglassen, damit z. B. „Zwiebeln, groß“ und „kleine Zwiebel“ zusammenkommen
@@ -447,7 +446,7 @@ function sammleListe() {
     const r = byId(id); if (!r) return; titel.add(r.titel); ids.add(r.id);
     (r.rechner === 'pizzateig' ? pizzaZutaten() : r.zutaten).forEach(z => {
       const s = scaleIng(z, r.rechner ? 1 : port / r.portionen);
-      const sg = SUPPENGRUEN.test(z.name.trim()), zs = sg ? [null] : ziele(z.name);
+      const zs0 = ziele(z.name), sg = zs0.length === 1 && zs0[0] === 'Suppengrün', zs = sg ? [null] : zs0;
       zs.forEach(t => {
         const key = sg ? 'suppengrün' : t ? t.toLowerCase() : normName(z.name), pd = t ? EK.produkte[t] : null;
         const cur = map.get(key) || { name: sg ? 'Suppengrün' : t || z.name, abteilung: sg ? 'Obst & Gemüse' : pd?.a || z.abteilung || 'Sonstiges', prod: pd, exakt: z.exakt, summe: {}, ohne: false, pro: [], sg, idset: new Set() };
@@ -477,6 +476,19 @@ function sammleListe() {
     const u = x.prod?.u;
     if (u) Object.entries(u[1]).forEach(([e, f]) => { if (x.summe[e] != null) { x.summe[u[0]] = (x.summe[u[0]] || 0) + x.summe[e] * f; delete x.summe[e]; } });
   });
+  // Suppengrün deckt nur kleine Mengen ab (pro Bund etwa 2 Karotten, 150 g Sellerie, ½ Lauch).
+  // Was darüber hinausgeht, bleibt ein eigener Eintrag mit der vollen Menge.
+  const sgx = map.get('suppengrün');
+  if (sgx) {
+    const n = sgx.summe.Bund || 1;
+    [['karotten', 'Stk.', 2], ['knollensellerie', 'g', 150], ['lauch', 'Stk.', 0.5]].forEach(([k, e, cap]) => {
+      const v = map.get(k); if (!v) return;
+      const keys = Object.keys(v.summe);
+      if (keys.length > 1 || (keys.length === 1 && (keys[0] !== e || v.summe[e] > n * cap * 1.05))) return;
+      map.delete(k); v.ids.forEach(i => sgx.idset.add(i)); sgx.ids = [...sgx.idset];
+      v.pro.forEach(p => sgx.pro.push({ titel: p.titel, text: v.name + (p.text ? ' ' + p.text : '') }));
+    });
+  }
   return { items: [...map.entries()], titel: [...titel], ids: [...ids] };
 }
 const VORRAT_STD = /(^|\s)(salz|pfeffer|wasser|zucker|öl)($|\s)/i;
@@ -526,13 +538,14 @@ function vListe() {
     .filter(t => !hat.has(t.toLowerCase()) && !auf.has(t.toLowerCase())).slice(0, 5);
   const punkte = x => `<span class="dots">${(x.ids || []).map(id => `<i style="background:${farbe[id]}"></i>`).join('')}</span>`;
   const zeile = x => { const f = listeFokus ? ((x.ids || []).includes(listeFokus) ? ' hi' : ' dim') : '';
-    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}</span><button class="mz" data-info="${esc(x.key)}" aria-label="Details">${punkte(x)}<span class="m">${esc(x.kauf)}</span></button></div>`; };
+    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><div class="zi"><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}</span><button class="mz" aria-label="Menge ändern">${punkte(x)}<span class="m">${esc(x.kauf) || '<i>Menge</i>'}</span></button>${x.manual ? '<span class="vh0"></span>' : `<button class="vh" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div></div>`; };
   view().innerHTML = `<div class="wrap liste">
     <div class="pkopf"><h1>Einkaufsliste</h1>${SB.pill()}</div>
     ${liste.length ? `<div class="prog"><span><b>${drin.length}</b> von ${liste.length} im Wagen</span><span class="bar"><i style="width:${pct}%"></i></span><button id="ek" class="ekb">Einkaufen ›</button></div>` : ''}
     ${ids.length ? `<div class="gch"><span class="kwl">KW ${kw(weekDays(weekOff)[0])}</span>${ids.map(id => { const r = byId(id); return `<button data-fokus="${id}" class="${listeFokus === id ? 'on' : ''}"><img src="${r.thumb}" alt=""><i style="background:${farbe[id]}"></i>${esc(r.titel.replace(/\s*\(.*?\)/g, ''))}</button>`; }).join('')}</div>` : '<div class="sub">Plane Rezepte im Wochenplan ein oder setze sie über „Auf die Liste“ hierher.</div>'}
     <form class="add" id="af"><input id="ai" placeholder="Eintrag hinzufügen …" autocomplete="off" enterkeyhint="done"><button aria-label="Hinzufügen">+</button></form><div class="vs" id="vs"></div>
     ${sug.length ? `<div class="sug">${sug.map(t => `<button data-sug="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>` : ''}
+    ${liste.length && !store.get('wischOk') ? '<p class="whint">Tipps: Kästchen = abhaken · Menge antippen = ändern · ⌂ = hab ich meist da · nach links wischen = löschen</p>' : ''}
     ${groups.map(([a, xs]) => { const off = xs.filter(x => !x.drin); const p = Math.round((xs.length - off.length) / xs.length * 100);
       return `<div class="kar${off.length ? '' : ' fertig'}"><div class="kh"><span class="kj">${ABT_KJ[a] || '他'}</span><b>${a}</b><small>${off.length ? off.length + ' offen' : '✓ alles im Wagen'}</small><span class="ring" style="--p:${p}%"></span></div>${off.map(zeile).join('')}</div>`; }).join('')}
     ${drin.length ? `<div class="kar wagen${wagenAuf ? '' : ' zu'}"><div class="kh" id="wg"><span class="kj ok">✓</span><b>Im Wagen</b><small>${drin.length}</small><span class="pf">${wagenAuf ? '▴' : '▾'}</span></div>${wagenAuf ? drin.map(zeile).join('') : ''}</div>` : ''}
@@ -541,9 +554,16 @@ function vListe() {
   </div>`;
   const neu = () => vListe();
   // Abhaken nur über das Kästchen links, der Rest der Zeile öffnet das Detail (verhindert versehentliches Abhaken)
-  view().querySelectorAll('.zl').forEach(z => z.onclick = e => {
-    if (e.target.closest('.hk')) { abhaken(z.dataset.k); neu(); return; }
-    listeDetail(z.dataset.k);
+  view().querySelectorAll('.zl').forEach(z => {
+    z.onclick = e => {
+      if (Date.now() - (z._wisch || 0) < 400) return;
+      if (e.target.closest('.hk')) { abhaken(z.dataset.k); neu(); return; }
+      if (e.target.closest('.vh')) { const x = listeDaten().all.find(y => y.key === z.dataset.k); if (!x) return; setVorrat(vKey(x), 1); neu();
+        meldung(`${x.name}: hab ich meist da`, '', [['Rückgängig', () => { setVorrat(vKey(x), 0); const v = store.get('vorrat', {}); delete v[vKey(x)]; store.set('vorrat', v); vListe(); }]]); return; }
+      if (e.target.closest('.mz')) { mengeRad(z.dataset.k); return; }
+      listeDetail(z.dataset.k);
+    };
+    wischen(z, () => { store.set('wischOk', 1); entfernen(z.dataset.k); });
   });
   view().querySelectorAll('[data-fokus]').forEach(b => b.onclick = () => { listeFokus = listeFokus === b.dataset.fokus ? null : b.dataset.fokus; neu(); });
   view().querySelector('.gch button.on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
@@ -586,13 +606,71 @@ function listeDetail(k) {
     if (a === 'vorrat') { setVorrat(vKey(x), 1); toast('Kommt ab jetzt unter „Hab ich meist da“'); }
     if (a === 'immer') { setVorrat(vKey(x), 0); toast('Steht ab jetzt immer auf der Liste'); }
     if (a === 'doch') { const d = store.get('diesmal', {}); delete d[vKey(x)]; store.set('diesmal', d); }
-    if (a === 'menge') { const t = prompt('Menge für ' + x.name, x.kauf || ''); if (t == null) return; const m = store.get('kmenge', {}); t.trim() ? m[k] = t.trim() : delete m[k]; store.set('kmenge', m); }
-    if (a === 'weg') {
-      if (x.manual) store.set('manual', store.get('manual', []).filter(m => m.id !== x.mid)); else { const w = store.get('weg', {}); w[k] = 1; store.set('weg', w); }
-      meldung(`${x.name} entfernt`, '', [['Rückgängig', () => { if (x.manual) { const m = store.get('manual', []); m.push({ id: x.mid, text: x.name, abteilung: x.abteilung }); store.set('manual', m); } else { const w = store.get('weg', {}); delete w[k]; store.set('weg', w); } vListe(); }]]);
-    }
+    if (a === 'menge') { close(); mengeRad(k); return; }
+    if (a === 'weg') { close(); entfernen(k); return; }
     close(); vListe();
   });
+}
+// Eintrag entfernen (Rezept-Zutat für diese Liste ausblenden, eigener Eintrag wird gelöscht), mit Rückgängig
+function entfernen(k) {
+  const x = listeDaten().all.find(y => y.key === k); if (!x) return;
+  if (x.manual) store.set('manual', store.get('manual', []).filter(m => m.id !== x.mid)); else { const w = store.get('weg', {}); w[k] = 1; store.set('weg', w); }
+  vListe();
+  meldung(`${x.name} gelöscht`, '', [['Rückgängig', () => { if (x.manual) { const m = store.get('manual', []); m.push({ id: x.mid, text: x.name, abteilung: x.abteilung }); store.set('manual', m); } else { const w = store.get('weg', {}); delete w[k]; store.set('weg', w); } vListe(); }]]);
+}
+// Nach links wischen: Zeile folgt dem Finger, ab gut einem Drittel wird gelöscht
+function wischen(z, fertig) {
+  const zi = z.querySelector('.zi'); if (!zi) return;
+  let x0 = 0, y0 = 0, dx = 0, an = false, aktiv = false;
+  zi.addEventListener('pointerdown', e => { if (e.button) return; x0 = e.clientX; y0 = e.clientY; dx = 0; an = true; aktiv = false; });
+  zi.addEventListener('pointermove', e => {
+    if (!an) return; if (e.pointerType === 'mouse' && !e.buttons) { an = false; return; } const ddx = e.clientX - x0, ddy = e.clientY - y0;
+    if (!aktiv) {
+      z.classList.remove('zieht');
+      if (Math.abs(ddy) > 10 && Math.abs(ddy) > Math.abs(ddx)) { an = false; return; }
+      if (ddx < -12 && Math.abs(ddx) > Math.abs(ddy) * 1.3) { aktiv = true; try { zi.setPointerCapture(e.pointerId); } catch { } zi.style.transition = 'none'; z.classList.add('zieht'); } else return;
+    }
+    dx = Math.min(0, ddx); zi.style.transform = `translateX(${dx}px)`; z.classList.toggle('los', dx < -z.offsetWidth * 0.35);
+  });
+  const ende = () => {
+    if (!an) return; an = false; if (!aktiv) return; z._wisch = Date.now(); zi.style.transition = '';
+    if (dx < -z.offsetWidth * 0.35) { zi.style.transform = 'translateX(-105%)'; setTimeout(fertig, 170); } else { zi.style.transform = ''; z.classList.remove('los'); setTimeout(() => z.classList.remove('zieht'), 180); }
+  };
+  zi.addEventListener('pointerup', ende); zi.addEventListener('pointercancel', ende);
+}
+// Menge per Drehrad: links die Zahl, rechts die Einheit
+const RAD_E = ['Stk.', 'g', 'kg', 'ml', 'l', 'Pkg.', 'Becher', 'Dose', 'Flasche', 'Glas', 'Bund', 'Tube', 'Knolle', 'Würfel', 'Netz', 'Kiste'];
+const RAD_PL = { Dosen: 'Dose', Flaschen: 'Flasche', Knollen: 'Knolle', Tuben: 'Tube', Netze: 'Netz', Kisten: 'Kiste', Gläser: 'Glas' };
+const radZahlen = e => e === 'g' || e === 'ml' ? [10, 20, 30, 40, 50, 60, 70, 80, 90, ...Array.from({ length: 19 }, (_, i) => 100 + i * 50), ...Array.from({ length: 20 }, (_, i) => 1100 + i * 100)]
+  : e === 'kg' || e === 'l' ? [0.25, 0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 6, 7, 8, 9, 10] : [0.5, ...Array.from({ length: 40 }, (_, i) => i + 1)];
+const radText = (n, e) => { const PL = { Dose: 'Dosen', Flasche: 'Flaschen', Knolle: 'Knollen', Tube: 'Tuben', Netz: 'Netze', Kiste: 'Kisten', Glas: 'Gläser' }; return `${nf(n)} ${n > 1 && PL[e] ? PL[e] : e}`; };
+function mengeRad(k) {
+  const x = listeDaten().all.find(y => y.key === k); if (!x) return;
+  const t = (x.kauf || '').split(' + ')[0].trim(), m = /^([\d.,]+)\s*(.*)$/.exec(t);
+  let n = m ? parseFloat(m[1].replace(',', '.')) : 1, e = m ? (RAD_PL[m[2]] || m[2] || 'Stk.') : 'Stk.';
+  const einheiten = RAD_E.includes(e) ? RAD_E : [e, ...RAD_E];
+  const H = 44, spalte = (id, werte, txt) => `<div class="rad" id="${id}">${werte.map((w, i) => `<div data-i="${i}">${txt(w)}</div>`).join('')}</div>`;
+  const bg = sheet(`<div class="grip"></div><div class="ld"><h3>${esc(x.name)}</h3><div class="q">${x.mengeText && !x.manual ? 'laut Rezepten genau ' + esc(x.mengeText) : 'Menge wählen'}</div></div>
+    <div class="raeder"><div class="band"></div><div id="rz"></div>${spalte('re', einheiten, esc)}</div>
+    <div class="ld"><div class="bt">${store.get('kmenge', {})[k] != null ? '<button data-a="std">Vorschlag</button>' : ''}<button data-a="ohne">Ohne Menge</button><button data-a="ok" class="ja">Übernehmen</button></div></div>`, (ev, close) => {
+    const a = ev.target.closest('[data-a]')?.dataset.a, it = ev.target.closest('.rad [data-i]');
+    if (it) { it.parentElement.scrollTo({ top: +it.dataset.i * H, behavior: 'smooth' }); return; }
+    if (!a) return; const km = store.get('kmenge', {});
+    if (a === 'ok') km[k] = radText(n, e); if (a === 'ohne') km[k] = ''; if (a === 'std') delete km[k];
+    store.set('kmenge', km); close(); vListe();
+  });
+  bg.querySelector('.sheet').classList.add('radblatt');
+  const wahl = (el, i) => el.querySelectorAll('[data-i]').forEach(d => d.classList.toggle('on', +d.dataset.i === i));
+  const beob = (el, set) => { let tm; el.addEventListener('scroll', () => { const i = Math.round(el.scrollTop / H); wahl(el, i); clearTimeout(tm); tm = setTimeout(() => set(i), 90); }, { passive: true }); };
+  const zahlen = () => {
+    const ws = radZahlen(e), i = ws.reduce((b, w, j) => Math.abs(w - n) < Math.abs(ws[b] - n) ? j : b, 0);
+    $('#rz', bg).outerHTML = spalte('rz', ws, w => nf(w)); const el = $('#rz', bg); n = ws[i];
+    el.scrollTop = i * H; wahl(el, i); beob(el, j => { n = ws[Math.max(0, Math.min(ws.length - 1, j))]; });
+  };
+  zahlen();
+  const re = $('#re', bg), ie = einheiten.indexOf(e); re.scrollTop = ie * H; wahl(re, ie);
+  beob(re, j => { const neu = einheiten[Math.max(0, Math.min(einheiten.length - 1, j))]; if (neu === e) return;
+    const alt = e; e = neu; if ((alt === 'kg' || alt === 'l') && (e === 'g' || e === 'ml')) n *= 1000; else if ((alt === 'g' || alt === 'ml') && (e === 'kg' || e === 'l')) n /= 1000; zahlen(); });
 }
 // Einkaufsmodus: Abteilung für Abteilung, große Zeilen, Bildschirm bleibt an
 async function einkaufsModus() {

@@ -1,5 +1,5 @@
 {
- "version": "20261207-140253",
+ "version": "20261207-141212",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -12621,7 +12621,13 @@
     "h": 1
    },
    "Knollensellerie": {
-    "a": "Obst & Gemüse"
+    "a": "Obst & Gemüse",
+    "u": [
+     "g",
+     {
+      "Stk.": 500
+     }
+    ]
    },
    "Knopfzellen": {
     "a": "Haushalt"
@@ -12950,7 +12956,13 @@
     "a": "Kühlregal"
    },
    "Lauch": {
-    "a": "Obst & Gemüse"
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.005
+     }
+    ]
    },
    "Lauchzwiebeln": {
     "a": "Obst & Gemüse"
