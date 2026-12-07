@@ -21,6 +21,7 @@ const P = {
   link: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
   chev: '<path d="M9 6l6 6-6 6"/>',
   heart: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/>',
+  kamera: '<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/>',
   haus: '<path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M9 20v-5h6v5"/>'
 };
 const ic = (k, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${P[k]}</svg>`;
@@ -430,34 +431,110 @@ function vNeu() {
     window.open(`https://github.com/${REPO}/issues/new?labels=rezept&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank');
   };
 }
-// Gemeinsamer Eingang über Supabase: direkt aus der App, mit Fotos, ohne GitHub
+// Gemeinsamer Eingang über Supabase: Kamera, Galerie oder Link, direkt aus der App, ohne GitHub
+const LAEUFE = [8, 12, 16, 20, 22]; // Uhrzeiten der Eingangs-Aufgabe
+const WUENSCHE = [['菜', 'vegetarisch'], ['少', 'weniger Zucker'], ['四', 'für 4 Personen'], ['速', 'schneller']];
+const tagText = t => { const d = new Date(t), h = new Date(); const g = new Date(h); g.setDate(h.getDate() - 1);
+  const z = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+  return d.toDateString() === h.toDateString() ? 'heute ' + z : d.toDateString() === g.toDateString() ? 'gestern ' + z : d.toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }); };
+const vorText = t => { const s = Math.round((Date.now() - t) / 1000); return s < 60 ? `vor ${Math.max(1, s)} Sekunden` : s < 3600 ? `vor ${Math.round(s / 60)} Min.` : tagText(t); };
+const naechsterLauf = () => { const h = new Date().getHours(), n = LAEUFE.find(x => x > h); return n ? `um ${n}:00` : `morgen um ${LAEUFE[0]}:00`; };
+const datenStand = () => { const m = /^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)/.exec(DATA_VERSION || ''); return m ? new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5]) : null; };
+
 function vNeuGeteilt() {
-  view().innerHTML = `<div class="wrap">${brand}<h1>Neues Rezept</h1>${SB.pill()}
-    <div class="sub">Link, Foto aus einem Kochbuch oder ein handgeschriebenes Rezept: alles landet im gemeinsamen Eingang und Claude pflegt es ins Kochbuch ein, mit Bild, Tipps und „Passt dazu“.</div>
-    <label class="field"><span>Link zum Rezept</span><input id="nl" type="url" placeholder="https://www.chefkoch.de/rezepte/…" inputmode="url"></label>
-    <label class="field"><span>Fotos (optional)</span><input id="nf" type="file" accept="image/*" multiple></label>
-    <div id="nfv" class="fotovorschau"></div>
-    <label class="field"><span>Notiz (optional)</span><textarea id="nn" rows="3" placeholder="z. B. „Kategorie Beilagen“ oder „Bitte mit weniger Zucker“"></textarea></label>
-    <button class="btn red full" id="ns">Ab in den Eingang</button>
-    <p class="hint" style="margin-top:12px">Claude schaut mehrmals am Tag in den Eingang. Das neue Rezept erscheint danach automatisch in der App.</p>
-    <div id="nh"></div>
+  const seiten = [], wuensche = new Set();
+  let wohin = '', katOffen = false;
+  const KATS = Object.keys(KAT).filter(k => R.some(r => r.kategorie === k));
+  view().innerHTML = `<div class="wrap neu">${brand}<h1>Neues Rezept</h1>${SB.pill()}
+    <div class="sub">Fotografiere eine Kochbuchseite, wähle Bilder aus oder füge einen Link ein. Claude macht daraus ein Rezept mit Foto.</div>
+    <div class="karten">
+      <button class="karte gross" id="kk"><img src="bilder/neu/kamera.webp" alt=""><span>Fotografieren</span></button>
+      <button class="karte" id="kg"><img src="bilder/neu/galerie.webp" alt=""><span>Galerie</span></button>
+      <button class="karte l" id="kl"><img src="bilder/neu/link.webp" alt=""><span>Link</span></button>
+    </div>
+    <input type="file" id="fk" accept="image/*" capture="environment" hidden>
+    <input type="file" id="fg" accept="image/*" multiple hidden>
+    <div id="seiten"></div>
+    <div class="lbl">Link <span class="k">縁</span></div>
+    <div class="feld zeile"><input id="nl" type="url" inputmode="url" placeholder="https://…" autocomplete="off"><button class="mini" id="np">Einfügen</button></div>
+    <div class="lbl">Wohin? <span class="k">索引</span></div>
+    <div class="chips" id="kats"></div>
+    <div class="lbl">Wünsche <span class="k">願</span></div>
+    <div class="chips" id="wue">${WUENSCHE.map(([k, w]) => `<button class="chip" data-w="${w}"><i>${k}</i>${w}</button>`).join('')}</div>
+    <div class="feld"><textarea id="nn" rows="2" placeholder="Eigene Notiz, z. B. „wie bei Oma, mit Speck“"></textarea></div>
+    <button class="senden" id="ns"><span class="st">送</span><b>Ab in den Eingang</b></button>
+    <div class="lbl">Eingang <span class="k">受付</span></div>
+    <div id="stand"></div><div class="eingang" id="nh"></div>
   </div>`;
-  const zeigeFotos = () => { $('#nfv').innerHTML = [...$('#nf').files].map(f => `<img src="${URL.createObjectURL(f)}" alt="">`).join(''); };
-  $('#nf').onchange = zeigeFotos;
+
+  const zeigeKats = () => {
+    const liste = katOffen ? KATS : KATS.slice(0, 6);
+    $('#kats').innerHTML = [`<button class="chip${!wohin ? ' on' : ''}" data-k=""><i>自</i>Claude entscheidet</button>`,
+      ...liste.map(k => `<button class="chip${wohin === k ? ' on' : ''}" data-k="${esc(k)}"><i>${kanji(k)[0]}</i>${esc(k)}</button>`),
+      KATS.length > 6 ? `<button class="chip mehr" data-mehr="1"><i>…</i>${katOffen ? 'weniger' : 'mehr'}</button>` : ''].join('');
+  };
+  $('#kats').onclick = e => { const c = e.target.closest('.chip'); if (!c) return; if (c.dataset.mehr) katOffen = !katOffen; else wohin = c.dataset.k; zeigeKats(); };
+  zeigeKats();
+  $('#wue').onclick = e => { const c = e.target.closest('.chip'); if (!c) return; const w = c.dataset.w; wuensche.has(w) ? wuensche.delete(w) : wuensche.add(w); c.classList.toggle('on', wuensche.has(w)); };
+
+  // Seiten (Fotos): Vorschau als gerahmte Drucke, einzeln entfernbar, „+ Seite“ öffnet wieder die Kamera
+  const zeigeSeiten = () => {
+    $('#seiten').innerHTML = !seiten.length ? '' : `<div class="lbl">Seiten · ${seiten.length} ${seiten.length === 1 ? 'Foto' : 'Fotos'} <span class="k">写</span></div>
+      <div class="seiten-f">${seiten.map((f, i) => `<div class="druck"><button class="x" data-x="${i}" aria-label="Foto entfernen">×</button><span class="bild"><img src="${f.url}" alt=""></span><small>Seite ${i + 1}</small></div>`).join('')}
+      <button class="druck neu" id="plus"><span class="bild">${ic('kamera', 30)}</span><small>+ Seite</small></button></div>`;
+    $('#seiten').querySelectorAll('[data-x]').forEach(b => b.onclick = () => { URL.revokeObjectURL(seiten[+b.dataset.x].url); seiten.splice(+b.dataset.x, 1); zeigeSeiten(); });
+    if (seiten.length) $('#plus').onclick = () => $('#fk').click();
+  };
+  const dazu = files => { [...files].forEach(f => seiten.push(Object.assign(f, { url: URL.createObjectURL(f) }))); zeigeSeiten(); if (files.length) $('#seiten').scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  $('#fk').onchange = e => { dazu(e.target.files); e.target.value = ''; };
+  $('#fg').onchange = e => { dazu(e.target.files); e.target.value = ''; };
+  $('#kk').onclick = () => $('#fk').click();
+  $('#kg').onclick = () => $('#fg').click();
+  // Link aus der Zwischenablage holen (klappt nicht überall, dann ins Feld springen)
+  const einfuegen = async () => {
+    try { const t = (await navigator.clipboard.readText()).trim(); if (/^https?:\/\//i.test(t)) { $('#nl').value = t; toast('Link eingefügt'); return; } } catch { }
+    $('#nl').focus(); $('#nl').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+  $('#kl').onclick = einfuegen; $('#np').onclick = einfuegen;
+
   const verlauf = async () => {
-    const l = await SB.eingangListe().catch(() => null); if (!l || !l.length || location.hash !== '#/neu') return;
-    $('#nh').innerHTML = `<div class="lbl">Zuletzt gesendet <span class="k">受付</span></div>${l.map(e => `<div class="item"><div><b style="font-size:14px;word-break:break-all">${esc(e.art === 'loeschen' ? 'Löschen: ' + (e.notiz || e.rezept_id) : e.link || e.notiz || 'Fotos')}</b><small>${new Date(e.erstellt).toLocaleDateString('de-DE')}${e.fotos?.length ? ' · ' + e.fotos.length + ' Foto' + (e.fotos.length > 1 ? 's' : '') : ''} · ${e.erledigt ? 'erledigt' + (e.ergebnis ? ': ' + esc(e.ergebnis) : '') : 'wartet'}</small></div></div>`).join('')}`;
+    if (location.hash !== '#/neu') return;
+    const st = SB.stand(), d = datenStand(), neuestes = R[0];
+    $('#stand').innerHTML = `<div class="stand">
+      <div><span class="sk">巡</span><b>Claude war zuletzt da</b><small>${st.lauf ? tagText(st.lauf) : 'noch nicht gemeldet'} · nächster Blick ${naechsterLauf()}</small></div>
+      <div><span class="sk">新</span><b>Kochbuch aktualisiert</b><small>${d ? tagText(d) : '–'} · ${R.length} Rezepte${neuestes ? ' · zuletzt neu: ' + esc(neuestes.titel) : ''}</small></div>
+      <div><span class="sk">共</span><b>Liste &amp; Plan abgeglichen</b><small>${st.abgeglichen ? vorText(st.abgeglichen) : 'noch nicht'}</small></div></div>`;
+    const [w, l] = await Promise.all([SB.wartend(), SB.eingangListe().catch(() => null)]);
+    if (location.hash !== '#/neu') return;
+    const uid = SB.auth()?.uid;
+    const titel = e => e.art === 'loeschen' ? 'Löschen: ' + (e.notiz || e.rezept_id) : e.link ? (() => { try { return new URL(e.link).hostname.replace('www.', ''); } catch { return e.link; } })() : e.fotos?.length || e.blobs?.length ? 'Kochbuchseite' : (e.notiz || '').slice(0, 40);
+    const fotoz = n => n ? ` · ${n} ${n === 1 ? 'Foto' : 'Fotos'}` : '';
+    const zeilen = [
+      ...w.map(e => `<div class="e"><span class="hk w">送</span><div class="t"><b>${esc(titel(e))}</b><small>${tagText(e.t)}${fotoz(e.blobs?.length)} · wartet auf Netz</small></div></div>`),
+      ...(l || []).map(e => {
+        const r = e.erledigt && (byId(e.rezept_id) || (/^Rezept: (.+)$/.exec(e.ergebnis || '') && R.find(x => x.titel === /^Rezept: (.+)$/.exec(e.ergebnis)[1].trim())));
+        const wer = `<span class="wer">${e.von === uid ? 'Du' : 'Zweites Handy'}</span>`;
+        return `<div class="e"><span class="hk ${e.erledigt ? 'd' : 'w'}">${e.erledigt ? '済' : '待'}</span>${r ? `<img src="${r.thumb}" alt="">` : ''}<div class="t"><b>${esc(r ? r.titel : titel(e))}</b><small>${tagText(e.erstellt)}${fotoz(e.fotos?.length)} · ${e.erledigt ? (r ? 'eingepflegt' : esc(e.ergebnis || 'erledigt')) : 'wartet'} ${wer}</small>${r ? `<a href="#/rezept/${r.id}">Zum Rezept →</a>` : ''}</div></div>`;
+      })];
+    $('#nh').innerHTML = zeilen.join('') || '<div class="empty">Noch nichts gesendet.</div>';
   };
   verlauf();
+  window.onpfEingang && window.removeEventListener('pf-eingang', window.onpfEingang);
+  window.onpfEingang = () => verlauf(); window.addEventListener('pf-eingang', window.onpfEingang);
+
   $('#ns').onclick = async () => {
-    const link = $('#nl').value.trim(), notiz = $('#nn').value.trim(), dateien = [...$('#nf').files];
-    if (!link && !notiz && !dateien.length) { toast('Bitte einen Link, ein Foto oder eine Notiz angeben'); return; }
-    const b = $('#ns'); b.disabled = true; b.textContent = dateien.length ? 'Lade Fotos hoch…' : 'Sende…';
+    const link = $('#nl').value.trim(), frei = $('#nn').value.trim();
+    if (!link && !frei && !seiten.length) { toast('Bitte fotografieren, Bilder wählen oder einen Link einfügen'); return; }
+    const notiz = [wohin && `Kategorie: ${wohin}`, wuensche.size && `Wünsche: ${[...wuensche].join(', ')}`, frei].filter(Boolean).join('\n') || null;
+    const b = $('#ns'); b.disabled = true; b.querySelector('b').textContent = seiten.length ? 'Lade Fotos hoch…' : 'Sende…';
     try {
-      await SB.einreichen({ link: link || null, notiz: notiz || null, dateien });
-      toast('Im Eingang gelandet'); $('#nl').value = ''; $('#nn').value = ''; $('#nf').value = ''; zeigeFotos(); verlauf();
-    } catch (e) { toast(navigator.onLine ? 'Senden fehlgeschlagen: ' + e.message : 'Kein Netz, bitte später nochmal senden'); }
-    b.disabled = false; b.textContent = 'Ab in den Eingang';
+      const ok = await SB.einreichen({ link: link || null, notiz, dateien: seiten });
+      toast(ok === 'gesendet' ? 'Im Eingang gelandet' : 'Kein Netz: wird automatisch gesendet');
+      seiten.forEach(f => URL.revokeObjectURL(f.url)); seiten.length = 0; wuensche.clear(); wohin = '';
+      $('#nl').value = ''; $('#nn').value = ''; zeigeSeiten(); zeigeKats(); $('#wue').querySelectorAll('.on').forEach(c => c.classList.remove('on'));
+      verlauf();
+    } catch (e) { toast('Senden fehlgeschlagen: ' + e.message); }
+    b.disabled = false; b.querySelector('b').textContent = 'Ab in den Eingang';
   };
 }
 

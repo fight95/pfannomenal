@@ -65,7 +65,8 @@ create policy "eingang fotos ansehen" on storage.objects for select to authentic
 
 -- Eingangs-Aufgabe am PC (Secret Key = service_role) darf lesen und als erledigt markieren
 grant select, update on public.eingang to service_role;
-grant select on public.sync, public.mitglieder to service_role;
+grant select, insert, update on public.sync to service_role;
+grant select on public.mitglieder to service_role;
 -- Von Supabase angelegte Hilfsfunktion nicht über die API aufrufbar machen
 do $$ begin
   if to_regprocedure('public.rls_auto_enable()') is not null then

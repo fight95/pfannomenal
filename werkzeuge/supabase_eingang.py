@@ -6,9 +6,12 @@ Das Skript gibt den Schlüssel nie aus.
 
   python werkzeuge/supabase_eingang.py liste                 offene Einträge als JSON
   python werkzeuge/supabase_eingang.py foto <pfad> <ziel>    Foto aus dem Eingang herunterladen
-  python werkzeuge/supabase_eingang.py erledigt <id> [text]  Eintrag als erledigt markieren
+  python werkzeuge/supabase_eingang.py erledigt <id> [text] [--rezept <rezept-id>]
+                                                            Eintrag als erledigt markieren
+
+`liste` meldet zugleich den Lauf (für „Claude war zuletzt da“ in der App).
 """
-import json, os, sys, urllib.request, urllib.parse
+import datetime, json, os, sys, urllib.request, urllib.parse
 
 URL = 'https://wkrzcyrgswdemiyiwloz.supabase.co'
 ENV = os.path.join(os.path.expanduser('~'), '.pfannomenal', 'supabase.env')
@@ -25,12 +28,12 @@ def schluessel():
     sys.exit(f'Kein Schlüssel: {ENV} fehlt oder enthält keine Zeile SUPABASE_SERVICE_KEY=...')
 
 
-def anfrage(pfad, methode='GET', daten=None, roh=False):
+def anfrage(pfad, methode='GET', daten=None, roh=False, prefer='return=minimal'):
     k = schluessel()
     h = {'apikey': k}
     if daten is not None:
         h['Content-Type'] = 'application/json'
-        h['Prefer'] = 'return=minimal'
+        h['Prefer'] = prefer
         daten = json.dumps(daten).encode()
     req = urllib.request.Request(URL + pfad, data=daten, method=methode, headers=h)
     try:
@@ -46,6 +49,9 @@ def main():
         sys.exit(__doc__)
     cmd = sys.argv[1]
     if cmd == 'liste':
+        jetzt = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        anfrage('/rest/v1/sync', 'POST', {'schluessel': '_lauf', 'wert': {'zeit': jetzt}},
+                prefer='resolution=merge-duplicates,return=minimal')
         z = anfrage('/rest/v1/eingang?erledigt=eq.false&order=erstellt.asc'
                     '&select=id,erstellt,art,link,notiz,rezept_id,fotos')
         print(json.dumps(z, ensure_ascii=False, indent=1))
@@ -58,9 +64,15 @@ def main():
         open(sys.argv[3], 'wb').write(b)
         print(f'{len(b)} Bytes -> {sys.argv[3]}')
     elif cmd == 'erledigt' and len(sys.argv) >= 3:
-        i = int(sys.argv[2])
-        anfrage(f'/rest/v1/eingang?id=eq.{i}', 'PATCH',
-                {'erledigt': True, 'ergebnis': (' '.join(sys.argv[3:]) or None)})
+        i, rest, rid = int(sys.argv[2]), sys.argv[3:], None
+        if '--rezept' in rest:
+            j = rest.index('--rezept'); rid = rest[j + 1] if j + 1 < len(rest) else None; rest = rest[:j] + rest[j + 2:]
+            if rid and not all(c.isalnum() and c.islower() or c.isdigit() or c == '-' for c in rid):
+                sys.exit('Ungültige Rezept-ID')
+        daten = {'erledigt': True, 'ergebnis': (' '.join(rest) or None)}
+        if rid:
+            daten['rezept_id'] = rid
+        anfrage(f'/rest/v1/eingang?id=eq.{i}', 'PATCH', daten)
         print(f'Eintrag {i} erledigt')
     else:
         sys.exit(__doc__)

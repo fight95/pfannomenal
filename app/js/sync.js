@@ -72,7 +72,7 @@ const SB = (() => {
   }
 
   /* ---- Abgleich ---- */
-  let laeuft = null, nochmal = false, zuletzt = 0;
+  let laeuft = null, nochmal = false, zuletzt = 0, meta = {};
   async function sync() {
     if (!auth()) return false;
     if (laeuft) { nochmal = true; return laeuft; }
@@ -81,6 +81,8 @@ const SB = (() => {
       try {
         const zeilen = await api('/rest/v1/sync?select=schluessel,wert');
         const online = Object.fromEntries((zeilen || []).map(z => [z.schluessel, z.wert]));
+        // Einträge mit „_“ schreibt nur die Eingangs-Aufgabe (z. B. _lauf = letzter Blick in den Eingang)
+        meta = Object.fromEntries(Object.entries(online).filter(([k]) => k.startsWith('_')));
         const base = raw.get('base') || {}, hoch = [], neueBase = { ...base };
         SYNC_KEYS.forEach(k => {
           const l = lokal(k), r = online[k] ?? null, m = merge(base[k] ?? null, l, r) ?? null;
@@ -92,8 +94,9 @@ const SB = (() => {
           method: 'POST', body: JSON.stringify(hoch),
           headers: { 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' }
         });
-        raw.set('base', neueBase); raw.set('dirty', null); zuletzt = Date.now();
+        raw.set('base', neueBase); raw.set('dirty', null); zuletzt = Date.now(); raw.set('zuletzt', zuletzt); raw.set('meta', meta);
         status('ok');
+        warteschlange();
       } catch (e) { status(navigator.onLine ? 'fehler' : 'offline', e); }
       return geaendert;
     })();
@@ -123,12 +126,14 @@ const SB = (() => {
   setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - zuletzt > 12000) sync(); }, 4000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync(); });
   addEventListener('online', () => sync());
+  const uhr = t => new Date(t).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+  const abgeglichen = () => zuletzt || raw.get('zuletzt') || 0;
 
   /* ---- Anzeige ---- */
   function pill() {
     const a = auth();
     if (!a) return `<a id="syncpill" class="syncpill aus" href="#/sync">Nicht geteilt · anmelden</a>`;
-    const t = { ok: 'Geteilt', offline: 'Offline · wird nachgeholt', fehler: 'Sync-Problem', aus: 'Geteilt' }[st];
+    const z = abgeglichen(), t = { ok: 'Geteilt', offline: 'Offline · wird nachgeholt', fehler: 'Sync-Problem', aus: 'Geteilt' }[st] + (z && st !== 'fehler' ? ' · abgeglichen ' + uhr(z) : '');
     return `<a id="syncpill" class="syncpill ${st}" href="#/sync">● ${t}</a>`;
   }
 
@@ -141,12 +146,11 @@ const SB = (() => {
     c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
     return new Promise(res => c.toBlob(b => res(b || datei), 'image/jpeg', 0.85));
   }
-  async function einreichen({ art = 'rezept', link = null, notiz = null, rezept_id = null, dateien = [] }) {
+  async function hochladen({ art = 'rezept', link = null, notiz = null, rezept_id = null, blobs = [] }) {
     const a = auth(), fotos = [];
-    for (let i = 0; i < dateien.length; i++) {
-      const blob = await verkleinern(dateien[i]);
+    for (let i = 0; i < blobs.length; i++) {
       const pfad = `${a.uid}/${Date.now()}-${i}.jpg`;
-      await api(`/storage/v1/object/eingang/${pfad}`, { method: 'POST', body: blob, headers: { 'Content-Type': 'image/jpeg' } });
+      await api(`/storage/v1/object/eingang/${pfad}`, { method: 'POST', body: blobs[i], headers: { 'Content-Type': 'image/jpeg' } });
       fotos.push(pfad);
     }
     await api('/rest/v1/eingang', {
@@ -154,10 +158,42 @@ const SB = (() => {
       headers: { 'Content-Type': 'application/json', Prefer: 'return=minimal' }
     });
   }
-  const eingangListe = () => api('/rest/v1/eingang?select=id,erstellt,art,link,notiz,rezept_id,fotos,erledigt,ergebnis&order=erstellt.desc&limit=8');
+
+  /* ---- Warteschlange: ohne Netz gesendete Einträge (mit Fotos) in IndexedDB ---- */
+  const db = () => new Promise((res, rej) => {
+    const r = indexedDB.open('pfannomenal', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('warte', { keyPath: 't' });
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  });
+  async function idb(modus, fn) {
+    const d = await db();
+    return new Promise((res, rej) => { const tx = d.transaction('warte', modus), st = tx.objectStore('warte'), r = fn(st); tx.oncomplete = () => res(r?.result); tx.onerror = () => rej(tx.error); });
+  }
+  const wartend = () => idb('readonly', st => st.getAll()).catch(() => []);
+  let schickt = false;
+  async function warteschlange() {
+    if (schickt || !auth() || !navigator.onLine) return;
+    schickt = true;
+    try {
+      for (const e of await wartend()) {
+        try { await hochladen(e); await idb('readwrite', st => st.delete(e.t)); window.dispatchEvent(new Event('pf-eingang')); }
+        catch { break; }
+      }
+    } finally { schickt = false; }
+  }
+  // Fotos vorher verkleinern; klappt das Senden nicht, landet alles in der Warteschlange
+  async function einreichen({ dateien = [], ...rest }) {
+    const blobs = [];
+    for (const d of dateien) blobs.push(await verkleinern(d));
+    const e = { ...rest, blobs, t: Date.now() };
+    try { if (!navigator.onLine) throw new Error('offline'); await hochladen(e); return 'gesendet'; }
+    catch { await idb('readwrite', st => st.put(e)); return 'wartet'; }
+  }
+  const eingangListe = () => api('/rest/v1/eingang?select=id,erstellt,von,art,link,notiz,rezept_id,fotos,erledigt,ergebnis&order=erstellt.desc&limit=8');
+  const stand = () => ({ abgeglichen: abgeglichen(), lauf: (meta._lauf || raw.get('meta')?._lauf)?.zeit || null });
 
   setTimeout(sync, 500);
-  return { auth, anmelden, abmelden, sync, pill, einreichen, eingangListe };
+  return { auth, anmelden, abmelden, sync, pill, einreichen, eingangListe, wartend, stand };
 })();
 
 /* --- Seite „Teilen & Sync“ --- */
