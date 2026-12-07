@@ -1,5 +1,5 @@
 {
- "version": "20261207-132253",
+ "version": "20261207-134109",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -9909,5 +9909,1070 @@
    "kcal": 50,
    "kcal_basis": "Plätzchen"
   }
- ]
+ ],
+ "einkauf": {
+  "produkte": {
+   "Acerolapulver": {
+    "a": "Konserven & Vorrat"
+   },
+   "Ahornsirup": {
+    "a": "Konserven & Vorrat"
+   },
+   "Austernsauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Backmalz": {
+    "a": "Konserven & Vorrat"
+   },
+   "Backpulver": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Bananen": {
+    "a": "Obst & Gemüse"
+   },
+   "Basilikum": {
+    "a": "Obst & Gemüse"
+   },
+   "Bergkäse": {
+    "a": "Kühlregal"
+   },
+   "Blattspinat": {
+    "a": "Obst & Gemüse"
+   },
+   "Bratwurstbrät": {
+    "a": "Fleisch"
+   },
+   "Brokkoli": {
+    "a": "Obst & Gemüse"
+   },
+   "Brot": {
+    "a": "Brot & Backwaren"
+   },
+   "Brötchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Butter": {
+    "a": "Kühlregal",
+    "u": [
+     "g",
+     {
+      "TL": 5,
+      "Tasse": 225
+     }
+    ],
+    "p": [
+     250,
+     "Pkg.",
+     "Pkg."
+    ]
+   },
+   "Butterschmalz": {
+    "a": "Kühlregal"
+   },
+   "Béchamelsauce": {
+    "a": "Kühlregal"
+   },
+   "Cayennepfeffer": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Champignons": {
+    "a": "Obst & Gemüse"
+   },
+   "Chilipulver": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Chilischoten": {
+    "a": "Obst & Gemüse"
+   },
+   "Chilisoße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Crème fraîche": {
+    "a": "Kühlregal",
+    "u": [
+     "g",
+     {
+      "TL": 5
+     }
+    ],
+    "p": [
+     200,
+     "Becher",
+     "Becher"
+    ]
+   },
+   "Curry": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Currypaste": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dijon-Senf": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dill": {
+    "a": "Obst & Gemüse"
+   },
+   "Dinkelmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dinkelvollkornmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Eier": {
+    "a": "Kühlregal"
+   },
+   "Eierlikör": {
+    "a": "Getränke"
+   },
+   "Eingelegter Rettich": {
+    "a": "Konserven & Vorrat"
+   },
+   "Erbsen (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Erbsen-Möhren-Mischung": {
+    "a": "Tiefkühl"
+   },
+   "Erdnüsse": {
+    "a": "Konserven & Vorrat"
+   },
+   "Essig": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Fischsauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Fleisch": {
+    "a": "Fleisch"
+   },
+   "Frischkäse": {
+    "a": "Kühlregal",
+    "p": [
+     200,
+     "Pkg.",
+     "Pkg."
+    ]
+   },
+   "Frittieröl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Frühlingsrollenteig": {
+    "a": "Tiefkühl"
+   },
+   "Frühlingszwiebeln": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Bund",
+     {
+      "Stk.": 0.16667,
+      "g": 0.01
+     }
+    ]
+   },
+   "Galgant": {
+    "a": "Obst & Gemüse"
+   },
+   "Garnelen": {
+    "a": "Fisch"
+   },
+   "Gemüse nach Wahl": {
+    "a": "Obst & Gemüse"
+   },
+   "Gemüsebrühe": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Gemüsefond": {
+    "a": "Konserven & Vorrat"
+   },
+   "Geschälte Tomaten": {
+    "a": "Konserven & Vorrat",
+    "u": [
+     "g",
+     {
+      "Dose": 400
+     }
+    ],
+    "p": [
+     400,
+     "Dose",
+     "Dosen"
+    ]
+   },
+   "Gewürzgurken": {
+    "a": "Konserven & Vorrat"
+   },
+   "Gewürznelken": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Glasnudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Glutamat": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Grüner Pfeffer": {
+    "a": "Konserven & Vorrat"
+   },
+   "Gurken": {
+    "a": "Obst & Gemüse"
+   },
+   "Hackfleisch": {
+    "a": "Fleisch"
+   },
+   "Haselnüsse": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hefe": {
+    "a": "Kühlregal",
+    "p": [
+     42,
+     "Würfel",
+     "Würfel"
+    ]
+   },
+   "Himbeeren (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Hokkaido-Kürbis": {
+    "a": "Obst & Gemüse"
+   },
+   "Honig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hähnchenbrust": {
+    "a": "Fleisch"
+   },
+   "Hähnchenschlegel": {
+    "a": "Fleisch"
+   },
+   "Hühnerbrühe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Ingwer": {
+    "a": "Obst & Gemüse"
+   },
+   "Joghurt": {
+    "a": "Kühlregal",
+    "u": [
+     "g",
+     {
+      "TL": 5
+     }
+    ],
+    "p": [
+     200,
+     "Becher",
+     "Becher"
+    ]
+   },
+   "Kaffirlimettenblätter": {
+    "a": "Obst & Gemüse"
+   },
+   "Kakaopulver": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kalbsfond": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kardamom": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Karotten": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.01
+     }
+    ]
+   },
+   "Kartoffeln": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "g",
+     {
+      "Stk.": 150
+     }
+    ]
+   },
+   "Kartoffelstärke": {
+    "a": "Konserven & Vorrat"
+   },
+   "Ketchup": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kirschtomaten (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kirschwasser": {
+    "a": "Getränke"
+   },
+   "Knoblauch": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.2
+     }
+    ],
+    "p": [
+     10,
+     "Knolle",
+     "Knollen"
+    ]
+   },
+   "Knoblauchpulver": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Knollensellerie": {
+    "a": "Obst & Gemüse"
+   },
+   "Kokosmilch": {
+    "a": "Konserven & Vorrat",
+    "u": [
+     "ml",
+     {
+      "Dose": 400
+     }
+    ],
+    "p": [
+     400,
+     "Dose",
+     "Dosen"
+    ]
+   },
+   "Kokosnussmark": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kokoswasser": {
+    "a": "Getränke"
+   },
+   "Kondensmilch": {
+    "a": "Konserven & Vorrat"
+   },
+   "Koriander": {
+    "a": "Obst & Gemüse"
+   },
+   "Kreuzkümmel": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Kräuter": {
+    "a": "Obst & Gemüse"
+   },
+   "Kräutersalz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Kuchenglasur": {
+    "a": "Konserven & Vorrat"
+   },
+   "Küchengarn": {
+    "a": "Haushalt"
+   },
+   "Lasagneplatten": {
+    "a": "Konserven & Vorrat"
+   },
+   "Lauch": {
+    "a": "Obst & Gemüse"
+   },
+   "Limetten": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "ml": 0.03333
+     }
+    ]
+   },
+   "Linsen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Lorbeerblätter": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Mais (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Majoran": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Mango": {
+    "a": "Obst & Gemüse"
+   },
+   "Margarine": {
+    "a": "Kühlregal",
+    "p": [
+     500,
+     "Becher",
+     "Becher"
+    ]
+   },
+   "Marillenmarmelade": {
+    "a": "Konserven & Vorrat"
+   },
+   "Mayonnaise": {
+    "a": "Konserven & Vorrat"
+   },
+   "Meerrettich": {
+    "a": "Kühlregal"
+   },
+   "Meersalz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Mehl": {
+    "a": "Konserven & Vorrat",
+    "v": 1,
+    "p": [
+     1000,
+     "kg",
+     "kg"
+    ]
+   },
+   "Milch": {
+    "a": "Kühlregal",
+    "u": [
+     "ml",
+     {
+      "Tasse": 250
+     }
+    ],
+    "p": [
+     1000,
+     "l",
+     "l"
+    ]
+   },
+   "Mineralwasser": {
+    "a": "Getränke"
+   },
+   "Minze": {
+    "a": "Obst & Gemüse"
+   },
+   "Misopaste": {
+    "a": "Konserven & Vorrat"
+   },
+   "Mozzarella": {
+    "a": "Kühlregal"
+   },
+   "Muskat": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Natron": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Nudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Olivenöl": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Oregano": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Palmzucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Paprika": {
+    "a": "Obst & Gemüse"
+   },
+   "Paprikapulver": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Paprikapulver geräuchert": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Paprikapulver rosenscharf": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Parmesan": {
+    "a": "Kühlregal"
+   },
+   "Passierte Tomaten": {
+    "a": "Konserven & Vorrat",
+    "p": [
+     500,
+     "Pkg.",
+     "Pkg."
+    ]
+   },
+   "Petersilie": {
+    "a": "Obst & Gemüse"
+   },
+   "Pfeffer": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Pilze": {
+    "a": "Obst & Gemüse"
+   },
+   "Pinienkerne": {
+    "a": "Konserven & Vorrat"
+   },
+   "Portwein": {
+    "a": "Getränke"
+   },
+   "Puddingpulver": {
+    "a": "Konserven & Vorrat"
+   },
+   "Puderzucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Putenschinken": {
+    "a": "Fleisch"
+   },
+   "Quark": {
+    "a": "Kühlregal",
+    "u": [
+     "g",
+     {
+      "TL": 5
+     }
+    ],
+    "p": [
+     200,
+     "Becher",
+     "Becher"
+    ]
+   },
+   "Rama Cremefine": {
+    "a": "Kühlregal"
+   },
+   "Ramen-Nudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Reis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Reisessig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Reismehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Reisnudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rinderbrühe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rinderfilet": {
+    "a": "Fleisch"
+   },
+   "Rinderfond": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rinderrouladen": {
+    "a": "Fleisch"
+   },
+   "Rindfleisch (Gulasch)": {
+    "a": "Fleisch"
+   },
+   "Roastbeef": {
+    "a": "Fleisch"
+   },
+   "Roggenmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Roggenvollkornmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rohrzucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Romadur": {
+    "a": "Kühlregal"
+   },
+   "Rosinen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rosmarin": {
+    "a": "Obst & Gemüse"
+   },
+   "Rote Linsen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rotwein": {
+    "a": "Getränke"
+   },
+   "Saaten": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sahne": {
+    "a": "Kühlregal",
+    "u": [
+     "ml",
+     {
+      "Becher": 200
+     }
+    ],
+    "p": [
+     200,
+     "Becher",
+     "Becher"
+    ]
+   },
+   "Salatkräuter": {
+    "a": "Obst & Gemüse"
+   },
+   "Salbei": {
+    "a": "Obst & Gemüse"
+   },
+   "Salz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Sauerkrautkopf": {
+    "a": "Obst & Gemüse"
+   },
+   "Sauerteig": {
+    "a": "Kühlregal"
+   },
+   "Schalotten": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.03333
+     }
+    ]
+   },
+   "Schmand": {
+    "a": "Kühlregal",
+    "u": [
+     "g",
+     {
+      "TL": 5
+     }
+    ],
+    "p": [
+     200,
+     "Becher",
+     "Becher"
+    ]
+   },
+   "Schnittlauch": {
+    "a": "Obst & Gemüse"
+   },
+   "Schokostreusel": {
+    "a": "Konserven & Vorrat"
+   },
+   "Schokostückchen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Schwarzroggenmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Schweinefilet": {
+    "a": "Fleisch"
+   },
+   "Selleriesalz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Senf": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sesam": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sesamöl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Shiitake-Pilze": {
+    "a": "Obst & Gemüse"
+   },
+   "Sirup": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sojasauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sojasauce dunkel": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sonnenblumenkerne": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sonnenblumenöl": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Speck": {
+    "a": "Fleisch"
+   },
+   "Speisestärke": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Sprossen": {
+    "a": "Obst & Gemüse"
+   },
+   "Spätzlemehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Steaks": {
+    "a": "Fleisch"
+   },
+   "Sternanis": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Streukäse": {
+    "a": "Kühlregal"
+   },
+   "Suppengrün": {
+    "a": "Obst & Gemüse"
+   },
+   "Tahin": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tamarindenpaste": {
+    "a": "Konserven & Vorrat"
+   },
+   "Thymian": {
+    "a": "Obst & Gemüse"
+   },
+   "Tofu": {
+    "a": "Kühlregal"
+   },
+   "Tomaten": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.01
+     }
+    ]
+   },
+   "Tomatenmark": {
+    "a": "Konserven & Vorrat",
+    "u": [
+     "g",
+     {
+      "TL": 5
+     }
+    ],
+    "p": [
+     200,
+     "Tube",
+     "Tuben"
+    ]
+   },
+   "Tomatensauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Traubenzucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Trockenhefe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Vanilleschote": {
+    "a": "Gewürze"
+   },
+   "Vanillezucker": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   },
+   "Vegeta": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Walnüsse": {
+    "a": "Konserven & Vorrat"
+   },
+   "Weizenvollkornmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Weißer Pfeffer": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Weißwein": {
+    "a": "Getränke"
+   },
+   "Weißweinessig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Wiener Würstchen": {
+    "a": "Fleisch"
+   },
+   "Worcestersauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Xucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Zanderfilet": {
+    "a": "Fisch"
+   },
+   "Zartbitterkuvertüre": {
+    "a": "Konserven & Vorrat"
+   },
+   "Zimt": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Zimtstangen": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Zitronen": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "ml": 0.025
+     }
+    ]
+   },
+   "Zitronengras": {
+    "a": "Obst & Gemüse"
+   },
+   "Zitronensaft": {
+    "a": "Obst & Gemüse"
+   },
+   "Zucchini": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.004
+     }
+    ]
+   },
+   "Zucker": {
+    "a": "Konserven & Vorrat",
+    "v": 1,
+    "p": [
+     1000,
+     "kg",
+     "kg"
+    ]
+   },
+   "Zwiebeln": {
+    "a": "Obst & Gemüse",
+    "u": [
+     "Stk.",
+     {
+      "g": 0.01
+     }
+    ]
+   },
+   "Zwiebelpulver": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Öl": {
+    "a": "Konserven & Vorrat",
+    "v": 1
+   }
+  },
+  "namen": {
+   "altes Brot": "Brot",
+   "Anstellgut": null,
+   "Bio-Zitrone": "Zitronen",
+   "Brühe": "Gemüsebrühe",
+   "Brühwürfel": "Gemüsebrühe",
+   "Butterflöckchen": "Butter",
+   "Butterschmalz oder Öl": "Butterschmalz",
+   "Büffelmozzarella": "Mozzarella",
+   "Champignons, weiß": "Champignons",
+   "Chili": "Chilischoten",
+   "Chilipulver oder Cayennepfeffer": "Chilipulver",
+   "Chilipulver, mild": "Chilipulver",
+   "Chilis": "Chilischoten",
+   "Chilisoße": "Chilisoße",
+   "Crème fraîche oder Sahne": "Sahne",
+   "Currypulver": "Curry",
+   "dunkle Sojasoße": "Sojasauce dunkel",
+   "Ei": "Eier",
+   "Eigelb": "Eier",
+   "eingelegter süßer Rettich": "Eingelegter Rettich",
+   "Eiswürfel": null,
+   "Eiweiß": "Eier",
+   "Erbsen": "Erbsen (TK)",
+   "Fett zum Ausbacken": "Frittieröl",
+   "Fischsauce, Zucker": [
+    "Fischsauce",
+    "Zucker"
+   ],
+   "Frischhefe": "Hefe",
+   "Frittierfett": "Frittieröl",
+   "Frühlingszwiebel": "Frühlingszwiebeln",
+   "Gebackenes Natron": "Natron",
+   "gemischte Pilze": "Pilze",
+   "Gemüse- oder Rinderbrühe": "Gemüsebrühe",
+   "Gemüsebrühepulver": "Gemüsebrühe",
+   "Geräuchertes": "Speck",
+   "geröstete Erdnüsse": "Erdnüsse",
+   "geschälte Tomaten": "Geschälte Tomaten",
+   "Gewürze nach Wahl": null,
+   "glatte Petersilie": "Petersilie",
+   "grobes Meersalz und Pfeffer": [
+    "Meersalz",
+    "Pfeffer"
+   ],
+   "grüner Pfeffer": "Grüner Pfeffer",
+   "Gurke": "Gurken",
+   "Gurkenwasser": null,
+   "Halbfettmargarine": "Margarine",
+   "Hefe": "Trockenhefe",
+   "Himbeeren": "Himbeeren (TK)",
+   "Hähnchenbrustfilet": "Hähnchenbrust",
+   "Hähnchenfleisch, gegart": "Hähnchenbrust",
+   "Hühnerbrühe oder Geflügelfond": "Hühnerbrühe",
+   "Kardamomkapsel": "Kardamom",
+   "Karotte": "Karotten",
+   "Kirschtomaten aus der Dose": "Kirschtomaten (Dose)",
+   "kleine Zwiebel": "Zwiebeln",
+   "Knoblauchzehe": "Knoblauch",
+   "Knoblauchzehen": "Knoblauch",
+   "Koriandergrün": "Koriander",
+   "Kreuzkümmel, gemahlen": "Kreuzkümmel",
+   "Kuchenglasur oder Zuckerguss": "Kuchenglasur",
+   "Käse, gemischt": "Streukäse",
+   "Lauchstange": "Lauch",
+   "Limette": "Limetten",
+   "Limettensaft": "Limetten",
+   "Lorbeerblatt": "Lorbeerblätter",
+   "Mais": "Mais (Dose)",
+   "Maisstärke": "Speisestärke",
+   "Margarine oder Butter": "Butter",
+   "Mehl (Type 405)": "Mehl",
+   "Milch oder Sahne": "Milch",
+   "Milch oder Sojamilch": "Milch",
+   "Milch und Zucker": [
+    "Milch",
+    "Zucker"
+   ],
+   "Mineralwasser mit Kohlensäure": "Mineralwasser",
+   "Mondamin": "Speisestärke",
+   "MSG (Glutamat)": "Glutamat",
+   "Mungbohnensprossen": "Sprossen",
+   "Mungobohnensprossen": "Sprossen",
+   "Muskat, geräuchertes Paprikapulver": [
+    "Muskat",
+    "Paprikapulver geräuchert"
+   ],
+   "Muskatnuss": "Muskat",
+   "Möhre": "Karotten",
+   "Möhren": "Karotten",
+   "Naturjoghurt": "Joghurt",
+   "Oregano, getrocknet": "Oregano",
+   "Paprika, rot": "Paprika",
+   "Paprikapulver edelsüß": "Paprikapulver",
+   "Paprikapulver, edelsüß": "Paprikapulver",
+   "passierte Tomaten": "Passierte Tomaten",
+   "Petersilie oder Kerbel": "Petersilie",
+   "Pfeffer und Muskatnuss": [
+    "Pfeffer",
+    "Muskat"
+   ],
+   "Pflanzenöl": "Öl",
+   "Rama": "Margarine",
+   "Rapsöl": "Öl",
+   "Reis oder asiatische Nudeln": "Reis",
+   "Reisbandnudeln": "Reisnudeln",
+   "Rindfleisch (Wade, Bug oder Schulter)": "Rindfleisch (Gulasch)",
+   "Roggenmehl (Type 815)": "Roggenmehl",
+   "Rosmarinzweige": "Rosmarin",
+   "rote Chilischoten": "Chilischoten",
+   "rote Linsen": "Rote Linsen",
+   "rote Misopaste": "Misopaste",
+   "Rotwein, trocken": "Rotwein",
+   "Räuchertofu": "Tofu",
+   "Salbeiblätter": "Salbei",
+   "Salz und Pfeffer": [
+    "Salz",
+    "Pfeffer"
+   ],
+   "Salz und weißer Pfeffer": [
+    "Salz",
+    "Weißer Pfeffer"
+   ],
+   "Salz, fein": "Salz",
+   "Salz, Pfeffer": [
+    "Salz",
+    "Pfeffer"
+   ],
+   "Salz, Pfeffer, Chili": [
+    "Salz",
+    "Pfeffer",
+    "Chilipulver"
+   ],
+   "Salz, Pfeffer, Muskat": [
+    "Salz",
+    "Pfeffer",
+    "Muskat"
+   ],
+   "Saucenbinder oder Speisestärke": "Speisestärke",
+   "saure Gurken": "Gewürzgurken",
+   "Schalotte": "Schalotten",
+   "Schalotte oder kleine Zwiebel": "Schalotten",
+   "Schalotten, groß": "Schalotten",
+   "Schlagsahne": "Sahne",
+   "Schnittknoblauch oder Frühlingszwiebeln": "Frühlingszwiebeln",
+   "Schokostückchen und Nüsse": [
+    "Schokostückchen",
+    "Haselnüsse"
+   ],
+   "schwarze Pfefferkörner": "Pfeffer",
+   "Schwarzer Pfeffer": "Pfeffer",
+   "Senf, scharf": "Senf",
+   "Sesamsamen": "Sesam",
+   "Sojasoße": "Sojasauce",
+   "Sojasoße, Sesamöl": [
+    "Sojasauce",
+    "Sesamöl"
+   ],
+   "Sojasprossen": "Sprossen",
+   "Speck, durchwachsen": "Speck",
+   "Speckwürfel": "Speck",
+   "Speiseöl": "Öl",
+   "Suppengemüse": "Suppengrün",
+   "Thymian- oder Rosmarinzweige": "Thymian",
+   "Thymianstiele": "Thymian",
+   "Vanillepuddingpulver": "Puddingpulver",
+   "Vegeta-Wasser": null,
+   "Vollmilch": "Milch",
+   "Wasser": null,
+   "Weizenmehl": "Mehl",
+   "Weizenmehl Type 550": "Mehl",
+   "Weißwein oder Gemüsebrühe": "Weißwein",
+   "Zimtstange": "Zimtstangen",
+   "Zitrone": "Zitronen",
+   "Zitronenschale": "Zitronen",
+   "Zwiebel": "Zwiebeln",
+   "Zwiebel, weiß": "Zwiebeln",
+   "Zwiebeln, groß": "Zwiebeln",
+   "Öl zum Frittieren": "Frittieröl",
+   "Öl, Salz": [
+    "Öl",
+    "Salz"
+   ]
+  }
+ }
 }

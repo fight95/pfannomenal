@@ -8,6 +8,8 @@ Das Skript gibt den Schlüssel nie aus.
   python werkzeuge/supabase_eingang.py foto <pfad> <ziel>    Foto aus dem Eingang herunterladen
   python werkzeuge/supabase_eingang.py erledigt <id> [text] [--rezept <rezept-id>]
                                                             Eintrag als erledigt markieren
+  python werkzeuge/supabase_eingang.py eintraege             eigene Einkaufslisten-Einträge, die im
+                                                            Wörterbuch app/data/einkauf.json fehlen
 
 `liste` meldet zugleich den Lauf (für „Claude war zuletzt da“ in der App).
 """
@@ -74,6 +76,18 @@ def main():
             daten['rezept_id'] = rid
         anfrage(f'/rest/v1/eingang?id=eq.{i}', 'PATCH', daten)
         print(f'Eintrag {i} erledigt')
+    elif cmd == 'eintraege':
+        z = anfrage('/rest/v1/sync?schluessel=in.(manual,oft)&select=schluessel,wert') or []
+        texte = set()
+        for e in z:
+            w = e.get('wert') or {}
+            if e['schluessel'] == 'manual' and isinstance(w, list):
+                texte |= {str(m.get('text', '')).strip() for m in w if isinstance(m, dict)}
+            elif e['schluessel'] == 'oft' and isinstance(w, dict):
+                texte |= {str(k).strip() for k in w}
+        wb = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'app', 'data', 'einkauf.json')
+        bekannt = {k.lower() for k in json.load(open(wb, encoding='utf-8'))['produkte']}
+        print(json.dumps(sorted(t for t in texte if t and t.lower() not in bekannt), ensure_ascii=False))
     else:
         sys.exit(__doc__)
 

@@ -35,7 +35,7 @@ const KAT = { 'Frühstück': '朝食', 'Suppen': '汁物', 'Salate': '野菜', '
 const KATICON = { 'Suppen': 'suppen', 'Salate': 'salate', 'Hauptgerichte': 'hauptgerichte', 'Pizza': 'pizza', 'Beilagen': 'beilagen', 'Saucen': 'saucen', 'Brot': 'brot', 'Backen': 'backen', 'Desserts': 'desserts', 'Getränke': 'getraenke', 'Gewürze': 'gewuerze', 'Grundrezepte': 'grundrezepte' };
 const kanji = k => KAT[k] || '料';
 const WT = [['月', 'Mo'], ['火', 'Di'], ['水', 'Mi'], ['木', 'Do'], ['金', 'Fr'], ['土', 'Sa'], ['日', 'So']];
-const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Getränke', 'Sonstiges'];
+const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'Brot & Backwaren', 'Konserven & Vorrat', 'Gewürze', 'Süßes & Snacks', 'Getränke', 'Drogerie', 'Haushalt', 'Sonstiges'];
 
 /* ---------- Daten ---------- */
 let R = [], DATA_VERSION = '';
@@ -44,12 +44,13 @@ async function loadData() {
   try {
     const res = await fetch('data/rezepte.json', { cache: 'no-cache' });
     const j = await res.json();
-    R = j.rezepte; DATA_VERSION = j.version;
+    R = j.rezepte; DATA_VERSION = j.version; EK = j.einkauf || EK;
     store.set('cache', j);
   } catch {
     const j = store.get('cache', { rezepte: [] });
-    R = j.rezepte; DATA_VERSION = j.version || '';
+    R = j.rezepte; DATA_VERSION = j.version || ''; EK = j.einkauf || EK;
   }
+  ekIndex();
   const weg = store.get('geloescht', []);
   if (weg.length) R = R.filter(r => !weg.includes(r.id));
   R.sort((a, b) => (b.hinzugefuegt || '').localeCompare(a.hinzugefuegt || ''));
@@ -419,6 +420,12 @@ const GLEICH = { 'ei': 'eier', 'knoblauchzehen': 'knoblauchzehe', 'zwiebeln': 'z
 // Größen- und Sortenangaben weglassen, damit z. B. „Zwiebeln, groß“ und „kleine Zwiebel“ zusammenkommen
 const normName = n => { const k = n.toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ').replace(/,\s*(groß|klein|mittelgroß|weiß|fein|trocken)$/, '').replace(/^(kleine?|große?|mittelgroße?)\s+/, '').trim(); return GLEICH[k] || k; };
 const sauber = n => !/[,(]/.test(n) && !/^(kleine?|große?|mittelgroße?)\s/i.test(n);
+// Einkaufs-Wörterbuch (data/einkauf.json): Produkte mit Abteilung, Vorrat, Packung; Rezept-Zutat -> Produkt
+let EK = { produkte: {}, namen: {} }, EK_LC = {};
+const ekIndex = () => { EK_LC = {}; Object.keys(EK.produkte).forEach(n => EK_LC[n.toLowerCase()] = n); };
+const produkt = n => EK_LC[(n || '').trim().toLowerCase()] || EK_LC[normName(n || '')] || null;
+const ziele = n => Object.hasOwn(EK.namen, n) ? [].concat(EK.namen[n] ?? []) : [produkt(n)];
+const abteilungVon = t => { const n = (t || '').trim(), m = Object.keys(EK.namen).find(k => k.toLowerCase() === n.toLowerCase()), z = m ? [].concat(EK.namen[m] ?? [])[0] : null; return EK.produkte[produkt(n) || z]?.a; };
 // Einheiten in Grundeinheit: g, ml, TL (1 EL = 3 TL), sonst die Einheit selbst
 const basis = (m, e) => e === 'kg' ? [m * 1000, 'g'] : e === 'l' ? [m * 1000, 'ml'] : e === 'EL' ? [m * 3, 'TL'] : [m, e || ''];
 function mengeText(m, e, exakt) {
@@ -436,19 +443,22 @@ function sammleListe() {
     const r = byId(id); if (!r) return; titel.add(r.titel); ids.add(r.id);
     (r.rechner === 'pizzateig' ? pizzaZutaten() : r.zutaten).forEach(z => {
       const s = scaleIng(z, r.rechner ? 1 : port / r.portionen);
-      const sg = SUPPENGRUEN.test(z.name.trim()), key = sg ? 'suppengrün' : normName(z.name);
-      const cur = map.get(key) || { name: sg ? 'Suppengrün' : z.name, abteilung: sg ? 'Obst & Gemüse' : z.abteilung || 'Sonstiges', exakt: z.exakt, summe: {}, ohne: false, pro: [], sg, idset: new Set() };
-      cur.idset.add(r.id); if (!sg && sauber(z.name) && !sauber(cur.name)) cur.name = z.name;
-      if (!sg && z.name.toLowerCase() === key) cur.name = z.name; // Hauptschreibweise bevorzugen, z. B. „Eier“ statt „Ei“
-      if (sg) {
-        if (s.einheit === 'Bund' && s.menge != null) cur.summe.Bund = (cur.summe.Bund || 0) + s.menge;
-        cur.pro.push({ titel: r.titel, text: s.einheit === 'Bund' ? mengeText(s.menge, 'Bund') : z.name + (s.menge != null ? ' ' + fmt(s.menge, s.einheit) : '') });
-      } else if (s.menge != null) {
-        const [m, e] = basis(s.menge, s.einheit);
-        cur.summe[e] = (cur.summe[e] || 0) + m;
-        cur.pro.push({ titel: r.titel, m, e });
-      } else { cur.ohne = true; cur.pro.push({ titel: r.titel, text: '' }); }
-      map.set(key, cur);
+      const sg = SUPPENGRUEN.test(z.name.trim()), zs = sg ? [null] : ziele(z.name);
+      zs.forEach(t => {
+        const key = sg ? 'suppengrün' : t ? t.toLowerCase() : normName(z.name), pd = t ? EK.produkte[t] : null;
+        const cur = map.get(key) || { name: sg ? 'Suppengrün' : t || z.name, abteilung: sg ? 'Obst & Gemüse' : pd?.a || z.abteilung || 'Sonstiges', prod: pd, exakt: z.exakt, summe: {}, ohne: false, pro: [], sg, idset: new Set() };
+        cur.idset.add(r.id);
+        if (!sg && !t) { if (sauber(z.name) && !sauber(cur.name)) cur.name = z.name; if (z.name.toLowerCase() === key) cur.name = z.name; }
+        if (sg) {
+          if (s.einheit === 'Bund' && s.menge != null) cur.summe.Bund = (cur.summe.Bund || 0) + s.menge;
+          cur.pro.push({ titel: r.titel, text: s.einheit === 'Bund' ? mengeText(s.menge, 'Bund') : z.name + (s.menge != null ? ' ' + fmt(s.menge, s.einheit) : '') });
+        } else if (s.menge != null && zs.length === 1) {
+          const [m, e] = basis(s.menge, s.einheit);
+          cur.summe[e] = (cur.summe[e] || 0) + m;
+          cur.pro.push({ titel: r.titel, m, e });
+        } else { cur.ohne = true; cur.pro.push({ titel: r.titel, text: '' }); }
+        map.set(key, cur);
+      });
     });
   });
   map.forEach(x => {
@@ -459,38 +469,40 @@ function sammleListe() {
     x.pro = [...pr].map(([t, o]) => ({ titel: t, text: [...Object.entries(o.sum).map(([e, m]) => mengeText(m, e, x.exakt)), ...o.txt].join(' + ') }));
     x.von = new Set(x.pro.map(p => p.titel)); x.ids = [...x.idset];
     x.mengeText = Object.entries(x.summe).map(([e, m]) => mengeText(m, e, x.exakt)).join(' + ');
+    // Einheiten des Produkts zusammenführen, z. B. Zehen und Gramm Knoblauch
+    const u = x.prod?.u;
+    if (u) Object.entries(u[1]).forEach(([e, f]) => { if (x.summe[e] != null) { x.summe[u[0]] = (x.summe[u[0]] || 0) + x.summe[e] * f; delete x.summe[e]; } });
   });
   return { items: [...map.entries()], titel: [...titel], ids: [...ids] };
 }
-const VORRAT_STD = /\b(salz|pfeffer|wasser|zucker|öl)\b/i;
+const VORRAT_STD = /(^|\s)(salz|pfeffer|wasser|zucker|öl)($|\s)/i;
 const vKey = x => 'v:' + x.name.toLowerCase();
 function istVorrat(x) {
   if (x.manual) return false;
   const v = store.get('vorrat', {})[vKey(x)];
-  return v != null ? !!v : (x.abteilung === 'Gewürze' || VORRAT_STD.test(x.name));
+  if (v != null) return !!v;
+  if (x.prod) return !!x.prod.v;
+  return x.abteilung === 'Gewürze' || VORRAT_STD.test(x.name);
 }
 // Kaufmengen: auf das runden, was man im Laden bekommt (genaue Menge steht im Detail)
-const PACK = [[/^(sahne|schlagsahne)$/, 'ml', 200, 'Becher', 'Becher'], [/^milch$/, 'ml', 1000, 'l', 'l'], [/^butter$/, 'g', 250, 'Pkg.', 'Pkg.'],
-  [/^(crème fraîche|creme fraiche|schmand|saure sahne|quark|joghurt|naturjoghurt)$/, 'g', 200, 'Becher', 'Becher'], [/^(hefe|frischhefe)$/, 'g', 42, 'Würfel', 'Würfel'],
-  [/^kokosmilch$/, 'ml', 400, 'Dose', 'Dosen'], [/^(geschälte tomaten|passierte tomaten|kirschtomaten aus der dose|gehackte tomaten)$/, 'g', 400, 'Dose', 'Dosen']];
-const STUECK = ['Stk.', '', 'Bund', 'Pck.', 'Dose', 'Scheibe', 'Becher', 'Flasche', 'Glas', 'Zehe'];
+const STUECK = ['Stk.', '', 'Bund', 'Pck.', 'Dose', 'Scheibe', 'Becher', 'Flasche', 'Glas', 'Zehe', 'Handvoll'];
 const aufG = m => m < 50 ? Math.ceil(m / 10 - 0.01) * 10 : m <= 1000 ? Math.ceil(m / 50 - 0.01) * 50 : Math.ceil(m / 100 - 0.01) * 100;
 function kaufText(x) {
   if (x.manual || x.sg || x.exakt) return x.mengeText || '';
+  const p = x.prod?.p, b = x.prod?.u?.[0];
   return Object.entries(x.summe || {}).map(([e, m]) => {
-    const p = PACK.find(p => p[0].test(x.key) && p[1] === e);
-    if (p) { const n = Math.max(1, Math.ceil(m / p[2] - 0.05)); return p[3] === 'l' ? n + ' l' : `${n} ${n > 1 ? p[4] : p[3]}`; }
+    if (p && (b ? e === b : e === 'g' || e === 'ml')) { const n = Math.max(1, Math.ceil(m / p[0] - 0.05)); return ['l', 'kg'].includes(p[1]) ? `${n} ${p[1]}` : `${n} ${n > 1 ? p[2] : p[1]}`; }
     if (e === 'g' || e === 'ml') return fmt(aufG(m), e);
     if (STUECK.includes(e)) return fmt(Math.max(1, Math.floor(m + 0.7)), e); // ab einem Drittel aufrunden
     return mengeText(m, e, false);
   }).join(' + ');
 }
-const ABT_KJ = { 'Obst & Gemüse': '青', Fleisch: '肉', Fisch: '魚', Kühlregal: '冷', Tiefkühl: '氷', 'Brot & Backwaren': '麦', 'Konserven & Vorrat': '缶', Gewürze: '香', Getränke: '飲', Sonstiges: '他' };
+const ABT_KJ = { 'Obst & Gemüse': '青', Fleisch: '肉', Fisch: '魚', Kühlregal: '冷', Tiefkühl: '氷', 'Brot & Backwaren': '麦', 'Konserven & Vorrat': '缶', Gewürze: '香', 'Süßes & Snacks': '菓', Getränke: '飲', Drogerie: '薬', Haushalt: '家', Sonstiges: '他' };
 const FARBEN = ['#c8432b', '#d9a441', '#4f9a5c', '#3d6fa8', '#8a5aa8', '#2f8f8a', '#b5651d', '#6b7a8f'];
 let listeFokus = null, wagenAuf = false, ekNeu = null;
 function listeDaten() {
   const { items, ids } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []), diesmal = store.get('diesmal', {}), weg = store.get('weg', {}), km = store.get('kmenge', {});
-  const all = items.map(([k, v]) => ({ key: k, ...v })).concat(manual.map(m => ({ key: 'm:' + m.id, name: m.text, abteilung: m.abteilung || 'Sonstiges', manual: true, mid: m.id, ids: [] }))).filter(x => !weg[x.key]);
+  const all = items.map(([k, v]) => ({ key: k, ...v })).concat(manual.map(m => ({ key: 'm:' + m.id, name: m.text, abteilung: abteilungVon(m.text) || m.abteilung || 'Sonstiges', manual: true, mid: m.id, ids: [] }))).filter(x => !weg[x.key]);
   all.forEach(x => { x.vorrat = istVorrat(x); x.kaufen = !x.vorrat || !!diesmal[vKey(x)]; x.kauf = km[x.key] ?? kaufText(x); x.drin = !!done[x.key]; });
   const liste = all.filter(x => x.kaufen), vorrat = all.filter(x => !x.kaufen).sort((p, q) => p.name.localeCompare(q.name, 'de'));
   const groups = ABT.map(a => [a, liste.filter(x => x.abteilung === a)]).filter(g => g[1].length);
@@ -512,7 +524,7 @@ function vListe() {
     <div class="pkopf"><h1>Einkaufsliste</h1>${SB.pill()}</div>
     ${liste.length ? `<div class="prog"><span><b>${drin.length}</b> von ${liste.length} im Wagen</span><span class="bar"><i style="width:${pct}%"></i></span><button id="ek" class="ekb">Einkaufen ›</button></div>` : ''}
     ${ids.length ? `<div class="gch"><span class="kwl">KW ${kw(weekDays(weekOff)[0])}</span>${ids.map(id => { const r = byId(id); return `<button data-fokus="${id}" class="${listeFokus === id ? 'on' : ''}"><img src="${r.thumb}" alt=""><i style="background:${farbe[id]}"></i>${esc(r.titel.replace(/\s*\(.*?\)/g, ''))}</button>`; }).join('')}</div>` : '<div class="sub">Plane Rezepte im Wochenplan ein oder setze sie über „Auf die Liste“ hierher.</div>'}
-    <form class="add" id="af"><input id="ai" placeholder="Eintrag hinzufügen …" autocomplete="off"><button aria-label="Hinzufügen">+</button></form>
+    <form class="add" id="af"><input id="ai" placeholder="Eintrag hinzufügen …" autocomplete="off" enterkeyhint="done"><button aria-label="Hinzufügen">+</button></form><div class="vs" id="vs"></div>
     ${sug.length ? `<div class="sug">${sug.map(t => `<button data-sug="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>` : ''}
     ${groups.map(([a, xs]) => { const off = xs.filter(x => !x.drin); const p = Math.round((xs.length - off.length) / xs.length * 100);
       return `<div class="kar${off.length ? '' : ' fertig'}"><div class="kh"><span class="kj">${ABT_KJ[a] || '他'}</span><b>${a}</b><small>${off.length ? off.length + ' offen' : '✓ alles im Wagen'}</small><span class="ring" style="--p:${p}%"></span></div>${off.map(zeile).join('')}</div>`; }).join('')}
@@ -530,7 +542,18 @@ function vListe() {
   view().querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { const d = store.get('diesmal', {}); d[b.dataset.dm] = 1; store.set('diesmal', d); toast('Diesmal auf der Liste'); neu(); });
   const dazu = t => { const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); const o = store.get('oft', {}); o[t] = (o[t] || 0) + 1; store.set('oft', o); neu(); };
   view().querySelectorAll('[data-sug]').forEach(b => b.onclick = () => dazu(b.dataset.sug));
-  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (t) dazu(t); };
+  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (t) dazu(produkt(t) || t); };
+  // Vorschläge beim Tippen: Wörterbuch und eigene häufige Einträge, Wortanfänge zuerst
+  $('#ai').oninput = e => {
+    const q = e.target.value.trim().toLowerCase(), vs = $('#vs');
+    if (!q) { vs.innerHTML = ''; return; }
+    const kand = new Set([...Object.keys(EK.produkte), ...Object.keys(oft)]);
+    const wert = n => { const l = n.toLowerCase(), w = l.startsWith(q) ? 100 : l.split(/[\s-]/).some(x => x.startsWith(q)) ? 60 : l.includes(q) ? 20 : 0;
+      return w && w + (oft[n] || 0) * 5 + (EK.produkte[n]?.h || 0); };
+    const top = [...kand].map(n => [n, wert(n)]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'de')).slice(0, 6);
+    vs.innerHTML = top.map(([n]) => `<button type="button" data-vs="${esc(n)}"><span>${esc(n)}</span><small>${esc(EK.produkte[n]?.a || '')}</small></button>`).join('');
+    vs.querySelectorAll('[data-vs]').forEach(b => b.onclick = () => dazu(b.dataset.vs));
+  };
   if ($('#wg')) $('#wg').onclick = () => { wagenAuf = !wagenAuf; neu(); };
   if ($('#ek')) $('#ek').onclick = () => einkaufsModus();
   if (all.length) {
