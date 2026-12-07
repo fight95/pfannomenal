@@ -1,5 +1,5 @@
 {
- "version": "20261207-120527",
+ "version": "20261207-120608",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -5493,8 +5493,8 @@
     }
    ],
    "hinzugefuegt": "2026-12-07",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/pfannkuchen-mineralwasser.jpg",
+   "thumb": "bilder/rezepte/pfannkuchen-mineralwasser.thumb.jpg",
    "kcal": 1000,
    "kcal_basis": "gesamt"
   },
