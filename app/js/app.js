@@ -14,6 +14,7 @@ const P = {
   plus: '<path d="M12 5v14M5 12h14"/>',
   cal: '<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/>',
   cart: '<path d="M3 4h2l2 12h11l2-8H6"/><circle cx="9" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/>',
+  copy: '<rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   back: '<path d="M15 18l-6-6 6-6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
   print: '<path d="M7 9V3h10v6M7 17H4v-6h16v6h-3M7 14h10v7H7z"/>',
@@ -253,10 +254,44 @@ function vRezept(id) {
     toast('Gelöscht'); location.hash = '#/';
   };
 }
+// Tag wählen: diese und nächste Woche als Kacheln, belegte Tage mit Mini-Bild, Portionen direkt einstellbar
+function tagWahl({ titel, unter, bild, port, knopf, onWahl, vorwahl }) {
+  const plan = planGet(), heute = iso(new Date());
+  let wahl = vorwahl || null;
+  const reihe = off => `<div class="tage">${weekDays(off).map((d, i) => { const k = iso(d), e = (plan[k] || []).map(x => byId(x.id)).filter(Boolean);
+    return `<button class="tg${k < heute ? ' vorbei' : ''}${k === heute ? ' heute' : ''}" data-d="${k}"><b>${WT[i][0]}</b><span>${d.getDate()}</span>${e.length ? `<img src="${e[0].thumb}" alt="">${e.length > 1 ? `<em>+${e.length - 1}</em>` : ''}` : ''}</button>`; }).join('')}</div>`;
+  const bg = sheet(`<div class="grip"></div><div class="rk">${bild ? `<img src="${bild}" alt="">` : ''}<div><b>${esc(titel)}</b><small>${unter}</small></div></div>
+    <div class="wl">Diese Woche</div>${reihe(0)}<div class="wl">Nächste Woche</div>${reihe(1)}
+    ${port != null ? `<div class="portz"><span>Portionen</span><div class="st"><button data-p="-1" aria-label="weniger">−</button><b id="tp">${port}</b><button data-p="1" aria-label="mehr">+</button></div></div>` : ''}
+    <button class="okb" id="tok" disabled>Tag wählen</button>`, (e, close) => {
+    const t = e.target.closest('[data-d]'), pp = e.target.closest('[data-p]');
+    if (t) { wahl = t.dataset.d; zeig(); }
+    if (pp) { port = Math.max(1, port + +pp.dataset.p); $('#tp', bg).textContent = port; }
+    if (e.target.closest('#tok') && wahl) { close(); onWahl(wahl, port); }
+  });
+  const zeig = () => {
+    bg.querySelectorAll('.tg').forEach(x => x.classList.toggle('wahl', x.dataset.d === wahl));
+    const ok = $('#tok', bg); ok.disabled = !wahl;
+    if (wahl) { const d = new Date(wahl + 'T12:00'); ok.textContent = `${knopf} ${d.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'short' })}`; }
+  };
+  zeig();
+}
+// Meldung mit Bild und zwei Aktionen (z. B. Rückgängig, Zum Plan)
+function meldung(text, bild, aktionen) {
+  document.querySelector('.mtoast')?.remove();
+  const d = document.createElement('div'); d.className = 'mtoast';
+  d.innerHTML = `${bild ? `<img src="${bild}" alt="">` : ''}<span>${esc(text)}</span>${aktionen.map((a, i) => `<button data-a="${i}">${a[0]}</button>`).join('')}`;
+  d.onclick = e => { const b = e.target.closest('[data-a]'); if (b) { aktionen[+b.dataset.a][1](); d.remove(); } };
+  document.body.append(d); setTimeout(() => d.remove(), 5000);
+}
+const tagName = k => new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'long' });
 function planPicker(id, port) {
-  const days = weekDays(0).concat(weekDays(1));
-  sheet(`<h3>Wann gibt es das?</h3>${days.map((d, i) => `<button class="opt" data-d="${iso(d)}"><span class="stamp" style="background:${i < 7 ? 'var(--hanko)' : 'var(--ink)'}">${WT[i % 7][0]}</span>${WT[i % 7][1]}, ${d.toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}${i === 7 ? ' · nächste Woche' : ''}</button>`).join('')}`,
-    (e, close) => { const b = e.target.closest('[data-d]'); if (!b) return; planAdd(b.dataset.d, id, port); close(); toast('Eingeplant'); });
+  const r = byId(id);
+  tagWahl({ titel: r.titel, unter: 'Wann gibt es das?', bild: r.thumb, port, knopf: 'Einplanen am', onWahl: (k, p) => {
+    planAdd(k, id, p);
+    meldung(`${new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })} eingeplant`, r.thumb, [['Rückgängig', () => { const pl = planGet(); const j = (pl[k] || []).findLastIndex(x => x.id === id); if (j >= 0) { pl[k].splice(j, 1); if (!pl[k].length) delete pl[k]; store.set('plan', pl); } toast('Zurückgenommen'); }],
+      ['Zum Plan', () => { const m = monday(0), d = new Date(k + 'T12:00'); weekOff = Math.round((d - m) / 6048e5); location.hash = '#/plan'; }]]);
+  } });
 }
 
 /* --- Timer --- */
@@ -298,22 +333,79 @@ async function kochmodus(r, port) {
 }
 
 /* --- Plan --- */
+// Hauptgericht zuerst, Beilagen, Saucen, Salate und Desserts danach
+const RANG = { Hauptgerichte: 0, Suppen: 1, Salate: 2, Beilagen: 3, Brot: 4, Saucen: 5, Desserts: 6, Backen: 7, Getränke: 8 };
+const sortiert = e => e.map((x, j) => ({ ...x, j, r: byId(x.id) })).filter(x => x.r).sort((a, b) => (RANG[a.r.kategorie] ?? 5) - (RANG[b.r.kategorie] ?? 5));
 function vPlan() {
   const plan = planGet(), days = weekDays(weekOff), today = iso(new Date());
-  const range = `${days[0].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })} – ${days[6].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })}`;
-  view().innerHTML = `<div class="wrap">${brand}<h1>Wochenplan</h1>${SB.pill()}
-    <div class="weeknav"><button id="wp">${ic('back', 14)} früher</button><span>${{ '-1': 'Letzte Woche · ', 0: 'Diese Woche · ', 1: 'Nächste Woche · ' }[weekOff] || ''}${range}</span><button id="wn">später ›</button></div>
-    ${days.map((d, i) => { const k = iso(d), e = plan[k] || []; return `<div class="day ${k === today ? 'today' : ''}"><div class="k"><b>${WT[i][0]}</b><small>${k === today ? "HEUTE" : WT[i][1]}</small></div><div class="entries">
-      ${e.map((x, j) => { const r = byId(x.id); return r ? `<div class="entry"><img src="${r.thumb}" alt=""><a href="#/rezept/${r.id}">${esc(r.titel)}<small>${r.rechner ? 'Menge laut Teigrechner' : x.port + ' Portionen'}</small></a><button class="iconbtn" data-del="${k}|${j}" aria-label="Entfernen">${ic('x', 16)}</button></div>` : ''; }).join('')}
-      <button class="add" data-add="${k}">+ Rezept einplanen</button></div></div>`; }).join('')}
-    <div style="margin-top:20px"><a class="btn fill full" href="#/liste">${ic('cart', 16)} Einkaufsliste für diese Woche</a></div></div>`;
+  const range = `${days[0].getDate()}.${days[0].getMonth() !== days[6].getMonth() ? days[0].toLocaleDateString('de-DE', { month: 'short' }) : ''}–${days[6].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })}`;
+  const liste = sammleListe(), zahl = liste.items.filter(([, x]) => !istVorrat(x)).length;
+  view().innerHTML = `<div class="wrap plan">
+    <div class="pkopf"><h1>Wochenplan</h1>${SB.pill()}</div>
+    <div class="wkopf"><span>${{ '-1': 'Letzte Woche', 0: 'Diese Woche', 1: 'Nächste Woche' }[weekOff] || (weekOff < 0 ? 'Früher' : 'Später')} · ${range}</span>
+      <div class="pf"><button id="wk" aria-label="Woche kopieren">${ic('copy', 15)}</button><button id="wp" aria-label="Woche früher">‹</button><button id="wn" aria-label="Woche später">›</button></div></div>
+    <div class="raster">${days.map((d, i) => { const k = iso(d), e = sortiert(plan[k] || []), h = k === today ? ' heute' : '', vb = k < today ? ' vorbei' : '';
+      const marke = `<span class="d"><b>${WT[i][0]}</b>${h ? 'Heute' : WT[i][1] + ' ' + d.getDate() + '.'}</span>`;
+      if (!e.length) return `<button class="rz leer${h}${vb}" data-k="${k}">${marke}<span class="pl">+ einplanen</span></button>`;
+      const n = Math.min(e.length, 4), alleGekocht = e.every(x => x.gekocht);
+      return `<button class="rz${h}${vb}" data-k="${k}"><div class="mos m${n}">${e.slice(0, 4).map(x => `<img src="${x.r.thumb}" alt="">`).join('')}</div>${marke}
+        ${alleGekocht ? '<span class="sumi">済</span>' : ''}${e.length > 4 ? `<span class="mehr">+${e.length - 4}</span>` : ''}
+        <div class="t"><b>${esc(e[0].r.titel)}</b>${e.length > 1 ? `<small>+ ${e.slice(1).map(x => esc(x.r.titel)).join(', ')}</small>` : ''}</div></button>`; }).join('')}
+      <a class="rz kauf" href="#/liste"><b>買</b><span>Einkaufsliste</span><small>${zahl ? zahl + ' Zutaten' : 'noch leer'}</small></a></div></div>`;
   $('#wp').onclick = () => { weekOff--; vPlan(); }; $('#wn').onclick = () => { weekOff++; vPlan(); };
-  view().querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const [k, j] = b.dataset.del.split('|'); const p = planGet(); p[k].splice(+j, 1); if (!p[k].length) delete p[k]; store.set('plan', p); vPlan(); });
-  view().querySelectorAll('[data-add]').forEach(b => b.onclick = () => {
-    const k = b.dataset.add;
-    sheet(`<h3>Rezept wählen</h3>${[...R].sort((a, c) => a.titel.localeCompare(c.titel, 'de')).map(r => `<button class="opt" data-id="${r.id}"><img src="${r.thumb}" alt="">${esc(r.titel)}</button>`).join('')}`,
-      (e, close) => { const o = e.target.closest('[data-id]'); if (!o) return; const r = byId(o.dataset.id); planAdd(k, r.id, store.get('port.' + r.id, r.portionen)); close(); vPlan(); });
+  $('#wk').onclick = () => {
+    const p = planGet(), alt = weekDays(weekOff), neu = weekDays(weekOff + 1); let n = 0;
+    alt.forEach((d, i) => (p[iso(d)] || []).forEach(x => { (p[iso(neu[i])] ||= []).push({ id: x.id, port: x.port }); n++; }));
+    if (!n) { toast('Diese Woche ist noch leer'); return; }
+    if (!confirm(`${n} ${n === 1 ? 'Gericht' : 'Gerichte'} in die Woche danach kopieren?`)) return;
+    store.set('plan', p); weekOff++; vPlan(); toast('Woche kopiert');
+  };
+  view().querySelectorAll('.rz[data-k]').forEach(b => b.onclick = () => (planGet()[b.dataset.k] || []).length ? tagBlatt(b.dataset.k) : rezeptWahl(b.dataset.k));
+}
+// Tagesblatt: alle Gerichte des Tages mit Öffnen, Portionen, Gekocht, Verschieben, Entfernen
+function tagBlatt(k) {
+  const d = new Date(k + 'T12:00'), i = (d.getDay() + 6) % 7;
+  const inhalt = () => { const e = sortiert(planGet()[k] || []);
+    return `<div class="grip"></div><div class="rk"><div><b><span class="kj">${WT[i][0]}</span> ${d.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'short' })}</b><small>${e.length} ${e.length === 1 ? 'Gericht' : 'Gerichte'}</small></div></div>
+    ${e.map(x => `<div class="tb${x.gekocht ? ' ok' : ''}"><a href="#/rezept/${x.r.id}" data-zu="1"><img src="${x.r.thumb}" alt="">${x.gekocht ? '<span class="sumi">済</span>' : ''}</a>
+      <div class="tt"><a href="#/rezept/${x.r.id}" data-zu="1"><b>${esc(x.r.titel)}</b></a><small>${esc(x.r.kategorie)}${x.r.rechner ? '' : ` · <button data-port="${x.j}|-1">−</button> ${x.port} Port. <button data-port="${x.j}|1">+</button>`}</small>
+        <div class="ta"><button data-gek="${x.j}">${x.gekocht ? 'Nicht gekocht' : '済 Gekocht'}</button><button data-mv="${x.j}">Verschieben</button><button data-del="${x.j}">Entfernen</button></div></div></div>`).join('')}
+    <button class="okb hell" data-dazu="1">+ Gericht dazu</button>`; };
+  const bg = sheet(inhalt(), (e, close) => {
+    const p = planGet(), t = e.target.closest('button,a'); if (!t) return;
+    if (t.dataset.zu) { close(); return; }
+    const neu = () => { if (!p[k]?.length) delete p[k]; store.set('plan', p); if (!p[k]) { close(); vPlan(); return; } bg.querySelector('.sheet').innerHTML = inhalt(); vPlan(); };
+    if (t.dataset.dazu) { close(); rezeptWahl(k); return; }
+    if (t.dataset.port) { const [j, s] = t.dataset.port.split('|'); p[k][+j].port = Math.max(1, p[k][+j].port + +s); neu(); return; }
+    if (t.dataset.gek) { const x = p[k][+t.dataset.gek]; if (x.gekocht) delete x.gekocht; else x.gekocht = true; neu(); return; }
+    if (t.dataset.del) { p[k].splice(+t.dataset.del, 1); neu(); return; }
+    if (t.dataset.mv) {
+      const j = +t.dataset.mv, x = p[k][j], r = byId(x.id); close();
+      tagWahl({ titel: r.titel, unter: 'Auf welchen Tag verschieben?', bild: r.thumb, knopf: 'Verschieben auf', onWahl: z => {
+        const q = planGet(); const a = (q[k] || []).findIndex(y => y.id === x.id); if (a < 0) return;
+        const [y] = q[k].splice(a, 1); if (!q[k].length) delete q[k]; (q[z] ||= []).push(y); store.set('plan', q); vPlan(); toast(`Auf ${tagName(z)} verschoben`); } });
+    }
   });
+}
+// Rezept für einen Tag wählen: Suche, zuletzt geplant, Kategorien, Bildgitter
+function rezeptWahl(k) {
+  const d = new Date(k + 'T12:00'), i = (d.getDay() + 6) % 7, plan = planGet();
+  const zul = [...new Set(Object.keys(plan).sort().reverse().flatMap(t => plan[t].map(x => x.id)))].map(byId).filter(Boolean).slice(0, 8);
+  const KATS = Object.keys(KAT).filter(c => R.some(r => r.kategorie === c)).sort((a, b) => (RANG[a] ?? 5) - (RANG[b] ?? 5));
+  let kat = 'Hauptgerichte', such = '';
+  const gitter = () => { const q = such.toLowerCase(); const l = R.filter(r => q ? (r.titel + ' ' + (r.tags || []).join(' ')).toLowerCase().includes(q) : r.kategorie === kat).sort((a, c) => a.titel.localeCompare(c.titel, 'de'));
+    return l.map(r => `<button data-id="${r.id}"><img src="${r.thumb}" alt="" loading="lazy"><span>${esc(r.titel)}</span></button>`).join('') || '<div class="empty">Nichts gefunden.</div>'; };
+  const bg = sheet(`<div class="grip"></div><div class="rk"><div><b><span class="kj">${WT[i][0]}</span> ${d.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'short' })}</b><small>Was gibt es?</small></div></div>
+    <label class="such">${ic('search', 16)}<input id="rs" type="search" placeholder="Rezept suchen…" autocomplete="off"></label>
+    <div id="rw-oben">${zul.length ? `<div class="wl">Zuletzt geplant</div><div class="reihe">${zul.map(r => `<button data-id="${r.id}"><img src="${r.thumb}" alt=""><span>${esc(r.titel)}</span></button>`).join('')}</div>` : ''}
+    <div class="wl">Alle</div><div class="kchips">${KATS.map(c => `<button data-kat="${esc(c)}" class="${c === kat ? 'on' : ''}">${esc(c)}</button>`).join('')}</div></div>
+    <div class="gitter" id="rg">${gitter()}</div>`, (e, close) => {
+    const o = e.target.closest('[data-id]'), c = e.target.closest('[data-kat]');
+    if (c) { kat = c.dataset.kat; bg.querySelectorAll('[data-kat]').forEach(x => x.classList.toggle('on', x === c)); $('#rg', bg).innerHTML = gitter(); return; }
+    if (!o) return; const r = byId(o.dataset.id); planAdd(k, r.id, store.get('port.' + r.id, r.portionen)); close(); vPlan(); toast(`${r.titel} am ${tagName(k)}`);
+  });
+  bg.querySelector('.sheet').classList.add('hoch');
+  $('#rs', bg).oninput = e => { such = e.target.value.trim(); $('#rw-oben', bg).hidden = !!such; $('#rg', bg).innerHTML = gitter(); };
 }
 
 /* --- Einkaufsliste --- */
