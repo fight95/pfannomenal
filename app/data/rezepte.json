@@ -1,5 +1,5 @@
 {
- "version": "20261207-135539",
+ "version": "20261207-140253",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -9912,6 +9912,9 @@
  ],
  "einkauf": {
   "produkte": {
+   "Abflussreiniger": {
+    "a": "Haushalt"
+   },
    "Abschminkpads": {
     "a": "Drogerie",
     "h": 1
@@ -9919,13 +9922,37 @@
    "Abschminktücher": {
     "a": "Drogerie"
    },
+   "Abzieher": {
+    "a": "Haushalt"
+   },
    "Acerolapulver": {
+    "a": "Konserven & Vorrat"
+   },
+   "Actimel": {
+    "a": "Kühlregal"
+   },
+   "Activia": {
+    "a": "Kühlregal"
+   },
+   "After-Sun": {
+    "a": "Drogerie"
+   },
+   "Aftershave": {
+    "a": "Drogerie"
+   },
+   "Agar-Agar": {
     "a": "Konserven & Vorrat"
    },
    "Agavendicksaft": {
     "a": "Konserven & Vorrat"
    },
+   "Agavensirup": {
+    "a": "Konserven & Vorrat"
+   },
    "Ahornsirup": {
+    "a": "Konserven & Vorrat"
+   },
+   "Aioli": {
     "a": "Konserven & Vorrat"
    },
    "Ajvar": {
@@ -9935,15 +9962,43 @@
    "Alkoholfreies Bier": {
     "a": "Getränke"
    },
+   "Alkoholfreies Weißbier": {
+    "a": "Getränke"
+   },
+   "Alleskleber": {
+    "a": "Haushalt"
+   },
    "Allzweckreiniger": {
     "a": "Haushalt"
+   },
+   "Almdudler": {
+    "a": "Getränke"
    },
    "Alufolie": {
     "a": "Haushalt",
     "h": 1
    },
+   "Amaranth": {
+    "a": "Konserven & Vorrat"
+   },
+   "Amaretto": {
+    "a": "Getränke"
+   },
    "Ananas": {
     "a": "Obst & Gemüse"
+   },
+   "Ananas (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Ananassaft": {
+    "a": "Getränke"
+   },
+   "Anis": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Anti-Schuppen-Shampoo": {
+    "a": "Drogerie"
    },
    "Antipasti": {
     "a": "Konserven & Vorrat"
@@ -9952,10 +10007,16 @@
     "a": "Drogerie",
     "h": 1
    },
+   "Antitranspirant": {
+    "a": "Drogerie"
+   },
    "Anzünder": {
     "a": "Haushalt"
    },
    "Aperol": {
+    "a": "Getränke"
+   },
+   "Aperol Spritz": {
     "a": "Getränke"
    },
    "Apfelessig": {
@@ -9964,11 +10025,41 @@
    "Apfelmus": {
     "a": "Konserven & Vorrat"
    },
+   "Apfelringe": {
+    "a": "Konserven & Vorrat"
+   },
    "Apfelsaft": {
     "a": "Getränke"
    },
    "Apfelschorle": {
     "a": "Getränke"
+   },
+   "Apfelstrudel (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Appenzeller": {
+    "a": "Kühlregal"
+   },
+   "Aprikosen": {
+    "a": "Obst & Gemüse"
+   },
+   "Aprikosen getrocknet": {
+    "a": "Konserven & Vorrat"
+   },
+   "Aprikosenmarmelade": {
+    "a": "Konserven & Vorrat"
+   },
+   "Artischocken": {
+    "a": "Obst & Gemüse"
+   },
+   "Artischockenherzen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Asia-Pfanne": {
+    "a": "Tiefkühl"
+   },
+   "Aspirin": {
+    "a": "Drogerie"
    },
    "Aubergine": {
     "a": "Obst & Gemüse"
@@ -9981,38 +10072,119 @@
     "a": "Kühlregal",
     "h": 5
    },
+   "Aufsteckbürsten": {
+    "a": "Drogerie"
+   },
+   "Aufstrich": {
+    "a": "Kühlregal"
+   },
    "Augenbrauenstift": {
     "a": "Drogerie",
     "h": 1
+   },
+   "Augencreme": {
+    "a": "Drogerie"
    },
    "Augentropfen": {
     "a": "Drogerie",
     "h": 1
    },
+   "Austernpilze": {
+    "a": "Obst & Gemüse"
+   },
    "Austernsauce": {
     "a": "Konserven & Vorrat",
     "h": 2
+   },
+   "Austernsoße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Autowäsche": {
+    "a": "Haushalt"
+   },
+   "Averna": {
+    "a": "Getränke"
    },
    "Avocados": {
     "a": "Obst & Gemüse",
     "h": 2
    },
+   "Ayran": {
+    "a": "Kühlregal"
+   },
    "Baby-Porridge": {
     "a": "Baby",
     "h": 1
+   },
+   "Babybad": {
+    "a": "Baby"
+   },
+   "Babybel": {
+    "a": "Kühlregal"
+   },
+   "Babybrei": {
+    "a": "Baby"
+   },
+   "Babycreme": {
+    "a": "Baby"
+   },
+   "Babyflasche": {
+    "a": "Baby"
    },
    "Babygläschen": {
     "a": "Baby",
     "h": 4
    },
+   "Babykekse": {
+    "a": "Baby"
+   },
+   "Babylotion": {
+    "a": "Baby"
+   },
+   "Babymilch": {
+    "a": "Baby"
+   },
+   "Babynahrung": {
+    "a": "Baby"
+   },
+   "Babypuder": {
+    "a": "Baby"
+   },
+   "Babyshampoo": {
+    "a": "Baby"
+   },
+   "Babysnacks": {
+    "a": "Baby"
+   },
+   "Babysocken": {
+    "a": "Baby"
+   },
+   "Babyspinat": {
+    "a": "Obst & Gemüse"
+   },
    "Babytücher": {
     "a": "Drogerie"
+   },
+   "Babyöl": {
+    "a": "Baby"
+   },
+   "Backfisch": {
+    "a": "Tiefkühl"
+   },
+   "Backförmchen": {
+    "a": "Haushalt"
    },
    "Backkakao": {
     "a": "Konserven & Vorrat"
    },
    "Backmalz": {
     "a": "Konserven & Vorrat"
+   },
+   "Backmischung": {
+    "a": "Konserven & Vorrat"
+   },
+   "Backofenreiniger": {
+    "a": "Haushalt"
    },
    "Backpapier": {
     "a": "Haushalt",
@@ -10026,8 +10198,23 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Bacon": {
+    "a": "Fleisch"
+   },
+   "Badeperlen": {
+    "a": "Drogerie"
+   },
+   "Badethermometer": {
+    "a": "Baby"
+   },
+   "Badezusatz": {
+    "a": "Drogerie"
+   },
    "Badreiniger": {
     "a": "Haushalt"
+   },
+   "Bagels": {
+    "a": "Brot & Backwaren"
    },
    "Baguette": {
     "a": "Brot & Backwaren",
@@ -10036,7 +10223,22 @@
    "Baguette (TK)": {
     "a": "Tiefkühl"
    },
+   "Baguettes (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Baileys": {
+    "a": "Getränke"
+   },
+   "Baked Beans": {
+    "a": "Konserven & Vorrat"
+   },
+   "Balisto": {
+    "a": "Süßes & Snacks"
+   },
    "Balsamico": {
+    "a": "Konserven & Vorrat"
+   },
+   "Balsamico bianco": {
     "a": "Konserven & Vorrat"
    },
    "Balsamico-Creme": {
@@ -10047,10 +10249,29 @@
     "a": "Obst & Gemüse",
     "h": 2
    },
+   "Bananenchips": {
+    "a": "Konserven & Vorrat"
+   },
+   "Bandnudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Barbecue-Soße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Barista-Haferdrink": {
+    "a": "Kühlregal"
+   },
+   "Bartöl": {
+    "a": "Drogerie"
+   },
    "Basilikum": {
     "a": "Obst & Gemüse"
    },
    "Basilikum (getrocknet)": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Basilikum getrocknet": {
     "a": "Gewürze",
     "v": 1
    },
@@ -10061,33 +10282,105 @@
    "Batterien": {
     "a": "Haushalt"
    },
+   "Batterien AA": {
+    "a": "Haushalt"
+   },
+   "Batterien AAA": {
+    "a": "Haushalt"
+   },
+   "Bauernbrot": {
+    "a": "Brot & Backwaren"
+   },
    "BBQ-Soße": {
     "a": "Konserven & Vorrat"
    },
    "Beeren (TK)": {
     "a": "Tiefkühl"
    },
+   "Beerenmischung": {
+    "a": "Tiefkühl"
+   },
+   "Beinscheibe": {
+    "a": "Fleisch"
+   },
+   "Beißring": {
+    "a": "Baby"
+   },
+   "Belugalinsen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Bepanthen": {
+    "a": "Drogerie"
+   },
    "Bergkäse": {
     "a": "Kühlregal",
     "h": 1
+   },
+   "Berglinsen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Berliner": {
+    "a": "Brot & Backwaren"
+   },
+   "Besen": {
+    "a": "Haushalt"
    },
    "Bier": {
     "a": "Getränke",
     "h": 2
    },
+   "Bierschinken": {
+    "a": "Fleisch"
+   },
    "Binden": {
     "a": "Drogerie"
+   },
+   "Bio-Gemüse": {
+    "a": "Obst & Gemüse"
+   },
+   "Bio-Milch": {
+    "a": "Kühlregal"
    },
    "Bio-Müllbeutel": {
     "a": "Haushalt",
     "h": 2
    },
+   "Bio-Zitronen": {
+    "a": "Obst & Gemüse"
+   },
    "Birnen": {
     "a": "Obst & Gemüse",
     "h": 1
    },
+   "Biskuitboden": {
+    "a": "Brot & Backwaren"
+   },
+   "Biskuitrollen": {
+    "a": "Süßes & Snacks"
+   },
+   "Bismarckhering": {
+    "a": "Fisch"
+   },
+   "Bitter Lemon": {
+    "a": "Getränke"
+   },
+   "Bittermandelaroma": {
+    "a": "Konserven & Vorrat"
+   },
+   "Blasenpflaster": {
+    "a": "Drogerie"
+   },
    "Blattspinat": {
     "a": "Obst & Gemüse"
+   },
+   "Blattspinat (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Blue Curaçao": {
+    "a": "Getränke"
+   },
+   "Blumen": {
+    "a": "Haushalt"
    },
    "Blumenerde": {
     "a": "Haushalt"
@@ -10095,8 +10388,33 @@
    "Blumenkohl": {
     "a": "Obst & Gemüse"
    },
+   "Blumenkohl (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Blutwurst": {
+    "a": "Fleisch"
+   },
    "Blätterteig": {
     "a": "Kühlregal"
+   },
+   "Blätterteig (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Bockbier": {
+    "a": "Getränke"
+   },
+   "Bockshornklee": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Bockwurst": {
+    "a": "Fleisch"
+   },
+   "Bodenreiniger": {
+    "a": "Haushalt"
+   },
+   "Body": {
+    "a": "Baby"
    },
    "Bodylotion": {
     "a": "Drogerie"
@@ -10108,8 +10426,38 @@
     "a": "Tiefkühl",
     "h": 1
    },
+   "Bohnenkraut": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Bonbons": {
     "a": "Süßes & Snacks"
+   },
+   "Bounty": {
+    "a": "Süßes & Snacks"
+   },
+   "Bourbon": {
+    "a": "Getränke"
+   },
+   "Bourbon-Vanille": {
+    "a": "Konserven & Vorrat"
+   },
+   "Bourbon-Vanillezucker": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Brandy": {
+    "a": "Getränke"
+   },
+   "Bratensoße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Bratkartoffelgewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Bratkartoffeln (TK)": {
+    "a": "Tiefkühl"
    },
    "Bratwurst": {
     "a": "Fleisch"
@@ -10120,8 +10468,41 @@
    "Bratöl": {
     "a": "Konserven & Vorrat"
    },
+   "Brauner Rum": {
+    "a": "Getränke"
+   },
+   "Brauner Zucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Breilöffel": {
+    "a": "Baby"
+   },
+   "Brennholz": {
+    "a": "Haushalt"
+   },
+   "Brezeln": {
+    "a": "Brot & Backwaren"
+   },
+   "Brezeln (TK)": {
+    "a": "Tiefkühl"
+   },
    "Brie": {
     "a": "Kühlregal"
+   },
+   "Briefmarken": {
+    "a": "Haushalt"
+   },
+   "Briefumschläge": {
+    "a": "Haushalt"
+   },
+   "Brillenputztücher": {
+    "a": "Drogerie"
+   },
+   "Brioche": {
+    "a": "Brot & Backwaren"
+   },
+   "Brita-Kartuschen": {
+    "a": "Haushalt"
    },
    "Brokkoli": {
     "a": "Obst & Gemüse",
@@ -10130,9 +10511,21 @@
    "Brokkoli (TK)": {
     "a": "Tiefkühl"
    },
+   "Brombeeren": {
+    "a": "Obst & Gemüse"
+   },
    "Brot": {
     "a": "Brot & Backwaren",
     "h": 13
+   },
+   "Brotaufstrich": {
+    "a": "Kühlregal"
+   },
+   "Brotbackmischung": {
+    "a": "Konserven & Vorrat"
+   },
+   "Brotdosen": {
+    "a": "Haushalt"
    },
    "Brotmehl": {
     "a": "Konserven & Vorrat",
@@ -10142,12 +10535,41 @@
     "a": "Brot & Backwaren",
     "h": 4
    },
+   "Brühwürfel": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Buchstabennudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Buchweizen": {
+    "a": "Konserven & Vorrat"
+   },
    "Bulgur": {
     "a": "Konserven & Vorrat"
+   },
+   "Bunter Pfeffer": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Buntstifte": {
+    "a": "Baby"
+   },
+   "Burger Buns": {
+    "a": "Brot & Backwaren"
+   },
+   "Burger-Patties": {
+    "a": "Fleisch"
    },
    "Burgerbrötchen": {
     "a": "Brot & Backwaren",
     "h": 1
+   },
+   "Burgersoße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Burrata": {
+    "a": "Kühlregal"
    },
    "Butter": {
     "a": "Kühlregal",
@@ -10168,34 +10590,105 @@
    "Butterbrotpapier": {
     "a": "Haushalt"
    },
+   "Buttergemüse": {
+    "a": "Tiefkühl"
+   },
+   "Butterkekse": {
+    "a": "Süßes & Snacks"
+   },
+   "Butterkäse": {
+    "a": "Kühlregal"
+   },
    "Buttermilch": {
     "a": "Kühlregal"
+   },
+   "Butternut-Kürbis": {
+    "a": "Obst & Gemüse"
    },
    "Butterschmalz": {
     "a": "Kühlregal"
    },
+   "Bärlauch": {
+    "a": "Obst & Gemüse"
+   },
+   "Béchamel (Packung)": {
+    "a": "Konserven & Vorrat"
+   },
    "Béchamelsauce": {
     "a": "Kühlregal"
+   },
+   "Bügelwasser": {
+    "a": "Haushalt"
+   },
+   "Calamari": {
+    "a": "Fisch"
    },
    "Camembert": {
     "a": "Kühlregal"
    },
+   "Campari": {
+    "a": "Getränke"
+   },
+   "Cannelloni": {
+    "a": "Konserven & Vorrat"
+   },
+   "Cappuccino-Pulver": {
+    "a": "Getränke"
+   },
    "Cashews": {
     "a": "Konserven & Vorrat"
+   },
+   "Cashews gesalzen": {
+    "a": "Süßes & Snacks"
    },
    "Cayennepfeffer": {
     "a": "Gewürze",
     "v": 1
    },
+   "Cevapcici": {
+    "a": "Fleisch"
+   },
+   "Chai": {
+    "a": "Getränke"
+   },
+   "Champagner": {
+    "a": "Getränke"
+   },
    "Champignons": {
     "a": "Obst & Gemüse",
     "h": 3
+   },
+   "Champignons (Dose)": {
+    "a": "Konserven & Vorrat"
    },
    "Champignons braun": {
     "a": "Obst & Gemüse"
    },
    "Cherrytomaten": {
     "a": "Obst & Gemüse"
+   },
+   "Chiasamen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Chicken Nuggets": {
+    "a": "Tiefkühl"
+   },
+   "Chicken Wings": {
+    "a": "Fleisch"
+   },
+   "Chicorée": {
+    "a": "Obst & Gemüse"
+   },
+   "Chili con Carne (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Chili gemahlen": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Chili-con-Carne-Gewürz": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Chiliflocken": {
     "a": "Gewürze",
@@ -10208,7 +10701,14 @@
    "Chilischoten": {
     "a": "Obst & Gemüse"
    },
+   "Chilischoten getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Chilisoße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Chiliöl": {
     "a": "Konserven & Vorrat"
    },
    "Chinakohl": {
@@ -10218,12 +10718,36 @@
    "Chips": {
     "a": "Süßes & Snacks"
    },
+   "Chlorreiniger": {
+    "a": "Haushalt"
+   },
+   "Chorizo": {
+    "a": "Fleisch"
+   },
+   "Ciabatta": {
+    "a": "Brot & Backwaren"
+   },
+   "Cidre": {
+    "a": "Getränke"
+   },
+   "Cini Minis": {
+    "a": "Konserven & Vorrat"
+   },
    "Clementinen": {
     "a": "Obst & Gemüse"
+   },
+   "Club Mate": {
+    "a": "Getränke"
    },
    "Cocktailsoße": {
     "a": "Konserven & Vorrat",
     "h": 3
+   },
+   "Cognac": {
+    "a": "Getränke"
+   },
+   "Cointreau": {
+    "a": "Getränke"
    },
    "Cola": {
     "a": "Getränke"
@@ -10231,12 +10755,36 @@
    "Cola Zero": {
     "a": "Getränke"
    },
+   "Coleslaw": {
+    "a": "Kühlregal"
+   },
    "Colorwaschmittel": {
     "a": "Haushalt"
+   },
+   "Comté": {
+    "a": "Kühlregal"
+   },
+   "Concealer": {
+    "a": "Drogerie"
+   },
+   "Conchiglie": {
+    "a": "Konserven & Vorrat"
+   },
+   "Cookies": {
+    "a": "Süßes & Snacks"
+   },
+   "Cordon bleu": {
+    "a": "Tiefkühl"
+   },
+   "Corned Beef": {
+    "a": "Konserven & Vorrat"
    },
    "Cornflakes": {
     "a": "Konserven & Vorrat",
     "h": 1
+   },
+   "Cornichons": {
+    "a": "Konserven & Vorrat"
    },
    "Couscous": {
     "a": "Konserven & Vorrat"
@@ -10244,12 +10792,33 @@
    "Cracker": {
     "a": "Süßes & Snacks"
    },
+   "Craft Beer": {
+    "a": "Getränke"
+   },
+   "Cranberrys": {
+    "a": "Obst & Gemüse"
+   },
+   "Cranberrys getrocknet": {
+    "a": "Konserven & Vorrat"
+   },
    "Creme für trockene Haut": {
     "a": "Drogerie",
     "h": 1
    },
+   "Croissant": {
+    "a": "Brot & Backwaren"
+   },
+   "Croissant-Teig": {
+    "a": "Kühlregal"
+   },
    "Croissants": {
     "a": "Brot & Backwaren"
+   },
+   "Croissants (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Crème double": {
+    "a": "Kühlregal"
    },
    "Crème fraîche": {
     "a": "Kühlregal",
@@ -10265,66 +10834,237 @@
      "Becher"
     ]
    },
+   "Crémant": {
+    "a": "Getränke"
+   },
+   "Cup Noodles": {
+    "a": "Konserven & Vorrat"
+   },
    "Curry": {
     "a": "Gewürze",
     "v": 1,
     "h": 1
    },
+   "Curry mild": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Curry scharf": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Curryketchup": {
+    "a": "Konserven & Vorrat"
+   },
    "Currypaste": {
     "a": "Konserven & Vorrat"
    },
+   "Currypaste grün": {
+    "a": "Konserven & Vorrat"
+   },
+   "Currypaste rot": {
+    "a": "Konserven & Vorrat"
+   },
+   "Currywurst": {
+    "a": "Fleisch"
+   },
+   "Damenbinden": {
+    "a": "Drogerie"
+   },
    "Datteln": {
     "a": "Obst & Gemüse"
+   },
+   "Datteln getrocknet": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dattelsirup": {
+    "a": "Konserven & Vorrat"
    },
    "Deo": {
     "a": "Drogerie",
     "h": 2
    },
+   "Deodorant": {
+    "a": "Drogerie"
+   },
+   "Deoroller": {
+    "a": "Drogerie"
+   },
+   "Deospray": {
+    "a": "Drogerie"
+   },
    "Desinfektionsalkohol": {
     "a": "Drogerie",
     "h": 1
    },
+   "Desinfektionsmittel": {
+    "a": "Drogerie"
+   },
+   "Desinfektionsreiniger": {
+    "a": "Haushalt"
+   },
+   "Desserts": {
+    "a": "Süßes & Snacks"
+   },
+   "Dicke Bohnen": {
+    "a": "Obst & Gemüse"
+   },
    "Dijon-Senf": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dijonsenf": {
     "a": "Konserven & Vorrat"
    },
    "Dill": {
     "a": "Obst & Gemüse"
    },
+   "Dill getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Dinkel": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dinkelbrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Dinkelbrötchen": {
+    "a": "Brot & Backwaren"
+   },
    "Dinkelmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Dinkelmehl 630": {
     "a": "Konserven & Vorrat"
    },
    "Dinkelvollkornmehl": {
     "a": "Konserven & Vorrat"
    },
+   "Dominosteine": {
+    "a": "Süßes & Snacks"
+   },
+   "Donuts": {
+    "a": "Brot & Backwaren"
+   },
+   "Doppelkekse": {
+    "a": "Süßes & Snacks"
+   },
+   "Dorade": {
+    "a": "Fisch"
+   },
+   "Dosensuppe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Drachenfrucht": {
+    "a": "Obst & Gemüse"
+   },
    "Duftkerzen": {
     "a": "Haushalt"
    },
+   "Duftstein": {
+    "a": "Haushalt"
+   },
+   "Duftstäbchen": {
+    "a": "Haushalt"
+   },
+   "Dumplings": {
+    "a": "Tiefkühl"
+   },
+   "Dunkles": {
+    "a": "Getränke"
+   },
+   "Duplo": {
+    "a": "Süßes & Snacks"
+   },
+   "Duschcreme": {
+    "a": "Drogerie"
+   },
    "Duschgel": {
+    "a": "Drogerie"
+   },
+   "Duschöl": {
+    "a": "Drogerie"
+   },
+   "Döner-Fleisch": {
+    "a": "Fleisch"
+   },
+   "Dübel": {
+    "a": "Haushalt"
+   },
+   "Dünger": {
+    "a": "Haushalt"
+   },
+   "Eau de Toilette": {
     "a": "Drogerie"
    },
    "Edamame (TK)": {
     "a": "Tiefkühl",
     "h": 1
    },
+   "Edamer": {
+    "a": "Kühlregal"
+   },
+   "Edelstahlreiniger": {
+    "a": "Haushalt"
+   },
    "Eier": {
     "a": "Kühlregal",
     "h": 12
    },
+   "Eier (Bio)": {
+    "a": "Kühlregal"
+   },
+   "Eier (Freiland)": {
+    "a": "Kühlregal"
+   },
    "Eierlikör": {
     "a": "Getränke"
    },
+   "Eiernudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Eiersalat": {
+    "a": "Kühlregal"
+   },
+   "Eimer": {
+    "a": "Haushalt"
+   },
    "Eingelegter Rettich": {
+    "a": "Konserven & Vorrat"
+   },
+   "Einkaufstaschen": {
+    "a": "Haushalt"
+   },
+   "Einmalhandschuhe": {
+    "a": "Haushalt"
+   },
+   "Eintopf (Dose)": {
     "a": "Konserven & Vorrat"
    },
    "Einweg-Waschlappen": {
     "a": "Baby",
     "h": 3
    },
+   "Einwegrasierer": {
+    "a": "Drogerie"
+   },
    "Eis": {
+    "a": "Tiefkühl"
+   },
+   "Eis (Packung)": {
+    "a": "Süßes & Snacks"
+   },
+   "Eis am Stiel": {
     "a": "Tiefkühl"
    },
    "Eisbergsalat": {
     "a": "Obst & Gemüse"
+   },
+   "Eiscreme": {
+    "a": "Tiefkühl"
+   },
+   "Eisen": {
+    "a": "Drogerie"
    },
    "Eiskaffee": {
     "a": "Kühlregal"
@@ -10336,9 +11076,30 @@
    "Eistee": {
     "a": "Getränke"
    },
+   "Eistee Pfirsich": {
+    "a": "Getränke"
+   },
    "Eistee zero": {
     "a": "Getränke",
     "h": 1
+   },
+   "Eistee Zitrone": {
+    "a": "Getränke"
+   },
+   "Eistee-Pulver": {
+    "a": "Getränke"
+   },
+   "Eistorte": {
+    "a": "Tiefkühl"
+   },
+   "Eiswürfel": {
+    "a": "Tiefkühl"
+   },
+   "Eiweißbrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Elektrolyte": {
+    "a": "Drogerie"
    },
    "Emmentaler": {
     "a": "Kühlregal",
@@ -10348,14 +11109,50 @@
     "a": "Drogerie",
     "h": 1
    },
+   "Endivien": {
+    "a": "Obst & Gemüse"
+   },
+   "Energieriegel": {
+    "a": "Süßes & Snacks"
+   },
    "Energydrink": {
     "a": "Getränke"
+   },
+   "Enteiser": {
+    "a": "Haushalt"
+   },
+   "Entenbrust": {
+    "a": "Fleisch"
+   },
+   "Enthaarungscreme": {
+    "a": "Drogerie"
    },
    "Entkalker": {
     "a": "Haushalt"
    },
+   "Entkalker Wasserkocher": {
+    "a": "Haushalt"
+   },
    "Entkalkertabs": {
     "a": "Haushalt"
+   },
+   "Entkalkungstabletten": {
+    "a": "Haushalt"
+   },
+   "Entrecôte": {
+    "a": "Fleisch"
+   },
+   "Enzian": {
+    "a": "Getränke"
+   },
+   "Erbsen & Möhren": {
+    "a": "Tiefkühl"
+   },
+   "Erbsen (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Erbsen (frisch)": {
+    "a": "Obst & Gemüse"
    },
    "Erbsen (TK)": {
     "a": "Tiefkühl"
@@ -10366,15 +11163,36 @@
    "Erdbeeren": {
     "a": "Obst & Gemüse"
    },
+   "Erdbeeren (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Erdbeermarmelade": {
+    "a": "Konserven & Vorrat"
+   },
    "Erdnussbutter": {
     "a": "Konserven & Vorrat"
    },
    "Erdnussflips": {
     "a": "Süßes & Snacks"
    },
+   "Erdnussöl": {
+    "a": "Konserven & Vorrat"
+   },
    "Erdnüsse": {
     "a": "Konserven & Vorrat",
     "h": 2
+   },
+   "Erdnüsse geröstet": {
+    "a": "Konserven & Vorrat"
+   },
+   "Erdnüsse gesalzen": {
+    "a": "Süßes & Snacks"
+   },
+   "Erkältungstee": {
+    "a": "Getränke"
+   },
+   "Erythrit": {
+    "a": "Konserven & Vorrat"
    },
    "Espresso": {
     "a": "Getränke"
@@ -10383,14 +11201,45 @@
     "a": "Konserven & Vorrat",
     "v": 1
    },
+   "Essigessenz": {
+    "a": "Konserven & Vorrat"
+   },
    "Essiggurken": {
     "a": "Konserven & Vorrat"
    },
    "Essigreiniger": {
     "a": "Haushalt"
    },
+   "Estragon": {
+    "a": "Obst & Gemüse"
+   },
+   "Estragon getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Eyeliner": {
+    "a": "Drogerie"
+   },
+   "Fanta": {
+    "a": "Getränke"
+   },
+   "Farbfangtücher": {
+    "a": "Haushalt"
+   },
+   "Farfalle": {
+    "a": "Konserven & Vorrat"
+   },
+   "Febreze": {
+    "a": "Haushalt"
+   },
+   "Federweißer": {
+    "a": "Getränke"
+   },
    "Feigen": {
     "a": "Obst & Gemüse"
+   },
+   "Feigen getrocknet": {
+    "a": "Konserven & Vorrat"
    },
    "Feinwaschmittel": {
     "a": "Haushalt"
@@ -10400,6 +11249,22 @@
    },
    "Fenchel": {
     "a": "Obst & Gemüse"
+   },
+   "Fenchelsamen": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Fencheltee": {
+    "a": "Getränke"
+   },
+   "Fenistil": {
+    "a": "Drogerie"
+   },
+   "Fensterleder": {
+    "a": "Haushalt"
+   },
+   "Ferrero Rocher": {
+    "a": "Süßes & Snacks"
    },
    "Fertiggericht": {
     "a": "Konserven & Vorrat"
@@ -10412,8 +11277,20 @@
     "a": "Konserven & Vorrat",
     "h": 4
    },
+   "Fertigsuppe": {
+    "a": "Konserven & Vorrat"
+   },
    "Feta": {
     "a": "Kühlregal"
+   },
+   "Fettarme Milch": {
+    "a": "Kühlregal"
+   },
+   "Fettuccine": {
+    "a": "Konserven & Vorrat"
+   },
+   "Feuchtes Klopapier": {
+    "a": "Drogerie"
    },
    "Feuchtes Toilettenpapier": {
     "a": "Drogerie"
@@ -10422,16 +11299,60 @@
     "a": "Baby",
     "h": 4
    },
+   "Feuchttücher (Baby)": {
+    "a": "Baby"
+   },
+   "Feuchttücher Nachfüllpack": {
+    "a": "Baby"
+   },
+   "Feuerzangenbowle": {
+    "a": "Getränke"
+   },
    "Feuerzeug": {
     "a": "Haushalt"
    },
+   "Feuerzeug Stabfeuerzeug": {
+    "a": "Haushalt"
+   },
+   "Fieberthermometer": {
+    "a": "Drogerie"
+   },
+   "Fieberzäpfchen": {
+    "a": "Baby"
+   },
+   "Filoteig": {
+    "a": "Kühlregal"
+   },
+   "Filterkaffee": {
+    "a": "Getränke"
+   },
+   "Fischfilet": {
+    "a": "Fisch"
+   },
+   "Fischfutter": {
+    "a": "Haushalt"
+   },
+   "Fischgewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Fischsauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Fischsoße": {
     "a": "Konserven & Vorrat"
    },
    "Fischstäbchen": {
     "a": "Tiefkühl"
    },
+   "Fix-Tüte": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Fladenbrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Flammkuchenboden": {
     "a": "Brot & Backwaren"
    },
    "Flammkuchenteig": {
@@ -10452,6 +11373,12 @@
    "Fleischkäse": {
     "a": "Kühlregal"
    },
+   "Fleischsalat": {
+    "a": "Kühlregal"
+   },
+   "Fleischwurst": {
+    "a": "Fleisch"
+   },
    "Fleur de Sel": {
     "a": "Gewürze",
     "v": 1
@@ -10460,6 +11387,24 @@
     "a": "Drogerie",
     "h": 1
    },
+   "Flüssigwaschmittel": {
+    "a": "Haushalt"
+   },
+   "Focaccia": {
+    "a": "Brot & Backwaren"
+   },
+   "Folgemilch": {
+    "a": "Baby"
+   },
+   "Fond": {
+    "a": "Konserven & Vorrat"
+   },
+   "Fondant": {
+    "a": "Konserven & Vorrat"
+   },
+   "Fondor": {
+    "a": "Konserven & Vorrat"
+   },
    "Fondue-Fleisch": {
     "a": "Fleisch",
     "h": 1
@@ -10467,11 +11412,26 @@
    "Forelle": {
     "a": "Fisch"
    },
+   "Foundation": {
+    "a": "Drogerie"
+   },
+   "Frankfurter": {
+    "a": "Fleisch"
+   },
    "Frikadellen": {
     "a": "Fleisch"
    },
    "Frische Nudeln": {
     "a": "Kühlregal"
+   },
+   "Frische Pasta": {
+    "a": "Kühlregal"
+   },
+   "Frische Ravioli": {
+    "a": "Kühlregal"
+   },
+   "Frischhaltedosen": {
+    "a": "Haushalt"
    },
    "Frischhaltefolie": {
     "a": "Haushalt",
@@ -10486,14 +11446,47 @@
     ],
     "h": 5
    },
+   "Frischkäse light": {
+    "a": "Kühlregal"
+   },
+   "Frischmilch": {
+    "a": "Kühlregal"
+   },
    "Frittieröl": {
     "a": "Konserven & Vorrat"
+   },
+   "Frostschutz": {
+    "a": "Haushalt"
+   },
+   "Frozen Yogurt": {
+    "a": "Tiefkühl"
+   },
+   "Fruchtcocktail": {
+    "a": "Konserven & Vorrat"
+   },
+   "Fruchtgummi": {
+    "a": "Süßes & Snacks"
    },
    "Fruchtjoghurt": {
     "a": "Kühlregal"
    },
+   "Fruchtleder": {
+    "a": "Süßes & Snacks"
+   },
+   "Fruchtmus": {
+    "a": "Baby"
+   },
+   "Fruchtriegel": {
+    "a": "Süßes & Snacks"
+   },
    "Früchtetee": {
     "a": "Getränke"
+   },
+   "Frühkartoffeln": {
+    "a": "Obst & Gemüse"
+   },
+   "Frühlingsrollen (TK)": {
+    "a": "Tiefkühl"
    },
    "Frühlingsrollenteig": {
     "a": "Tiefkühl"
@@ -10508,15 +11501,33 @@
      }
     ]
    },
+   "Frühstücksflocken": {
+    "a": "Konserven & Vorrat"
+   },
    "Fusilli": {
     "a": "Konserven & Vorrat"
+   },
+   "Fusselbürste": {
+    "a": "Haushalt"
    },
    "Fusselrolle": {
     "a": "Haushalt",
     "h": 1
    },
+   "Fußcreme": {
+    "a": "Drogerie"
+   },
    "Galgant": {
     "a": "Obst & Gemüse"
+   },
+   "Gans": {
+    "a": "Fleisch"
+   },
+   "Ganze Ente": {
+    "a": "Fleisch"
+   },
+   "Ganzes Hähnchen": {
+    "a": "Fleisch"
    },
    "Garam Masala": {
     "a": "Gewürze",
@@ -10525,9 +11536,24 @@
    "Garnelen": {
     "a": "Fisch"
    },
+   "Garnelen (TK)": {
+    "a": "Tiefkühl"
+   },
    "Gefrierbeutel": {
     "a": "Haushalt",
     "h": 1
+   },
+   "Gefrierbeutel 1 l": {
+    "a": "Haushalt"
+   },
+   "Gefrierbeutel 3 l": {
+    "a": "Haushalt"
+   },
+   "Gefrierdosen": {
+    "a": "Haushalt"
+   },
+   "Gehackte Tomaten": {
+    "a": "Konserven & Vorrat"
    },
    "Gelatine": {
     "a": "Konserven & Vorrat"
@@ -10536,9 +11562,18 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Gelbe Linsen": {
+    "a": "Konserven & Vorrat"
+   },
    "Gelbe Säcke": {
     "a": "Haushalt",
     "h": 2
+   },
+   "Gelee": {
+    "a": "Konserven & Vorrat"
+   },
+   "Gelierzucker": {
+    "a": "Konserven & Vorrat"
    },
    "Gemahlene Haselnüsse": {
     "a": "Konserven & Vorrat"
@@ -10563,6 +11598,9 @@
    "Gemüse nach Wahl": {
     "a": "Obst & Gemüse"
    },
+   "Gemüsebrei": {
+    "a": "Baby"
+   },
    "Gemüsebrühe": {
     "a": "Konserven & Vorrat",
     "v": 1,
@@ -10570,6 +11608,31 @@
    },
    "Gemüsefond": {
     "a": "Konserven & Vorrat"
+   },
+   "Gemüsegewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Gemüsepfanne": {
+    "a": "Tiefkühl"
+   },
+   "Gemüsesaft": {
+    "a": "Getränke"
+   },
+   "Germknödel": {
+    "a": "Tiefkühl"
+   },
+   "Geruchsentferner": {
+    "a": "Haushalt"
+   },
+   "Geschenkband": {
+    "a": "Haushalt"
+   },
+   "Geschenkpapier": {
+    "a": "Haushalt"
+   },
+   "Geschirrspülmittel": {
+    "a": "Haushalt"
    },
    "Geschirrtücher": {
     "a": "Haushalt"
@@ -10592,6 +11655,18 @@
    "Gesichtscreme": {
     "a": "Drogerie"
    },
+   "Gesichtsmaske": {
+    "a": "Drogerie"
+   },
+   "Gesichtswasser": {
+    "a": "Drogerie"
+   },
+   "Getreidebrei": {
+    "a": "Baby"
+   },
+   "Getrocknete Tomaten": {
+    "a": "Konserven & Vorrat"
+   },
    "Gewürzgurken": {
     "a": "Konserven & Vorrat",
     "h": 1
@@ -10600,7 +11675,19 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Ghee": {
+    "a": "Kühlregal"
+   },
+   "Gießkanne": {
+    "a": "Haushalt"
+   },
    "Gin": {
+    "a": "Getränke"
+   },
+   "Ginger Ale": {
+    "a": "Getränke"
+   },
+   "Ginger Beer": {
     "a": "Getränke"
    },
    "Glasnudeln": {
@@ -10611,30 +11698,94 @@
     "a": "Haushalt",
     "h": 1
    },
+   "Gleitgel": {
+    "a": "Drogerie"
+   },
    "Glutamat": {
     "a": "Gewürze",
     "v": 1
    },
+   "Glutenfreie Nudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Glutenfreies Brot": {
+    "a": "Brot & Backwaren"
+   },
+   "Glückwunschkarte": {
+    "a": "Haushalt"
+   },
+   "Glühbirne": {
+    "a": "Haushalt"
+   },
    "Glühbirnen": {
     "a": "Haushalt"
    },
+   "Glühwein": {
+    "a": "Getränke"
+   },
+   "Glühweingewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Gnocchi": {
+    "a": "Kühlregal"
+   },
+   "Gorgonzola": {
     "a": "Kühlregal"
    },
    "Gouda": {
     "a": "Kühlregal"
    },
+   "Gouda alt": {
+    "a": "Kühlregal"
+   },
+   "Gouda jung": {
+    "a": "Kühlregal"
+   },
+   "Grana Padano": {
+    "a": "Kühlregal"
+   },
    "Granatapfel": {
     "a": "Obst & Gemüse"
+   },
+   "Granola": {
+    "a": "Konserven & Vorrat"
    },
    "Grapefruit": {
     "a": "Obst & Gemüse"
    },
+   "Grappa": {
+    "a": "Getränke"
+   },
+   "Graubrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Graupen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Graved Lachs": {
+    "a": "Fisch"
+   },
+   "Grenadine": {
+    "a": "Getränke"
+   },
    "Griechischer Joghurt": {
     "a": "Kühlregal"
    },
+   "Grieß": {
+    "a": "Konserven & Vorrat"
+   },
+   "Grießbrei": {
+    "a": "Süßes & Snacks"
+   },
    "Grießpudding": {
     "a": "Kühlregal"
+   },
+   "Grillanzünder": {
+    "a": "Haushalt"
+   },
+   "Grillbriketts": {
+    "a": "Haushalt"
    },
    "Grillfleisch": {
     "a": "Fleisch",
@@ -10647,15 +11798,39 @@
    "Grillkohle": {
     "a": "Haushalt"
    },
+   "Grillkäse": {
+    "a": "Kühlregal"
+   },
+   "Grillreiniger": {
+    "a": "Haushalt"
+   },
+   "Grillwürstchen": {
+    "a": "Fleisch"
+   },
+   "Grissini": {
+    "a": "Brot & Backwaren"
+   },
    "Grobes Salz": {
     "a": "Konserven & Vorrat",
     "h": 1
+   },
+   "Gruyère": {
+    "a": "Kühlregal"
    },
    "Grüner Pfeffer": {
     "a": "Konserven & Vorrat"
    },
    "Grüner Tee": {
     "a": "Getränke"
+   },
+   "Grünkern": {
+    "a": "Konserven & Vorrat"
+   },
+   "Grünkohl": {
+    "a": "Obst & Gemüse"
+   },
+   "Guacamole": {
+    "a": "Kühlregal"
    },
    "Gulasch": {
     "a": "Fleisch",
@@ -10664,6 +11839,9 @@
    "Gummibärchen": {
     "a": "Süßes & Snacks"
    },
+   "Gummihandschuhe": {
+    "a": "Haushalt"
+   },
    "Gurken": {
     "a": "Obst & Gemüse",
     "h": 2
@@ -10671,13 +11849,38 @@
    "Gurken (Glas)": {
     "a": "Konserven & Vorrat"
    },
+   "Gurken (klein)": {
+    "a": "Obst & Gemüse"
+   },
+   "Gyoza": {
+    "a": "Tiefkühl"
+   },
+   "Gyros": {
+    "a": "Fleisch"
+   },
    "Gyros-Gewürz": {
     "a": "Gewürze",
     "v": 1
    },
+   "Gyrosgewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Götterspeise": {
+    "a": "Konserven & Vorrat"
+   },
+   "H-Milch": {
+    "a": "Kühlregal"
+   },
    "H-Sahne": {
     "a": "Konserven & Vorrat",
     "h": 1
+   },
+   "Haarbürste": {
+    "a": "Drogerie"
+   },
+   "Haarfarbe": {
+    "a": "Drogerie"
    },
    "Haargel": {
     "a": "Drogerie"
@@ -10685,18 +11888,54 @@
    "Haargummis": {
     "a": "Drogerie"
    },
+   "Haarkur": {
+    "a": "Drogerie"
+   },
+   "Haarmaske": {
+    "a": "Drogerie"
+   },
+   "Haarschaum": {
+    "a": "Drogerie"
+   },
+   "Haarspangen": {
+    "a": "Drogerie"
+   },
    "Haarspray": {
     "a": "Drogerie"
    },
+   "Haarwachs": {
+    "a": "Drogerie"
+   },
+   "Haaröl": {
+    "a": "Drogerie"
+   },
+   "Hackbällchen": {
+    "a": "Fleisch"
+   },
    "Hackfleisch": {
     "a": "Fleisch"
+   },
+   "Haferdrink": {
+    "a": "Kühlregal"
    },
    "Haferflocken": {
     "a": "Konserven & Vorrat",
     "h": 5
    },
+   "Haferflocken kernig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Haferflocken zart": {
+    "a": "Konserven & Vorrat"
+   },
    "Hafermilch": {
     "a": "Kühlregal"
+   },
+   "Hagebuttentee": {
+    "a": "Getränke"
+   },
+   "Hagelzucker": {
+    "a": "Konserven & Vorrat"
    },
    "Halloumi": {
     "a": "Kühlregal"
@@ -10708,6 +11947,12 @@
    "Handcreme": {
     "a": "Drogerie"
    },
+   "Handdesinfektion": {
+    "a": "Drogerie"
+   },
+   "Handfeger": {
+    "a": "Haushalt"
+   },
    "Handschuhe": {
     "a": "Haushalt"
    },
@@ -10715,9 +11960,30 @@
     "a": "Drogerie",
     "h": 1
    },
+   "Handspülmittel": {
+    "a": "Haushalt"
+   },
+   "Hanuta": {
+    "a": "Süßes & Snacks"
+   },
+   "Haribo": {
+    "a": "Süßes & Snacks"
+   },
+   "Harissa": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hartweizengrieß": {
+    "a": "Konserven & Vorrat"
+   },
    "Haselnüsse": {
     "a": "Konserven & Vorrat",
     "h": 1
+   },
+   "Haselnüsse gemahlen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hautcreme": {
+    "a": "Drogerie"
    },
    "Hefe": {
     "a": "Kühlregal",
@@ -10728,25 +11994,111 @@
     ],
     "h": 3
    },
+   "Hefe (frisch)": {
+    "a": "Kühlregal"
+   },
    "Hefe (trocken)": {
     "a": "Konserven & Vorrat"
    },
+   "Hefeflocken": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Hefeteig": {
+    "a": "Kühlregal"
+   },
+   "Hefeweizen": {
+    "a": "Getränke"
+   },
+   "Hefezopf": {
+    "a": "Brot & Backwaren"
+   },
    "Heidelbeeren": {
+    "a": "Obst & Gemüse"
+   },
+   "Heidelbeeren (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Heilbutt": {
+    "a": "Fisch"
+   },
+   "Helles": {
+    "a": "Getränke"
+   },
+   "Hering": {
+    "a": "Fisch"
+   },
+   "Heringssalat": {
+    "a": "Kühlregal"
+   },
+   "Heu": {
+    "a": "Haushalt"
+   },
+   "Himalayasalz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Himbeeren": {
     "a": "Obst & Gemüse"
    },
    "Himbeeren (TK)": {
     "a": "Tiefkühl"
    },
+   "Himbeersirup": {
+    "a": "Getränke"
+   },
+   "Hirschgulasch": {
+    "a": "Fleisch"
+   },
+   "Hirschhornsalz": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hirse": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hirsekringel": {
+    "a": "Baby"
+   },
+   "Hoisin-Soße": {
+    "a": "Konserven & Vorrat"
+   },
    "Hokkaido-Kürbis": {
     "a": "Obst & Gemüse",
     "h": 1
+   },
+   "Hollandaise (Packung)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Holundersirup": {
+    "a": "Getränke"
+   },
+   "Holzkohle": {
+    "a": "Haushalt"
+   },
+   "Holzpflege": {
+    "a": "Haushalt"
    },
    "Honig": {
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Honig cremig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Honig flüssig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Honigmelone": {
+    "a": "Obst & Gemüse"
+   },
+   "Hornhautfeile": {
+    "a": "Drogerie"
+   },
    "Hot-Dog-Brötchen": {
     "a": "Brot & Backwaren"
+   },
+   "Hugo": {
+    "a": "Getränke"
    },
    "Hummus": {
     "a": "Kühlregal"
@@ -10754,9 +12106,42 @@
    "Hundefutter": {
     "a": "Haushalt"
    },
+   "Hundefutter nass": {
+    "a": "Haushalt"
+   },
+   "Hundefutter trocken": {
+    "a": "Haushalt"
+   },
+   "Hundeleckerli": {
+    "a": "Haushalt"
+   },
+   "Hustenbonbons": {
+    "a": "Süßes & Snacks"
+   },
+   "Hustensaft": {
+    "a": "Drogerie"
+   },
+   "Hygienespray": {
+    "a": "Haushalt"
+   },
+   "Hygienespüler": {
+    "a": "Haushalt"
+   },
+   "Hähnchen": {
+    "a": "Fleisch"
+   },
+   "Hähnchen-Nuggets": {
+    "a": "Tiefkühl"
+   },
    "Hähnchenbrust": {
     "a": "Fleisch",
     "h": 1
+   },
+   "Hähnchenbrustfilet": {
+    "a": "Fleisch"
+   },
+   "Hähnchenflügel": {
+    "a": "Fleisch"
    },
    "Hähnchengeschnetzeltes": {
     "a": "Fleisch",
@@ -10766,13 +12151,22 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Hähnchenkeulen": {
+    "a": "Fleisch"
+   },
    "Hähnchenschenkel": {
     "a": "Fleisch"
    },
    "Hähnchenschlegel": {
     "a": "Fleisch"
    },
+   "Hüftsteak": {
+    "a": "Fleisch"
+   },
    "Hühnerbrühe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Hühnerbrühe (Pulver)": {
     "a": "Konserven & Vorrat"
    },
    "Hühnersuppe (Dose)": {
@@ -10783,9 +12177,19 @@
     "a": "Kühlregal",
     "h": 1
    },
+   "Ibuprofen": {
+    "a": "Drogerie"
+   },
+   "Imprägnierspray": {
+    "a": "Haushalt"
+   },
    "Ingwer": {
     "a": "Obst & Gemüse",
     "h": 4
+   },
+   "Ingwer gemahlen": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Ingwerpaste": {
     "a": "Konserven & Vorrat",
@@ -10795,15 +12199,48 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Ingwertee": {
+    "a": "Getränke"
+   },
+   "Inkontinenzeinlagen": {
+    "a": "Drogerie"
+   },
+   "Insektenfalle": {
+    "a": "Haushalt"
+   },
    "Insektenspray": {
     "a": "Haushalt"
+   },
+   "Instant-Brühe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Instant-Kaffee": {
+    "a": "Getränke"
+   },
+   "Instant-Nudeln": {
+    "a": "Konserven & Vorrat"
    },
    "Instantnudeln": {
     "a": "Konserven & Vorrat"
    },
+   "Interdentalbürsten": {
+    "a": "Drogerie"
+   },
    "Italienische Kräuter": {
     "a": "Gewürze",
     "v": 1
+   },
+   "Jakobsmuscheln": {
+    "a": "Fisch"
+   },
+   "Jalapeños": {
+    "a": "Obst & Gemüse"
+   },
+   "Jalapeños (Glas)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Jasminreis": {
+    "a": "Konserven & Vorrat"
    },
    "Jodsalz": {
     "a": "Gewürze",
@@ -10824,8 +12261,29 @@
     ],
     "h": 6
    },
+   "Joghurt 1,5 %": {
+    "a": "Kühlregal"
+   },
+   "Joghurt 3,5 %": {
+    "a": "Kühlregal"
+   },
+   "Joghurt griechisch": {
+    "a": "Kühlregal"
+   },
    "Joghurt natur": {
     "a": "Kühlregal"
+   },
+   "Johannisbeeren": {
+    "a": "Obst & Gemüse"
+   },
+   "Johannisbeersaft": {
+    "a": "Getränke"
+   },
+   "Jägermeister": {
+    "a": "Getränke"
+   },
+   "Kabelbinder": {
+    "a": "Haushalt"
    },
    "Kabeljau": {
     "a": "Fisch"
@@ -10839,23 +12297,71 @@
    "Kaffeefilter": {
     "a": "Haushalt"
    },
+   "Kaffeefilter Größe 4": {
+    "a": "Haushalt"
+   },
    "Kaffeekapseln": {
     "a": "Getränke"
    },
    "Kaffeepads": {
     "a": "Getränke"
    },
+   "Kaffeepulver": {
+    "a": "Getränke"
+   },
+   "Kaffeesahne": {
+    "a": "Getränke"
+   },
+   "Kaffeeweißer": {
+    "a": "Getränke"
+   },
    "Kaffirlimettenblätter": {
     "a": "Obst & Gemüse"
+   },
+   "Kahlúa": {
+    "a": "Getränke"
+   },
+   "Kaiserbrötchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Kaisergemüse": {
+    "a": "Tiefkühl"
+   },
+   "Kaiserschmarrn (TK)": {
+    "a": "Tiefkühl"
    },
    "Kakao": {
     "a": "Getränke"
    },
+   "Kakaomilch": {
+    "a": "Kühlregal"
+   },
    "Kakaopulver": {
     "a": "Konserven & Vorrat"
    },
+   "Kaki": {
+    "a": "Obst & Gemüse"
+   },
+   "Kalbfleisch": {
+    "a": "Fleisch"
+   },
    "Kalbsfond": {
     "a": "Konserven & Vorrat"
+   },
+   "Kalbsschnitzel": {
+    "a": "Fleisch"
+   },
+   "Kalkreiniger": {
+    "a": "Haushalt"
+   },
+   "Kamillentee": {
+    "a": "Getränke"
+   },
+   "Kaminanzünder": {
+    "a": "Haushalt"
+   },
+   "Kamm": {
+    "a": "Drogerie"
    },
    "Kapern": {
     "a": "Konserven & Vorrat"
@@ -10874,9 +12380,18 @@
     ],
     "h": 1
    },
+   "Karottensaft": {
+    "a": "Getränke"
+   },
+   "Karpfen": {
+    "a": "Fisch"
+   },
    "Kartoffelbrötchen": {
     "a": "Brot & Backwaren",
     "h": 1
+   },
+   "Kartoffelknödel (Packung)": {
+    "a": "Konserven & Vorrat"
    },
    "Kartoffeln": {
     "a": "Obst & Gemüse",
@@ -10888,13 +12403,40 @@
     ],
     "h": 5
    },
+   "Kartoffeln festkochend": {
+    "a": "Obst & Gemüse"
+   },
+   "Kartoffeln mehligkochend": {
+    "a": "Obst & Gemüse"
+   },
+   "Kartoffelpuffer": {
+    "a": "Tiefkühl"
+   },
+   "Kartoffelpüree (Pulver)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kartoffelsalat": {
+    "a": "Kühlregal"
+   },
    "Kartoffelstärke": {
     "a": "Konserven & Vorrat"
+   },
+   "Kartoffelteig": {
+    "a": "Kühlregal"
    },
    "Kassler": {
     "a": "Fleisch"
    },
    "Katzenfutter": {
+    "a": "Haushalt"
+   },
+   "Katzenfutter nass": {
+    "a": "Haushalt"
+   },
+   "Katzenfutter trocken": {
+    "a": "Haushalt"
+   },
+   "Katzenleckerli": {
     "a": "Haushalt"
    },
    "Katzenstreu": {
@@ -10903,14 +12445,32 @@
    "Kaugummi": {
     "a": "Süßes & Snacks"
    },
+   "Kaugummi zuckerfrei": {
+    "a": "Drogerie"
+   },
+   "Kaviar": {
+    "a": "Fisch"
+   },
    "Kefir": {
     "a": "Kühlregal"
+   },
+   "Kehrschaufel": {
+    "a": "Haushalt"
    },
    "Kekse": {
     "a": "Süßes & Snacks"
    },
+   "Kerbel": {
+    "a": "Obst & Gemüse"
+   },
    "Kerzen": {
     "a": "Haushalt"
+   },
+   "Kerzen weiß": {
+    "a": "Haushalt"
+   },
+   "Kesselchips": {
+    "a": "Süßes & Snacks"
    },
    "Ketchup": {
     "a": "Konserven & Vorrat",
@@ -10919,8 +12479,38 @@
    "Kichererbsen": {
     "a": "Konserven & Vorrat"
    },
+   "Kichererbsen (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kichererbsenmehl": {
+    "a": "Konserven & Vorrat"
+   },
    "Kidneybohnen": {
     "a": "Konserven & Vorrat"
+   },
+   "Kidneybohnen (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kinder Bueno": {
+    "a": "Süßes & Snacks"
+   },
+   "Kinder Riegel": {
+    "a": "Süßes & Snacks"
+   },
+   "Kindergeschirr": {
+    "a": "Baby"
+   },
+   "Kinderjoghurt": {
+    "a": "Kühlregal"
+   },
+   "Kindermilch": {
+    "a": "Baby"
+   },
+   "Kinderpflaster": {
+    "a": "Baby"
+   },
+   "Kinderschokolade": {
+    "a": "Süßes & Snacks"
    },
    "Kindersnack": {
     "a": "Baby",
@@ -10930,14 +12520,29 @@
     "a": "Baby",
     "h": 1
    },
+   "Kinderzahnbürste": {
+    "a": "Baby"
+   },
+   "Kinderzahnpasta": {
+    "a": "Baby"
+   },
    "Kirschen": {
     "a": "Obst & Gemüse"
+   },
+   "Kirschmarmelade": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kirschsaft": {
+    "a": "Getränke"
    },
    "Kirschtomaten (Dose)": {
     "a": "Konserven & Vorrat"
    },
    "Kirschwasser": {
     "a": "Getränke"
+   },
+   "KitKat": {
+    "a": "Süßes & Snacks"
    },
    "Kiwis": {
     "a": "Obst & Gemüse"
@@ -10953,6 +12558,12 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Kleiderbügel": {
+    "a": "Haushalt"
+   },
+   "Kleintierstreu": {
+    "a": "Haushalt"
+   },
    "Klobürste": {
     "a": "Haushalt",
     "h": 1
@@ -10960,6 +12571,18 @@
    "Klopapier": {
     "a": "Drogerie",
     "h": 9
+   },
+   "Klosteine": {
+    "a": "Haushalt"
+   },
+   "Kloßteig": {
+    "a": "Kühlregal"
+   },
+   "Knabberzeug": {
+    "a": "Süßes & Snacks"
+   },
+   "Knete": {
+    "a": "Baby"
    },
    "Knoblauch": {
     "a": "Obst & Gemüse",
@@ -10976,9 +12599,22 @@
     ],
     "h": 3
    },
+   "Knoblauch (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Knoblauchbutter": {
+    "a": "Kühlregal"
+   },
+   "Knoblauchgranulat": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Knoblauchpulver": {
     "a": "Gewürze",
     "v": 1
+   },
+   "Knoblauchsoße": {
+    "a": "Konserven & Vorrat"
    },
    "Knoblauchöl": {
     "a": "Konserven & Vorrat",
@@ -10987,14 +12623,53 @@
    "Knollensellerie": {
     "a": "Obst & Gemüse"
    },
+   "Knopfzellen": {
+    "a": "Haushalt"
+   },
+   "Knoppers": {
+    "a": "Süßes & Snacks"
+   },
+   "Knuspermüsli": {
+    "a": "Konserven & Vorrat"
+   },
    "Knäckebrot": {
     "a": "Brot & Backwaren"
+   },
+   "Knödel": {
+    "a": "Kühlregal"
+   },
+   "Kochbeutelreis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kochsahne": {
+    "a": "Kühlregal"
+   },
+   "Kochsalzlösung": {
+    "a": "Baby"
    },
    "Kochschinken": {
     "a": "Kühlregal"
    },
+   "Kohletabletten": {
+    "a": "Drogerie"
+   },
    "Kohlrabi": {
     "a": "Obst & Gemüse"
+   },
+   "Kokosblütenzucker": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kokoscreme": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kokosdrink": {
+    "a": "Kühlregal"
+   },
+   "Kokosflocken": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kokosmehl": {
+    "a": "Konserven & Vorrat"
    },
    "Kokosmilch": {
     "a": "Konserven & Vorrat",
@@ -11011,6 +12686,12 @@
     ],
     "h": 1
    },
+   "Kokosmilch light": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kokosnuss": {
+    "a": "Obst & Gemüse"
+   },
    "Kokosnussmark": {
     "a": "Konserven & Vorrat"
    },
@@ -11024,10 +12705,19 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Kombucha": {
+    "a": "Getränke"
+   },
    "Kondensmilch": {
     "a": "Konserven & Vorrat"
    },
    "Kondome": {
+    "a": "Drogerie"
+   },
+   "Konfitüre": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kontaktlinsen": {
     "a": "Drogerie"
    },
    "Kontaktlinsenmittel": {
@@ -11041,6 +12731,28 @@
    },
    "Koriander": {
     "a": "Obst & Gemüse"
+   },
+   "Koriandersamen": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Kosmetiktücher": {
+    "a": "Drogerie"
+   },
+   "Kotbeutel": {
+    "a": "Haushalt"
+   },
+   "Krabben": {
+    "a": "Fisch"
+   },
+   "Krakauer": {
+    "a": "Fleisch"
+   },
+   "Krapfen": {
+    "a": "Brot & Backwaren"
+   },
+   "Krautsalat": {
+    "a": "Kühlregal"
    },
    "Kresse": {
     "a": "Obst & Gemüse"
@@ -11063,6 +12775,21 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Kräuter-Dip": {
+    "a": "Kühlregal"
+   },
+   "Kräuterbutter": {
+    "a": "Kühlregal"
+   },
+   "Kräuteressig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kräuterfrischkäse": {
+    "a": "Kühlregal"
+   },
+   "Kräuterlikör": {
+    "a": "Getränke"
+   },
    "Kräuterquark": {
     "a": "Kühlregal"
    },
@@ -11070,11 +12797,23 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Kräuterseitlinge": {
+    "a": "Obst & Gemüse"
+   },
+   "Kräutertee": {
+    "a": "Getränke"
+   },
    "Kuchen": {
     "a": "Brot & Backwaren"
    },
+   "Kuchenbackmischung": {
+    "a": "Konserven & Vorrat"
+   },
    "Kuchenglasur": {
     "a": "Konserven & Vorrat"
+   },
+   "Kugelschreiber": {
+    "a": "Haushalt"
    },
    "Kulen": {
     "a": "Fleisch",
@@ -11084,9 +12823,18 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Kurkuma (frisch)": {
+    "a": "Obst & Gemüse"
+   },
    "Kuvertüre": {
     "a": "Konserven & Vorrat",
     "h": 1
+   },
+   "Kuvertüre Vollmilch": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kuvertüre Zartbitter": {
+    "a": "Konserven & Vorrat"
    },
    "Käse": {
     "a": "Kühlregal",
@@ -11095,36 +12843,139 @@
    "Käseaufschnitt": {
     "a": "Kühlregal"
    },
+   "Käsecracker": {
+    "a": "Süßes & Snacks"
+   },
+   "Käsekuchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Käsespätzle": {
+    "a": "Kühlregal"
+   },
+   "Körnerbrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Körnerbrötchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Körperöl": {
+    "a": "Drogerie"
+   },
    "Küchengarn": {
     "a": "Haushalt"
    },
    "Küchenrolle": {
     "a": "Haushalt"
    },
+   "Kühlpad": {
+    "a": "Drogerie"
+   },
+   "Kühlregal-Pizza": {
+    "a": "Kühlregal"
+   },
+   "Kümmel": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Kürbis": {
+    "a": "Obst & Gemüse"
+   },
+   "Kürbiskerne": {
+    "a": "Konserven & Vorrat"
+   },
+   "Kürbiskernöl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Labello": {
+    "a": "Drogerie"
+   },
    "Lachs": {
+    "a": "Fisch"
+   },
+   "Lachs (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Lachs (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Lachsfilet": {
+    "a": "Fisch"
+   },
+   "Lachsforelle": {
     "a": "Fisch"
    },
    "Lachsschinken": {
     "a": "Kühlregal"
    },
+   "Ladekabel": {
+    "a": "Haushalt"
+   },
+   "Lakritz": {
+    "a": "Süßes & Snacks"
+   },
    "Laktosefreie Milch": {
     "a": "Kühlregal"
+   },
+   "Laminatreiniger": {
+    "a": "Haushalt"
+   },
+   "Lammfilet": {
+    "a": "Fleisch"
+   },
+   "Lammhack": {
+    "a": "Fleisch"
+   },
+   "Lammkeule": {
+    "a": "Fleisch"
    },
    "Lammkoteletts": {
     "a": "Fleisch"
    },
+   "Langkornreis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Lardo": {
+    "a": "Fleisch"
+   },
+   "Lasagne (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Lasagneblätter": {
+    "a": "Konserven & Vorrat"
+   },
    "Lasagneplatten": {
     "a": "Konserven & Vorrat"
    },
+   "Lassi": {
+    "a": "Kühlregal"
+   },
    "Lauch": {
+    "a": "Obst & Gemüse"
+   },
+   "Lauchzwiebeln": {
     "a": "Obst & Gemüse"
    },
    "Laugenbrezeln": {
     "a": "Brot & Backwaren"
    },
+   "Laugenbrötchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Laugenstangen": {
+    "a": "Brot & Backwaren"
+   },
    "Laugenstangen (TK)": {
     "a": "Tiefkühl",
     "h": 2
+   },
+   "Lebensmittelfarbe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Leber": {
+    "a": "Fleisch"
+   },
+   "Leberknödel": {
+    "a": "Fleisch"
    },
    "Leberkäse": {
     "a": "Fleisch"
@@ -11134,6 +12985,43 @@
    },
    "Lebkuchen": {
     "a": "Süßes & Snacks"
+   },
+   "Lebkuchengewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "LED-Lampe": {
+    "a": "Haushalt"
+   },
+   "Leerdammer": {
+    "a": "Kühlregal"
+   },
+   "Leibniz": {
+    "a": "Süßes & Snacks"
+   },
+   "Leinsamen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Leinöl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Leitungswasser-Filter": {
+    "a": "Getränke"
+   },
+   "Lesebrille": {
+    "a": "Drogerie"
+   },
+   "Lidschatten": {
+    "a": "Drogerie"
+   },
+   "Liebstöckel": {
+    "a": "Obst & Gemüse"
+   },
+   "Likör 43": {
+    "a": "Getränke"
+   },
+   "Lillet": {
+    "a": "Getränke"
    },
    "Limetten": {
     "a": "Obst & Gemüse",
@@ -11145,8 +13033,20 @@
     ],
     "h": 1
    },
+   "Limettensaft (Flasche)": {
+    "a": "Konserven & Vorrat"
+   },
    "Limonade": {
     "a": "Getränke"
+   },
+   "Limoncello": {
+    "a": "Getränke"
+   },
+   "Lindt": {
+    "a": "Süßes & Snacks"
+   },
+   "Linguine": {
+    "a": "Konserven & Vorrat"
    },
    "Linsen": {
     "a": "Konserven & Vorrat",
@@ -11155,9 +13055,25 @@
    "Linsen (Dose)": {
     "a": "Konserven & Vorrat"
    },
+   "Linsen (getrocknet)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Lipgloss": {
+    "a": "Drogerie"
+   },
    "Lippenpflege": {
     "a": "Drogerie",
     "h": 1
+   },
+   "Lippenstift": {
+    "a": "Drogerie"
+   },
+   "Litschis": {
+    "a": "Obst & Gemüse"
+   },
+   "Lorbeer": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Lorbeerblätter": {
     "a": "Gewürze",
@@ -11166,13 +13082,43 @@
    "Lufterfrischer": {
     "a": "Haushalt"
    },
+   "Lutscher": {
+    "a": "Süßes & Snacks"
+   },
+   "Lutschtabletten": {
+    "a": "Drogerie"
+   },
+   "Lyoner": {
+    "a": "Fleisch"
+   },
+   "Lätzchen": {
+    "a": "Baby"
+   },
+   "Löffelbiskuits": {
+    "a": "Süßes & Snacks"
+   },
+   "Maasdamer": {
+    "a": "Kühlregal"
+   },
    "Macadamianüsse": {
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Maccheroni": {
+    "a": "Konserven & Vorrat"
+   },
    "Magerquark": {
     "a": "Kühlregal",
     "h": 1
+   },
+   "Maggi Würze": {
+    "a": "Konserven & Vorrat"
+   },
+   "Magnesium": {
+    "a": "Drogerie"
+   },
+   "Magnum": {
+    "a": "Tiefkühl"
    },
    "Mais": {
     "a": "Konserven & Vorrat",
@@ -11184,15 +13130,57 @@
    "Mais (frisch)": {
     "a": "Obst & Gemüse"
    },
+   "Mais-Kolben": {
+    "a": "Obst & Gemüse"
+   },
+   "Maismehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Maiswaffeln": {
+    "a": "Süßes & Snacks"
+   },
+   "Maiswaffeln (Baby)": {
+    "a": "Baby"
+   },
    "Majoran": {
     "a": "Gewürze",
     "v": 1
    },
+   "Make-up": {
+    "a": "Drogerie"
+   },
    "Make-up-Entferner": {
     "a": "Drogerie"
    },
+   "Makkaroni": {
+    "a": "Konserven & Vorrat"
+   },
+   "Makrele": {
+    "a": "Fisch"
+   },
+   "Makrele (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Malbuch": {
+    "a": "Baby"
+   },
+   "Malibu": {
+    "a": "Getränke"
+   },
+   "Malzbier": {
+    "a": "Getränke"
+   },
    "Mandarinen": {
     "a": "Obst & Gemüse"
+   },
+   "Mandarinen (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Mandeldrink": {
+    "a": "Kühlregal"
+   },
+   "Mandelmehl": {
+    "a": "Konserven & Vorrat"
    },
    "Mandelmilch": {
     "a": "Kühlregal"
@@ -11200,8 +13188,29 @@
    "Mandeln": {
     "a": "Konserven & Vorrat"
    },
+   "Mandeln gehobelt": {
+    "a": "Konserven & Vorrat"
+   },
+   "Mandelstifte": {
+    "a": "Konserven & Vorrat"
+   },
    "Mango": {
     "a": "Obst & Gemüse"
+   },
+   "Mango (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Mangold": {
+    "a": "Obst & Gemüse"
+   },
+   "Manner Waffeln": {
+    "a": "Süßes & Snacks"
+   },
+   "Maracuja": {
+    "a": "Obst & Gemüse"
+   },
+   "Maracujasaft": {
+    "a": "Getränke"
    },
    "Margarine": {
     "a": "Kühlregal",
@@ -11214,11 +13223,41 @@
    "Marillenmarmelade": {
     "a": "Konserven & Vorrat"
    },
+   "Marillenschnaps": {
+    "a": "Getränke"
+   },
+   "Markknochen": {
+    "a": "Fleisch"
+   },
    "Marmelade": {
     "a": "Konserven & Vorrat"
    },
+   "Marmorkuchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Mars": {
+    "a": "Süßes & Snacks"
+   },
+   "Marshmallows": {
+    "a": "Süßes & Snacks"
+   },
+   "Martini": {
+    "a": "Getränke"
+   },
+   "Marzipan": {
+    "a": "Konserven & Vorrat"
+   },
+   "Mascara": {
+    "a": "Drogerie"
+   },
    "Mascarpone": {
     "a": "Kühlregal"
+   },
+   "Maschinenpfleger": {
+    "a": "Haushalt"
+   },
+   "Matcha": {
+    "a": "Getränke"
    },
    "Matjes": {
     "a": "Fisch"
@@ -11227,12 +13266,21 @@
     "a": "Kühlregal",
     "h": 1
    },
+   "Mausefalle": {
+    "a": "Haushalt"
+   },
    "Mayonnaise": {
     "a": "Konserven & Vorrat",
     "h": 7
    },
+   "Medium Wasser": {
+    "a": "Getränke"
+   },
    "Meerrettich": {
     "a": "Kühlregal"
+   },
+   "Meerrettich (frisch)": {
+    "a": "Obst & Gemüse"
    },
    "Meersalz": {
     "a": "Gewürze",
@@ -11252,11 +13300,50 @@
     ],
     "h": 4
    },
+   "Mehrfachsteckdose": {
+    "a": "Haushalt"
+   },
+   "Melkfett": {
+    "a": "Drogerie"
+   },
    "Melone": {
     "a": "Obst & Gemüse"
    },
+   "Menstruationstasse": {
+    "a": "Drogerie"
+   },
+   "Mentos": {
+    "a": "Süßes & Snacks"
+   },
+   "Merci": {
+    "a": "Süßes & Snacks"
+   },
+   "Merguez": {
+    "a": "Fleisch"
+   },
+   "Mettwurst": {
+    "a": "Fleisch"
+   },
+   "Mezcal": {
+    "a": "Getränke"
+   },
+   "Mezzo Mix": {
+    "a": "Getränke"
+   },
+   "Microgreens": {
+    "a": "Obst & Gemüse"
+   },
+   "Mie-Nudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Miesmuscheln": {
+    "a": "Fisch"
+   },
    "Mikrofasertücher": {
     "a": "Haushalt"
+   },
+   "Mikrowellenpopcorn": {
+    "a": "Süßes & Snacks"
    },
    "Milch": {
     "a": "Kühlregal",
@@ -11273,6 +13360,12 @@
     ],
     "h": 18
    },
+   "Milchbrei": {
+    "a": "Baby"
+   },
+   "Milchbrötchen": {
+    "a": "Brot & Backwaren"
+   },
    "Milchkaffee": {
     "a": "Getränke"
    },
@@ -11286,21 +13379,72 @@
    "Milchreis (trocken)": {
     "a": "Konserven & Vorrat"
    },
+   "Milchschnitte": {
+    "a": "Süßes & Snacks"
+   },
+   "Milka": {
+    "a": "Süßes & Snacks"
+   },
    "Mineralwasser": {
     "a": "Getränke"
    },
+   "Mini-Mozzarella": {
+    "a": "Kühlregal"
+   },
    "Minze": {
+    "a": "Obst & Gemüse"
+   },
+   "Mirabellen": {
     "a": "Obst & Gemüse"
    },
    "Mischbrot": {
     "a": "Brot & Backwaren"
    },
+   "Mischgemüse (TK)": {
+    "a": "Tiefkühl"
+   },
    "Misopaste": {
     "a": "Konserven & Vorrat"
+   },
+   "Mizellenwasser": {
+    "a": "Drogerie"
+   },
+   "Mon Chéri": {
+    "a": "Süßes & Snacks"
+   },
+   "Mopp-Bezug": {
+    "a": "Haushalt"
+   },
+   "Mortadella": {
+    "a": "Fleisch"
+   },
+   "Most": {
+    "a": "Getränke"
+   },
+   "Mottenschutz": {
+    "a": "Haushalt"
+   },
+   "Mousse au Chocolat": {
+    "a": "Süßes & Snacks"
    },
    "Mozzarella": {
     "a": "Kühlregal",
     "h": 2
+   },
+   "Mozzarella light": {
+    "a": "Kühlregal"
+   },
+   "Muffinförmchen": {
+    "a": "Haushalt"
+   },
+   "Muffins": {
+    "a": "Brot & Backwaren"
+   },
+   "Mullbinden": {
+    "a": "Drogerie"
+   },
+   "Multivitamin": {
+    "a": "Drogerie"
    },
    "Multivitaminsaft": {
     "a": "Getränke"
@@ -11309,18 +13453,46 @@
     "a": "Drogerie",
     "h": 1
    },
+   "Muscheln": {
+    "a": "Fisch"
+   },
    "Muskat": {
     "a": "Gewürze",
     "v": 1,
     "h": 3
    },
+   "Muskatblüte": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Muskatnuss": {
     "a": "Gewürze",
     "v": 1
    },
+   "Möbelpolitur": {
+    "a": "Haushalt"
+   },
+   "Mückenspray": {
+    "a": "Drogerie"
+   },
    "Müllbeutel": {
     "a": "Haushalt",
     "h": 8
+   },
+   "Müllbeutel 120 l": {
+    "a": "Haushalt"
+   },
+   "Müllbeutel 35 l": {
+    "a": "Haushalt"
+   },
+   "Müllbeutel 60 l": {
+    "a": "Haushalt"
+   },
+   "Müllsäcke": {
+    "a": "Haushalt"
+   },
+   "Mürbeteig": {
+    "a": "Kühlregal"
    },
    "Müsli": {
     "a": "Konserven & Vorrat",
@@ -11328,6 +13500,24 @@
    },
    "Müsliriegel": {
     "a": "Süßes & Snacks"
+   },
+   "Mütze (Kind)": {
+    "a": "Baby"
+   },
+   "Naan": {
+    "a": "Brot & Backwaren"
+   },
+   "Nachos": {
+    "a": "Süßes & Snacks"
+   },
+   "Nachtcreme": {
+    "a": "Drogerie"
+   },
+   "Nachtisch": {
+    "a": "Süßes & Snacks"
+   },
+   "Nagelfeile": {
+    "a": "Drogerie"
    },
    "Nagellack": {
     "a": "Drogerie",
@@ -11337,12 +13527,34 @@
     "a": "Drogerie",
     "h": 2
    },
+   "Nagelpflege": {
+    "a": "Drogerie"
+   },
+   "Nagelschere": {
+    "a": "Drogerie"
+   },
+   "Nasensauger": {
+    "a": "Baby"
+   },
+   "Nasenspray": {
+    "a": "Drogerie"
+   },
    "Natron": {
     "a": "Konserven & Vorrat",
     "v": 1
    },
    "Nektarinen": {
     "a": "Obst & Gemüse"
+   },
+   "Nelken": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Nivea Creme": {
+    "a": "Drogerie"
+   },
+   "Notizblock": {
+    "a": "Haushalt"
    },
    "Nougat Pillows": {
     "a": "Süßes & Snacks",
@@ -11355,6 +13567,18 @@
     "a": "Konserven & Vorrat",
     "h": 4
    },
+   "Nudelsalat": {
+    "a": "Kühlregal"
+   },
+   "Nuss-Nougat-Creme": {
+    "a": "Konserven & Vorrat"
+   },
+   "Nussmischung": {
+    "a": "Süßes & Snacks"
+   },
+   "Nussschokolade": {
+    "a": "Süßes & Snacks"
+   },
    "Nutella": {
     "a": "Konserven & Vorrat",
     "h": 1
@@ -11363,23 +13587,68 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Nägel": {
+    "a": "Haushalt"
+   },
+   "Nähset": {
+    "a": "Haushalt"
+   },
+   "Nürnberger Würstchen": {
+    "a": "Fleisch"
+   },
    "Nüsse": {
     "a": "Konserven & Vorrat"
    },
    "Nüsse (gesalzen)": {
     "a": "Süßes & Snacks"
    },
+   "Obatzda": {
+    "a": "Kühlregal"
+   },
    "Obst": {
     "a": "Obst & Gemüse",
     "h": 12
    },
+   "Obstbrei": {
+    "a": "Baby"
+   },
+   "Obstkorb": {
+    "a": "Obst & Gemüse"
+   },
+   "Obstkuchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Obstler": {
+    "a": "Getränke"
+   },
+   "Ochsenschwanz": {
+    "a": "Fleisch"
+   },
+   "Ohrstöpsel": {
+    "a": "Drogerie"
+   },
+   "Okra": {
+    "a": "Obst & Gemüse"
+   },
    "Oliven": {
+    "a": "Konserven & Vorrat"
+   },
+   "Oliven grün": {
+    "a": "Konserven & Vorrat"
+   },
+   "Oliven schwarz": {
     "a": "Konserven & Vorrat"
    },
    "Olivenöl": {
     "a": "Konserven & Vorrat",
     "v": 1,
     "h": 3
+   },
+   "Olivenöl extra vergine": {
+    "a": "Konserven & Vorrat"
+   },
+   "Orangeat": {
+    "a": "Konserven & Vorrat"
    },
    "Orangen": {
     "a": "Obst & Gemüse"
@@ -11388,19 +13657,67 @@
     "a": "Getränke",
     "h": 1
    },
+   "Orecchiette": {
+    "a": "Konserven & Vorrat"
+   },
    "Oregano": {
     "a": "Gewürze",
     "v": 1
+   },
+   "Oreo": {
+    "a": "Süßes & Snacks"
+   },
+   "Ouzo": {
+    "a": "Getränke"
    },
    "Pad-Thai-Soße": {
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Pak Choi": {
+    "a": "Obst & Gemüse"
+   },
+   "Paketband": {
+    "a": "Haushalt"
+   },
    "Palmzucker": {
     "a": "Konserven & Vorrat"
    },
+   "Pancetta": {
+    "a": "Fleisch"
+   },
+   "Panettone": {
+    "a": "Brot & Backwaren"
+   },
+   "Pangasius": {
+    "a": "Fisch"
+   },
    "Paniermehl": {
     "a": "Brot & Backwaren"
+   },
+   "Paniermehl (Panko)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Panko": {
+    "a": "Konserven & Vorrat"
+   },
+   "Panna cotta": {
+    "a": "Süßes & Snacks"
+   },
+   "Pants": {
+    "a": "Baby"
+   },
+   "Papaya": {
+    "a": "Obst & Gemüse"
+   },
+   "Papiertüten": {
+    "a": "Haushalt"
+   },
+   "Pappardelle": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pappbecher": {
+    "a": "Haushalt"
    },
    "Pappteller": {
     "a": "Haushalt"
@@ -11408,8 +13725,30 @@
    "Paprika": {
     "a": "Obst & Gemüse"
    },
+   "Paprika (Glas)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Paprika edelsüß": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Paprika gelb": {
     "a": "Obst & Gemüse"
+   },
+   "Paprika geräuchert": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Paprika rosenscharf": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Paprikachips": {
+    "a": "Süßes & Snacks"
+   },
+   "Paprikapaste": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Paprikapulver": {
     "a": "Gewürze",
@@ -11423,9 +13762,27 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Paracetamol": {
+    "a": "Drogerie"
+   },
+   "Paradiescreme": {
+    "a": "Süßes & Snacks"
+   },
+   "Paranüsse": {
+    "a": "Konserven & Vorrat"
+   },
+   "Parboiled Reis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Parfum": {
+    "a": "Drogerie"
+   },
    "Parmesan": {
     "a": "Kühlregal",
     "h": 1
+   },
+   "Partybecher": {
+    "a": "Haushalt"
    },
    "Passierte Tomaten": {
     "a": "Konserven & Vorrat",
@@ -11438,14 +13795,38 @@
    "Pastinaken": {
     "a": "Obst & Gemüse"
    },
+   "Pecorino": {
+    "a": "Kühlregal"
+   },
+   "Peeling": {
+    "a": "Drogerie"
+   },
+   "Pekannüsse": {
+    "a": "Konserven & Vorrat"
+   },
    "Penne": {
     "a": "Konserven & Vorrat"
+   },
+   "Peperoni": {
+    "a": "Obst & Gemüse"
+   },
+   "Peperoni (Glas)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pergamentpapier": {
+    "a": "Haushalt"
    },
    "Pesto": {
     "a": "Kühlregal",
     "h": 1
    },
    "Pesto (Glas)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pesto Genovese": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pesto Rosso": {
     "a": "Konserven & Vorrat"
    },
    "Petersilie": {
@@ -11456,7 +13837,27 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Petersilie (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Petersilie getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Petersilienwurzel": {
+    "a": "Obst & Gemüse"
+   },
+   "Pfannkuchen": {
+    "a": "Brot & Backwaren"
+   },
+   "Pfannkuchenmix": {
+    "a": "Konserven & Vorrat"
+   },
    "Pfeffer": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Pfeffer (gemahlen)": {
     "a": "Gewürze",
     "v": 1
    },
@@ -11465,12 +13866,31 @@
     "v": 1,
     "h": 1
    },
+   "Pfefferminz": {
+    "a": "Süßes & Snacks"
+   },
+   "Pfefferminzlikör": {
+    "a": "Getränke"
+   },
    "Pfefferminztee": {
     "a": "Getränke",
     "h": 1
    },
+   "Pfeffermühle": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Pfifferlinge": {
+    "a": "Obst & Gemüse"
+   },
    "Pfirsiche": {
     "a": "Obst & Gemüse"
+   },
+   "Pfirsiche (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pflanzsamen": {
+    "a": "Haushalt"
    },
    "Pflaster": {
     "a": "Drogerie"
@@ -11478,15 +13898,43 @@
    "Pflaumen": {
     "a": "Obst & Gemüse"
    },
+   "Pflaumenmus": {
+    "a": "Konserven & Vorrat"
+   },
    "Pflegebad": {
     "a": "Drogerie",
     "h": 1
    },
+   "Physalis": {
+    "a": "Obst & Gemüse"
+   },
+   "Pierogi": {
+    "a": "Tiefkühl"
+   },
+   "Pils": {
+    "a": "Getränke"
+   },
    "Pilze": {
     "a": "Obst & Gemüse"
    },
+   "Piment": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Pimm’s": {
+    "a": "Getränke"
+   },
    "Pinienkerne": {
     "a": "Konserven & Vorrat"
+   },
+   "Pistazien": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pistazien gesalzen": {
+    "a": "Süßes & Snacks"
+   },
+   "Pita": {
+    "a": "Brot & Backwaren"
    },
    "Pizza (TK)": {
     "a": "Tiefkühl",
@@ -11496,12 +13944,25 @@
     "a": "Kühlregal",
     "h": 2
    },
+   "Pizzaboden": {
+    "a": "Brot & Backwaren"
+   },
+   "Pizzagewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Pizzamehl": {
     "a": "Konserven & Vorrat",
     "h": 2
    },
+   "Pizzasoße": {
+    "a": "Konserven & Vorrat"
+   },
    "Pizzateig": {
     "a": "Kühlregal"
+   },
+   "Pizzateig-Mix": {
+    "a": "Konserven & Vorrat"
    },
    "Pizzatomaten": {
     "a": "Konserven & Vorrat"
@@ -11509,8 +13970,17 @@
    "Plastikbecher": {
     "a": "Haushalt"
    },
+   "Plunder": {
+    "a": "Brot & Backwaren"
+   },
    "Plätzchen": {
     "a": "Süßes & Snacks"
+   },
+   "Polenta": {
+    "a": "Konserven & Vorrat"
+   },
+   "Pommes": {
+    "a": "Tiefkühl"
    },
    "Pommes (TK)": {
     "a": "Tiefkühl",
@@ -11519,30 +13989,94 @@
    "Popcorn": {
     "a": "Süßes & Snacks"
    },
+   "Pops": {
+    "a": "Konserven & Vorrat"
+   },
+   "Porridge": {
+    "a": "Konserven & Vorrat"
+   },
    "Portwein": {
     "a": "Getränke"
    },
+   "Pottasche": {
+    "a": "Konserven & Vorrat"
+   },
    "Pralinen": {
+    "a": "Süßes & Snacks"
+   },
+   "Pre-Milch": {
+    "a": "Baby"
+   },
+   "Preiselbeeren": {
+    "a": "Obst & Gemüse"
+   },
+   "Pringles": {
+    "a": "Süßes & Snacks"
+   },
+   "Printen": {
+    "a": "Süßes & Snacks"
+   },
+   "Prinzenrolle": {
     "a": "Süßes & Snacks"
    },
    "Prosecco": {
     "a": "Getränke"
    },
+   "Proteinriegel": {
+    "a": "Süßes & Snacks"
+   },
+   "Prothesenreiniger": {
+    "a": "Drogerie"
+   },
    "Pudding": {
     "a": "Kühlregal"
    },
+   "Pudding (Becher)": {
+    "a": "Süßes & Snacks"
+   },
    "Puddingpulver": {
     "a": "Konserven & Vorrat"
+   },
+   "Puddingpulver Schoko": {
+    "a": "Konserven & Vorrat"
+   },
+   "Puddingpulver Vanille": {
+    "a": "Konserven & Vorrat"
+   },
+   "Puder": {
+    "a": "Drogerie"
    },
    "Puderzucker": {
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Pul Biber": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Pulled Pork": {
+    "a": "Fleisch"
+   },
+   "Pumpernickel": {
+    "a": "Brot & Backwaren"
+   },
+   "Punsch": {
+    "a": "Getränke"
+   },
    "Putenbrust": {
     "a": "Fleisch",
     "h": 3
    },
+   "Putengeschnetzeltes": {
+    "a": "Fleisch"
+   },
+   "Putenhack": {
+    "a": "Fleisch"
+   },
    "Putenschinken": {
+    "a": "Fleisch"
+   },
+   "Putenschnitzel": {
     "a": "Fleisch"
    },
    "Putztücher": {
@@ -11562,12 +14096,24 @@
      "Becher"
     ]
    },
+   "Quark 20 %": {
+    "a": "Kühlregal"
+   },
    "Quetschies": {
     "a": "Baby",
     "h": 2
    },
    "Quinoa": {
     "a": "Konserven & Vorrat"
+   },
+   "Quitten": {
+    "a": "Obst & Gemüse"
+   },
+   "Raclettekäse": {
+    "a": "Kühlregal"
+   },
+   "Radicchio": {
+    "a": "Obst & Gemüse"
    },
    "Radieschen": {
     "a": "Obst & Gemüse"
@@ -11579,11 +14125,26 @@
     "a": "Getränke",
     "h": 1
    },
+   "Raffaello": {
+    "a": "Süßes & Snacks"
+   },
+   "Rahmsoße": {
+    "a": "Konserven & Vorrat"
+   },
    "Rahmspinat": {
     "a": "Tiefkühl"
    },
+   "Raki": {
+    "a": "Getränke"
+   },
+   "Rakija": {
+    "a": "Getränke"
+   },
    "Rama Cremefine": {
     "a": "Kühlregal"
+   },
+   "Ramazzotti": {
+    "a": "Getränke"
    },
    "Ramen-Nudeln": {
     "a": "Konserven & Vorrat",
@@ -11592,7 +14153,17 @@
    "Rapsöl": {
     "a": "Konserven & Vorrat"
    },
+   "Ras el-Hanout": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Rasierapparat": {
+    "a": "Drogerie"
+   },
    "Rasierer": {
+    "a": "Drogerie"
+   },
+   "Rasiergel": {
     "a": "Drogerie"
    },
    "Rasierklingen": {
@@ -11601,16 +14172,32 @@
    "Rasierschaum": {
     "a": "Drogerie"
    },
+   "Rauchsalz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Raumduft": {
+    "a": "Haushalt"
+   },
    "Ravioli (Dose)": {
     "a": "Konserven & Vorrat"
+   },
+   "Red Bull": {
+    "a": "Getränke"
    },
    "Reese’s": {
     "a": "Süßes & Snacks",
     "h": 1
    },
+   "Rehrücken": {
+    "a": "Fleisch"
+   },
    "Reibekäse": {
     "a": "Kühlregal",
     "h": 1
+   },
+   "Reinigungsgel": {
+    "a": "Drogerie"
    },
    "Reis": {
     "a": "Konserven & Vorrat",
@@ -11629,12 +14216,18 @@
     "a": "Süßes & Snacks",
     "h": 1
    },
+   "Reiswaffeln (Baby)": {
+    "a": "Baby"
+   },
    "Remoulade": {
     "a": "Konserven & Vorrat"
    },
    "Restmüllsäcke": {
     "a": "Haushalt",
     "h": 3
+   },
+   "Rettich": {
+    "a": "Obst & Gemüse"
    },
    "Ricola": {
     "a": "Drogerie",
@@ -11643,7 +14236,22 @@
    "Ricotta": {
     "a": "Kühlregal"
    },
+   "Riesengarnelen": {
+    "a": "Fisch"
+   },
+   "Rigatoni": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rinderbraten": {
+    "a": "Fleisch"
+   },
+   "Rinderbrust": {
+    "a": "Fleisch"
+   },
    "Rinderbrühe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rinderbrühe (Pulver)": {
     "a": "Konserven & Vorrat"
    },
    "Rinderfilet": {
@@ -11658,8 +14266,14 @@
    "Rinderrouladen": {
     "a": "Fleisch"
    },
+   "Rindersteak": {
+    "a": "Fleisch"
+   },
    "Rindfleisch (Gulasch)": {
     "a": "Fleisch"
+   },
+   "Ringelblumensalbe": {
+    "a": "Drogerie"
    },
    "Risottoreis": {
     "a": "Konserven & Vorrat"
@@ -11667,17 +14281,32 @@
    "Rispentomaten": {
     "a": "Obst & Gemüse"
    },
+   "Ritter Sport": {
+    "a": "Süßes & Snacks"
+   },
    "Roastbeef": {
     "a": "Fleisch"
    },
+   "Roggenbrot": {
+    "a": "Brot & Backwaren"
+   },
    "Roggenmehl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Roggenmehl 1150": {
     "a": "Konserven & Vorrat"
    },
    "Roggenvollkornmehl": {
     "a": "Konserven & Vorrat"
    },
+   "Rohrfrei": {
+    "a": "Haushalt"
+   },
    "Rohrzucker": {
     "a": "Konserven & Vorrat"
+   },
+   "Rollmops": {
+    "a": "Fisch"
    },
    "Romadur": {
     "a": "Kühlregal"
@@ -11685,11 +14314,26 @@
    "Romanasalat": {
     "a": "Obst & Gemüse"
    },
+   "Romanesco": {
+    "a": "Obst & Gemüse"
+   },
+   "Rooibostee": {
+    "a": "Getränke"
+   },
+   "Roquefort": {
+    "a": "Kühlregal"
+   },
    "Rosenkohl": {
     "a": "Obst & Gemüse"
    },
+   "Rosenkohl (TK)": {
+    "a": "Tiefkühl"
+   },
    "Rosinen": {
     "a": "Konserven & Vorrat"
+   },
+   "Rosinenbrötchen": {
+    "a": "Brot & Backwaren"
    },
    "Rosmarin": {
     "a": "Obst & Gemüse",
@@ -11699,8 +14343,21 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Rosmarin getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Roséwein": {
+    "a": "Getränke"
+   },
+   "Rotbarsch": {
+    "a": "Fisch"
+   },
    "Rote Bete": {
     "a": "Obst & Gemüse"
+   },
+   "Rote Bete (Glas)": {
+    "a": "Konserven & Vorrat"
    },
    "Rote Linsen": {
     "a": "Konserven & Vorrat"
@@ -11711,15 +14368,45 @@
    "Rotkohl": {
     "a": "Obst & Gemüse"
    },
+   "Rotkohl (Glas)": {
+    "a": "Konserven & Vorrat"
+   },
    "Rotwein": {
     "a": "Getränke",
     "h": 1
    },
+   "Rotweinessig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rouge": {
+    "a": "Drogerie"
+   },
    "Rucola": {
     "a": "Obst & Gemüse"
    },
+   "Rucola-Mix": {
+    "a": "Obst & Gemüse"
+   },
+   "Rum": {
+    "a": "Getränke"
+   },
+   "Rumaroma": {
+    "a": "Konserven & Vorrat"
+   },
+   "Rumpsteak": {
+    "a": "Fleisch"
+   },
+   "Rundkornreis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Russisch Brot": {
+    "a": "Süßes & Snacks"
+   },
    "Räucherlachs": {
     "a": "Kühlregal"
+   },
+   "Rösti": {
+    "a": "Tiefkühl"
    },
    "Röstzwiebeln": {
     "a": "Konserven & Vorrat",
@@ -11727,6 +14414,10 @@
    },
    "Saaten": {
     "a": "Konserven & Vorrat"
+   },
+   "Safran": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Saft": {
     "a": "Getränke"
@@ -11746,9 +14437,18 @@
     ],
     "h": 4
    },
+   "Sahnesteif": {
+    "a": "Konserven & Vorrat"
+   },
+   "Saibling": {
+    "a": "Fisch"
+   },
    "Saitenwürstchen": {
     "a": "Kühlregal",
     "h": 1
+   },
+   "Sake": {
+    "a": "Getränke"
    },
    "Salami": {
     "a": "Kühlregal",
@@ -11761,6 +14461,16 @@
    "Salatkräuter": {
     "a": "Obst & Gemüse"
    },
+   "Salatkräuter getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Salatmayonnaise": {
+    "a": "Konserven & Vorrat"
+   },
+   "Salatmischung": {
+    "a": "Obst & Gemüse"
+   },
    "Salatsoße": {
     "a": "Konserven & Vorrat",
     "h": 6
@@ -11768,14 +14478,31 @@
    "Salbei": {
     "a": "Obst & Gemüse"
    },
+   "Salbei getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Salbeitee": {
     "a": "Getränke",
     "h": 1
+   },
+   "Salsa-Dip": {
+    "a": "Kühlregal"
    },
    "Salz": {
     "a": "Gewürze",
     "v": 1,
     "h": 1
+   },
+   "Salz (fein)": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Salzbrezeln": {
+    "a": "Süßes & Snacks"
+   },
+   "Salzchips": {
+    "a": "Süßes & Snacks"
    },
    "Salzstangen": {
     "a": "Süßes & Snacks"
@@ -11783,18 +14510,57 @@
    "Sambal Oelek": {
     "a": "Konserven & Vorrat"
    },
+   "Sambuca": {
+    "a": "Getränke"
+   },
+   "Sandwichtoast": {
+    "a": "Brot & Backwaren"
+   },
+   "Sangria": {
+    "a": "Getränke"
+   },
+   "Sardellen": {
+    "a": "Fisch"
+   },
    "Sardinen": {
     "a": "Fisch"
+   },
+   "Sardinen (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Saucenbinder dunkel": {
+    "a": "Konserven & Vorrat"
+   },
+   "Saucenbinder hell": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sauerkraut": {
+    "a": "Konserven & Vorrat"
    },
    "Sauerkrautkopf": {
     "a": "Obst & Gemüse"
    },
+   "Sauerrahm": {
+    "a": "Kühlregal"
+   },
    "Sauerteig": {
     "a": "Kühlregal"
+   },
+   "Sauerteigbrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Sauger": {
+    "a": "Baby"
    },
    "Saure Sahne": {
     "a": "Kühlregal",
     "h": 3
+   },
+   "Saure Zungen": {
+    "a": "Süßes & Snacks"
+   },
+   "Schafskäse": {
+    "a": "Kühlregal"
    },
    "Schalotten": {
     "a": "Obst & Gemüse",
@@ -11805,7 +14571,22 @@
      }
     ]
    },
+   "Schaschlik": {
+    "a": "Fleisch"
+   },
+   "Scheibenkäse": {
+    "a": "Kühlregal"
+   },
+   "Scheibenwischwasser": {
+    "a": "Haushalt"
+   },
    "Scheuermilch": {
+    "a": "Haushalt"
+   },
+   "Schichtkäse": {
+    "a": "Kühlregal"
+   },
+   "Schimmelentferner": {
     "a": "Haushalt"
    },
    "Schinken": {
@@ -11816,8 +14597,14 @@
     "a": "Kühlregal",
     "h": 1
    },
+   "Schlafmaske": {
+    "a": "Drogerie"
+   },
    "Schlagsahne": {
     "a": "Kühlregal"
+   },
+   "Schlemmerfilet": {
+    "a": "Tiefkühl"
    },
    "Schmand": {
     "a": "Kühlregal",
@@ -11834,6 +14621,15 @@
     ],
     "h": 2
    },
+   "Schmelzkäse": {
+    "a": "Kühlregal"
+   },
+   "Schmerztabletten": {
+    "a": "Drogerie"
+   },
+   "Schnittblumen": {
+    "a": "Haushalt"
+   },
    "Schnittlauch": {
     "a": "Obst & Gemüse",
     "h": 2
@@ -11842,11 +14638,48 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Schnittlauch (TK)": {
+    "a": "Tiefkühl"
+   },
+   "Schnittlauch getrocknet": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Schnitzel": {
     "a": "Fleisch"
    },
+   "Schnuller": {
+    "a": "Baby"
+   },
+   "Schnullerkette": {
+    "a": "Baby"
+   },
+   "Schnur": {
+    "a": "Haushalt"
+   },
+   "Schokocreme": {
+    "a": "Konserven & Vorrat"
+   },
+   "Schokocroissant": {
+    "a": "Brot & Backwaren"
+   },
+   "Schokoeis": {
+    "a": "Tiefkühl"
+   },
+   "Schokokekse": {
+    "a": "Süßes & Snacks"
+   },
+   "Schokoküsse": {
+    "a": "Süßes & Snacks"
+   },
    "Schokolade": {
     "a": "Süßes & Snacks"
+   },
+   "Schokolade Vollmilch": {
+    "a": "Süßes & Snacks"
+   },
+   "Schokomüsli": {
+    "a": "Konserven & Vorrat"
    },
    "Schokoriegel": {
     "a": "Süßes & Snacks"
@@ -11858,20 +14691,68 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Schokotropfen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Scholle": {
+    "a": "Fisch"
+   },
+   "Schrauben": {
+    "a": "Haushalt"
+   },
    "Schuhcreme": {
     "a": "Haushalt"
    },
+   "Schuheinlagen": {
+    "a": "Haushalt"
+   },
+   "Schuhputzzeug": {
+    "a": "Haushalt"
+   },
+   "Schupfnudeln": {
+    "a": "Kühlregal"
+   },
+   "Schwammtücher": {
+    "a": "Haushalt"
+   },
+   "Schwangerschaftstest": {
+    "a": "Drogerie"
+   },
+   "Schwarze Bohnen": {
+    "a": "Konserven & Vorrat"
+   },
    "Schwarzroggenmehl": {
     "a": "Konserven & Vorrat"
+   },
+   "Schwarztee": {
+    "a": "Getränke"
+   },
+   "Schwarzwurzeln": {
+    "a": "Obst & Gemüse"
    },
    "Schwarzwälder Schinken": {
     "a": "Kühlregal",
     "h": 2
    },
+   "Schweinebauch": {
+    "a": "Fleisch"
+   },
+   "Schweinebraten": {
+    "a": "Fleisch"
+   },
    "Schweinefilet": {
     "a": "Fleisch"
    },
+   "Schweinekotelett": {
+    "a": "Fleisch"
+   },
    "Schweinenacken": {
+    "a": "Fleisch"
+   },
+   "Schweineschnitzel": {
+    "a": "Fleisch"
+   },
+   "Schweinshaxe": {
     "a": "Fleisch"
    },
    "Schwimmwindeln": {
@@ -11884,11 +14765,29 @@
    "Seelachs": {
     "a": "Fisch"
    },
+   "Seidentofu": {
+    "a": "Kühlregal"
+   },
    "Seife": {
     "a": "Drogerie"
    },
+   "Seifenblasen": {
+    "a": "Baby"
+   },
+   "Seifenspender-Nachfüller": {
+    "a": "Drogerie"
+   },
+   "Seitan": {
+    "a": "Kühlregal"
+   },
    "Sekt": {
     "a": "Getränke"
+   },
+   "Sekundenkleber": {
+    "a": "Haushalt"
+   },
+   "Selbstbräuner": {
+    "a": "Drogerie"
    },
    "Selleriesalz": {
     "a": "Gewürze",
@@ -11898,6 +14797,12 @@
     "a": "Brot & Backwaren",
     "h": 3
    },
+   "Semmelknödel (Packung)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Semmeln": {
+    "a": "Brot & Backwaren"
+   },
    "Senf": {
     "a": "Konserven & Vorrat",
     "h": 1
@@ -11905,7 +14810,23 @@
    "Senf mittelscharf": {
     "a": "Konserven & Vorrat"
    },
+   "Senf scharf": {
+    "a": "Konserven & Vorrat"
+   },
+   "Senf süß": {
+    "a": "Konserven & Vorrat"
+   },
+   "Senfkörner": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Serum": {
+    "a": "Drogerie"
+   },
    "Servietten": {
+    "a": "Haushalt"
+   },
+   "Servietten bunt": {
     "a": "Haushalt"
    },
    "Sesam": {
@@ -11919,8 +14840,20 @@
     "a": "Drogerie",
     "h": 2
    },
+   "Shampoo Kinder": {
+    "a": "Drogerie"
+   },
    "Shiitake-Pilze": {
     "a": "Obst & Gemüse"
+   },
+   "Shrimps": {
+    "a": "Fisch"
+   },
+   "Sicherheitsnadeln": {
+    "a": "Haushalt"
+   },
+   "Silberzwiebeln": {
+    "a": "Konserven & Vorrat"
    },
    "Sirup": {
     "a": "Konserven & Vorrat"
@@ -11934,9 +14867,39 @@
    "Slipeinlagen": {
     "a": "Drogerie"
    },
+   "Slivovitz": {
+    "a": "Getränke"
+   },
+   "Smacks": {
+    "a": "Konserven & Vorrat"
+   },
+   "Smoothie": {
+    "a": "Getränke"
+   },
+   "Smoothie-Bowl": {
+    "a": "Süßes & Snacks"
+   },
+   "Snackgurken": {
+    "a": "Obst & Gemüse"
+   },
+   "Snackpaprika": {
+    "a": "Obst & Gemüse"
+   },
    "Snacks": {
     "a": "Süßes & Snacks",
     "h": 1
+   },
+   "Snickers": {
+    "a": "Süßes & Snacks"
+   },
+   "Soba-Nudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Socken": {
+    "a": "Haushalt"
+   },
+   "Soda": {
+    "a": "Getränke"
    },
    "Sodastream-Zylinder": {
     "a": "Haushalt",
@@ -11945,6 +14908,9 @@
    "Softcake": {
     "a": "Süßes & Snacks",
     "h": 1
+   },
+   "Sojadrink": {
+    "a": "Kühlregal"
    },
    "Sojamilch": {
     "a": "Kühlregal"
@@ -11957,6 +14923,9 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Sojasoße": {
+    "a": "Konserven & Vorrat"
+   },
    "Sonnenblumenkerne": {
     "a": "Konserven & Vorrat"
    },
@@ -11968,9 +14937,27 @@
    "Sonnencreme": {
     "a": "Drogerie"
    },
+   "Sonnencreme Kinder": {
+    "a": "Baby"
+   },
+   "Sonnenschutz": {
+    "a": "Drogerie"
+   },
+   "Sorbet": {
+    "a": "Tiefkühl"
+   },
+   "Soßenbinder": {
+    "a": "Konserven & Vorrat"
+   },
    "Spaghetti": {
     "a": "Konserven & Vorrat",
     "h": 1
+   },
+   "Spaghettini": {
+    "a": "Konserven & Vorrat"
+   },
+   "Spareribs": {
+    "a": "Fleisch"
    },
    "Spargel": {
     "a": "Obst & Gemüse"
@@ -11978,13 +14965,32 @@
    "Speck": {
     "a": "Fleisch"
    },
+   "Speckknödel": {
+    "a": "Fleisch"
+   },
+   "Speiseeis": {
+    "a": "Tiefkühl"
+   },
+   "Speisequark": {
+    "a": "Kühlregal"
+   },
    "Speisestärke": {
     "a": "Konserven & Vorrat",
     "v": 1,
     "h": 4
    },
+   "Spekulatius": {
+    "a": "Süßes & Snacks"
+   },
+   "Spekulatiusgewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Spezi": {
     "a": "Getränke"
+   },
+   "Spielzeug": {
+    "a": "Baby"
    },
    "Spinat": {
     "a": "Obst & Gemüse",
@@ -11993,6 +14999,18 @@
    "Spinat (TK)": {
     "a": "Tiefkühl"
    },
+   "Spitzkohl": {
+    "a": "Obst & Gemüse"
+   },
+   "Spitzpaprika": {
+    "a": "Obst & Gemüse"
+   },
+   "Sportgetränk": {
+    "a": "Getränke"
+   },
+   "Sprite": {
+    "a": "Getränke"
+   },
    "Sprossen": {
     "a": "Obst & Gemüse",
     "h": 1
@@ -12000,6 +15018,9 @@
    "Sprudel": {
     "a": "Getränke",
     "h": 1
+   },
+   "Sprühsahne": {
+    "a": "Kühlregal"
    },
    "Spätzle": {
     "a": "Konserven & Vorrat",
@@ -12011,6 +15032,12 @@
    "Spülbürste": {
     "a": "Haushalt",
     "h": 4
+   },
+   "Spülmaschinenpulver": {
+    "a": "Haushalt"
+   },
+   "Spülmaschinenreiniger": {
+    "a": "Haushalt"
    },
    "Spülmaschinensalz": {
     "a": "Haushalt",
@@ -12024,6 +15051,9 @@
     "a": "Haushalt",
     "h": 1
    },
+   "Spülschwämme": {
+    "a": "Haushalt"
+   },
    "Spültücher": {
     "a": "Haushalt"
    },
@@ -12034,18 +15064,68 @@
    "Sriracha": {
     "a": "Konserven & Vorrat"
    },
+   "Stachelbeeren": {
+    "a": "Obst & Gemüse"
+   },
+   "Stahlwolle": {
+    "a": "Haushalt"
+   },
+   "Stangensellerie": {
+    "a": "Obst & Gemüse"
+   },
    "Staubsaugerbeutel": {
     "a": "Haushalt"
    },
+   "Staubtuch": {
+    "a": "Haushalt"
+   },
+   "Staubwedel": {
+    "a": "Haushalt"
+   },
+   "Staudensellerie": {
+    "a": "Obst & Gemüse"
+   },
+   "Steakpfeffer": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Steaks": {
     "a": "Fleisch"
+   },
+   "Steckrübe": {
+    "a": "Obst & Gemüse"
+   },
+   "Steinpilze": {
+    "a": "Obst & Gemüse"
+   },
+   "Steinsalz": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Sternanis": {
     "a": "Gewürze",
     "v": 1
    },
+   "Sternchennudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sternfrucht": {
+    "a": "Obst & Gemüse"
+   },
+   "Stevia": {
+    "a": "Konserven & Vorrat"
+   },
+   "Stilleinlagen": {
+    "a": "Baby"
+   },
    "Stilles Wasser": {
     "a": "Getränke"
+   },
+   "Stollen": {
+    "a": "Brot & Backwaren"
+   },
+   "Streichfett": {
+    "a": "Kühlregal"
    },
    "Streichhölzer": {
     "a": "Haushalt"
@@ -12056,15 +15136,56 @@
    "Strohhalme": {
     "a": "Haushalt"
    },
+   "Strudelteig": {
+    "a": "Kühlregal"
+   },
+   "Strumpfhose (Kind)": {
+    "a": "Baby"
+   },
+   "Strumpfhosen": {
+    "a": "Haushalt"
+   },
    "Studentenfutter": {
     "a": "Konserven & Vorrat"
+   },
+   "Stückige Tomaten": {
+    "a": "Konserven & Vorrat"
+   },
+   "Stückseife": {
+    "a": "Drogerie"
+   },
+   "Sultaninen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Sumach": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Suppe": {
     "a": "Konserven & Vorrat"
    },
+   "Suppenfleisch": {
+    "a": "Fleisch"
+   },
+   "Suppengemüse (TK)": {
+    "a": "Tiefkühl"
+   },
    "Suppengrün": {
     "a": "Obst & Gemüse",
     "h": 3
+   },
+   "Suppennudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Suppenwürze": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Surimi": {
+    "a": "Fisch"
+   },
+   "Sushireis": {
+    "a": "Konserven & Vorrat"
    },
    "Sweet-Chili-Soße": {
     "a": "Konserven & Vorrat"
@@ -12073,11 +15194,36 @@
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Süßigkeiten": {
+    "a": "Süßes & Snacks"
+   },
    "Süßkartoffeln": {
     "a": "Obst & Gemüse",
     "h": 1
    },
+   "Süßstoff": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tabasco": {
+    "a": "Konserven & Vorrat"
+   },
+   "Taco-Gewürz": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Tafelspitz": {
+    "a": "Fleisch"
+   },
+   "Tagescreme": {
+    "a": "Drogerie"
+   },
+   "Tagliatelle": {
+    "a": "Konserven & Vorrat"
+   },
    "Tahin": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tahini": {
     "a": "Konserven & Vorrat"
    },
    "Tamarindenpaste": {
@@ -12094,20 +15240,56 @@
     "a": "Getränke",
     "h": 1
    },
+   "Teebaumöl": {
+    "a": "Drogerie"
+   },
+   "Teefilter": {
+    "a": "Haushalt"
+   },
    "Teelichter": {
     "a": "Haushalt"
    },
    "Teewurst": {
     "a": "Kühlregal"
    },
+   "Tempeh": {
+    "a": "Kühlregal"
+   },
+   "Tempo": {
+    "a": "Drogerie"
+   },
    "Tempos": {
     "a": "Drogerie",
     "h": 3
+   },
+   "Teppichreiniger": {
+    "a": "Haushalt"
+   },
+   "Tequila": {
+    "a": "Getränke"
+   },
+   "Teriyaki-Soße": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tesafilm": {
+    "a": "Haushalt"
+   },
+   "Thai-Basilikum": {
+    "a": "Obst & Gemüse"
    },
    "Thunfisch": {
     "a": "Konserven & Vorrat"
    },
    "Thunfisch (Dose)": {
+    "a": "Fisch"
+   },
+   "Thunfisch im eigenen Saft": {
+    "a": "Konserven & Vorrat"
+   },
+   "Thunfisch in Öl": {
+    "a": "Konserven & Vorrat"
+   },
+   "Thunfischsteak": {
     "a": "Fisch"
    },
    "Thymian": {
@@ -12117,13 +15299,43 @@
     "a": "Gewürze",
     "v": 1
    },
+   "Tic Tac": {
+    "a": "Süßes & Snacks"
+   },
+   "Tilapia": {
+    "a": "Fisch"
+   },
+   "Tilsiter": {
+    "a": "Kühlregal"
+   },
+   "Tintenfisch": {
+    "a": "Fisch"
+   },
+   "Tiramisu": {
+    "a": "Süßes & Snacks"
+   },
+   "Tischdecke": {
+    "a": "Haushalt"
+   },
    "Toast": {
     "a": "Brot & Backwaren",
     "h": 3
    },
+   "Toastbrot": {
+    "a": "Brot & Backwaren"
+   },
+   "Toastbrot Vollkorn": {
+    "a": "Brot & Backwaren"
+   },
+   "Toffifee": {
+    "a": "Süßes & Snacks"
+   },
    "Tofu": {
     "a": "Kühlregal",
     "h": 3
+   },
+   "Tofu natur": {
+    "a": "Kühlregal"
    },
    "Toilettenpapier": {
     "a": "Drogerie"
@@ -12137,6 +15349,12 @@
      }
     ],
     "h": 5
+   },
+   "Tomaten (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tomatenketchup": {
+    "a": "Konserven & Vorrat"
    },
    "Tomatenmark": {
     "a": "Konserven & Vorrat",
@@ -12153,6 +15371,12 @@
     ],
     "h": 1
    },
+   "Tomatenpassata": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tomatensaft": {
+    "a": "Getränke"
+   },
    "Tomatensauce": {
     "a": "Konserven & Vorrat"
    },
@@ -12162,15 +15386,54 @@
    "Tonic Water": {
     "a": "Getränke"
    },
+   "Topfen": {
+    "a": "Kühlregal"
+   },
+   "Topfkratzer": {
+    "a": "Haushalt"
+   },
+   "Topfpflanze": {
+    "a": "Haushalt"
+   },
+   "Topinambur": {
+    "a": "Obst & Gemüse"
+   },
+   "Torte": {
+    "a": "Brot & Backwaren"
+   },
    "Tortellini": {
     "a": "Kühlregal"
+   },
+   "Tortenboden": {
+    "a": "Brot & Backwaren"
+   },
+   "Tortenguss": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tortenspitzen": {
+    "a": "Haushalt"
+   },
+   "Tortiglioni": {
+    "a": "Konserven & Vorrat"
+   },
+   "Tortilla-Chips": {
+    "a": "Süßes & Snacks"
+   },
+   "Tortilla-Wraps": {
+    "a": "Brot & Backwaren"
    },
    "Tortillas": {
     "a": "Brot & Backwaren"
    },
+   "Trail Mix": {
+    "a": "Süßes & Snacks"
+   },
    "Trauben": {
     "a": "Obst & Gemüse",
     "h": 1
+   },
+   "Traubensaft": {
+    "a": "Getränke"
    },
    "Traubenzucker": {
     "a": "Konserven & Vorrat"
@@ -12183,9 +15446,24 @@
     "a": "Haushalt",
     "h": 1
    },
+   "Trinkflasche": {
+    "a": "Baby"
+   },
    "Trinkflaschen-Aufsatz": {
     "a": "Baby",
     "h": 1
+   },
+   "Trinkjoghurt": {
+    "a": "Kühlregal"
+   },
+   "Trinklernbecher": {
+    "a": "Baby"
+   },
+   "Trinkschokolade": {
+    "a": "Getränke"
+   },
+   "Triple Sec": {
+    "a": "Getränke"
    },
    "Trockenhefe": {
     "a": "Konserven & Vorrat"
@@ -12193,9 +15471,54 @@
    "Trockenobst": {
     "a": "Konserven & Vorrat"
    },
+   "Trockenpflaumen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Trockenshampoo": {
+    "a": "Drogerie"
+   },
+   "Trüffel": {
+    "a": "Süßes & Snacks"
+   },
+   "Trüffelöl": {
+    "a": "Konserven & Vorrat"
+   },
+   "TUC": {
+    "a": "Süßes & Snacks"
+   },
    "Tuchmaske": {
     "a": "Drogerie",
     "h": 1
+   },
+   "Twix": {
+    "a": "Süßes & Snacks"
+   },
+   "Tzatziki": {
+    "a": "Kühlregal"
+   },
+   "Tütensuppe": {
+    "a": "Konserven & Vorrat"
+   },
+   "Udon-Nudeln": {
+    "a": "Konserven & Vorrat"
+   },
+   "Unkrautvernichter": {
+    "a": "Haushalt"
+   },
+   "Unterhosen": {
+    "a": "Haushalt"
+   },
+   "Vanilleeis": {
+    "a": "Tiefkühl"
+   },
+   "Vanilleextrakt": {
+    "a": "Konserven & Vorrat"
+   },
+   "Vanillejoghurt": {
+    "a": "Kühlregal"
+   },
+   "Vanillekipferl": {
+    "a": "Süßes & Snacks"
    },
    "Vanillepulver": {
     "a": "Konserven & Vorrat",
@@ -12209,6 +15532,12 @@
     "v": 1,
     "h": 2
    },
+   "Vaseline": {
+    "a": "Drogerie"
+   },
+   "Vegane Würstchen": {
+    "a": "Kühlregal"
+   },
    "Vegeta": {
     "a": "Gewürze",
     "v": 1
@@ -12217,6 +15546,24 @@
     "a": "Gewürze",
     "v": 1,
     "h": 1
+   },
+   "Veggie-Burger": {
+    "a": "Kühlregal"
+   },
+   "Veggie-Hack": {
+    "a": "Kühlregal"
+   },
+   "Verbandszeug": {
+    "a": "Drogerie"
+   },
+   "Verlängerungskabel": {
+    "a": "Haushalt"
+   },
+   "Vitamin C": {
+    "a": "Drogerie"
+   },
+   "Vitamin D": {
+    "a": "Drogerie"
    },
    "Vitamintabletten": {
     "a": "Drogerie"
@@ -12228,27 +15575,85 @@
     "a": "Brot & Backwaren",
     "h": 1
    },
+   "Vollkornmehl": {
+    "a": "Konserven & Vorrat"
+   },
    "Vollkornnudeln": {
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Vollkornreis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Vollkorntoast": {
+    "a": "Brot & Backwaren"
+   },
+   "Vollmilch": {
+    "a": "Kühlregal"
+   },
+   "Vollwaschmittel": {
+    "a": "Haushalt"
+   },
+   "Vorratsdosen": {
+    "a": "Haushalt"
+   },
+   "Wacholderbeeren": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Wachsstreifen": {
+    "a": "Drogerie"
+   },
+   "Wachteleier": {
+    "a": "Kühlregal"
+   },
    "Waffeln": {
     "a": "Süßes & Snacks"
    },
+   "Waffelröllchen": {
+    "a": "Süßes & Snacks"
+   },
+   "Waffelteig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Walnusskerne": {
+    "a": "Konserven & Vorrat"
+   },
+   "Walnussöl": {
+    "a": "Konserven & Vorrat"
+   },
    "Walnüsse": {
     "a": "Konserven & Vorrat"
+   },
+   "Waschmaschinenreiniger": {
+    "a": "Haushalt"
    },
    "Waschmittel": {
     "a": "Haushalt",
     "h": 2
    },
+   "Waschmittel Color": {
+    "a": "Haushalt"
+   },
+   "Waschmittel Schwarz": {
+    "a": "Haushalt"
+   },
+   "Waschpulver": {
+    "a": "Haushalt"
+   },
    "Wasser": {
     "a": "Getränke",
     "h": 2
    },
+   "Wasserfilter": {
+    "a": "Haushalt"
+   },
    "Wassermelone": {
     "a": "Obst & Gemüse",
     "h": 2
+   },
+   "Watte": {
+    "a": "Drogerie"
    },
    "Wattepads": {
     "a": "Drogerie"
@@ -12256,8 +15661,20 @@
    "Wattestäbchen": {
     "a": "Drogerie"
    },
+   "WC-Ente": {
+    "a": "Haushalt"
+   },
    "WC-Reiniger": {
     "a": "Haushalt"
+   },
+   "WC-Steine": {
+    "a": "Haushalt"
+   },
+   "Wechselkleidung": {
+    "a": "Baby"
+   },
+   "Wedges": {
+    "a": "Tiefkühl"
    },
    "Weichspüler": {
     "a": "Haushalt",
@@ -12266,16 +15683,46 @@
    "Wein": {
     "a": "Getränke"
    },
+   "Weinbrand": {
+    "a": "Getränke"
+   },
+   "Weinessig": {
+    "a": "Konserven & Vorrat"
+   },
+   "Weingummi": {
+    "a": "Süßes & Snacks"
+   },
+   "Weizenmehl 405": {
+    "a": "Konserven & Vorrat"
+   },
+   "Weizenmehl 550": {
+    "a": "Konserven & Vorrat"
+   },
    "Weizenvollkornmehl": {
     "a": "Konserven & Vorrat",
     "h": 1
    },
+   "Weißbier": {
+    "a": "Getränke"
+   },
+   "Weißbrot": {
+    "a": "Brot & Backwaren"
+   },
    "Weiße Bohnen": {
     "a": "Konserven & Vorrat"
+   },
+   "Weiße Bohnen (Dose)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Weiße Schokolade": {
+    "a": "Süßes & Snacks"
    },
    "Weißer Pfeffer": {
     "a": "Gewürze",
     "v": 1
+   },
+   "Weißer Rum": {
+    "a": "Getränke"
    },
    "Weißkohl": {
     "a": "Obst & Gemüse",
@@ -12287,26 +15734,95 @@
    "Weißweinessig": {
     "a": "Konserven & Vorrat"
    },
+   "Weißwürste": {
+    "a": "Fleisch"
+   },
+   "Wermut": {
+    "a": "Getränke"
+   },
+   "Whiskey": {
+    "a": "Getränke"
+   },
+   "Whisky": {
+    "a": "Getränke"
+   },
+   "Wickelunterlagen": {
+    "a": "Baby"
+   },
+   "Wiener": {
+    "a": "Fleisch"
+   },
    "Wiener Würstchen": {
     "a": "Fleisch"
+   },
+   "Wildgulasch": {
+    "a": "Fleisch"
+   },
+   "Wildreis": {
+    "a": "Konserven & Vorrat"
+   },
+   "Williams": {
+    "a": "Getränke"
+   },
+   "Wimperntusche": {
+    "a": "Drogerie"
    },
    "Windelbeutel": {
     "a": "Baby",
     "h": 1
    },
+   "Windelhosen": {
+    "a": "Baby"
+   },
    "Windeln": {
     "a": "Baby",
     "h": 9
    },
+   "Windeln Größe 3": {
+    "a": "Baby"
+   },
+   "Windeln Größe 4": {
+    "a": "Baby"
+   },
+   "Windeln Größe 5": {
+    "a": "Baby"
+   },
    "Wirsing": {
     "a": "Obst & Gemüse"
    },
+   "Wischmopp": {
+    "a": "Haushalt"
+   },
+   "Wischtuch": {
+    "a": "Haushalt"
+   },
+   "Wodka": {
+    "a": "Getränke"
+   },
+   "Wolfsbarsch": {
+    "a": "Fisch"
+   },
+   "Wollwaschmittel": {
+    "a": "Haushalt"
+   },
    "Worcestersauce": {
+    "a": "Konserven & Vorrat"
+   },
+   "Worcestershire-Soße": {
     "a": "Konserven & Vorrat"
    },
    "Wraps": {
     "a": "Brot & Backwaren",
     "h": 1
+   },
+   "Wraps (Kühlregal)": {
+    "a": "Kühlregal"
+   },
+   "Wundcreme": {
+    "a": "Baby"
+   },
+   "Wunddesinfektion": {
+    "a": "Drogerie"
    },
    "Wundschutzcreme": {
     "a": "Baby",
@@ -12315,19 +15831,44 @@
    "Wurstaufschnitt": {
     "a": "Kühlregal"
    },
+   "Wärmepflaster": {
+    "a": "Drogerie"
+   },
    "Wäscheklammern": {
+    "a": "Haushalt"
+   },
+   "Wäschekorb": {
+    "a": "Haushalt"
+   },
+   "Wäschenetz": {
+    "a": "Haushalt"
+   },
+   "Wäschesteife": {
     "a": "Haushalt"
    },
    "Würstchen": {
     "a": "Fleisch",
     "h": 1
    },
+   "Würstchen (Glas)": {
+    "a": "Konserven & Vorrat"
+   },
+   "Würzmischung": {
+    "a": "Gewürze",
+    "v": 1
+   },
    "Xucker": {
     "a": "Konserven & Vorrat"
+   },
+   "Yufka": {
+    "a": "Kühlregal"
    },
    "Zahnbürste": {
     "a": "Drogerie",
     "h": 2
+   },
+   "Zahnbürste elektrisch": {
+    "a": "Drogerie"
    },
    "Zahnbürstenköpfe": {
     "a": "Drogerie"
@@ -12336,11 +15877,20 @@
     "a": "Drogerie",
     "h": 2
    },
+   "Zahnpasta Kinder": {
+    "a": "Drogerie"
+   },
    "Zahnseide": {
+    "a": "Drogerie"
+   },
+   "Zahnseide-Sticks": {
     "a": "Drogerie"
    },
    "Zahnstocher": {
     "a": "Haushalt"
+   },
+   "Zahnungsgel": {
+    "a": "Baby"
    },
    "Zanderfilet": {
     "a": "Fisch"
@@ -12348,17 +15898,50 @@
    "Zartbitterkuvertüre": {
     "a": "Konserven & Vorrat"
    },
+   "Zartbitterschokolade": {
+    "a": "Süßes & Snacks"
+   },
+   "Za’atar": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Zeckenzange": {
+    "a": "Drogerie"
+   },
    "Zewa": {
     "a": "Haushalt",
     "h": 14
+   },
+   "Ziegenkäse": {
+    "a": "Kühlregal"
+   },
+   "Ziegenmilch": {
+    "a": "Kühlregal"
    },
    "Zimt": {
     "a": "Gewürze",
     "v": 1
    },
+   "Zimt gemahlen": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Zimtschnecken": {
+    "a": "Brot & Backwaren"
+   },
    "Zimtstangen": {
     "a": "Gewürze",
     "v": 1
+   },
+   "Zimtsterne": {
+    "a": "Süßes & Snacks"
+   },
+   "Zimtzucker": {
+    "a": "Gewürze",
+    "v": 1
+   },
+   "Zink": {
+    "a": "Drogerie"
    },
    "Zipbeutel 1 l": {
     "a": "Haushalt",
@@ -12367,6 +15950,15 @@
    "Zipbeutel 3 l": {
     "a": "Haushalt",
     "h": 1
+   },
+   "Zipperbeutel": {
+    "a": "Haushalt"
+   },
+   "Zirbenschnaps": {
+    "a": "Getränke"
+   },
+   "Zitronat": {
+    "a": "Konserven & Vorrat"
    },
    "Zitronen": {
     "a": "Obst & Gemüse",
@@ -12377,11 +15969,20 @@
      }
     ]
    },
+   "Zitronenaroma": {
+    "a": "Konserven & Vorrat"
+   },
    "Zitronengras": {
+    "a": "Obst & Gemüse"
+   },
+   "Zitronenmelisse": {
     "a": "Obst & Gemüse"
    },
    "Zitronensaft": {
     "a": "Obst & Gemüse"
+   },
+   "Zitronensaft (Flasche)": {
+    "a": "Konserven & Vorrat"
    },
    "Zucchini": {
     "a": "Obst & Gemüse",
@@ -12402,8 +16003,27 @@
     ],
     "h": 3
    },
+   "Zuckerersatz": {
+    "a": "Konserven & Vorrat"
+   },
+   "Zuckerrübensirup": {
+    "a": "Konserven & Vorrat"
+   },
+   "Zuckerschoten": {
+    "a": "Obst & Gemüse"
+   },
+   "Zuckerstreusel": {
+    "a": "Konserven & Vorrat"
+   },
+   "Zwetschgen": {
+    "a": "Obst & Gemüse"
+   },
    "Zwieback": {
     "a": "Brot & Backwaren"
+   },
+   "Zwiebelgranulat": {
+    "a": "Gewürze",
+    "v": 1
    },
    "Zwiebeln": {
     "a": "Obst & Gemüse",
@@ -12414,6 +16034,9 @@
      }
     ],
     "h": 5
+   },
+   "Zwiebeln (TK)": {
+    "a": "Tiefkühl"
    },
    "Zwiebelpulver": {
     "a": "Gewürze",
@@ -12427,6 +16050,15 @@
     "a": "Konserven & Vorrat",
     "v": 1,
     "h": 4
+   },
+   "Ölsardinen": {
+    "a": "Konserven & Vorrat"
+   },
+   "Überraschungsei": {
+    "a": "Süßes & Snacks"
+   },
+   "Šljivovica": {
+    "a": "Getränke"
    }
   },
   "namen": {
@@ -12436,6 +16068,7 @@
    "altes Brot": "Brot",
    "Anstellgut": null,
    "Antisep": "Antiseptikum",
+   "Apfel": "Äpfel",
    "Austernsouce": "Austernsauce",
    "Avocado": "Avocados",
    "Backshoko": "Backschokolade",
@@ -12445,7 +16078,9 @@
    "Bio mülltüten": "Bio-Müllbeutel",
    "Bio Mülltüten": "Bio-Müllbeutel",
    "Bio-Zitrone": "Zitronen",
+   "Birne": "Birnen",
    "Blistex": "Lippenpflege",
+   "Brokoli": "Brokkoli",
    "Brotaufschnitt": "Aufschnitt",
    "Brötchen grillen": "Brötchen",
    "Brühe": "Gemüsebrühe",
@@ -12457,6 +16092,7 @@
    "Bztter": "Butter",
    "Büffelmozzarella": "Mozzarella",
    "Champignons, weiß": "Champignons",
+   "Chicken": "Hähnchen",
    "Chili": "Chilischoten",
    "Chilipulver oder Cayennepfeffer": "Chilipulver",
    "Chilipulver, mild": "Chilipulver",
@@ -12464,20 +16100,25 @@
    "Chilisoße": "Chilisoße",
    "Cocktail souce": "Cocktailsoße",
    "Coctailsouce": "Cocktailsoße",
+   "Coke": "Cola",
+   "Cola light": "Cola Zero",
    "Crème fraîche oder Sahne": "Sahne",
    "Currypulver": "Curry",
    "Desinfiziert alkohol": "Desinfektionsalkohol",
    "Dunkle sojasouce": "Sojasauce dunkel",
    "dunkle Sojasoße": "Sojasauce dunkel",
    "Ei": "Eier",
+   "Eierschwammerl": "Pfifferlinge",
    "Eigelb": "Eier",
    "eingelegter süßer Rettich": "Eingelegter Rettich",
    "Einweg waschlappen": "Einweg-Waschlappen",
    "Eiswürfel": null,
    "Eiweiß": "Eier",
    "Erbsen": "Erbsen (TK)",
+   "Erdäpfel": "Kartoffeln",
    "Evtl Avocado": "Avocados",
    "Evtl 🍠 süßkartoffel": "Süßkartoffeln",
+   "Faschiertes": "Hackfleisch",
    "Fertig souce": "Fertigsoße",
    "Fertigsouce": "Fertigsoße",
    "Fertigsoußen": "Fertigsoße",
@@ -12488,6 +16129,7 @@
     "Fischsauce",
     "Zucker"
    ],
+   "Fisolen": "Bohnen (grün)",
    "Flammkuchebteig": "Flammkuchenteig",
    "Fleisch ..": "Fleisch",
    "Fleisch für fondue": "Fondue-Fleisch",
@@ -12498,13 +16140,16 @@
    "Frittierfett": "Frittieröl",
    "Frühlingszwiebel": "Frühlingszwiebeln",
    "Gebackenes Natron": "Natron",
+   "Gehacktes": "Hackfleisch",
    "Gelbes Curry": "Gelbe Currypaste",
    "gemischte Pilze": "Pilze",
    "Gemüse für kleines": "Gemüse",
    "Gemüse- oder Rinderbrühe": "Gemüsebrühe",
    "Gemüsebrühepulver": "Gemüsebrühe",
+   "Germ": "Hefe",
    "Geräuchertes": "Speck",
    "geröstete Erdnüsse": "Erdnüsse",
+   "Geschirrtabs": "Spülmaschinentabs",
    "Geschirspültabd": "Spülmaschinentabs",
    "geschälte Tomaten": "Geschälte Tomaten",
    "Gewürze nach Wahl": null,
@@ -12521,34 +16166,51 @@
    "Gulaschfleisch": "Gulasch",
    "Gurke": "Gurken",
    "Gurkenwasser": null,
+   "Hack": "Hackfleisch",
    "Hadseife": "Handseife",
    "Halbfettmargarine": "Margarine",
    "Hals tablette": "Halstabletten",
+   "Haushaltsrolle": "Küchenrolle",
    "Hefe": "Trockenhefe",
    "Himbeeren": "Himbeeren (TK)",
+   "Huhn": "Hähnchen",
    "Hähnchenbrustfilet": "Hähnchenbrust",
    "Hähnchenfleisch, gegart": "Hähnchenbrust",
    "Hänchen geschnitten": "Hähnchengeschnetzeltes",
+   "Hühnchen": "Hähnchen",
    "Hühnerbrühe oder Geflügelfond": "Hühnerbrühe",
    "Hünersuppe dose": "Hühnersuppe (Dose)",
    "Joguhr": "Joghurt",
    "Joguhrt": "Joghurt",
+   "Jogurt": "Joghurt",
+   "Kaffee Bohnen": "Kaffeebohnen",
+   "Kaffeeobers": "Kaffeesahne",
+   "Kapseln": "Kaffeekapseln",
    "Kardamomkapsel": "Kardamom",
+   "Karfiol": "Blumenkohl",
    "Karotte": "Karotten",
+   "Kartoffel": "Kartoffeln",
    "Kartoffeln weichkochende": "Kartoffeln",
+   "Ketschup": "Ketchup",
    "Kirschtomaten aus der Dose": "Kirschtomaten (Dose)",
+   "Kiwi": "Kiwis",
    "kleine Zwiebel": "Zwiebeln",
    "Kleiner chinakohl": "Chinakohl",
    "Klopapi": "Klopapier",
    "Knoblauchzehe": "Knoblauch",
    "Knoblauchzehen": "Knoblauch",
+   "Kohlsprossen": "Rosenkohl",
    "Koriandergrün": "Koriander",
    "Kraut": "Weißkohl",
+   "Kren": "Meerrettich",
    "Kreuzkümmel, gemahlen": "Kreuzkümmel",
    "Kuchenglasur oder Zuckerguss": "Kuchenglasur",
+   "Kukuruz": "Mais",
    "Käse gerieben": "Reibekäse",
+   "Käse Scheiben": "Scheibenkäse",
    "Käse, gemischt": "Streukäse",
    "Körnigen frischkäse": "Hüttenkäse",
+   "Küchenpapier": "Küchenrolle",
    "Kürbis": "Hokkaido-Kürbis",
    "Lauchstange": "Lauch",
    "Laugenstangen tk": "Laugenstangen (TK)",
@@ -12560,13 +16222,18 @@
    "Maisstärke": "Speisestärke",
    "Majo": "Mayonnaise",
    "Majonese": "Mayonnaise",
+   "Majonäse": "Mayonnaise",
    "Mangos": "Mango",
    "Margarine oder Butter": "Butter",
+   "Marille": "Aprikosen",
+   "Marillen": "Aprikosen",
    "Mayo": "Mayonnaise",
+   "Mayonaise": "Mayonnaise",
    "Meersalznasenspray": "Meerwasser-Nasenspray",
    "Meerwasser nasenspray": "Meerwasser-Nasenspray",
    "Mehl (Type 405)": "Mehl",
    "Mehl brot": "Brotmehl",
+   "Melanzani": "Aubergine",
    "Milch ein paar": "Milch",
    "Milch oder Sahne": "Milch",
    "Milch oder Sojamilch": "Milch",
@@ -12574,9 +16241,12 @@
     "Milch",
     "Zucker"
    ],
+   "Mineral": "Mineralwasser",
    "Mineralwasser mit Kohlensäure": "Mineralwasser",
+   "Mische": "Spezi",
    "Mondamin": "Speisestärke",
    "Morzarella": "Mozzarella",
+   "Mozarella": "Mozzarella",
    "MSG (Glutamat)": "Glutamat",
    "Mundwasser": "Mundspülung",
    "Mungbohnensprossen": "Sprossen",
@@ -12592,13 +16262,22 @@
    "Mülltüten groß": "Müllbeutel",
    "Naturjoghurt": "Joghurt",
    "Nugat pillows": "Nougat Pillows",
+   "Nutela": "Nutella",
    "Nutoka aldi": "Nutoka",
+   "O-Saft": "Orangensaft",
+   "Obers": "Sahne",
    "Oester souce": "Austernsauce",
    "Opst": "Obst",
+   "Orange": "Orangen",
    "Oregano, getrocknet": "Oregano",
+   "Osaft": "Orangensaft",
+   "Pads": "Kaffeepads",
+   "Pampers": "Windeln",
    "Paprika, rot": "Paprika",
    "Paprikapulver edelsüß": "Paprikapulver",
    "Paprikapulver, edelsüß": "Paprikapulver",
+   "Paradeiser": "Tomaten",
+   "Parmesankäse": "Parmesan",
    "passierte Tomaten": "Passierte Tomaten",
    "Pempers": "Windeln",
    "Petersielie": "Petersilie",
@@ -12611,7 +16290,10 @@
    "Pflanzenöl": "Öl",
    "Pflegebad trockene haut": "Pflegebad",
    "Phadthai souce": "Pad-Thai-Soße",
+   "Philadelphia": "Frischkäse",
+   "Pommes frites": "Pommes",
    "Pommezz": "Pommes (TK)",
+   "Powidl": "Pflaumenmus",
    "Putenfleisch": "Putenbrust",
    "Quetchi": "Quetschies",
    "Quetchie": "Quetschies",
@@ -12623,10 +16305,13 @@
    "Reis oder asiatische Nudeln": "Reis",
    "Reisbandnudeln": "Reisnudeln",
    "Reiswaffeln shojo": "Reiswaffeln",
+   "Ribisel": "Johannisbeeren",
    "Rindfleisch (Wade, Bug oder Schulter)": "Rindfleisch (Gulasch)",
    "Roggenmehl (Type 815)": "Roggenmehl",
+   "Rose": "Roséwein",
    "Rosmarinzweige": "Rosmarin",
    "Rossmarien": "Rosmarin",
+   "Rosé": "Roséwein",
    "rote Chilischoten": "Chilischoten",
    "rote Linsen": "Rote Linsen",
    "rote Misopaste": "Misopaste",
@@ -12668,19 +16353,24 @@
    "Schalotte oder kleine Zwiebel": "Schalotten",
    "Schalotten, groß": "Schalotten",
    "Schampoo": "Shampoo",
+   "Schlagobers": "Sahne",
    "Schlagsahne": "Sahne",
    "Schnittknoblauch oder Frühlingszwiebeln": "Frühlingszwiebeln",
+   "Schnitzerl": "Schnitzel",
    "Schoko chunks": "Schokostückchen",
    "Schokostückchen und Nüsse": [
     "Schokostückchen",
     "Haselnüsse"
    ],
+   "Schorle": "Apfelschorle",
+   "Schwammerl": "Champignons",
    "Schwand": "Schmand",
    "schwarze Pfefferkörner": "Pfeffer",
    "Schwarze Restmüll Säcke": "Restmüllsäcke",
    "Schwarze säcke": "Restmüllsäcke",
    "Schwarzer Pfeffer": "Pfeffer",
    "Schwärzwälder schinken": "Schwarzwälder Schinken",
+   "Semmel": "Brötchen",
    "Semmelbrösrl": "Semmelbrösel",
    "Senf, scharf": "Senf",
    "Sesamsamen": "Sesam",
@@ -12697,6 +16387,8 @@
    "Sonne öl": "Sonnenblumenöl",
    "Sonnen öl": "Sonnenblumenöl",
    "Souce fertig": "Fertigsoße",
+   "Spagetti": "Spaghetti",
+   "Spaghettis": "Spaghetti",
    "Speck, durchwachsen": "Speck",
    "Speckwürfel": "Speck",
    "Speiseöl": "Öl",
@@ -12707,11 +16399,14 @@
    "Spülmadchinentabs": "Spülmaschinentabs",
    "Spülmaschienen tabs": "Spülmaschinentabs",
    "Spülmaschienentabs": "Spülmaschinentabs",
+   "Staubzucker": "Puderzucker",
    "Stärke": "Speisestärke",
    "Suppengemüse": "Suppengrün",
    "Süß sauer souce": "Süß-sauer-Soße",
+   "Tabs": "Spülmaschinentabs",
    "Tamaridpaste": "Tamarindenpaste",
    "Tamaritpaste": "Tamarindenpaste",
+   "Taschentuch": "Taschentücher",
    "Tempo": "Tempos",
    "Thymian- oder Rosmarinzweige": "Thymian",
    "Thymianstiele": "Thymian",
@@ -12727,16 +16422,29 @@
    "Truaben": "Trauben",
    "Vanillepuddingpulver": "Puddingpulver",
    "Vegeta-Wasser": null,
+   "Vodka": "Wodka",
    "Vollmilch": "Milch",
    "Waschlappen einweg": "Einweg-Waschlappen",
    "Wasser": null,
+   "Wasser still": "Stilles Wasser",
+   "WC-Papier": "Toilettenpapier",
+   "Wecken": "Brötchen",
+   "Weckle": "Brötchen",
+   "Weisswein": "Weißwein",
+   "Weizen": "Weißbier",
    "Weizenmehl": "Mehl",
    "Weizenmehl Type 550": "Mehl",
    "Weißwein oder Gemüsebrühe": "Weißwein",
+   "Whisky Cola": "Whisky",
+   "Wurst": "Wurstaufschnitt",
+   "Yoghurt": "Joghurt",
    "Zimtstange": "Zimtstangen",
    "Zip beutel": "Zipbeutel 1 l",
    "Zitrone": "Zitronen",
    "Zitronenschale": "Zitronen",
+   "Zuccini": "Zucchini",
+   "Zuchini": "Zucchini",
+   "Zwetschken": "Zwetschgen",
    "Zwiebel": "Zwiebeln",
    "Zwiebel, weiß": "Zwiebeln",
    "Zwiebeln, groß": "Zwiebeln",

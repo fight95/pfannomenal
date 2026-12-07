@@ -526,7 +526,7 @@ function vListe() {
     .filter(t => !hat.has(t.toLowerCase()) && !auf.has(t.toLowerCase())).slice(0, 5);
   const punkte = x => `<span class="dots">${(x.ids || []).map(id => `<i style="background:${farbe[id]}"></i>`).join('')}</span>`;
   const zeile = x => { const f = listeFokus ? ((x.ids || []).includes(listeFokus) ? ' hi' : ' dim') : '';
-    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><span class="bx"></span><span class="n">${esc(x.name)}</span><button class="mz" data-info="${esc(x.key)}" aria-label="Details">${punkte(x)}<span class="m">${esc(x.kauf)}</span></button></div>`; };
+    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}</span><button class="mz" data-info="${esc(x.key)}" aria-label="Details">${punkte(x)}<span class="m">${esc(x.kauf)}</span></button></div>`; };
   view().innerHTML = `<div class="wrap liste">
     <div class="pkopf"><h1>Einkaufsliste</h1>${SB.pill()}</div>
     ${liste.length ? `<div class="prog"><span><b>${drin.length}</b> von ${liste.length} im Wagen</span><span class="bar"><i style="width:${pct}%"></i></span><button id="ek" class="ekb">Einkaufen ›</button></div>` : ''}
@@ -540,9 +540,10 @@ function vListe() {
     ${all.length ? `<div class="lfuss"><button class="btn" id="share">Teilen</button><button class="btn" id="cl2">Liste neu beginnen</button></div>` : ''}
   </div>`;
   const neu = () => vListe();
+  // Abhaken nur über das Kästchen links, der Rest der Zeile öffnet das Detail (verhindert versehentliches Abhaken)
   view().querySelectorAll('.zl').forEach(z => z.onclick = e => {
-    if (e.target.closest('[data-info]')) { listeDetail(z.dataset.k); return; }
-    abhaken(z.dataset.k); neu();
+    if (e.target.closest('.hk')) { abhaken(z.dataset.k); neu(); return; }
+    listeDetail(z.dataset.k);
   });
   view().querySelectorAll('[data-fokus]').forEach(b => b.onclick = () => { listeFokus = listeFokus === b.dataset.fokus ? null : b.dataset.fokus; neu(); });
   view().querySelector('.gch button.on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
@@ -603,11 +604,11 @@ async function einkaufsModus() {
     i = Math.min(i, groups.length - 1); const [a, xs] = groups[i], off = xs.filter(x => !x.drin).length;
     el.innerHTML = `<div class="top"><span>Einkaufen · Bildschirm bleibt an</span><b>${liste.filter(x => x.drin).length} / ${liste.length}</b><button data-a="zu" aria-label="Schließen">×</button></div>
       <h2><span class="kj">${ABT_KJ[a] || '他'}</span>${a}</h2><div class="sub2">${i + 1} von ${groups.length} Abteilungen · ${off ? off + ' offen' : 'alles im Wagen'}</div>
-      <div class="zn">${xs.map(x => `<div class="zl${x.drin ? ' x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="n">${esc(x.name)}${x.pro ? `<small>${x.pro.map(p => esc(p.titel)).join(' · ')}</small>` : ''}</span><span class="m">${esc(x.kauf)}</span></div>`).join('')}</div>
+      <div class="zn">${xs.map(x => `<div class="zl${x.drin ? ' x' : ''}" data-k="${esc(x.key)}"><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}${x.pro ? `<small>${x.pro.map(p => esc(p.titel)).join(' · ')}</small>` : ''}</span><span class="m">${esc(x.kauf)}</span></div>`).join('')}</div>
       <div class="bot"><button data-a="zur"${i ? '' : ' disabled'}>‹ Zurück</button><button class="f" data-a="vor">${i < groups.length - 1 ? 'Weiter: ' + groups[i + 1][0] + ' ›' : 'Fertig'}</button></div>`;
   };
   el.onclick = e => {
-    const z = e.target.closest('.zl'), a = e.target.closest('[data-a]')?.dataset.a;
+    const z = e.target.closest('.hk')?.closest('.zl'), a = e.target.closest('[data-a]')?.dataset.a;
     if (z) { abhaken(z.dataset.k); const { groups } = listeDaten(); draw();
       const g = groups[i]; if (g && g[1].every(x => x.drin) && i < groups.length - 1) setTimeout(() => { if (groups.length && listeDaten().groups[i]?.[1].every(x => x.drin)) { i++; draw(); } }, 700); return; }
     if (a === 'zu') zu(); if (a === 'zur' && i) { i--; draw(); }

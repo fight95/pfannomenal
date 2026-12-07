@@ -596,3 +596,7 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 .liste .vs{display:flex;flex-direction:column;margin-top:4px;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(31,53,80,.18)}.liste .vs:empty{display:none}
 .liste .vs button{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border:0;border-bottom:1px solid var(--rule);background:#fbf8f0;padding:10px 14px;font:inherit;font-size:15px;color:var(--ink);text-align:left;cursor:pointer}
 .liste .vs button:last-child{border-bottom:0}.liste .vs small{font-size:11px;color:var(--muted)}
+/* Abhaken nur links: eigene Trefferfläche ums Kästchen */
+.zl{padding-left:0;gap:6px}
+.zl .hk{flex:none;align-self:stretch;display:flex;align-items:center;justify-content:center;width:46px;border:0;background:none;padding:0;cursor:pointer}
+.ek .zl .hk{width:54px;margin-left:-12px}
