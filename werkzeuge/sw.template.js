@@ -1,7 +1,7 @@
 /* Pfannomenal Service Worker: offline-fähig, Rezeptdaten immer frisch wenn online */
 const VERSION = 'pf-__BUILD__';
 const IMAGES = __IMAGES__;
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
+const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/sync.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
 
 self.addEventListener('install', e => {
   // cache: 'reload' umgeht den Browser-Cache (GitHub Pages hält Dateien sonst bis zu 10 Min.), damit wirklich die neue Version gespeichert wird

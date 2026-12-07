@@ -247,7 +247,8 @@ function vRezept(id) {
 „${r.titel}“ verschwindet aus dem Kochbuch, mit Foto.`)) return;
     store.set('geloescht', [...store.get('geloescht', []), id]);
     R = R.filter(x => x.id !== id);
-    window.open(`https://github.com/${REPO}/issues/new?labels=loeschen&title=${encodeURIComponent('Löschen: ' + r.titel)}&body=${encodeURIComponent('id: ' + id)}`, '_blank');
+    if (SB.auth()) SB.einreichen({ art: 'loeschen', rezept_id: id, notiz: r.titel }).catch(() => toast('Löschauftrag konnte nicht gesendet werden'));
+    else window.open(`https://github.com/${REPO}/issues/new?labels=loeschen&title=${encodeURIComponent('Löschen: ' + r.titel)}&body=${encodeURIComponent('id: ' + id)}`, '_blank');
     toast('Gelöscht'); location.hash = '#/';
   };
 }
@@ -299,7 +300,7 @@ async function kochmodus(r, port) {
 function vPlan() {
   const plan = planGet(), days = weekDays(weekOff), today = iso(new Date());
   const range = `${days[0].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })} – ${days[6].toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })}`;
-  view().innerHTML = `<div class="wrap">${brand}<h1>Wochenplan</h1>
+  view().innerHTML = `<div class="wrap">${brand}<h1>Wochenplan</h1>${SB.pill()}
     <div class="weeknav"><button id="wp">${ic('back', 14)} früher</button><span>${{ '-1': 'Letzte Woche · ', 0: 'Diese Woche · ', 1: 'Nächste Woche · ' }[weekOff] || ''}${range}</span><button id="wn">später ›</button></div>
     ${days.map((d, i) => { const k = iso(d), e = plan[k] || []; return `<div class="day ${k === today ? 'today' : ''}"><div class="k"><b>${WT[i][0]}</b><small>${k === today ? "HEUTE" : WT[i][1]}</small></div><div class="entries">
       ${e.map((x, j) => { const r = byId(x.id); return r ? `<div class="entry"><img src="${r.thumb}" alt=""><a href="#/rezept/${r.id}">${esc(r.titel)}<small>${r.rechner ? 'Menge laut Teigrechner' : x.port + ' Portionen'}</small></a><button class="iconbtn" data-del="${k}|${j}" aria-label="Entfernen">${ic('x', 16)}</button></div>` : ''; }).join('')}
@@ -378,7 +379,7 @@ function vListe() {
   const offen = liste.filter(x => !done[x.key]).length;
   const menge = x => x.manual ? '' : x.mengeText || '';
   const herkunft = x => !x.pro ? '' : x.pro.length > 1 || x.sg ? `<small class="pro">${x.pro.map(p => `${esc(p.titel)}${p.text ? ' <b>' + esc(p.text) + '</b>' : ''}`).join('<br>')}</small>` : `<small>${esc(x.pro[0].titel)}</small>`;
-  view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>
+  view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>${SB.pill()}
     <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
     <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
     ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${herkunft(x)}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
@@ -406,8 +407,9 @@ function vListe() {
 
 /* --- Neu (Eingang) --- */
 function vNeu() {
+  if (SB.auth()) return vNeuGeteilt();
   const eingang = store.get('eingang', []);
-  view().innerHTML = `<div class="wrap">${brand}<h1>Neues Rezept</h1>
+  view().innerHTML = `<div class="wrap">${brand}<h1>Neues Rezept</h1>${SB.pill()}
     <div class="sub">Link, Foto aus einem Kochbuch oder ein handgeschriebenes Rezept: alles landet im Eingang und Claude pflegt es ins Kochbuch ein, mit Bild, Tipps und „Passt dazu“.</div>
     <label class="field"><span>Link zum Rezept</span><input id="nl" type="url" placeholder="https://www.chefkoch.de/rezepte/…" inputmode="url"></label>
     <label class="field"><span>Notiz (optional)</span><textarea id="nn" rows="3" placeholder="z. B. „Kategorie Beilagen“ oder „Bitte mit weniger Zucker“"></textarea></label>
@@ -426,6 +428,36 @@ function vNeu() {
     const body = `${link}\n\n${notiz}\n\n<!-- Fotos hier anhängen (Kochbuchseite, handgeschriebenes Rezept) -->`;
     const e = store.get('eingang', []); e.push({ link, notiz, t: Date.now() }); store.set('eingang', e);
     window.open(`https://github.com/${REPO}/issues/new?labels=rezept&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank');
+  };
+}
+// Gemeinsamer Eingang über Supabase: direkt aus der App, mit Fotos, ohne GitHub
+function vNeuGeteilt() {
+  view().innerHTML = `<div class="wrap">${brand}<h1>Neues Rezept</h1>${SB.pill()}
+    <div class="sub">Link, Foto aus einem Kochbuch oder ein handgeschriebenes Rezept: alles landet im gemeinsamen Eingang und Claude pflegt es ins Kochbuch ein, mit Bild, Tipps und „Passt dazu“.</div>
+    <label class="field"><span>Link zum Rezept</span><input id="nl" type="url" placeholder="https://www.chefkoch.de/rezepte/…" inputmode="url"></label>
+    <label class="field"><span>Fotos (optional)</span><input id="nf" type="file" accept="image/*" multiple></label>
+    <div id="nfv" class="fotovorschau"></div>
+    <label class="field"><span>Notiz (optional)</span><textarea id="nn" rows="3" placeholder="z. B. „Kategorie Beilagen“ oder „Bitte mit weniger Zucker“"></textarea></label>
+    <button class="btn red full" id="ns">Ab in den Eingang</button>
+    <p class="hint" style="margin-top:12px">Claude schaut mehrmals am Tag in den Eingang. Das neue Rezept erscheint danach automatisch in der App.</p>
+    <div id="nh"></div>
+  </div>`;
+  const zeigeFotos = () => { $('#nfv').innerHTML = [...$('#nf').files].map(f => `<img src="${URL.createObjectURL(f)}" alt="">`).join(''); };
+  $('#nf').onchange = zeigeFotos;
+  const verlauf = async () => {
+    const l = await SB.eingangListe().catch(() => null); if (!l || !l.length || location.hash !== '#/neu') return;
+    $('#nh').innerHTML = `<div class="lbl">Zuletzt gesendet <span class="k">受付</span></div>${l.map(e => `<div class="item"><div><b style="font-size:14px;word-break:break-all">${esc(e.art === 'loeschen' ? 'Löschen: ' + (e.notiz || e.rezept_id) : e.link || e.notiz || 'Fotos')}</b><small>${new Date(e.erstellt).toLocaleDateString('de-DE')}${e.fotos?.length ? ' · ' + e.fotos.length + ' Foto' + (e.fotos.length > 1 ? 's' : '') : ''} · ${e.erledigt ? 'erledigt' + (e.ergebnis ? ': ' + esc(e.ergebnis) : '') : 'wartet'}</small></div></div>`).join('')}`;
+  };
+  verlauf();
+  $('#ns').onclick = async () => {
+    const link = $('#nl').value.trim(), notiz = $('#nn').value.trim(), dateien = [...$('#nf').files];
+    if (!link && !notiz && !dateien.length) { toast('Bitte einen Link, ein Foto oder eine Notiz angeben'); return; }
+    const b = $('#ns'); b.disabled = true; b.textContent = dateien.length ? 'Lade Fotos hoch…' : 'Sende…';
+    try {
+      await SB.einreichen({ link: link || null, notiz: notiz || null, dateien });
+      toast('Im Eingang gelandet'); $('#nl').value = ''; $('#nn').value = ''; $('#nf').value = ''; zeigeFotos(); verlauf();
+    } catch (e) { toast(navigator.onLine ? 'Senden fehlgeschlagen: ' + e.message : 'Kein Netz, bitte später nochmal senden'); }
+    b.disabled = false; b.textContent = 'Ab in den Eingang';
   };
 }
 
@@ -647,9 +679,9 @@ async function vDojo(id) {
 const NAV = [['home', 'Start', '#/'], ['plus', 'Neues Rezept', '#/neu'], ['cal', 'Wochenplan', '#/plan'], ['cart', 'Liste', '#/liste']];
 function route() {
   const h = location.hash || '#/', [, a, b] = h.split('/');
-  const tab = { '': 'Start', register: 'Start', kategorie: 'Start', rezept: 'Start', dojo: 'Start', neu: 'Neues Rezept', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
+  const tab = { '': 'Start', register: 'Start', kategorie: 'Start', rezept: 'Start', dojo: 'Start', neu: 'Neues Rezept', sync: 'Liste', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
-  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, neu: vNeu, werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, neu: vNeu, sync: () => vSync(), werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
   seitenMuster(a === 'kategorie' ? decodeURIComponent(b) : a === 'rezept' ? byId(b)?.kategorie : null, !a || a === 'register' ? 'start' : a === 'rezept' ? 'rezept' : a === 'dojo' ? 'dojo' : 'seite');
   window.scrollTo(0, 0);
 }

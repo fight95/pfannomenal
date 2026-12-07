@@ -411,3 +411,9 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 .druck small i{font:normal 500 9px/1 "Noto Serif JP",serif;border:1px solid currentColor;border-radius:50%;min-width:15px;height:15px;display:inline-flex;align-items:center;justify-content:center;padding:0 2px;box-sizing:border-box}
 .druck small svg{fill:currentColor}
 .druck:active .bild{transform:translateY(1px)}
+/* Sync-Anzeige */
+.syncpill{display:inline-block;margin:-6px 0 14px;font-size:11px;letter-spacing:.08em;color:var(--muted);text-decoration:none;border:1px solid var(--rule);border-radius:99px;padding:3px 10px}
+.syncpill.ok{color:#5b7a4a;border-color:#b9c9a8}
+.syncpill.fehler{color:var(--hanko);border-color:var(--hanko)}
+.fotovorschau{display:flex;gap:6px;flex-wrap:wrap;margin:-6px 0 12px}
+.fotovorschau img{width:64px;height:64px;object-fit:cover;border-radius:4px;border:1px solid var(--rule)}
