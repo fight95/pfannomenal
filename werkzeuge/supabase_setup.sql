@@ -63,6 +63,16 @@ create policy "eingang fotos hochladen" on storage.objects for insert to authent
 create policy "eingang fotos ansehen" on storage.objects for select to authenticated
   using (bucket_id = 'eingang' and public.ist_mitglied());
 
+-- Eingangs-Aufgabe am PC (Secret Key = service_role) darf lesen und als erledigt markieren
+grant select, update on public.eingang to service_role;
+grant select on public.sync, public.mitglieder to service_role;
+-- Von Supabase angelegte Hilfsfunktion nicht über die API aufrufbar machen
+do $$ begin
+  if to_regprocedure('public.rls_auto_enable()') is not null then
+    revoke execute on function public.rls_auto_enable() from public, anon, authenticated;
+  end if;
+end $$;
+
 -- Alle angelegten Nutzer als Mitglieder eintragen
 insert into public.mitglieder (user_id) select id from auth.users on conflict do nothing;
 select count(*) as mitglieder from public.mitglieder;
