@@ -3,7 +3,7 @@ Fasst alle Rezepte aus app/data/rezepte/*.json zu app/data/rezepte.json zusammen
 erzeugt fehlende Vorschaubilder und schreibt app/sw.js mit neuer Version.
 Aufruf:  python werkzeuge/build.py
 """
-import json, glob, os, datetime
+import hashlib, json, glob, os, datetime
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import naehrwerte
 from PIL import Image
@@ -56,7 +56,13 @@ def main():
     version = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
     json.dump({'version': version, 'rezepte': rezepte}, open(os.path.join(APP, 'data', 'rezepte.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     sw = open(os.path.join(ROOT, 'werkzeuge', 'sw.template.js'), encoding='utf-8').read()
-    sw = sw.replace('__BUILD__', version).replace('__IMAGES__', json.dumps(bilder))
+    # Pro Datei ein kurzer Inhalts-Hash: das Handy lädt bei Updates nur geänderte Dateien neu
+    hashes = {}
+    for b in bilder:
+        f = os.path.join(APP, b.replace('/', os.sep))
+        if os.path.isfile(f):
+            hashes[b] = hashlib.md5(open(f, 'rb').read()).hexdigest()[:10]
+    sw = sw.replace('__BUILD__', version).replace('__IMAGES__', json.dumps(hashes))
     open(os.path.join(APP, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print(f'{len(rezepte)} Rezepte, {len(bilder)} Bilder, Version {version}')
 

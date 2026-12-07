@@ -787,8 +787,15 @@ window.addEventListener('hashchange', route);
     const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => null);
     // Neue Version übernimmt sofort: einmal automatisch neu laden
     let neu = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hatteSW && !neu) { neu = true; location.reload(); } });
-    // Beim Zurückkehren in die App (z. B. vom Homescreen) nach Updates schauen
+    // Nicht mitten im Tippen neu laden, sondern sobald das Feld verlassen wird
+    const neuLaden = () => {
+      const a = document.activeElement;
+      if (a && /INPUT|TEXTAREA/.test(a.tagName)) a.addEventListener('blur', () => location.reload(), { once: true });
+      else location.reload();
+    };
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hatteSW && !neu) { neu = true; neuLaden(); } });
+    // Beim Zurückkehren in die App und jede Minute, solange sie offen ist, nach Updates schauen
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg?.update().catch(() => { }); });
+    setInterval(() => { if (document.visibilityState === 'visible') reg?.update().catch(() => { }); }, 60000);
   }
 })();

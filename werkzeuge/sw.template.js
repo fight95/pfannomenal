@@ -3,10 +3,31 @@ const VERSION = 'pf-__BUILD__';
 const IMAGES = __IMAGES__;
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/sync.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
 
+const HASHES = 'hashes.json';  // merkt sich im Cache, welche Datei-Version gespeichert ist
+
 self.addEventListener('install', e => {
-  // cache: 'reload' umgeht den Browser-Cache (GitHub Pages hält Dateien sonst bis zu 10 Min.), damit wirklich die neue Version gespeichert wird
+  // cache: 'reload' umgeht den Browser-Cache (GitHub Pages hält Dateien sonst bis zu 10 Min.)
   const frisch = u => new Request(u, { cache: 'reload' });
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(frisch)).then(() => Promise.allSettled(IMAGES.map(u => c.add(frisch(u)))))).then(() => self.skipWaiting()));
+  e.waitUntil((async () => {
+    const c = await caches.open(VERSION);
+    await c.addAll(SHELL.map(frisch));
+    // Bilder: unveränderte aus dem alten Cache übernehmen, nur neue/geänderte laden
+    const alte = (await caches.keys()).filter(k => k !== VERSION && k.startsWith('pf-'));
+    let altH = {}, altC = null;
+    for (const k of alte) {
+      const x = await caches.open(k), r = await x.match(HASHES);
+      if (r) { altH = await r.json().catch(() => ({})); altC = x; break; }
+    }
+    const laden = [];
+    await Promise.all(Object.entries(IMAGES).map(async ([u, h]) => {
+      const r = altC && altH[u] === h ? await altC.match(u) : null;
+      if (r) await c.put(u, r); else laden.push(u);
+    }));
+    await c.put(HASHES, new Response(JSON.stringify(IMAGES), { headers: { 'Content-Type': 'application/json' } }));
+    // Geänderte Bilder im Hintergrund nachladen, die neue Version wartet nicht darauf
+    Promise.allSettled(laden.map(u => c.add(frisch(u))));
+    await self.skipWaiting();
+  })());
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
