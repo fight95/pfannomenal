@@ -15,12 +15,19 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.versuch1.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app
+      # GitHub findet das Paket manchmal nicht sofort: dann kurz warten und erneut versuchen
+      - id: versuch1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.versuch1.outcome == 'failure'
+        run: sleep 20
       - id: deployment
+        if: steps.versuch1.outcome == 'failure'
         uses: actions/deploy-pages@v4
