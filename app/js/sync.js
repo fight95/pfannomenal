@@ -4,7 +4,7 @@
 const SB_URL = 'https://wkrzcyrgswdemiyiwloz.supabase.co';
 const SB_KEY = 'sb_publishable_pczdPL8VJGTwuHE0LzrOEA_CrqKpxAx';
 // Diese lokalen Schlüssel werden zwischen beiden Geräten geteilt
-const SYNC_KEYS = ['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat'];
+const SYNC_KEYS = ['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat', 'weg', 'kmenge', 'oft'];
 
 const SB = (() => {
   const raw = {

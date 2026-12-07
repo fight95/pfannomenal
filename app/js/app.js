@@ -416,7 +416,9 @@ function rezeptWahl(k) {
 const SUPPENGRUEN = /^(karotten?|möhren?|mohrrüben?|knollensellerie|sellerie|lauch|porree|petersilienwurzeln?|suppengemüse|suppengrün)$/i;
 // Gleiche Zutaten zusammenfassen (Einzahl/Mehrzahl und Schreibweisen vereinheitlichen)
 const GLEICH = { 'ei': 'eier', 'knoblauchzehen': 'knoblauchzehe', 'zwiebeln': 'zwiebel', 'tomate': 'tomaten', 'kartoffel': 'kartoffeln', 'schalotten': 'schalotte', 'lorbeerblätter': 'lorbeerblatt', 'zitronen': 'zitrone', 'limetten': 'limette', 'bananen': 'banane', 'chilis': 'chili', 'frühlingszwiebeln': 'frühlingszwiebel', 'sojasauce': 'sojasoße', 'vollmilch': 'milch', 'schlagsahne': 'sahne', 'champignons, weiß': 'champignons', 'gemüsebrühe': 'brühe', 'mungobohnensprossen': 'sprossen', 'mungbohnensprossen': 'sprossen', 'sojasprossen': 'sprossen' };
-const normName = n => { const k = n.toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ').trim(); return GLEICH[k] || k; };
+// Größen- und Sortenangaben weglassen, damit z. B. „Zwiebeln, groß“ und „kleine Zwiebel“ zusammenkommen
+const normName = n => { const k = n.toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ').replace(/,\s*(groß|klein|mittelgroß|weiß|fein|trocken)$/, '').replace(/^(kleine?|große?|mittelgroße?)\s+/, '').trim(); return GLEICH[k] || k; };
+const sauber = n => !/[,(]/.test(n) && !/^(kleine?|große?|mittelgroße?)\s/i.test(n);
 // Einheiten in Grundeinheit: g, ml, TL (1 EL = 3 TL), sonst die Einheit selbst
 const basis = (m, e) => e === 'kg' ? [m * 1000, 'g'] : e === 'l' ? [m * 1000, 'ml'] : e === 'EL' ? [m * 3, 'TL'] : [m, e || ''];
 function mengeText(m, e, exakt) {
@@ -429,13 +431,14 @@ function sammleListe() {
   const plan = planGet(), quellen = [];
   weekDays(weekOff).forEach(d => (plan[iso(d)] || []).forEach(x => quellen.push(x)));
   store.get('extra', []).forEach(x => quellen.push(x));
-  const map = new Map(), titel = new Set();
+  const map = new Map(), titel = new Set(), ids = new Set();
   quellen.forEach(({ id, port }) => {
-    const r = byId(id); if (!r) return; titel.add(r.titel);
+    const r = byId(id); if (!r) return; titel.add(r.titel); ids.add(r.id);
     (r.rechner === 'pizzateig' ? pizzaZutaten() : r.zutaten).forEach(z => {
       const s = scaleIng(z, r.rechner ? 1 : port / r.portionen);
       const sg = SUPPENGRUEN.test(z.name.trim()), key = sg ? 'suppengrün' : normName(z.name);
-      const cur = map.get(key) || { name: sg ? 'Suppengrün' : z.name, abteilung: sg ? 'Obst & Gemüse' : z.abteilung || 'Sonstiges', exakt: z.exakt, summe: {}, ohne: false, pro: [], sg };
+      const cur = map.get(key) || { name: sg ? 'Suppengrün' : z.name, abteilung: sg ? 'Obst & Gemüse' : z.abteilung || 'Sonstiges', exakt: z.exakt, summe: {}, ohne: false, pro: [], sg, idset: new Set() };
+      cur.idset.add(r.id); if (!sg && sauber(z.name) && !sauber(cur.name)) cur.name = z.name;
       if (!sg && z.name.toLowerCase() === key) cur.name = z.name; // Hauptschreibweise bevorzugen, z. B. „Eier“ statt „Ei“
       if (sg) {
         if (s.einheit === 'Bund' && s.menge != null) cur.summe.Bund = (cur.summe.Bund || 0) + s.menge;
@@ -454,10 +457,10 @@ function sammleListe() {
     const pr = new Map();
     x.pro.forEach(p => { const o = pr.get(p.titel) || { sum: {}, txt: [] }; if (p.e != null) o.sum[p.e] = (o.sum[p.e] || 0) + p.m; else if (p.text) o.txt.push(p.text); pr.set(p.titel, o); });
     x.pro = [...pr].map(([t, o]) => ({ titel: t, text: [...Object.entries(o.sum).map(([e, m]) => mengeText(m, e, x.exakt)), ...o.txt].join(' + ') }));
-    x.von = new Set(x.pro.map(p => p.titel));
+    x.von = new Set(x.pro.map(p => p.titel)); x.ids = [...x.idset];
     x.mengeText = Object.entries(x.summe).map(([e, m]) => mengeText(m, e, x.exakt)).join(' + ');
   });
-  return { items: [...map.entries()], titel: [...titel] };
+  return { items: [...map.entries()], titel: [...titel], ids: [...ids] };
 }
 const VORRAT_STD = /\b(salz|pfeffer|wasser|zucker|öl)\b/i;
 const vKey = x => 'v:' + x.name.toLowerCase();
@@ -466,39 +469,121 @@ function istVorrat(x) {
   const v = store.get('vorrat', {})[vKey(x)];
   return v != null ? !!v : (x.abteilung === 'Gewürze' || VORRAT_STD.test(x.name));
 }
-function vListe() {
-  const { items, titel } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []), diesmal = store.get('diesmal', {});
-  const all = items.map(([k, v]) => ({ key: k, ...v })).concat(manual.map(m => ({ key: 'm:' + m.id, name: m.text, abteilung: m.abteilung || 'Sonstiges', manual: true, mid: m.id })));
-  all.forEach(x => { x.vorrat = istVorrat(x); x.kaufen = !x.vorrat || !!diesmal[vKey(x)]; });
-  const liste = all.filter(x => x.kaufen), vorrat = all.filter(x => !x.kaufen);
+// Kaufmengen: auf das runden, was man im Laden bekommt (genaue Menge steht im Detail)
+const PACK = [[/^(sahne|schlagsahne)$/, 'ml', 200, 'Becher', 'Becher'], [/^milch$/, 'ml', 1000, 'l', 'l'], [/^butter$/, 'g', 250, 'Pkg.', 'Pkg.'],
+  [/^(crème fraîche|creme fraiche|schmand|saure sahne|quark|joghurt|naturjoghurt)$/, 'g', 200, 'Becher', 'Becher'], [/^(hefe|frischhefe)$/, 'g', 42, 'Würfel', 'Würfel'],
+  [/^kokosmilch$/, 'ml', 400, 'Dose', 'Dosen'], [/^(geschälte tomaten|passierte tomaten|kirschtomaten aus der dose|gehackte tomaten)$/, 'g', 400, 'Dose', 'Dosen']];
+const STUECK = ['Stk.', '', 'Bund', 'Pck.', 'Dose', 'Scheibe', 'Becher', 'Flasche', 'Glas', 'Zehe'];
+const aufG = m => m < 50 ? Math.ceil(m / 10 - 0.01) * 10 : m <= 1000 ? Math.ceil(m / 50 - 0.01) * 50 : Math.ceil(m / 100 - 0.01) * 100;
+function kaufText(x) {
+  if (x.manual || x.sg || x.exakt) return x.mengeText || '';
+  return Object.entries(x.summe || {}).map(([e, m]) => {
+    const p = PACK.find(p => p[0].test(x.key) && p[1] === e);
+    if (p) { const n = Math.max(1, Math.ceil(m / p[2] - 0.05)); return p[3] === 'l' ? n + ' l' : `${n} ${n > 1 ? p[4] : p[3]}`; }
+    if (e === 'g' || e === 'ml') return fmt(aufG(m), e);
+    if (STUECK.includes(e)) return fmt(Math.max(1, Math.floor(m + 0.7)), e); // ab einem Drittel aufrunden
+    return mengeText(m, e, false);
+  }).join(' + ');
+}
+const ABT_KJ = { 'Obst & Gemüse': '青', Fleisch: '肉', Fisch: '魚', Kühlregal: '冷', Tiefkühl: '氷', 'Brot & Backwaren': '麦', 'Konserven & Vorrat': '缶', Gewürze: '香', Getränke: '飲', Sonstiges: '他' };
+const FARBEN = ['#c8432b', '#d9a441', '#4f9a5c', '#3d6fa8', '#8a5aa8', '#2f8f8a', '#b5651d', '#6b7a8f'];
+let listeFokus = null, wagenAuf = false, ekNeu = null;
+function listeDaten() {
+  const { items, ids } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []), diesmal = store.get('diesmal', {}), weg = store.get('weg', {}), km = store.get('kmenge', {});
+  const all = items.map(([k, v]) => ({ key: k, ...v })).concat(manual.map(m => ({ key: 'm:' + m.id, name: m.text, abteilung: m.abteilung || 'Sonstiges', manual: true, mid: m.id, ids: [] }))).filter(x => !weg[x.key]);
+  all.forEach(x => { x.vorrat = istVorrat(x); x.kaufen = !x.vorrat || !!diesmal[vKey(x)]; x.kauf = km[x.key] ?? kaufText(x); x.drin = !!done[x.key]; });
+  const liste = all.filter(x => x.kaufen), vorrat = all.filter(x => !x.kaufen).sort((p, q) => p.name.localeCompare(q.name, 'de'));
   const groups = ABT.map(a => [a, liste.filter(x => x.abteilung === a)]).filter(g => g[1].length);
-  const offen = liste.filter(x => !done[x.key]).length;
-  const menge = x => x.manual ? '' : x.mengeText || '';
-  const herkunft = x => !x.pro ? '' : x.pro.length > 1 || x.sg ? `<small class="pro">${x.pro.map(p => `${esc(p.titel)}${p.text ? ' <b>' + esc(p.text) + '</b>' : ''}`).join('<br>')}</small>` : `<small>${esc(x.pro[0].titel)}</small>`;
-  view().innerHTML = `<div class="wrap">${brand}<h1>Einkaufsliste</h1>${SB.pill()}
-    <div class="sub">${titel.length ? 'Aus: ' + titel.map(esc).join(', ') : 'Plane Rezepte ein oder setze sie über „Auf die Liste“ hierher.'}${all.length ? ` · noch ${offen} offen` : ''}</div>
-    <form class="addrow" id="af"><input id="ai" placeholder="Eigenen Eintrag hinzufügen, z. B. Kaffee"><button class="btn fill">+</button></form>
-    ${groups.map(([a, xs]) => `<div class="grp">${a}</div>${xs.sort((p, q) => !!done[p.key] - !!done[q.key]).map(x => `<div class="chk ${done[x.key] ? 'x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="t">${esc(x.name)}${herkunft(x)}</span><span class="m">${menge(x)}</span>${x.manual ? '' : `<button class="vh" data-v="${esc(vKey(x))}" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div>`).join('')}`).join('')}
-    ${vorrat.length ? `<div class="vorrat"><div class="lbl">Hab ich meist da <span class="k">常備</span></div>
-      <p class="hint">Kurz prüfen: steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p>
-      ${vorrat.sort((p, q) => p.name.localeCompare(q.name, 'de')).map(x => `<div class="vrow" data-v="${esc(vKey(x))}"><span class="t">${esc(x.name)}${herkunft(x)}</span><span class="m">${menge(x)}</span><button class="vx" data-v="${esc(vKey(x))}">Nicht mehr Vorrat</button></div>`).join('')}
-    </div>` : ''}
-    ${all.length ? `<div style="display:flex;gap:8px;margin-top:22px;flex-wrap:wrap"><button class="btn" id="cl1">Erledigtes ausblenden</button><button class="btn" id="cl2">Liste neu beginnen</button><button class="btn" id="share">Teilen</button></div>` : ''}
+  const farbe = Object.fromEntries(ids.map((id, i) => [id, FARBEN[i % FARBEN.length]]));
+  return { all, liste, vorrat, groups, ids, farbe, done };
+}
+const setVorrat = (k, val) => { const v = store.get('vorrat', {}); v[k] = val; store.set('vorrat', v); const d = store.get('diesmal', {}); delete d[k]; store.set('diesmal', d); };
+const abhaken = k => { const d = store.get('done', {}); d[k] ? delete d[k] : d[k] = 1; store.set('done', d); };
+function vListe() {
+  const { all, liste, vorrat, groups, ids, farbe } = listeDaten();
+  if (listeFokus && !ids.includes(listeFokus)) listeFokus = null;
+  const drin = liste.filter(x => x.drin), pct = liste.length ? Math.round(drin.length / liste.length * 100) : 0;
+  const oft = store.get('oft', {}), hat = new Set(all.filter(x => x.manual).map(x => x.name.toLowerCase()));
+  const sug = Object.entries(oft).filter(([t]) => !hat.has(t.toLowerCase())).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([t]) => t);
+  const punkte = x => `<span class="dots">${(x.ids || []).map(id => `<i style="background:${farbe[id]}"></i>`).join('')}</span>`;
+  const zeile = x => { const f = listeFokus ? ((x.ids || []).includes(listeFokus) ? ' hi' : ' dim') : '';
+    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><span class="bx"></span><span class="n">${esc(x.name)}</span><button class="mz" data-info="${esc(x.key)}" aria-label="Details">${punkte(x)}<span class="m">${esc(x.kauf)}</span></button></div>`; };
+  view().innerHTML = `<div class="wrap liste">
+    <div class="pkopf"><h1>Einkaufsliste</h1>${SB.pill()}</div>
+    ${liste.length ? `<div class="prog"><span><b>${drin.length}</b> von ${liste.length} im Wagen</span><span class="bar"><i style="width:${pct}%"></i></span><button id="ek" class="ekb">Einkaufen ›</button></div>` : ''}
+    ${ids.length ? `<div class="gch"><span class="kwl">KW ${kw(weekDays(weekOff)[0])}</span>${ids.map(id => { const r = byId(id); return `<button data-fokus="${id}" class="${listeFokus === id ? 'on' : ''}"><img src="${r.thumb}" alt=""><i style="background:${farbe[id]}"></i>${esc(r.titel.replace(/\s*\(.*?\)/g, ''))}</button>`; }).join('')}</div>` : '<div class="sub">Plane Rezepte im Wochenplan ein oder setze sie über „Auf die Liste“ hierher.</div>'}
+    <form class="add" id="af"><input id="ai" placeholder="Eintrag hinzufügen …" autocomplete="off"><button aria-label="Hinzufügen">+</button></form>
+    ${sug.length ? `<div class="sug">${sug.map(t => `<button data-sug="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>` : ''}
+    ${groups.map(([a, xs]) => { const off = xs.filter(x => !x.drin); const p = Math.round((xs.length - off.length) / xs.length * 100);
+      return `<div class="kar${off.length ? '' : ' fertig'}"><div class="kh"><span class="kj">${ABT_KJ[a] || '他'}</span><b>${a}</b><small>${off.length ? off.length + ' offen' : '✓ alles im Wagen'}</small><span class="ring" style="--p:${p}%"></span></div>${off.map(zeile).join('')}</div>`; }).join('')}
+    ${drin.length ? `<div class="kar wagen${wagenAuf ? '' : ' zu'}"><div class="kh" id="wg"><span class="kj ok">✓</span><b>Im Wagen</b><small>${drin.length}</small><span class="pf">${wagenAuf ? '▴' : '▾'}</span></div>${wagenAuf ? drin.map(zeile).join('') : ''}</div>` : ''}
+    ${vorrat.length ? `<div class="vr"><div class="lbl">Hab ich meist da <span class="k">常備</span></div><p class="hint">Steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p><div class="c">${vorrat.map(x => `<button data-dm="${esc(vKey(x))}">${esc(x.name)}</button>`).join('')}</div></div>` : ''}
+    ${all.length ? `<div class="lfuss"><button class="btn" id="share">Teilen</button><button class="btn" id="cl2">Liste neu beginnen</button></div>` : ''}
   </div>`;
-  const setV = (k, val) => { const v = store.get('vorrat', {}); v[k] = val; store.set('vorrat', v); const d = store.get('diesmal', {}); delete d[k]; store.set('diesmal', d); };
-  view().querySelectorAll('.chk').forEach(c => c.onclick = () => { const d = store.get('done', {}); d[c.dataset.k] ? delete d[c.dataset.k] : d[c.dataset.k] = 1; store.set('done', d); vListe(); });
-  view().querySelectorAll('.vh').forEach(b => b.onclick = e => { e.stopPropagation(); setV(b.dataset.v, 1); toast('Kommt ab jetzt unter „Hab ich meist da“'); vListe(); });
-  view().querySelectorAll('.vrow').forEach(r => r.onclick = () => { const d = store.get('diesmal', {}); d[r.dataset.v] = 1; store.set('diesmal', d); toast('Diesmal auf der Liste'); vListe(); });
-  view().querySelectorAll('.vx').forEach(b => b.onclick = e => { e.stopPropagation(); setV(b.dataset.v, 0); toast('Steht ab jetzt immer auf der Liste'); vListe(); });
-  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (!t) return; const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); vListe(); };
+  const neu = () => vListe();
+  view().querySelectorAll('.zl').forEach(z => z.onclick = e => {
+    if (e.target.closest('[data-info]')) { listeDetail(z.dataset.k); return; }
+    abhaken(z.dataset.k); neu();
+  });
+  view().querySelectorAll('[data-fokus]').forEach(b => b.onclick = () => { listeFokus = listeFokus === b.dataset.fokus ? null : b.dataset.fokus; neu(); });
+  view().querySelector('.gch button.on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  view().querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { const d = store.get('diesmal', {}); d[b.dataset.dm] = 1; store.set('diesmal', d); toast('Diesmal auf der Liste'); neu(); });
+  const dazu = t => { const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); const o = store.get('oft', {}); o[t] = (o[t] || 0) + 1; store.set('oft', o); neu(); };
+  view().querySelectorAll('[data-sug]').forEach(b => b.onclick = () => dazu(b.dataset.sug));
+  $('#af').onsubmit = e => { e.preventDefault(); const t = $('#ai').value.trim(); if (t) dazu(t); };
+  if ($('#wg')) $('#wg').onclick = () => { wagenAuf = !wagenAuf; neu(); };
+  if ($('#ek')) $('#ek').onclick = () => einkaufsModus();
   if (all.length) {
-    $('#cl1').onclick = () => { const d = store.get('done', {}); store.set('manual', store.get('manual', []).filter(m => !d['m:' + m.id])); vListe(); };
-    $('#cl2').onclick = () => { if (!confirm('Abgehakte Einträge, eigene Einträge und „Auf die Liste“-Rezepte entfernen? Der Wochenplan und dein Vorrat bleiben.')) return; store.set('done', {}); store.set('manual', []); store.set('extra', []); store.set('diesmal', {}); vListe(); };
+    $('#cl2').onclick = () => { if (!confirm('Abgehakte und eigene Einträge, geänderte Mengen und „Auf die Liste“-Rezepte entfernen? Der Wochenplan und dein Vorrat bleiben.')) return;
+      ['done', 'diesmal', 'weg', 'kmenge'].forEach(k => store.set(k, {})); store.set('manual', []); store.set('extra', []); neu(); };
     $('#share').onclick = async () => {
-      const txt = groups.map(([a, xs]) => a + ':\n' + xs.filter(x => !done[x.key]).map(x => `- ${x.name}${menge(x) ? ' ' + menge(x) : ''}`).join('\n')).join('\n\n');
+      const txt = groups.map(([a, xs]) => [a, xs.filter(x => !x.drin)]).filter(g => g[1].length).map(([a, xs]) => a + ':\n' + xs.map(x => `- ${x.name}${x.kauf ? ' ' + x.kauf : ''}`).join('\n')).join('\n\n');
       if (navigator.share) navigator.share({ title: 'Einkaufsliste', text: txt }).catch(() => { }); else { await navigator.clipboard.writeText(txt); toast('Liste kopiert'); }
     };
   }
+  ekNeu?.();
+}
+// Detail zu einem Eintrag: woher, genaue Menge, Vorrat, Menge ändern, Entfernen
+function listeDetail(k) {
+  const x = listeDaten().all.find(y => y.key === k); if (!x) return;
+  const genau = !x.manual && x.mengeText && x.mengeText !== x.kauf ? `genau ${esc(x.mengeText)}` : x.manual ? 'Eigener Eintrag' : `aus ${x.pro.length} ${x.pro.length === 1 ? 'Rezept' : 'Rezepten'}`;
+  const vb = x.manual ? '' : x.vorrat ? '<button data-a="doch">常 Doch da</button><button data-a="immer">Immer kaufen</button>' : '<button data-a="vorrat">常 Hab ich meist da</button>';
+  sheet(`<div class="grip"></div><div class="ld"><h3>${esc(x.name)}${x.kauf ? ' · ' + esc(x.kauf) : ''}</h3><div class="q">${genau}</div>
+    ${(x.pro || []).map(p => { const r = R.find(y => y.titel === p.titel); return `<div class="r">${r ? `<img src="${r.thumb}" alt="">` : ''}<span>${esc(p.titel)}</span><b>${esc(p.text || '')}</b></div>`; }).join('')}
+    <div class="bt">${vb}<button data-a="menge">Menge ändern</button><button data-a="weg">Entfernen</button></div></div>`, (e, close) => {
+    const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return;
+    if (a === 'vorrat') { setVorrat(vKey(x), 1); toast('Kommt ab jetzt unter „Hab ich meist da“'); }
+    if (a === 'immer') { setVorrat(vKey(x), 0); toast('Steht ab jetzt immer auf der Liste'); }
+    if (a === 'doch') { const d = store.get('diesmal', {}); delete d[vKey(x)]; store.set('diesmal', d); }
+    if (a === 'menge') { const t = prompt('Menge für ' + x.name, x.kauf || ''); if (t == null) return; const m = store.get('kmenge', {}); t.trim() ? m[k] = t.trim() : delete m[k]; store.set('kmenge', m); }
+    if (a === 'weg') {
+      if (x.manual) store.set('manual', store.get('manual', []).filter(m => m.id !== x.mid)); else { const w = store.get('weg', {}); w[k] = 1; store.set('weg', w); }
+      meldung(`${x.name} entfernt`, '', [['Rückgängig', () => { if (x.manual) { const m = store.get('manual', []); m.push({ id: x.mid, text: x.name, abteilung: x.abteilung }); store.set('manual', m); } else { const w = store.get('weg', {}); delete w[k]; store.set('weg', w); } vListe(); }]]);
+    }
+    close(); vListe();
+  });
+}
+// Einkaufsmodus: Abteilung für Abteilung, große Zeilen, Bildschirm bleibt an
+async function einkaufsModus() {
+  let i = 0, lock = null; const el = document.createElement('div'); el.className = 'ek'; document.body.append(el);
+  try { lock = await navigator.wakeLock?.request('screen'); } catch { }
+  const zu = () => { ekNeu = null; el.remove(); lock?.release?.(); vListe(); };
+  const draw = () => {
+    const { liste, groups } = listeDaten(); if (!groups.length) return zu();
+    i = Math.min(i, groups.length - 1); const [a, xs] = groups[i], off = xs.filter(x => !x.drin).length;
+    el.innerHTML = `<div class="top"><span>Einkaufen · Bildschirm bleibt an</span><b>${liste.filter(x => x.drin).length} / ${liste.length}</b><button data-a="zu" aria-label="Schließen">×</button></div>
+      <h2><span class="kj">${ABT_KJ[a] || '他'}</span>${a}</h2><div class="sub2">${i + 1} von ${groups.length} Abteilungen · ${off ? off + ' offen' : 'alles im Wagen'}</div>
+      <div class="zn">${xs.map(x => `<div class="zl${x.drin ? ' x' : ''}" data-k="${esc(x.key)}"><span class="bx"></span><span class="n">${esc(x.name)}${x.pro ? `<small>${x.pro.map(p => esc(p.titel)).join(' · ')}</small>` : ''}</span><span class="m">${esc(x.kauf)}</span></div>`).join('')}</div>
+      <div class="bot"><button data-a="zur"${i ? '' : ' disabled'}>‹ Zurück</button><button class="f" data-a="vor">${i < groups.length - 1 ? 'Weiter: ' + groups[i + 1][0] + ' ›' : 'Fertig'}</button></div>`;
+  };
+  el.onclick = e => {
+    const z = e.target.closest('.zl'), a = e.target.closest('[data-a]')?.dataset.a;
+    if (z) { abhaken(z.dataset.k); const { groups } = listeDaten(); draw();
+      const g = groups[i]; if (g && g[1].every(x => x.drin) && i < groups.length - 1) setTimeout(() => { if (groups.length && listeDaten().groups[i]?.[1].every(x => x.drin)) { i++; draw(); } }, 700); return; }
+    if (a === 'zu') zu(); if (a === 'zur' && i) { i--; draw(); }
+    if (a === 'vor') { const n = listeDaten().groups.length; if (i < n - 1) { i++; draw(); } else zu(); }
+  };
+  ekNeu = draw; draw();
 }
 
 /* --- Neu (Eingang) --- */
