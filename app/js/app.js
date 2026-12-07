@@ -335,6 +335,8 @@ async function kochmodus(r, port) {
 /* --- Plan --- */
 // Hauptgericht zuerst, Beilagen, Saucen, Salate und Desserts danach
 const RANG = { Hauptgerichte: 0, Suppen: 1, Salate: 2, Beilagen: 3, Brot: 4, Saucen: 5, Desserts: 6, Backen: 7, Getränke: 8 };
+// Kalenderwoche nach ISO 8601
+const kw = d => { const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7)); return Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7); };
 const sortiert = e => e.map((x, j) => ({ ...x, j, r: byId(x.id) })).filter(x => x.r).sort((a, b) => (RANG[a.r.kategorie] ?? 5) - (RANG[b.r.kategorie] ?? 5));
 function vPlan() {
   const plan = planGet(), days = weekDays(weekOff), today = iso(new Date());
@@ -342,8 +344,8 @@ function vPlan() {
   const liste = sammleListe(), zahl = liste.items.filter(([, x]) => !istVorrat(x)).length;
   view().innerHTML = `<div class="wrap plan">
     <div class="pkopf"><h1>Wochenplan</h1>${SB.pill()}</div>
-    <div class="wkopf"><span>${{ '-1': 'Letzte Woche', 0: 'Diese Woche', 1: 'Nächste Woche' }[weekOff] || (weekOff < 0 ? 'Früher' : 'Später')} · ${range}</span>
-      <div class="pf"><button id="wk" aria-label="Woche kopieren">${ic('copy', 15)}</button><button id="wp" aria-label="Woche früher">‹</button><button id="wn" aria-label="Woche später">›</button></div></div>
+    <div class="wkopf${weekOff ? '' : ' jetzt'}"><div class="kw"><b>KW ${kw(days[0])}</b><span><em>${{ '-1': 'Letzte Woche', 0: 'Diese Woche', 1: 'Nächste Woche' }[weekOff] || (weekOff < 0 ? 'Vor ' + -weekOff + ' Wochen' : 'In ' + weekOff + ' Wochen')}</em>${range}</span></div>
+      <div class="pf">${weekOff ? '<button id="wh" class="zh">Heute</button>' : ''}<button id="wk" aria-label="Woche kopieren">${ic('copy', 15)}</button><button id="wp" aria-label="Woche früher">‹</button><button id="wn" aria-label="Woche später">›</button></div></div>
     <div class="raster">${days.map((d, i) => { const k = iso(d), e = sortiert(plan[k] || []), h = k === today ? ' heute' : '', vb = k < today ? ' vorbei' : '';
       const marke = `<span class="d"><b>${WT[i][0]}</b>${h ? 'Heute' : WT[i][1] + ' ' + d.getDate() + '.'}</span>`;
       if (!e.length) return `<button class="rz leer${h}${vb}" data-k="${k}">${marke}<span class="pl">+ einplanen</span></button>`;
@@ -352,6 +354,7 @@ function vPlan() {
         ${alleGekocht ? '<span class="sumi">済</span>' : ''}${e.length > 4 ? `<span class="mehr">+${e.length - 4}</span>` : ''}
         <div class="t"><b>${esc(e[0].r.titel)}</b>${e.length > 1 ? `<small>+ ${e.slice(1).map(x => esc(x.r.titel)).join(', ')}</small>` : ''}</div></button>`; }).join('')}
       <a class="rz kauf" href="#/liste"><b>買</b><span>Einkaufsliste</span><small>${zahl ? zahl + ' Zutaten' : 'noch leer'}</small></a></div></div>`;
+  if ($('#wh')) $('#wh').onclick = () => { weekOff = 0; vPlan(); };
   $('#wp').onclick = () => { weekOff--; vPlan(); }; $('#wn').onclick = () => { weekOff++; vPlan(); };
   $('#wk').onclick = () => {
     const p = planGet(), alt = weekDays(weekOff), neu = weekDays(weekOff + 1); let n = 0;
