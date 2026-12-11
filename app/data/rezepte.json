@@ -1,5 +1,5 @@
 {
- "version": "20261211-201308",
+ "version": "20261211-232328",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -112,7 +112,6 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 730,
    "tabelle": [
     {
      "kopf": [
@@ -140,8 +139,32 @@
    ],
    "bild": "bilder/rezepte/allgaeuer-kaesspaetzle.jpg",
    "thumb": "bilder/rezepte/allgaeuer-kaesspaetzle.thumb.jpg",
-   "kcal": 730,
-   "kcal_basis": "Portion"
+   "kcal": 720,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     261,
+     11.7,
+     6.3,
+     27.3,
+     1.1,
+     1.7,
+     10.3,
+     0.8
+    ],
+    "p": [
+     722,
+     32.3,
+     17.4,
+     75.7,
+     3.0,
+     4.6,
+     28.6,
+     2.3
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "bananenbrot",
@@ -285,7 +308,31 @@
    "bild": "bilder/rezepte/bananenbrot.jpg",
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg",
    "kcal": 210,
-   "kcal_basis": "Scheibe"
+   "kcal_basis": "Scheibe",
+   "nw": {
+    "g": [
+     314,
+     14.1,
+     1.8,
+     41.0,
+     21.5,
+     2.3,
+     5.5,
+     0.1
+    ],
+    "p": [
+     213,
+     9.6,
+     1.2,
+     27.8,
+     14.6,
+     1.5,
+     3.7,
+     0.1
+    ],
+    "pl": "Scheibe",
+    "amp": "ooog"
+   }
   },
   {
    "id": "bechamel",
@@ -428,7 +475,31 @@
    ],
    "thumb": "bilder/rezepte/bechamel.thumb.jpg",
    "kcal": 420,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     129,
+     8.8,
+     5.4,
+     8.8,
+     4.2,
+     0.4,
+     3.4,
+     0.7
+    ],
+    "p": [
+     421,
+     28.8,
+     17.6,
+     28.9,
+     13.9,
+     1.2,
+     11.0,
+     2.3
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "beurre-blanc",
@@ -550,7 +621,31 @@
    ],
    "thumb": "bilder/rezepte/beurre-blanc.thumb.jpg",
    "kcal": 410,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     369,
+     37.3,
+     22.7,
+     2.3,
+     1.3,
+     0.2,
+     0.5,
+     0.7
+    ],
+    "p": [
+     406,
+     41.0,
+     25.0,
+     2.6,
+     1.4,
+     0.2,
+     0.6,
+     0.8
+    ],
+    "pl": "Portion",
+    "amp": "rrgo"
+   }
   },
   {
    "id": "butterplaetzchen",
@@ -679,7 +774,31 @@
    "bild": "bilder/rezepte/butterplaetzchen.jpg",
    "thumb": "bilder/rezepte/butterplaetzchen.thumb.jpg",
    "kcal": 90,
-   "kcal_basis": "Plätzchen"
+   "kcal_basis": "Plätzchen",
+   "nw": {
+    "g": [
+     433,
+     21.6,
+     12.5,
+     52.4,
+     17.0,
+     2.3,
+     6.3,
+     0.0
+    ],
+    "p": [
+     89,
+     4.4,
+     2.6,
+     10.8,
+     3.5,
+     0.5,
+     1.3,
+     0.0
+    ],
+    "pl": "Plätzchen",
+    "amp": "rrog"
+   }
   },
   {
    "id": "champignon-rahmsauce-parmesan",
@@ -857,8 +976,32 @@
    ],
    "bild": "bilder/rezepte/champignon-rahmsauce-parmesan.jpg",
    "thumb": "bilder/rezepte/champignon-rahmsauce-parmesan.thumb.jpg",
-   "kcal": 330,
-   "kcal_basis": "Portion"
+   "kcal": 300,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     138,
+     12.3,
+     7.7,
+     2.6,
+     1.9,
+     0.8,
+     3.2,
+     0.6
+    ],
+    "p": [
+     297,
+     26.4,
+     16.6,
+     5.6,
+     4.1,
+     1.8,
+     6.8,
+     1.3
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "champignon-rahmsauce",
@@ -1030,8 +1173,32 @@
    ],
    "bild": "bilder/rezepte/champignon-rahmsauce.jpg",
    "thumb": "bilder/rezepte/champignon-rahmsauce.thumb.jpg",
-   "kcal": 480,
-   "kcal_basis": "Portion"
+   "kcal": 460,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     144,
+     13.7,
+     7.5,
+     2.0,
+     1.5,
+     0.9,
+     2.2,
+     0.7
+    ],
+    "p": [
+     456,
+     43.3,
+     23.7,
+     6.4,
+     4.8,
+     3.0,
+     7.0,
+     2.1
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "crepes",
@@ -1118,7 +1285,31 @@
    "bild": "bilder/rezepte/crepes.jpg",
    "thumb": "bilder/rezepte/crepes.thumb.jpg",
    "kcal": 380,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     170,
+     4.7,
+     1.8,
+     23.4,
+     2.5,
+     1.2,
+     7.6,
+     0.2
+    ],
+    "p": [
+     379,
+     10.4,
+     4.0,
+     52.1,
+     5.7,
+     2.6,
+     17.0,
+     0.4
+    ],
+    "pl": "Portion",
+    "amp": "oogg"
+   }
   },
   {
    "id": "dinkelbrot-ueber-nacht",
@@ -1249,8 +1440,23 @@
    ],
    "bild": "bilder/rezepte/dinkelbrot-ueber-nacht.jpg",
    "thumb": "bilder/rezepte/dinkelbrot-ueber-nacht.thumb.jpg",
-   "kcal": 1390,
-   "kcal_basis": "gesamt"
+   "kcal": 1310,
+   "kcal_basis": "gesamt",
+   "nw": {
+    "g": [
+     201,
+     0.8,
+     0.1,
+     40.7,
+     0.5,
+     3.2,
+     5.9,
+     1.1
+    ],
+    "p": null,
+    "pl": "gesamt",
+    "amp": "gggo"
+   }
   },
   {
    "id": "einfache-kekse",
@@ -1351,7 +1557,31 @@
    "bild": "bilder/rezepte/einfache-kekse.jpg",
    "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg",
    "kcal": 30,
-   "kcal_basis": "Keks"
+   "kcal_basis": "Keks",
+   "nw": {
+    "g": [
+     360,
+     11.9,
+     3.5,
+     54.1,
+     20.4,
+     1.9,
+     7.4,
+     0.3
+    ],
+    "p": [
+     32,
+     1.1,
+     0.3,
+     4.8,
+     1.8,
+     0.2,
+     0.7,
+     0.0
+    ],
+    "pl": "Keks",
+    "amp": "oooo"
+   }
   },
   {
    "id": "einfaches-ciabatta",
@@ -1502,8 +1732,23 @@
    ],
    "bild": "bilder/rezepte/einfaches-ciabatta.jpg",
    "thumb": "bilder/rezepte/einfaches-ciabatta.thumb.jpg",
-   "kcal": 2160,
-   "kcal_basis": "gesamt"
+   "kcal": 2150,
+   "kcal_basis": "gesamt",
+   "nw": {
+    "g": [
+     236,
+     2.0,
+     0.3,
+     46.1,
+     0.3,
+     2.6,
+     6.5,
+     1.3
+    ],
+    "p": null,
+    "pl": "gesamt",
+    "amp": "gggo"
+   }
   },
   {
    "id": "fladenbrot",
@@ -1586,7 +1831,31 @@
    "bild": "bilder/rezepte/fladenbrot.jpg",
    "thumb": "bilder/rezepte/fladenbrot.thumb.jpg",
    "kcal": 350,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     228,
+     0.8,
+     0.1,
+     46.9,
+     0.3,
+     2.6,
+     6.5,
+     1.0
+    ],
+    "p": [
+     350,
+     1.2,
+     0.2,
+     72.0,
+     0.5,
+     4.0,
+     10.0,
+     1.5
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "franzuski-salat",
@@ -1674,7 +1943,6 @@
     "kochen": 25,
     "gesamt": 45
    },
-   "kcal_manuell": 450,
    "tabelle": [
     {
      "zeilen": [
@@ -1693,10 +1961,42 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "0": 750,
+    "1": 220,
+    "2": 50,
+    "3": 150,
+    "4": 150,
+    "5": 30
+   },
    "bild": "bilder/rezepte/franzuski-salat.jpg",
    "thumb": "bilder/rezepte/franzuski-salat.thumb.jpg",
-   "kcal": 450,
-   "kcal_basis": "Portion"
+   "kcal": 650,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     145,
+     10.2,
+     1.2,
+     8.9,
+     0.9,
+     1.2,
+     3.4,
+     0.7
+    ],
+    "p": [
+     651,
+     45.9,
+     5.2,
+     40.3,
+     4.3,
+     5.5,
+     15.3,
+     3.1
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "fried-rice",
@@ -1806,7 +2106,6 @@
     "kochen": 10,
     "gesamt": 25
    },
-   "kcal_manuell": 520,
    "tabelle": [
     {
      "zeilen": [
@@ -1832,10 +2131,41 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "0": 150,
+    "3": 100,
+    "4": 30,
+    "9": 40,
+    "Wasser": 250
+   },
    "bild": "bilder/rezepte/fried-rice.jpg",
    "thumb": "bilder/rezepte/fried-rice.thumb.jpg",
-   "kcal": 520,
-   "kcal_basis": "Portion"
+   "kcal": 500,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     104,
+     2.4,
+     0.7,
+     16.2,
+     2.3,
+     1.7,
+     3.7,
+     0.5
+    ],
+    "p": [
+     500,
+     11.3,
+     3.3,
+     78.1,
+     11.3,
+     8.1,
+     17.9,
+     2.5
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "fruehstuecks-broetchen",
@@ -1969,7 +2299,31 @@
    "bild": "bilder/rezepte/fruehstuecks-broetchen.jpg",
    "thumb": "bilder/rezepte/fruehstuecks-broetchen.thumb.jpg",
    "kcal": 200,
-   "kcal_basis": "Brötchen"
+   "kcal_basis": "Brötchen",
+   "nw": {
+    "g": [
+     253,
+     2.7,
+     0.3,
+     48.5,
+     0.5,
+     3.0,
+     6.9,
+     1.4
+    ],
+    "p": [
+     198,
+     2.1,
+     0.3,
+     37.9,
+     0.4,
+     2.3,
+     5.4,
+     1.1
+    ],
+    "pl": "Brötchen",
+    "amp": "gggo"
+   }
   },
   {
    "id": "gebratene-nudeln",
@@ -2208,8 +2562,32 @@
    ],
    "bild": "bilder/rezepte/gebratene-nudeln.jpg",
    "thumb": "bilder/rezepte/gebratene-nudeln.thumb.jpg",
-   "kcal": 480,
-   "kcal_basis": "Portion"
+   "kcal": 410,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     107,
+     2.2,
+     0.3,
+     18.4,
+     3.8,
+     1.7,
+     2.5,
+     0.8
+    ],
+    "p": [
+     408,
+     8.5,
+     1.2,
+     69.7,
+     14.3,
+     6.4,
+     9.4,
+     2.9
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "geschupfte-teignudeln",
@@ -2330,8 +2708,32 @@
    ],
    "bild": "bilder/rezepte/geschupfte-teignudeln.jpg",
    "thumb": "bilder/rezepte/geschupfte-teignudeln.thumb.jpg",
-   "kcal": 610,
-   "kcal_basis": "Portion"
+   "kcal": 600,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     317,
+     13.2,
+     7.1,
+     40.1,
+     0.6,
+     3.4,
+     7.7,
+     1.6
+    ],
+    "p": [
+     604,
+     25.1,
+     13.6,
+     76.4,
+     1.1,
+     6.5,
+     14.6,
+     3.1
+    ],
+    "pl": "Portion",
+    "amp": "orgr"
+   }
   },
   {
    "id": "gulasch-oma-magda",
@@ -2532,8 +2934,32 @@
    ],
    "bild": "bilder/rezepte/gulasch-oma-magda.jpg",
    "thumb": "bilder/rezepte/gulasch-oma-magda.thumb.jpg",
-   "kcal": 440,
-   "kcal_basis": "Portion"
+   "kcal": 430,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     93,
+     3.3,
+     1.6,
+     2.9,
+     1.6,
+     0.6,
+     8.0,
+     0.7
+    ],
+    "p": [
+     433,
+     15.5,
+     7.4,
+     13.4,
+     7.3,
+     2.7,
+     37.2,
+     3.3
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "gurkensalat-omi",
@@ -2644,7 +3070,31 @@
    "bild": "bilder/rezepte/gurkensalat-omi.jpg",
    "thumb": "bilder/rezepte/gurkensalat-omi.thumb.jpg",
    "kcal": 90,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     42,
+     1.9,
+     1.1,
+     4.8,
+     3.5,
+     1.0,
+     0.8,
+     0.5
+    ],
+    "p": [
+     89,
+     4.0,
+     2.3,
+     10.2,
+     7.4,
+     2.0,
+     1.7,
+     1.0
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "hefekuchen-pudding-streusel",
@@ -2830,7 +3280,31 @@
    "bild": "bilder/rezepte/hefekuchen-pudding-streusel.jpg",
    "thumb": "bilder/rezepte/hefekuchen-pudding-streusel.thumb.jpg",
    "kcal": 300,
-   "kcal_basis": "Stück"
+   "kcal_basis": "Stück",
+   "nw": {
+    "g": [
+     400,
+     14.2,
+     7.8,
+     60.2,
+     17.9,
+     2.3,
+     6.2,
+     0.1
+    ],
+    "p": [
+     301,
+     10.7,
+     5.8,
+     45.3,
+     13.5,
+     1.7,
+     4.7,
+     0.1
+    ],
+    "pl": "Stück",
+    "amp": "orog"
+   }
   },
   {
    "id": "hollandaise",
@@ -2980,7 +3454,31 @@
    ],
    "thumb": "bilder/rezepte/hollandaise.thumb.jpg",
    "kcal": 430,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     469,
+     49.2,
+     28.7,
+     1.5,
+     0.9,
+     0.1,
+     2.9,
+     0.7
+    ],
+    "p": [
+     430,
+     45.1,
+     26.2,
+     1.3,
+     0.8,
+     0.1,
+     2.6,
+     0.6
+    ],
+    "pl": "Portion",
+    "amp": "rrgo"
+   }
   },
   {
    "id": "huehnerfrikassee",
@@ -3142,7 +3640,31 @@
    "bild": "bilder/rezepte/huehnerfrikassee.jpg",
    "thumb": "bilder/rezepte/huehnerfrikassee.thumb.jpg",
    "kcal": 300,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     96,
+     5.4,
+     2.9,
+     4.2,
+     1.6,
+     1.3,
+     6.9,
+     0.7
+    ],
+    "p": [
+     302,
+     17.0,
+     9.1,
+     13.2,
+     5.0,
+     4.0,
+     21.8,
+     2.2
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "kaesekuchen-pauli",
@@ -3302,7 +3824,31 @@
    "bild": "bilder/rezepte/kaesekuchen-pauli.jpg",
    "thumb": "bilder/rezepte/kaesekuchen-pauli.thumb.jpg",
    "kcal": 400,
-   "kcal_basis": "Stück"
+   "kcal_basis": "Stück",
+   "nw": {
+    "g": [
+     266,
+     11.3,
+     6.2,
+     30.9,
+     19.3,
+     0.6,
+     9.1,
+     0.1
+    ],
+    "p": [
+     399,
+     17.0,
+     9.4,
+     46.4,
+     28.9,
+     0.8,
+     13.6,
+     0.2
+    ],
+    "pl": "Stück",
+    "amp": "orog"
+   }
   },
   {
    "id": "kaiserschmarrn",
@@ -3429,7 +3975,31 @@
    "bild": "bilder/rezepte/kaiserschmarrn.jpg",
    "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg",
    "kcal": 260,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     200,
+     5.8,
+     1.9,
+     27.5,
+     10.3,
+     1.0,
+     8.7,
+     0.2
+    ],
+    "p": [
+     262,
+     7.6,
+     2.4,
+     36.1,
+     13.4,
+     1.3,
+     11.4,
+     0.3
+    ],
+    "pl": "Portion",
+    "amp": "ooog"
+   }
   },
   {
    "id": "kartoffel-brokkoli-suppe",
@@ -3573,8 +4143,32 @@
    ],
    "bild": "bilder/rezepte/kartoffel-brokkoli-suppe.jpg",
    "thumb": "bilder/rezepte/kartoffel-brokkoli-suppe.thumb.jpg",
-   "kcal": 350,
-   "kcal_basis": "Portion"
+   "kcal": 400,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     73,
+     4.9,
+     3.3,
+     4.9,
+     1.4,
+     1.2,
+     1.9,
+     0.7
+    ],
+    "p": [
+     397,
+     26.5,
+     18.0,
+     26.7,
+     7.9,
+     6.7,
+     10.2,
+     3.8
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "kartoffelgratin",
@@ -3749,8 +4343,32 @@
    ],
    "bild": "bilder/rezepte/kartoffelgratin.jpg",
    "thumb": "bilder/rezepte/kartoffelgratin.thumb.jpg",
-   "kcal": 500,
-   "kcal_basis": "Portion"
+   "kcal": 490,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     141,
+     9.5,
+     5.9,
+     10.5,
+     2.1,
+     1.2,
+     2.3,
+     0.7
+    ],
+    "p": [
+     486,
+     32.6,
+     20.3,
+     36.0,
+     7.1,
+     4.0,
+     7.9,
+     2.4
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "klassisches-kaesefondue",
@@ -3850,7 +4468,6 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 670,
    "tabelle": [
     {
      "zeilen": [
@@ -3874,8 +4491,32 @@
    ],
    "bild": "bilder/rezepte/klassisches-kaesefondue.jpg",
    "thumb": "bilder/rezepte/klassisches-kaesefondue.thumb.jpg",
-   "kcal": 670,
-   "kcal_basis": "Portion"
+   "kcal": 600,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     258,
+     17.4,
+     11.0,
+     1.5,
+     0.2,
+     0.0,
+     16.8,
+     1.0
+    ],
+    "p": [
+     599,
+     40.5,
+     25.5,
+     3.4,
+     0.5,
+     0.0,
+     39.1,
+     2.2
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "kraeutersalsa-speck",
@@ -4011,8 +4652,32 @@
     }
    ],
    "thumb": "bilder/rezepte/kraeutersalsa-speck.thumb.jpg",
-   "kcal": 260,
-   "kcal_basis": "Portion"
+   "kcal": 240,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     184,
+     17.3,
+     3.8,
+     3.5,
+     1.8,
+     1.4,
+     3.9,
+     0.7
+    ],
+    "p": [
+     242,
+     22.7,
+     4.9,
+     4.6,
+     2.4,
+     1.8,
+     5.1,
+     0.9
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "kuerbiscremesuppe",
@@ -4134,8 +4799,32 @@
    ],
    "bild": "bilder/rezepte/kuerbiscremesuppe.jpg",
    "thumb": "bilder/rezepte/kuerbiscremesuppe.thumb.jpg",
-   "kcal": 330,
-   "kcal_basis": "Portion"
+   "kcal": 310,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     55,
+     1.4,
+     0.7,
+     8.6,
+     3.4,
+     1.9,
+     1.6,
+     0.7
+    ],
+    "p": [
+     315,
+     7.9,
+     4.2,
+     49.3,
+     19.4,
+     11.2,
+     9.3,
+     4.0
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "linsen-mit-spaetzle",
@@ -4277,7 +4966,6 @@
     "kochen": 45,
     "gesamt": 80
    },
-   "kcal_manuell": 800,
    "tabelle": [
     {
      "titel": "Linsen",
@@ -4318,10 +5006,41 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "3": 80,
+    "4": 10,
+    "6": 300,
+    "12": 60,
+    "Wasser": 450
+   },
    "bild": "bilder/rezepte/linsen-mit-spaetzle.jpg",
    "thumb": "bilder/rezepte/linsen-mit-spaetzle.thumb.jpg",
-   "kcal": 800,
-   "kcal_basis": "Portion"
+   "kcal": 1020,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     173,
+     7.9,
+     3.1,
+     15.8,
+     1.2,
+     2.5,
+     8.0,
+     1.0
+    ],
+    "p": [
+     1016,
+     46.7,
+     18.0,
+     92.8,
+     7.0,
+     14.9,
+     47.0,
+     5.8
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "linsensuppe-kokos-curry",
@@ -4489,8 +5208,32 @@
    ],
    "bild": "bilder/rezepte/linsensuppe-kokos-curry.jpg",
    "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg",
-   "kcal": 390,
-   "kcal_basis": "Portion"
+   "kcal": 370,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     120,
+     7.1,
+     5.6,
+     9.0,
+     2.1,
+     2.0,
+     4.0,
+     0.7
+    ],
+    "p": [
+     371,
+     22.1,
+     17.4,
+     27.8,
+     6.3,
+     6.3,
+     12.3,
+     2.2
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "lisas-curry",
@@ -4575,7 +5318,6 @@
     "kochen": 15,
     "gesamt": 30
    },
-   "kcal_manuell": 650,
    "tabelle": [
     {
      "zeilen": [
@@ -4596,10 +5338,41 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "0": 500,
+    "1": 20,
+    "4": 10,
+    "6": 225,
+    "Wasser": 400
+   },
    "bild": "bilder/rezepte/lisas-curry.jpg",
    "thumb": "bilder/rezepte/lisas-curry.thumb.jpg",
-   "kcal": 650,
-   "kcal_basis": "Portion"
+   "kcal": 780,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     132,
+     8.4,
+     6.0,
+     12.0,
+     1.4,
+     0.9,
+     2.2,
+     0.7
+    ],
+    "p": [
+     776,
+     49.1,
+     35.4,
+     70.7,
+     8.4,
+     5.3,
+     12.6,
+     4.1
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "lisas-lasagne",
@@ -4753,7 +5526,6 @@
     "kochen": 65,
     "gesamt": 95
    },
-   "kcal_manuell": 850,
    "tabelle": [
     {
      "titel": "Soße",
@@ -4806,10 +5578,38 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "6": 50,
+    "14": 120
+   },
    "bild": "bilder/rezepte/lisas-lasagne.jpg",
    "thumb": "bilder/rezepte/lisas-lasagne.thumb.jpg",
-   "kcal": 850,
-   "kcal_basis": "Portion"
+   "kcal": 950,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     150,
+     7.5,
+     3.7,
+     12.1,
+     2.6,
+     0.9,
+     7.8,
+     0.7
+    ],
+    "p": [
+     953,
+     47.4,
+     23.2,
+     76.6,
+     16.3,
+     5.4,
+     49.6,
+     4.4
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "mamas-waffeln",
@@ -4919,7 +5719,31 @@
    "bild": "bilder/rezepte/mamas-waffeln.jpg",
    "thumb": "bilder/rezepte/mamas-waffeln.thumb.jpg",
    "kcal": 190,
-   "kcal_basis": "Waffel"
+   "kcal_basis": "Waffel",
+   "nw": {
+    "g": [
+     258,
+     12.0,
+     3.6,
+     28.7,
+     6.8,
+     1.2,
+     7.6,
+     0.2
+    ],
+    "p": [
+     191,
+     8.9,
+     2.7,
+     21.3,
+     5.1,
+     0.9,
+     5.7,
+     0.2
+    ],
+    "pl": "Waffel",
+    "amp": "ooog"
+   }
   },
   {
    "id": "mango-himbeer-smoothie",
@@ -5003,7 +5827,31 @@
    "bild": "bilder/rezepte/mango-himbeer-smoothie.jpg",
    "thumb": "bilder/rezepte/mango-himbeer-smoothie.thumb.jpg",
    "kcal": 170,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     39,
+     0.2,
+     0.0,
+     11.0,
+     3.5,
+     1.6,
+     0.4,
+     0.0
+    ],
+    "p": [
+     171,
+     0.8,
+     0.1,
+     47.9,
+     15.1,
+     7.0,
+     1.9,
+     0.0
+    ],
+    "pl": "Portion",
+    "amp": "ggog"
+   }
   },
   {
    "id": "mango-kokos-smoothie",
@@ -5078,7 +5926,31 @@
    "bild": "bilder/rezepte/mango-kokos-smoothie.jpg",
    "thumb": "bilder/rezepte/mango-kokos-smoothie.thumb.jpg",
    "kcal": 160,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     42,
+     1.2,
+     0.2,
+     7.0,
+     6.2,
+     0.8,
+     0.7,
+     0.0
+    ],
+    "p": [
+     163,
+     4.5,
+     0.7,
+     26.9,
+     23.7,
+     3.1,
+     2.8,
+     0.1
+    ],
+    "pl": "Portion",
+    "amp": "ggog"
+   }
   },
   {
    "id": "muerbteigkekse-marille",
@@ -5267,7 +6139,31 @@
    "bild": "bilder/rezepte/muerbteigkekse-marille.jpg",
    "thumb": "bilder/rezepte/muerbteigkekse-marille.thumb.jpg",
    "kcal": 130,
-   "kcal_basis": "Keks"
+   "kcal_basis": "Keks",
+   "nw": {
+    "g": [
+     506,
+     28.6,
+     16.9,
+     54.2,
+     24.7,
+     3.0,
+     6.1,
+     0.1
+    ],
+    "p": [
+     127,
+     7.2,
+     4.2,
+     13.6,
+     6.2,
+     0.8,
+     1.5,
+     0.0
+    ],
+    "pl": "Keks",
+    "amp": "rrrg"
+   }
   },
   {
    "id": "nudelteig-grundrezept",
@@ -5374,7 +6270,31 @@
    "bild": "bilder/rezepte/nudelteig-grundrezept.jpg",
    "thumb": "bilder/rezepte/nudelteig-grundrezept.thumb.jpg",
    "kcal": 360,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     295,
+     7.2,
+     1.5,
+     45.1,
+     0.6,
+     2.5,
+     10.7,
+     0.7
+    ],
+    "p": [
+     355,
+     8.7,
+     1.7,
+     54.3,
+     0.7,
+     3.0,
+     12.9,
+     0.9
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "ofen-haehnchen",
@@ -5480,7 +6400,31 @@
    "bild": "bilder/rezepte/ofen-haehnchen.jpg",
    "thumb": "bilder/rezepte/ofen-haehnchen.thumb.jpg",
    "kcal": 740,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     184,
+     11.5,
+     3.0,
+     0.0,
+     0.0,
+     0.0,
+     18.9,
+     0.2
+    ],
+    "p": [
+     739,
+     46.2,
+     12.2,
+     0.0,
+     0.0,
+     0.0,
+     76.0,
+     0.8
+    ],
+    "pl": "Portion",
+    "amp": "oogg"
+   }
   },
   {
    "id": "omas-spaetzle",
@@ -5624,7 +6568,31 @@
    "bild": "bilder/rezepte/omas-spaetzle.jpg",
    "thumb": "bilder/rezepte/omas-spaetzle.thumb.jpg",
    "kcal": 460,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     215,
+     4.8,
+     1.7,
+     33.6,
+     0.4,
+     1.9,
+     8.0,
+     0.8
+    ],
+    "p": [
+     463,
+     10.3,
+     3.7,
+     72.4,
+     0.9,
+     4.0,
+     17.2,
+     1.7
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "omas-tortenboden",
@@ -5748,7 +6716,31 @@
    "bild": "bilder/rezepte/omas-tortenboden.jpg",
    "thumb": "bilder/rezepte/omas-tortenboden.thumb.jpg",
    "kcal": 170,
-   "kcal_basis": "Stück"
+   "kcal_basis": "Stück",
+   "nw": {
+    "g": [
+     308,
+     5.1,
+     1.3,
+     56.1,
+     32.8,
+     0.7,
+     7.0,
+     0.1
+    ],
+    "p": [
+     174,
+     2.9,
+     0.8,
+     31.6,
+     18.5,
+     0.4,
+     4.0,
+     0.1
+    ],
+    "pl": "Stück",
+    "amp": "ogrg"
+   }
   },
   {
    "id": "one-pot-pasta",
@@ -5844,8 +6836,32 @@
    ],
    "bild": "bilder/rezepte/one-pot-pasta.jpg",
    "thumb": "bilder/rezepte/one-pot-pasta.thumb.jpg",
-   "kcal": 370,
-   "kcal_basis": "Portion"
+   "kcal": 380,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     102,
+     4.0,
+     2.2,
+     10.0,
+     2.1,
+     1.1,
+     6.0,
+     0.7
+    ],
+    "p": [
+     382,
+     15.0,
+     8.4,
+     37.6,
+     7.8,
+     3.9,
+     22.6,
+     2.8
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "pad-thai",
@@ -6123,8 +7139,32 @@
    ],
    "bild": "bilder/rezepte/pad-thai.jpg",
    "thumb": "bilder/rezepte/pad-thai.thumb.jpg",
-   "kcal": 900,
-   "kcal_basis": "Portion"
+   "kcal": 830,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     173,
+     5.1,
+     0.9,
+     20.1,
+     4.4,
+     1.2,
+     11.0,
+     1.3
+    ],
+    "p": [
+     827,
+     24.2,
+     4.1,
+     96.1,
+     21.0,
+     5.7,
+     52.7,
+     6.2
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "pasticcio-spinat-bueffelmozzarella",
@@ -6277,7 +7317,6 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 620,
    "tabelle": [
     {
      "titel": "Nudelplatten",
@@ -6332,8 +7371,32 @@
    ],
    "bild": "bilder/rezepte/pasticcio-spinat-bueffelmozzarella.jpg",
    "thumb": "bilder/rezepte/pasticcio-spinat-bueffelmozzarella.thumb.jpg",
-   "kcal": 620,
-   "kcal_basis": "Portion"
+   "kcal": 630,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     163,
+     7.0,
+     2.4,
+     17.3,
+     2.1,
+     1.8,
+     6.6,
+     0.7
+    ],
+    "p": [
+     628,
+     27.0,
+     9.4,
+     66.7,
+     8.2,
+     6.8,
+     25.6,
+     2.7
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "pater-pius-butterplaetzchen",
@@ -6492,7 +7555,31 @@
    "bild": "bilder/rezepte/pater-pius-butterplaetzchen.jpg",
    "thumb": "bilder/rezepte/pater-pius-butterplaetzchen.thumb.jpg",
    "kcal": 80,
-   "kcal_basis": "Plätzchen"
+   "kcal_basis": "Plätzchen",
+   "nw": {
+    "g": [
+     526,
+     30.0,
+     17.5,
+     56.6,
+     21.3,
+     2.1,
+     6.2,
+     0.1
+    ],
+    "p": [
+     81,
+     4.6,
+     2.7,
+     8.7,
+     3.3,
+     0.3,
+     1.0,
+     0.0
+    ],
+    "pl": "Plätzchen",
+    "amp": "rrog"
+   }
   },
   {
    "id": "pfefferrahmsauce",
@@ -6699,8 +7786,32 @@
     }
    ],
    "thumb": "bilder/rezepte/pfefferrahmsauce.thumb.jpg",
-   "kcal": 850,
-   "kcal_basis": "Portion"
+   "kcal": 760,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     208,
+     15.8,
+     7.2,
+     1.9,
+     1.6,
+     0.1,
+     12.0,
+     0.7
+    ],
+    "p": [
+     760,
+     57.9,
+     26.5,
+     7.0,
+     5.9,
+     0.4,
+     44.0,
+     2.6
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "pho-bo",
@@ -6922,8 +8033,32 @@
    ],
    "bild": "bilder/rezepte/pho-bo.jpg",
    "thumb": "bilder/rezepte/pho-bo.thumb.jpg",
-   "kcal": 490,
-   "kcal_basis": "Portion"
+   "kcal": 460,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     80,
+     3.2,
+     0.5,
+     9.1,
+     1.2,
+     0.6,
+     3.3,
+     0.9
+    ],
+    "p": [
+     456,
+     18.5,
+     3.0,
+     52.1,
+     6.9,
+     3.5,
+     19.0,
+     5.2
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "pilz-lauch-rahmsauce",
@@ -7080,8 +8215,32 @@
     }
    ],
    "thumb": "bilder/rezepte/pilz-lauch-rahmsauce.thumb.jpg",
-   "kcal": 310,
-   "kcal_basis": "Portion"
+   "kcal": 280,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     72,
+     5.7,
+     3.6,
+     2.0,
+     1.2,
+     1.5,
+     2.2,
+     0.7
+    ],
+    "p": [
+     278,
+     22.1,
+     14.0,
+     7.9,
+     4.8,
+     5.7,
+     8.5,
+     2.7
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "pizzateig",
@@ -7344,7 +8503,6 @@
     "gesamt": 90
    },
    "schwierigkeit": "einfach",
-   "kcal_manuell": 470,
    "zutaten": [
     {
      "menge": 2000,
@@ -7446,10 +8604,39 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "2": 600,
+    "4": 3
+   },
+   "nw_ausbeute": 0.55,
    "bild": "bilder/rezepte/pommes-selbst-gemacht.jpg",
    "thumb": "bilder/rezepte/pommes-selbst-gemacht.thumb.jpg",
-   "kcal": 470,
-   "kcal_basis": "Portion"
+   "kcal": 510,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     176,
+     5.3,
+     0.6,
+     25.9,
+     1.4,
+     3.5,
+     3.5,
+     0.7
+    ],
+    "p": [
+     513,
+     15.6,
+     1.7,
+     75.5,
+     4.2,
+     10.3,
+     10.1,
+     2.0
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "ramen-nudeln-fleischwolf",
@@ -7617,7 +8804,31 @@
    "bild": "bilder/rezepte/ramen-nudeln-fleischwolf.jpg",
    "thumb": "bilder/rezepte/ramen-nudeln-fleischwolf.thumb.jpg",
    "kcal": 440,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     233,
+     0.8,
+     0.1,
+     48.0,
+     0.3,
+     2.7,
+     6.7,
+     0.7
+    ],
+    "p": [
+     438,
+     1.5,
+     0.2,
+     90.0,
+     0.6,
+     5.0,
+     12.5,
+     1.2
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "ramen",
@@ -7795,7 +9006,6 @@
     "kochen": 20,
     "gesamt": 75
    },
-   "kcal_manuell": 650,
    "tabelle": [
     {
      "titel": "Fleisch",
@@ -7846,10 +9056,46 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "3": 270,
+    "4": 300,
+    "10": 5,
+    "11": 8,
+    "12": 100,
+    "13": 100,
+    "14": 165,
+    "15": 30,
+    "16": 60,
+    "Wasser": 400
+   },
    "bild": "bilder/rezepte/ramen.jpg",
    "thumb": "bilder/rezepte/ramen.thumb.jpg",
-   "kcal": 650,
-   "kcal_basis": "Portion"
+   "kcal": 630,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     86,
+     2.1,
+     0.6,
+     10.4,
+     1.3,
+     0.7,
+     5.9,
+     0.7
+    ],
+    "p": [
+     634,
+     15.6,
+     4.8,
+     76.7,
+     9.3,
+     5.2,
+     43.5,
+     5.2
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "rinderrouladen",
@@ -8118,8 +9364,32 @@
    ],
    "bild": "bilder/rezepte/rinderrouladen.jpg",
    "thumb": "bilder/rezepte/rinderrouladen.thumb.jpg",
-   "kcal": 990,
-   "kcal_basis": "Portion"
+   "kcal": 900,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     102,
+     5.1,
+     2.4,
+     2.1,
+     1.4,
+     0.5,
+     8.5,
+     0.7
+    ],
+    "p": [
+     900,
+     44.7,
+     21.6,
+     18.9,
+     12.0,
+     4.4,
+     75.3,
+     6.2
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "roastbeef-80-grad",
@@ -8304,8 +9574,32 @@
    ],
    "bild": "bilder/rezepte/roastbeef-80-grad.jpg",
    "thumb": "bilder/rezepte/roastbeef-80-grad.thumb.jpg",
-   "kcal": 850,
-   "kcal_basis": "Portion"
+   "kcal": 800,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     165,
+     9.0,
+     4.7,
+     0.6,
+     0.3,
+     0.3,
+     18.9,
+     0.7
+    ],
+    "p": [
+     796,
+     43.4,
+     22.8,
+     3.1,
+     1.5,
+     1.6,
+     91.2,
+     3.4
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "rotwein-rosmarin-jus",
@@ -8482,8 +9776,32 @@
    ],
    "bild": "bilder/rezepte/rotwein-rosmarin-jus.jpg",
    "thumb": "bilder/rezepte/rotwein-rosmarin-jus.thumb.jpg",
-   "kcal": 150,
-   "kcal_basis": "Portion"
+   "kcal": 130,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     73,
+     2.5,
+     1.5,
+     3.7,
+     2.7,
+     0.2,
+     0.5,
+     0.8
+    ],
+    "p": [
+     130,
+     4.3,
+     2.6,
+     6.6,
+     4.7,
+     0.4,
+     0.9,
+     1.4
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "sarma",
@@ -8708,8 +10026,32 @@
    ],
    "bild": "bilder/rezepte/sarma.jpg",
    "thumb": "bilder/rezepte/sarma.thumb.jpg",
-   "kcal": 700,
-   "kcal_basis": "Portion"
+   "kcal": 680,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     82,
+     4.7,
+     1.7,
+     4.0,
+     0.6,
+     1.4,
+     5.0,
+     1.0
+    ],
+    "p": [
+     679,
+     39.3,
+     14.3,
+     32.9,
+     4.6,
+     11.5,
+     41.5,
+     7.9
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "sauerteig-ansetzen",
@@ -8898,7 +10240,31 @@
    "bild": "bilder/rezepte/sauerteig-broetchen.jpg",
    "thumb": "bilder/rezepte/sauerteig-broetchen.thumb.jpg",
    "kcal": 220,
-   "kcal_basis": "Brötchen"
+   "kcal_basis": "Brötchen",
+   "nw": {
+    "g": [
+     265,
+     0.9,
+     0.1,
+     54.7,
+     1.4,
+     3.0,
+     7.4,
+     1.9
+    ],
+    "p": [
+     222,
+     0.8,
+     0.1,
+     45.9,
+     1.2,
+     2.5,
+     6.2,
+     1.6
+    ],
+    "pl": "Brötchen",
+    "amp": "gggr"
+   }
   },
   {
    "id": "sauerteig-fuettern",
@@ -9101,8 +10467,23 @@
    ],
    "bild": "bilder/rezepte/schnelles-dinkelvollkornbrot.jpg",
    "thumb": "bilder/rezepte/schnelles-dinkelvollkornbrot.thumb.jpg",
-   "kcal": 4310,
-   "kcal_basis": "gesamt"
+   "kcal": 4030,
+   "kcal_basis": "gesamt",
+   "nw": {
+    "g": [
+     258,
+     5.1,
+     1.1,
+     41.2,
+     1.7,
+     6.9,
+     8.5,
+     1.3
+    ],
+    "p": null,
+    "pl": "gesamt",
+    "amp": "oggo"
+   }
   },
   {
    "id": "schoko-tassenkuchen",
@@ -9218,7 +10599,31 @@
    "bild": "bilder/rezepte/schoko-tassenkuchen.jpg",
    "thumb": "bilder/rezepte/schoko-tassenkuchen.thumb.jpg",
    "kcal": 500,
-   "kcal_basis": "Stück"
+   "kcal_basis": "Stück",
+   "nw": {
+    "g": [
+     393,
+     21.5,
+     12.0,
+     41.4,
+     22.7,
+     3.3,
+     6.7,
+     0.1
+    ],
+    "p": [
+     503,
+     27.6,
+     15.3,
+     53.0,
+     29.1,
+     4.2,
+     8.6,
+     0.1
+    ],
+    "pl": "Stück",
+    "amp": "rrrg"
+   }
   },
   {
    "id": "schwaebische-maultaschen",
@@ -9416,7 +10821,6 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 860,
    "tabelle": [
     {
      "titel": "Teig",
@@ -9474,10 +10878,37 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "16": 300
+   },
    "bild": "bilder/rezepte/schwaebische-maultaschen.jpg",
    "thumb": "bilder/rezepte/schwaebische-maultaschen.thumb.jpg",
    "kcal": 860,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     185,
+     9.9,
+     4.0,
+     16.2,
+     1.2,
+     1.2,
+     7.1,
+     0.8
+    ],
+    "p": [
+     865,
+     46.4,
+     18.8,
+     76.0,
+     5.6,
+     5.7,
+     33.4,
+     3.7
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "schweinefilet-pfanne-ofen",
@@ -9627,8 +11058,32 @@
    ],
    "bild": "bilder/rezepte/schweinefilet-pfanne-ofen.jpg",
    "thumb": "bilder/rezepte/schweinefilet-pfanne-ofen.thumb.jpg",
-   "kcal": 470,
-   "kcal_basis": "Portion"
+   "kcal": 410,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     150,
+     7.2,
+     2.7,
+     0.4,
+     0.0,
+     0.0,
+     20.1,
+     1.2
+    ],
+    "p": [
+     412,
+     19.7,
+     7.5,
+     1.2,
+     0.1,
+     0.1,
+     55.3,
+     3.4
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "senf-honig-dressing",
@@ -9724,7 +11179,31 @@
    "bild": "bilder/rezepte/senf-honig-dressing.jpg",
    "thumb": "bilder/rezepte/senf-honig-dressing.thumb.jpg",
    "kcal": 150,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     322,
+     33.3,
+     3.7,
+     6.3,
+     5.9,
+     0.1,
+     0.1,
+     0.7
+    ],
+    "p": [
+     147,
+     15.2,
+     1.7,
+     2.9,
+     2.7,
+     0.0,
+     0.1,
+     0.3
+    ],
+    "pl": "Portion",
+    "amp": "rooo"
+   }
   },
   {
    "id": "sonntags-mischbrot",
@@ -9872,8 +11351,23 @@
    ],
    "bild": "bilder/rezepte/sonntags-mischbrot.jpg",
    "thumb": "bilder/rezepte/sonntags-mischbrot.thumb.jpg",
-   "kcal": 4130,
-   "kcal_basis": "gesamt"
+   "kcal": 3950,
+   "kcal_basis": "gesamt",
+   "nw": {
+    "g": [
+     226,
+     1.5,
+     0.5,
+     44.4,
+     0.5,
+     4.4,
+     6.4,
+     1.3
+    ],
+    "p": null,
+    "pl": "gesamt",
+    "amp": "gggo"
+   }
   },
   {
    "id": "spaetzleteig-grundrezept",
@@ -9977,7 +11471,31 @@
    "bild": "bilder/rezepte/spaetzleteig-grundrezept.jpg",
    "thumb": "bilder/rezepte/spaetzleteig-grundrezept.thumb.jpg",
    "kcal": 540,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     247,
+     4.1,
+     1.0,
+     41.1,
+     0.5,
+     2.3,
+     9.7,
+     0.8
+    ],
+    "p": [
+     544,
+     9.1,
+     2.3,
+     90.5,
+     1.1,
+     5.0,
+     21.4,
+     1.7
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "taco-gewuerz",
@@ -10252,7 +11770,6 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 330,
    "tabelle": [
     {
      "zeilen": [
@@ -10282,10 +11799,37 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "Wasser": 150
+   },
    "bild": "bilder/rezepte/tom-kha-gai.jpg",
    "thumb": "bilder/rezepte/tom-kha-gai.thumb.jpg",
    "kcal": 330,
-   "kcal_basis": "Portion"
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     115,
+     8.5,
+     7.4,
+     2.9,
+     2.2,
+     0.3,
+     6.3,
+     1.1
+    ],
+    "p": [
+     334,
+     24.8,
+     21.5,
+     8.6,
+     6.5,
+     0.8,
+     18.4,
+     3.3
+    ],
+    "pl": "Portion",
+    "amp": "orgo"
+   }
   },
   {
    "id": "tom-yum-goong",
@@ -10517,10 +12061,47 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "5": 40,
+    "6": 300,
+    "7": 150,
+    "8": 150,
+    "12": 12,
+    "14": 10,
+    "15": 40,
+    "16": 30,
+    "17": 60,
+    "18": 10,
+    "Wasser": 1200
+   },
    "bild": "bilder/rezepte/tom-yum-goong.jpg",
    "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg",
-   "kcal": 240,
-   "kcal_basis": "Portion"
+   "kcal": 280,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     39,
+     2.2,
+     0.4,
+     1.4,
+     0.9,
+     0.4,
+     3.3,
+     0.4
+    ],
+    "p": [
+     285,
+     16.2,
+     2.6,
+     10.4,
+     6.8,
+     2.8,
+     23.9,
+     3.1
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "tomatensauce-kirschtomaten",
@@ -10652,8 +12233,32 @@
     }
    ],
    "thumb": "bilder/rezepte/tomatensauce-kirschtomaten.thumb.jpg",
-   "kcal": 200,
-   "kcal_basis": "Portion"
+   "kcal": 180,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     71,
+     5.3,
+     0.6,
+     4.3,
+     3.3,
+     1.1,
+     1.3,
+     0.7
+    ],
+    "p": [
+     182,
+     13.5,
+     1.4,
+     11.1,
+     8.4,
+     2.9,
+     3.2,
+     1.8
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "tomatensugo",
@@ -10780,8 +12385,32 @@
    ],
    "bild": "bilder/rezepte/tomatensugo.jpg",
    "thumb": "bilder/rezepte/tomatensugo.thumb.jpg",
-   "kcal": 140,
-   "kcal_basis": "Portion"
+   "kcal": 120,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     44,
+     2.5,
+     0.3,
+     3.9,
+     3.1,
+     1.0,
+     1.1,
+     0.7
+    ],
+    "p": [
+     124,
+     7.0,
+     0.7,
+     11.1,
+     8.8,
+     2.9,
+     3.1,
+     2.0
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
   },
   {
    "id": "vanillekipferl",
@@ -10919,7 +12548,31 @@
    "bild": "bilder/rezepte/vanillekipferl.jpg",
    "thumb": "bilder/rezepte/vanillekipferl.thumb.jpg",
    "kcal": 70,
-   "kcal_basis": "Kipferl"
+   "kcal_basis": "Kipferl",
+   "nw": {
+    "g": [
+     565,
+     35.1,
+     16.2,
+     54.5,
+     23.4,
+     2.9,
+     6.8,
+     0.0
+    ],
+    "p": [
+     74,
+     4.6,
+     2.1,
+     7.1,
+     3.1,
+     0.4,
+     0.9,
+     0.0
+    ],
+    "pl": "Kipferl",
+    "amp": "rrrg"
+   }
   },
   {
    "id": "waffelteig-klassisch",
@@ -11040,7 +12693,31 @@
    "bild": "bilder/rezepte/waffelteig-klassisch.jpg",
    "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg",
    "kcal": 460,
-   "kcal_basis": "Waffel"
+   "kcal_basis": "Waffel",
+   "nw": {
+    "g": [
+     338,
+     17.4,
+     9.7,
+     37.5,
+     13.0,
+     1.4,
+     7.1,
+     0.2
+    ],
+    "p": [
+     465,
+     23.9,
+     13.3,
+     51.4,
+     17.9,
+     1.9,
+     9.7,
+     0.2
+    ],
+    "pl": "Waffel",
+    "amp": "orog"
+   }
   },
   {
    "id": "weisser-laib",
@@ -11170,8 +12847,23 @@
    ],
    "bild": "bilder/rezepte/weisser-laib.jpg",
    "thumb": "bilder/rezepte/weisser-laib.thumb.jpg",
-   "kcal": 4020,
-   "kcal_basis": "gesamt"
+   "kcal": 4000,
+   "kcal_basis": "gesamt",
+   "nw": {
+    "g": [
+     272,
+     3.2,
+     0.7,
+     51.3,
+     2.2,
+     2.8,
+     7.4,
+     1.4
+    ],
+    "p": null,
+    "pl": "gesamt",
+    "amp": "oggo"
+   }
   },
   {
    "id": "weizenbrot-ueber-nacht",
@@ -11291,8 +12983,23 @@
    ],
    "bild": "bilder/rezepte/weizenbrot-ueber-nacht.jpg",
    "thumb": "bilder/rezepte/weizenbrot-ueber-nacht.thumb.jpg",
-   "kcal": 2440,
-   "kcal_basis": "gesamt"
+   "kcal": 2410,
+   "kcal_basis": "gesamt",
+   "nw": {
+    "g": [
+     241,
+     2.0,
+     0.3,
+     47.3,
+     1.3,
+     3.0,
+     6.6,
+     1.3
+    ],
+    "p": null,
+    "pl": "gesamt",
+    "amp": "gggo"
+   }
   },
   {
    "id": "won-tans-mit-gefluegel",
@@ -11429,7 +13136,6 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 420,
    "tabelle": [
     {
      "titel": "Teig",
@@ -11476,10 +13182,37 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "Wasser": 150
+   },
    "bild": "bilder/rezepte/won-tans-mit-gefluegel.jpg",
    "thumb": "bilder/rezepte/won-tans-mit-gefluegel.thumb.jpg",
-   "kcal": 420,
-   "kcal_basis": "Portion"
+   "kcal": 410,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     233,
+     11.3,
+     4.5,
+     21.8,
+     0.8,
+     1.6,
+     10.0,
+     0.7
+    ],
+    "p": [
+     415,
+     20.1,
+     8.0,
+     38.8,
+     1.4,
+     2.9,
+     17.8,
+     1.2
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
   },
   {
    "id": "zander-fruehlingsrolle",
@@ -11621,7 +13354,6 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
-   "kcal_manuell": 500,
    "tabelle": [
     {
      "titel": "Füllung",
@@ -11663,10 +13395,37 @@
      ]
     }
    ],
+   "nw_schaetz": {
+    "12": 500
+   },
    "bild": "bilder/rezepte/zander-fruehlingsrolle.jpg",
    "thumb": "bilder/rezepte/zander-fruehlingsrolle.thumb.jpg",
-   "kcal": 500,
-   "kcal_basis": "Portion"
+   "kcal": 440,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     126,
+     4.7,
+     0.6,
+     12.1,
+     3.8,
+     1.1,
+     8.4,
+     0.7
+    ],
+    "p": [
+     438,
+     16.2,
+     2.0,
+     42.0,
+     13.3,
+     3.7,
+     29.1,
+     2.4
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
   },
   {
    "id": "zimtschnecken-plaetzchen",
@@ -11836,7 +13595,31 @@
    "bild": "bilder/rezepte/zimtschnecken-plaetzchen.jpg",
    "thumb": "bilder/rezepte/zimtschnecken-plaetzchen.thumb.jpg",
    "kcal": 50,
-   "kcal_basis": "Plätzchen"
+   "kcal_basis": "Plätzchen",
+   "nw": {
+    "g": [
+     469,
+     21.1,
+     12.3,
+     63.3,
+     34.2,
+     1.6,
+     5.5,
+     0.1
+    ],
+    "p": [
+     52,
+     2.3,
+     1.4,
+     7.0,
+     3.8,
+     0.2,
+     0.6,
+     0.0
+    ],
+    "pl": "Plätzchen",
+    "amp": "rrrg"
+   }
   }
  ],
  "einkauf": {

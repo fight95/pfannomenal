@@ -194,7 +194,6 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 860,
   "tabelle": [
     {
       "titel": "Teig",
@@ -251,5 +250,8 @@
         "0-6 4! mit etwas Fond anrichten, bestreuen * Mit dem Schaumlöffel herausheben."
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "16": 300
+  }
 }

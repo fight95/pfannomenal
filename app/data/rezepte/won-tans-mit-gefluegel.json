@@ -133,7 +133,6 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 420,
   "tabelle": [
     {
       "titel": "Teig",
@@ -179,5 +178,8 @@
         "0-3 2! goldbraun frittieren ⏱4 * Auf Küchenpapier abtropfen lassen und heiß servieren."
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "Wasser": 150
+  }
 }

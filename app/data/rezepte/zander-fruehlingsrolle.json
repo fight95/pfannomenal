@@ -138,7 +138,6 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 500,
   "tabelle": [
     {
       "titel": "Füllung",
@@ -179,5 +178,8 @@
         "0-3 4! goldbraun frittieren ⏱7"
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "12": 500
+  }
 }

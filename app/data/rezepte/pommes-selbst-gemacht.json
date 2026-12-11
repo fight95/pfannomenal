@@ -22,7 +22,6 @@
     "gesamt": 90
   },
   "schwierigkeit": "einfach",
-  "kcal_manuell": 470,
   "zutaten": [
     {
       "menge": 2000,
@@ -123,5 +122,10 @@
         "0-4 5! sofort würzen"
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "2": 600,
+    "4": 3
+  },
+  "nw_ausbeute": 0.55
 }

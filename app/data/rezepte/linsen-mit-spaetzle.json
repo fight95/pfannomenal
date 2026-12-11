@@ -138,7 +138,6 @@
     "kochen": 45,
     "gesamt": 80
   },
-  "kcal_manuell": 800,
   "tabelle": [
     {
       "titel": "Linsen",
@@ -178,5 +177,12 @@
         "0-3 2! vom Brett ins Wasser schaben * Fertig, sobald sie oben schwimmen."
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "3": 80,
+    "4": 10,
+    "6": 300,
+    "12": 60,
+    "Wasser": 450
+  }
 }

@@ -106,7 +106,6 @@
     "kochen": 10,
     "gesamt": 25
   },
-  "kcal_manuell": 520,
   "tabelle": [
     {
       "zeilen": [
@@ -131,5 +130,12 @@
         "0-9 4! mit Limette servieren"
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "0": 150,
+    "3": 100,
+    "4": 30,
+    "9": 40,
+    "Wasser": 250
+  }
 }

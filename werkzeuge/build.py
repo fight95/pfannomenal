@@ -35,6 +35,9 @@ def main():
         k, basis, fehlt = naehrwerte.kcal(r)
         if k:
             r['kcal'], r['kcal_basis'] = k, basis
+        nw = naehrwerte.naehr(r)
+        if nw:
+            r['nw'] = nw
         if fehlt:
             print(f"Kalorien {r['id']}: ohne Werte für {', '.join(fehlt)}")
         for w in tabelle_pruefen.pruefe(r):

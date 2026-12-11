@@ -84,7 +84,6 @@
     "kochen": 25,
     "gesamt": 45
   },
-  "kcal_manuell": 450,
   "tabelle": [
     {
       "zeilen": [
@@ -102,5 +101,13 @@
         "0-6 3! alles unterrühren"
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "0": 750,
+    "1": 220,
+    "2": 50,
+    "3": 150,
+    "4": 150,
+    "5": 30
+  }
 }

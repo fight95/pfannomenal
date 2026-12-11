@@ -150,7 +150,6 @@
     "kochen": 65,
     "gesamt": 95
   },
-  "kcal_manuell": 850,
   "tabelle": [
     {
       "titel": "Soße",
@@ -202,5 +201,9 @@
         "0-3 2! backen ⏱35"
       ]
     }
-  ]
+  ],
+  "nw_schaetz": {
+    "6": 50,
+    "14": 120
+  }
 }

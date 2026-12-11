@@ -104,7 +104,7 @@ function planAdd(date, id, port) { const p = planGet(); (p[date] ||= []).push({ 
 
 /* ---------- Ansichten ---------- */
 const view = () => $('#view');
-const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r), kcalText(r)].filter(Boolean).join(' · ')}</small></div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
+const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r), kcalText(r)].filter(Boolean).join(' · ')}${ampMini(r)}</small></div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
 const favs = () => store.get('fav', []);
 const kcalText = (r, lang) => !r.kcal ? '' : `≈ ${r.kcal} kcal${lang ? (r.kcal_basis === 'Portion' ? ' pro Portion' : r.kcal_basis === 'gesamt' ? ' gesamt' : ' pro ' + r.kcal_basis) : r.kcal_basis === 'Portion' ? '' : ' / ' + r.kcal_basis}`;
 const portKurz = r => r.rechner ? '' : r.skala === 'faktor' ? '' : r.portion_label ? '' : r.portionen + (r.portionen === 1 ? ' Portion' : ' Portionen');
@@ -186,7 +186,7 @@ function katListe() {
 }
 // Kategorie-/Registerseite als Edo-Buchseite (Variante B4): Doppelrahmen, Washi-Kanji-Leiste rechts, Rezepte als gerahmte Drucke
 const druckTitel = t => esc(t).replace(/(\d) (°C|°F|g|kg|ml|l|Min\.)/g, '$1 $2');
-const druck = r => `<a class="druck" href="#/rezept/${r.id}"><span class="bild">${r.bild ? `<img src="${r.bild}" alt="" loading="lazy">` : ''}</span><b>${druckTitel(r.titel)}</b><small>${[zeit(r), kcalText(r)].filter(Boolean).join(' · ')}${favs().includes(r.id) ? ` ${ic('heart', 11)}` : ''}</small></a>`;
+const druck = r => `<a class="druck" href="#/rezept/${r.id}"><span class="bild">${r.bild ? `<img src="${r.bild}" alt="" loading="lazy">` : ''}</span><b>${druckTitel(r.titel)}</b><small>${[zeit(r), kcalText(r)].filter(Boolean).join(' · ')}${favs().includes(r.id) ? ` ${ic('heart', 11)}` : ''}</small>${ampMini(r)}</a>`;
 const buchseite = (titel, kj, list) => `<section class="buchseite"><div class="bs-inhalt"><h1>${esc(titel)}</h1><div class="mk">— 目録 — Inhalt · ${list.length} ${list.length === 1 ? 'Rezept' : 'Rezepte'} —</div>
   ${list.length ? `<div class="drucke">${list.map(druck).join('')}</div>` : '<div class="empty">Noch leer.</div>'}</div>
   <div class="hashira"><span>${kj}</span><span>${kj}</span></div></section>`;
@@ -199,6 +199,20 @@ function vRegister(kat) {
 
 /* --- Rezept --- */
 let timers = {};
+// Nährwerte: Kacheln oben, genaue Tabelle unten, Ampel nach britischen Grenzwerten je 100 g
+const NW_NAMEN = ['Energie', 'Fett', 'davon gesättigte Fettsäuren', 'Kohlenhydrate', 'davon Zucker', 'Ballaststoffe', 'Eiweiß', 'Salz'];
+const AMP_I = [1, 2, 4, 7], AMP_K = ['F', 'gF', 'Z', 'S'], AMP_N = ['Fett', 'ges. Fett', 'Zucker', 'Salz'], STUFE = { g: 'niedrig', o: 'mittel', r: 'hoch' };
+const ampHoch = r => r.kategorie === 'Getränke' ? [8.75, 2.5, 11.25, .75] : [17.5, 5, 22.5, 1.5];
+const nwWert = (v, i) => i === 0 ? `${Math.round(v)} kcal` : `${nf(v < 10 ? v.toFixed(1) : Math.round(v))} g`;
+const ampMini = r => r.nw ? `<span class="ampel" title="Ampel je 100 g: ${AMP_N.map((n, i) => n + ' ' + STUFE[r.nw.amp[i]]).join(', ')}">${[...r.nw.amp].map((c, i) => `<i class="${c}">${AMP_K[i]}</i>`).join('')}</span>` : '';
+const nwModus = r => r.nw.p && store.get('nwmodus', 'g') === 'p' ? 'p' : 'g';
+const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', 'pro 100 g'], ['p', 'pro ' + r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">pro 100 g</button></div>';
+const nwKacheln = r => { const v = r.nw[nwModus(r)];
+  return `<div class="kach"><div class="n"><small>Energie</small><b>${Math.round(v[0])}</b><em>kcal</em></div>${AMP_I.map((i, k) => { const c = r.nw.amp[k]; return `<div class="${c}"><small>${AMP_N[k]}</small><b>${nwWert(v[i], i)}</b><em>${STUFE[c]}</em></div>`; }).join('')}</div>`; };
+const nwTabelle = r => { const v = r.nw[nwModus(r)], hoch = ampHoch(r);
+  return `<table class="nt">${NW_NAMEN.map((n, i) => { const k = AMP_I.indexOf(i), c = k < 0 ? 'n' : r.nw.amp[k];
+    const bar = k < 0 ? '' : `<div class="bar"><i class="${c}" style="width:${Math.max(3, Math.min(100, r.nw.g[i] / hoch[k] * 100)).toFixed(0)}%"></i></div>`;
+    return `<tr${n.startsWith('davon') ? ' class="sub"' : ''}><td class="p"><span class="pk ${c}"></span></td><td>${n}${bar}</td><td class="v">${i === 0 ? `${Math.round(v[0] * 4.184)} kJ / ` : ''}${nwWert(v[i], i)}</td></tr>`; }).join('')}</table>`; };
 // einfache deutsche Silbentrennung mit weichen Trennstrichen (für schmale Tabellenkästen)
 const ANLAUT = ['schw', 'schl', 'schm', 'schn', 'schr', 'spr', 'str', 'sch', 'chr', 'pfl', 'pfr', 'bl', 'br', 'dr', 'fl', 'fr', 'gl', 'gr', 'kl', 'kn', 'kr', 'pl', 'pr', 'tr', 'zw', 'sp', 'st', 'ch', 'ck', 'ph', 'pf', 'qu', 'th'];
 const trennWort = w => {
@@ -270,6 +284,7 @@ function vRezept(id) {
       <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
+    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div></div>` : ''}
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
     ${tab ? `<div class="ansicht noprint"><button data-v="tabelle">${ic('grid', 14)} Tabelle</button><button data-v="schritte">${ic('list', 14)} Schritte</button></div>` : ''}
@@ -278,6 +293,7 @@ function vRezept(id) {
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
     ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Handy quer halten für mehr Platz.</p></div>` : ''}
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
+    ${r.nw ? `<div class="nw" id="nwUnten"><div class="kopf"><div class="lbl">Nährwerte im Detail <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwt">${nwTabelle(r)}</div><p class="hinw">Grün = niedrig, Gelb = mittel, Rot = hoch, gemessen je 100 g nach den Grenzwerten der britischen Lebensmittelampel. Die Werte sind aus den Zutaten geschätzt.</p></div>` : ''}
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
     <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
@@ -287,6 +303,8 @@ function vRezept(id) {
   </div>`;
   const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
+  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelector('#nwUnten .nwt').innerHTML = nwTabelle(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); });
+  if (r.nw) nwBind();
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
