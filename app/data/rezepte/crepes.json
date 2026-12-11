@@ -63,5 +63,21 @@
     "arbeit": 10,
     "kochen": 20,
     "gesamt": 45
-  }
+  },
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zellen": [
+        "0-3 1 glatt rühren, ruhen ⏱15",
+        "4 1 Pfanne erhitzen",
+        "0-4 2! dünn ausbacken, wenden * Kleine Kelle Teig in die Pfanne, durch Schwenken verteilen, backen bis sich der Rand löst."
+      ]
+    }
+  ]
 }

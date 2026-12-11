@@ -102,5 +102,26 @@
     "Trockenhefe statt Frischhefe: ein Drittel der Menge nehmen."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-6 1 kneten bis Fenstertest * Teigtemperatur etwa 26 °C.",
+        "0-6 2 ruhen ⏱60",
+        "0-7 3 halbieren, formen, ins Körbchen, gehen ⏱135 * Straff länglich formen, mit dem Schluss nach oben in das mit Kartoffelstärke ausgestreute Körbchen.",
+        "0-7 4 stürzen, besprühen, backen ⏱40 * Ofen mit Backstein auf 250 °C. Einschießen, sofort Dampf, auf 200 °C. Nach 20 Min. Dampf ablassen, insgesamt 35–40 Min.",
+        "0-7 5! heiß besprühen, auskühlen"
+      ]
+    }
+  ]
 }

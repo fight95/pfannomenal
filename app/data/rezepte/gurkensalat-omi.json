@@ -85,5 +85,23 @@
   "zeiten": {
     "arbeit": 10,
     "gesamt": 10
-  }
+  },
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0 1 schälen, dünne Scheiben",
+        "0-7 2! alles drüber, umrühren – gut ist!"
+      ]
+    }
+  ]
 }

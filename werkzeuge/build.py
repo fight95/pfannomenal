@@ -5,7 +5,7 @@ Aufruf:  python werkzeuge/build.py
 """
 import hashlib, json, glob, os, datetime
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import naehrwerte
+import naehrwerte, tabelle_pruefen
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,6 +37,8 @@ def main():
             r['kcal'], r['kcal_basis'] = k, basis
         if fehlt:
             print(f"Kalorien {r['id']}: ohne Werte für {', '.join(fehlt)}")
+        for w in tabelle_pruefen.pruefe(r):
+            print(f"Tabelle {r['id']}: {w}")
         rezepte.append(r)
     ids = {r['id'] for r in rezepte}
     for r in rezepte:

@@ -54,5 +54,19 @@
     }
   ],
   "hinzugefuegt": "2026-11-27",
-  "ohne_kcal": true
+  "ohne_kcal": true,
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2
+      ],
+      "zellen": [
+        "0-1 1 gut verrühren, kurz warten ⏱10",
+        "0-2 2 Mehl rein, stehen lassen ⏱60 * Mindestens 1 Stunde bei Zimmertemperatur.",
+        "0-2 3! in den Kühlschrank, wöchentlich füttern"
+      ]
+    }
+  ]
 }

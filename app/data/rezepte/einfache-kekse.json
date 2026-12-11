@@ -76,5 +76,22 @@
   "stueck": [
     30,
     "Keks"
+  ],
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0-5 1 verkneten, kalt stellen ⏱60",
+        "0-5 2 ausrollen, ausstechen",
+        "0-5 3! backen ⏱11 * Bei ca. 180 °C."
+      ]
+    }
   ]
 }

@@ -72,5 +72,22 @@
     "arbeit": 5,
     "kochen": 15,
     "gesamt": 20
-  }
+  },
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-6 1 alles in einen Topf",
+        "0-6 2! kochen, bis die Nudeln gar sind * Gelegentlich umrühren."
+      ]
+    }
+  ]
 }

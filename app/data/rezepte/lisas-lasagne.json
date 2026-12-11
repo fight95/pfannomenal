@@ -150,5 +150,57 @@
     "kochen": 65,
     "gesamt": 95
   },
-  "kcal_manuell": 850
+  "kcal_manuell": 850,
+  "tabelle": [
+    {
+      "titel": "Soße",
+      "zeilen": [
+        7,
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-1 1 Hack anbraten",
+        "0-3 2 Zwiebel & Petersilie mit",
+        "0-5 3 Knoblauch & Tomatenmark mit",
+        "0-7 4 salzen, köcheln ⏱30"
+      ]
+    },
+    {
+      "titel": "Béchamel",
+      "zeilen": [
+        9,
+        10,
+        8,
+        11,
+        12
+      ],
+      "zellen": [
+        "0-1 1 Butter schmelzen, Mehl einrühren",
+        "0-2 2 Milch dazu, glatt rühren",
+        "0-4 3 würzen"
+      ]
+    },
+    {
+      "titel": "Zusammensetzen",
+      "kopf": [
+        "Ofen auf 180 °C"
+      ],
+      "zeilen": [
+        "Soße",
+        "Béchamel",
+        13,
+        14
+      ],
+      "zellen": [
+        "0-3 1 abwechselnd schichten, Käse drauf",
+        "0-3 2! backen ⏱35"
+      ]
+    }
+  ]
 }

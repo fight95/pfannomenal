@@ -94,5 +94,26 @@
     "arbeit": 20,
     "kochen": 60,
     "gesamt": 80
-  }
+  },
+  "tabelle": [
+    {
+      "zeilen": [
+        6,
+        1,
+        0,
+        3,
+        4,
+        7,
+        2,
+        5,
+        8
+      ],
+      "zellen": [
+        "0-2 1 Zwiebel + ¼ Kürbis anbraten * Das Gemüse vorher würfeln.",
+        "3-4 1 würfeln",
+        "0-5 2 Rest dazu, mit Wasser bedecken, weich kochen ⏱60",
+        "0-8 3! pürieren, Rest rein, kurz aufkochen"
+      ]
+    }
+  ]
 }

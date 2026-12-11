@@ -89,5 +89,23 @@
   "stueck": [
     8,
     "Brötchen"
+  ],
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "zellen": [
+        "0-1 1 1 Min. kneten, ruhen ⏱30",
+        "0-3 2 Sauerteig, dann Sirup einkneten",
+        "0-4 3 Salz, kneten bis Fenstertest * Salz nach etwa 2½ Min. Der Teig muss matt sein: Weizen ca. 10 Min., Dinkel 4–5, Roggen 4.",
+        "0-4 4 bei 30 °C gehen, dehnen & falten, formen * Nach 1, 2 und 3 Std. dehnen und falten, beim zweiten Mal Brötchen formen. Insgesamt ca. 6 Std.",
+        "0-4 5! backen ⏱20 * 10 Min. bei 230 °C mit Dampf, dann 10 Min. bei 200 °C."
+      ]
+    }
   ]
 }

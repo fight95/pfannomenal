@@ -18,7 +18,7 @@ const P = {
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   back: '<path d="M15 18l-6-6 6-6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
   print: '<path d="M7 9V3h10v6M7 17H4v-6h16v6h-3M7 14h10v7H7z"/>',
-  play: '<path d="M7 4l13 8-13 8z"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  play: '<path d="M7 4l13 8-13 8z"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', grid: '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M10 4v16M3 10h7M3 15h7M15 4v16"/>', list: '<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>',
   link: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
   chev: '<path d="M9 6l6 6-6 6"/>',
   heart: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/>',
@@ -199,6 +199,51 @@ function vRegister(kat) {
 
 /* --- Rezept --- */
 let timers = {};
+// einfache deutsche Silbentrennung mit weichen Trennstrichen (für schmale Tabellenkästen)
+const ANLAUT = ['schw', 'schl', 'schm', 'schn', 'schr', 'spr', 'str', 'sch', 'chr', 'pfl', 'pfr', 'bl', 'br', 'dr', 'fl', 'fr', 'gl', 'gr', 'kl', 'kn', 'kr', 'pl', 'pr', 'tr', 'zw', 'sp', 'st', 'ch', 'ck', 'ph', 'pf', 'qu', 'th'];
+const trennWort = w => {
+  if (w.length < 7 || /[^a-zäöüß]/i.test(w)) return w;
+  const V = c => 'aeiouäöüy'.includes(c.toLowerCase()), st = [];
+  let i = 0; while (i < w.length && !V(w[i])) i++;
+  while (i < w.length) {
+    while (i < w.length && V(w[i])) i++;
+    const a = i; while (i < w.length && !V(w[i])) i++;
+    if (i >= w.length) break;
+    const lauf = w.slice(a, i).toLowerCase();
+    let k = lauf.length - 1; for (const o of ANLAUT) if (lauf.endsWith(o) && lauf.length - o.length < k + 1) { k = lauf.length - o.length; break; }
+    const pos = a + Math.max(0, Math.min(k, lauf.length - 1)); if (pos >= 2 && w.length - pos >= 3) st.push(pos);
+  }
+  let o = '', l = 0; st.forEach(p => { o += w.slice(l, p) + '\u00AD'; l = p; }); return o + w.slice(l);
+};
+const trenn = t => t.replace(/[A-Za-zÄÖÜäöüß]+/g, trennWort);
+// Rezept als Tabelle (Zutaten links, Arbeitsschritte als Kästen rechts daneben)
+const QUER = matchMedia('(orientation: landscape) and (max-height: 600px)');
+function tabelleHTML(r, port) {
+  let nr = 0;
+  const zell = (roh, notes) => {
+    let [t, note] = roh.split(' * ');
+    let h = esc(trenn(t)).replace(/⏱(\d+)/g, (_, m) => `<button class="timer" data-min="${m}" data-x="${esc(t.replace(/⏱\d+/, '').trim())}">${ic('clock', 11)}<span>${m}′</span></button>`);
+    if (note) { nr++; notes.push([nr, note]); h += `<sup>*${nr}</sup>`; }
+    return h;
+  };
+  return r.tabelle.map(t => {
+    const notes = [], n = t.zeilen.length;
+    const cells = (t.zellen || []).map(c => { const m = /^(\d+)(?:-(\d+))?\s+(\d+)(?:\+(\d+))?(!?)\s+(.*)$/.exec(c); return m && { r0: +m[1], r1: +(m[2] ?? m[1]), c: +m[3], cs: +(m[4] || 1), end: !!m[5], t: m[6] }; }).filter(Boolean);
+    const C = Math.max(1, ...cells.map(c => c.c + c.cs - 1)), grid = Array.from({ length: n }, () => Array(C + 1).fill(null));
+    cells.forEach(c => { for (let y = c.r0; y <= Math.min(c.r1, n - 1); y++) for (let x = c.c; x < c.c + c.cs && x <= C; x++) grid[y][x] = (y === c.r0 && x === c.c) ? c : 'x'; });
+    const kopf = (t.kopf || []).map(k => `<tr><td class="kopf" colspan="${C + 1}">${zell(k, notes)}</td></tr>`).join('');
+    const rows = t.zeilen.map((z, y) => {
+      let zt;
+      if (typeof z === 'number') { const s = scaleIng(r.zutaten[z], port / r.portionen), m = fmtZ(s, r.loeffel).replace(/ Stk\.$/, ''); zt = `<td class="z">${m ? `<b>${esc(m)}</b> ` : ''}${esc(trenn(s.name))}${s.hinweis ? `<small>${esc(s.hinweis)}</small>` : ''}</td>`; }
+      else zt = `<td class="z frei">${esc(trenn(z))}</td>`;
+      let h = '';
+      for (let x = 1; x <= C; x++) { const g = grid[y][x]; if (g === 'x') continue; if (!g) { h += '<td class="o"></td>'; continue; } h += `<td class="a${g.end ? ' end' : ''}" rowspan="${g.r1 - g.r0 + 1}" colspan="${g.cs}">${zell(g.t, notes)}</td>`; }
+      return `<tr>${zt}${h}</tr>`;
+    }).join('');
+    const fuss = (t.fuss || []).map(k => `<tr><td class="kopf" colspan="${C + 1}">${zell(k, notes)}</td></tr>`).join('');
+    return `${t.titel ? `<div class="tb-titel">${esc(t.titel)}</div>` : ''}<div class="tb-wrap"><table class="rtab" lang="de">${kopf}${rows}${fuss}</table></div><div class="tb-mehr">seitlich wischen für alle Schritte →</div>${notes.length ? `<div class="tb-noten">${notes.map(([i, x]) => `<p><b>*${i}</b> ${esc(x)}</p>`).join('')}</div>` : ''}`;
+  }).join('');
+}
 function vRezept(id) {
   const r = byId(id);
   if (!r) { view().innerHTML = `<div class="wrap">${brand}<h2>Rezept nicht gefunden</h2><a class="btn" href="#/">Zur Startseite</a></div>`; return; }
@@ -210,6 +255,8 @@ function vRezept(id) {
   const portText = p => faktor ? `Rezeptmenge ${nf(p)}×` : r.portion_label ? `${nf(p)} ${r.portion_label}` : p + (p === 1 ? ' Portion' : ' Portionen');
   const pair = (r.passt_dazu || []).map(p => { const t = p.id && byId(p.id); return t ? `<a href="#/rezept/${t.id}"><small>${esc(p.typ)}</small>${esc(t.titel)}</a>` : `<span><small>${esc(p.typ)}</small>${esc(p.name)}</span>`; }).join('');
   const backlinks = R.filter(x => x.id !== id && (x.passt_dazu || []).some(p => p.id === id));
+  const tab = !r.rechner && r.tabelle?.length;
+  const rTab = () => tabelleHTML(r, port);
   view().innerHTML = `<div class="wrap">
     <div class="rimg"><img src="${r.bild}" alt=""><button class="back" onclick="history.length>1?history.back():location.hash='#/'" aria-label="Zurück">${ic('back')}</button></div>
     <div class="lbl" style="margin-top:0">${esc(r.kategorie)} <span class="k">${kanji(r.kategorie)}</span></div>
@@ -225,9 +272,11 @@ function vRezept(id) {
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
-    <div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
+    ${tab ? `<div class="ansicht noprint"><button data-v="tabelle">${ic('grid', 14)} Tabelle</button><button data-v="schritte">${ic('list', 14)} Schritte</button></div>` : ''}
+    <div id="klassisch"><div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
     <div class="lbl">Zubereitung <span class="k">作り方</span></div>
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
+    ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Handy quer halten für mehr Platz.</p></div>` : ''}
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
@@ -236,14 +285,21 @@ function vRezept(id) {
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
     <button class="del noprint" id="delBtn">Rezept löschen</button>
   </div>`;
-  const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); };
+  const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port);
   $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
-  view().querySelectorAll('.timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
+  view().querySelectorAll('#klassisch .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
+  const bindTabTimer = () => { view().querySelectorAll('#tabs .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, b.dataset.x)); requestAnimationFrame(() => view().querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8))); };
+  if (tab) {
+    bindTabTimer();
+    const w = view().querySelector('.wrap'), zeig = () => { const v = QUER.matches ? 'tabelle' : store.get('ansicht', 'tabelle'); w.classList.toggle('v-tab', v === 'tabelle'); w.classList.toggle('v-quer', QUER.matches); w.querySelectorAll('.ansicht button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); bindTabTimer(); };
+    w.querySelectorAll('.ansicht button').forEach(b => b.onclick = () => { store.set('ansicht', b.dataset.v); zeig(); });
+    QUER.onchange = () => { if (document.body.contains(w)) zeig(); }; zeig();
+  }
   $('#delBtn').onclick = () => {
     if (!confirm(`„${r.titel}“ löschen?`)) return;
     if (!confirm(`Wirklich endgültig löschen?
@@ -298,8 +354,8 @@ function planPicker(id, port) {
 /* --- Timer --- */
 function beep() { try { const a = new AudioContext(); [0, .35, .7].forEach(t => { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; o.connect(g); g.connect(a.destination); g.gain.setValueAtTime(.3, a.currentTime + t); o.start(a.currentTime + t); o.stop(a.currentTime + t + .2); }); } catch { } navigator.vibrate?.([300, 150, 300, 150, 300]); }
 function startTimer(btn, min, text) {
-  const key = text.slice(0, 40);
-  if (timers[key]) { clearInterval(timers[key]); delete timers[key]; btn.classList.remove('run'); btn.querySelector('span').textContent = `${min} Min. Timer`; return; }
+  const key = text.slice(0, 40), lbl = btn.dataset.l ??= btn.querySelector('span').textContent;
+  if (timers[key]) { clearInterval(timers[key]); delete timers[key]; btn.classList.remove('run'); btn.querySelector('span').textContent = lbl; return; }
   const end = Date.now() + min * 60000; btn.classList.add('run');
   const tick = () => {
     const s = Math.max(0, Math.round((end - Date.now()) / 1000));

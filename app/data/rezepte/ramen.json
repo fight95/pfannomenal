@@ -174,5 +174,55 @@
     "kochen": 20,
     "gesamt": 75
   },
-  "kcal_manuell": 650
+  "kcal_manuell": 650,
+  "tabelle": [
+    {
+      "titel": "Fleisch",
+      "zeilen": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "zellen": [
+        "1-7 1 Marinade mischen",
+        "0-7 2 ziehen lassen, anbraten, in Scheiben"
+      ]
+    },
+    {
+      "titel": "Toppings",
+      "zeilen": [
+        14,
+        12,
+        13,
+        15,
+        16
+      ],
+      "zellen": [
+        "0 1 kochen, schälen, in dunkler Sojasauce einlegen",
+        "1 1 in Butter schwenken",
+        "2 1 anbraten",
+        "3-4 1 schneiden"
+      ]
+    },
+    {
+      "titel": "Brühe und Schüssel",
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        "Fleisch und Toppings"
+      ],
+      "zellen": [
+        "0-2 1 erhitzen, einrühren, abschmecken",
+        "3 1 nach Packung garen",
+        "0-4 2! Nudeln in die Schüssel, Brühe drüber, belegen"
+      ]
+    }
+  ]
 }

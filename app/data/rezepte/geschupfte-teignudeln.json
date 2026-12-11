@@ -94,5 +94,25 @@
       "id": "nudelteig-grundrezept"
     }
   ],
-  "hinzugefuegt": "2026-12-02"
+  "hinzugefuegt": "2026-12-02",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0-4 1 glatt verkneten",
+        "0-4 2 unter warmer Schüssel ruhen ⏱15",
+        "0-4 3 kleine spitze Würstchen rollen * Walnussgroße Stücke abtrennen und mit den Handflächen rollen, den Rest unter der Schüssel lassen.",
+        "0-4 4 in Salzwasser garen, abtropfen ⏱9",
+        "5 1+4 in der Pfanne aufschäumen",
+        "0-5 5! schwenken, Farbe nehmen ⏱4"
+      ]
+    }
+  ]
 }

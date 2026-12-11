@@ -93,5 +93,28 @@
   "stueck": [
     12,
     "Stück"
+  ],
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 190 °C · Springform mit Backpapier"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-4 1 schaumig schlagen * Von 3 Eiern das Eiweiß abtrennen und separat steif schlagen, der Rest kommt hier hinein.",
+        "5-7 1 sieben",
+        "0-7 2 unterheben, zuletzt Eischnee",
+        "0-7 3! backen ⏱32 * Auf der mittleren Schiene."
+      ]
+    }
   ]
 }

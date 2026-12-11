@@ -140,5 +140,30 @@
       "id": "kartoffelgratin"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "zeilen": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "zellen": [
+        "0-1 1 stark anbraten ⏱5 * Gern im Bratensatz vom Filet. Nicht gleich umrühren, bis sie gebräunt sind.",
+        "0-4 2 glasig dünsten ⏱2 * Hitze auf mittel.",
+        "0-5 3 ablöschen, halb einkochen ⏱2 * Bratensatz vom Boden lösen.",
+        "0-7 4 cremig köcheln ⏱4",
+        "0-11 5! vom Herd, abschmecken * Fleischsaft vom ruhenden Filet dazugießen."
+      ]
+    }
+  ]
 }

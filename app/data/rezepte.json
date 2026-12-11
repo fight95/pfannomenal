@@ -1,5 +1,5 @@
 {
- "version": "20261207-160452",
+ "version": "20261211-201308",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -113,6 +113,31 @@
    ],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 730,
+   "tabelle": [
+    {
+     "kopf": [
+      "Salzwasser aufsetzen · Servierschüssel vorwärmen"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-3 1 zäh schlagen, ruhen ⏱30 * Teig wie bei Omas Spätzle kräftig schlagen, bis er Blasen wirft.",
+      "0-3 2 ins Salzwasser hobeln, raus, wenn sie schwimmen * Wasser sprudelnd kochen, nach dem Hobeln nur noch simmern lassen.",
+      "4 1+2 entrinden, reiben",
+      "5 1+2 dünne Scheiben",
+      "6-7 1+2 Zwiebelringe in Butter braun braten ⏱10",
+      "0-7 3! abwechselnd schichten, Zwiebeln drauf * In der vorgewärmten Schüssel Spätzle und Käse abwechselnd einschichten und sofort servieren."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/allgaeuer-kaesspaetzle.jpg",
    "thumb": "bilder/rezepte/allgaeuer-kaesspaetzle.thumb.jpg",
    "kcal": 730,
@@ -229,6 +254,33 @@
    "stueck": [
     12,
     "Scheibe"
+   ],
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 180 °C Umluft · Kastenform fetten"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "0 1 zerdrücken",
+      "7 1 Mark auskratzen",
+      "0-9 2 alles vermengen",
+      "10 1+2 Form fetten",
+      "0-10 3! backen ⏱55"
+     ]
+    }
    ],
    "bild": "bilder/rezepte/bananenbrot.jpg",
    "thumb": "bilder/rezepte/bananenbrot.thumb.jpg",
@@ -352,6 +404,28 @@
    ],
    "bild": "bilder/rezepte/bechamel.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-1 1 glasig anschwitzen * Bei kleiner Hitze, die Zwiebel soll keine Farbe nehmen.",
+      "0-4 2 fast aufkochen, ziehen lassen ⏱10 * Kurz vor dem Kochen vom Herd nehmen.",
+      "5-6 1+2 Butter schmelzen, Mehl hell anschwitzen",
+      "0-6 3 Gewürze raus, Milch nach und nach einrühren",
+      "0-6 4 leise köcheln ⏱10 * Gelegentlich rühren, bis der Mehlgeschmack weg und die Sauce samtig und dick ist.",
+      "0-7 5! abschmecken * Weißer Pfeffer hält die Sauce hell."
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/bechamel.thumb.jpg",
    "kcal": 420,
    "kcal_basis": "Portion"
@@ -455,6 +529,25 @@
    ],
    "bild": "bilder/rezepte/beurre-blanc.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-2 1 fast ganz einkochen ⏱8",
+      "0-3 2 Hitze runter, Butter Würfel für Würfel unterschlagen * Ab jetzt nicht mehr kochen lassen, sonst trennen sich Fett und Wasser.",
+      "0-6 3 abschmecken",
+      "0-6 4! Schalotten absieben, sofort servieren"
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/beurre-blanc.thumb.jpg",
    "kcal": 410,
    "kcal_basis": "Portion"
@@ -561,6 +654,28 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 180 °C Ober-/Unterhitze · Bleche mit Backpapier"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0-3 1 verrühren",
+      "0-4 2 Mehl unterkneten, kühlen ⏱90",
+      "0-4 3 3 mm dick ausrollen, ausstechen",
+      "0-4 4 backen ⏱8 * Mittlere Schiene, hell goldgelb. Dabeibleiben, sie sind schnell fertig.",
+      "0-5 5! auskühlen, verzieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/butterplaetzchen.jpg",
    "thumb": "bilder/rezepte/butterplaetzchen.thumb.jpg",
    "kcal": 90,
@@ -712,6 +827,34 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "kopf": [
+      "Frikadellen raus, warm halten · Fett bis auf 1 EL abgießen"
+     ],
+     "zeilen": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      8,
+      6,
+      7,
+      9,
+      10,
+      11
+     ],
+     "zellen": [
+      "0-1 1 goldbraun anbraten ⏱5 * Bei hoher Hitze, ohne viel zu rühren.",
+      "0-3 2 Zwiebel glasig, Knoblauch kurz mit ⏱3 * Hitze auf mittel. Der Knoblauch soll nicht braun werden.",
+      "0-6 3 ablöschen, Sahne & Senf sämig köcheln ⏱5 * Erst mit Brühe ablöschen, Bratensatz lösen und 2 Min. einkochen, dann Sahne und Senf einrühren.",
+      "0-10 4 Herd aus, einrühren, abschmecken * Nach Schmand und Parmesan nicht mehr kochen.",
+      "0-11 5! Frikadellen rein, bestreuen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/champignon-rahmsauce-parmesan.jpg",
    "thumb": "bilder/rezepte/champignon-rahmsauce-parmesan.thumb.jpg",
    "kcal": 330,
@@ -860,6 +1003,31 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "zeilen": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "zellen": [
+      "0-1 1 stark anbraten ⏱5 * Gern im Bratensatz vom Filet. Nicht gleich umrühren, bis sie gebräunt sind.",
+      "0-4 2 glasig dünsten ⏱2 * Hitze auf mittel.",
+      "0-5 3 ablöschen, halb einkochen ⏱2 * Bratensatz vom Boden lösen.",
+      "0-7 4 cremig köcheln ⏱4",
+      "0-11 5! vom Herd, abschmecken * Fleischsaft vom ruhenden Filet dazugießen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/champignon-rahmsauce.jpg",
    "thumb": "bilder/rezepte/champignon-rahmsauce.thumb.jpg",
    "kcal": 480,
@@ -931,6 +1099,22 @@
     "kochen": 20,
     "gesamt": 45
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "zellen": [
+      "0-3 1 glatt rühren, ruhen ⏱15",
+      "4 1 Pfanne erhitzen",
+      "0-4 2! dünn ausbacken, wenden * Kleine Kelle Teig in die Pfanne, durch Schwenken verteilen, backen bis sich der Rand löst."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/crepes.jpg",
    "thumb": "bilder/rezepte/crepes.thumb.jpg",
    "kcal": 380,
@@ -1042,6 +1226,27 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-7 1 mischen * Teigtemperatur etwa 27 °C.",
+      "0-7 2 warm gehen, 3× dehnen & falten ⏱90 * Nach 30, 60 und 90 Minuten.",
+      "0-7 3 12 Std. Kühlschrank",
+      "0-7 4 rund formen, Gärkörbchen ⏱60",
+      "0-7 5! backen ⏱45 * Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Min. Dampf ablassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/dinkelbrot-ueber-nacht.jpg",
    "thumb": "bilder/rezepte/dinkelbrot-ueber-nacht.thumb.jpg",
    "kcal": 1390,
@@ -1125,6 +1330,23 @@
    "stueck": [
     30,
     "Keks"
+   ],
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0-5 1 verkneten, kalt stellen ⏱60",
+      "0-5 2 ausrollen, ausstechen",
+      "0-5 3! backen ⏱11 * Bei ca. 180 °C."
+     ]
+    }
    ],
    "bild": "bilder/rezepte/einfache-kekse.jpg",
    "thumb": "bilder/rezepte/einfache-kekse.thumb.jpg",
@@ -1247,6 +1469,37 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "titel": "Vorteig (am Vortag)",
+     "zeilen": [
+      0,
+      1,
+      2
+     ],
+     "zellen": [
+      "0-2 1 verrühren, 12 Std. stehen lassen * Abgedeckt bei Raumtemperatur."
+     ]
+    },
+    {
+     "titel": "Hauptteig",
+     "zeilen": [
+      "Vorteig",
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-5 1 kneten bis Fenstertest * Teigtemperatur etwa 26 °C.",
+      "0-5 2 gehen, nach 30′ dehnen & falten ⏱90",
+      "0-5 3 in 3 Stücke schneiden, ruhen ⏱30 * Auf die kräftig bemehlte Fläche gleiten lassen, nicht formen. Stücke à ca. 350 g auf ein bemehltes Tuch legen.",
+      "0-5 4 Mulden drücken, gehen ⏱30 * Mit den Fingerspitzen bis zur halben Teighöhe, das Gas nicht herausdrücken.",
+      "0-5 5! backen ⏱25 * Umgedreht auf Backpapier, bei 270 °C mit Dampf einschießen, nach 5 Min. auf 230 °C, nach 10 Min. Dampf ablassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/einfaches-ciabatta.jpg",
    "thumb": "bilder/rezepte/einfaches-ciabatta.thumb.jpg",
    "kcal": 2160,
@@ -1316,6 +1569,20 @@
     "kochen": 15,
     "gesamt": 50
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2
+     ],
+     "zellen": [
+      "0-2 1 verkneten, ruhen ⏱15",
+      "0-2 2 kleine Kugeln, hauchdünn ausrollen",
+      "0-2 3! in heißer Pfanne ohne Öl braten * Wenden, sobald der Fladen Blasen wirft."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/fladenbrot.jpg",
    "thumb": "bilder/rezepte/fladenbrot.thumb.jpg",
    "kcal": 350,
@@ -1408,6 +1675,24 @@
     "gesamt": 45
    },
    "kcal_manuell": 450,
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-1 1 kochen, würfeln",
+      "0-2 2 warm übergießen",
+      "0-6 3! alles unterrühren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/franzuski-salat.jpg",
    "thumb": "bilder/rezepte/franzuski-salat.thumb.jpg",
    "kcal": 450,
@@ -1522,6 +1807,31 @@
     "gesamt": 25
    },
    "kcal_manuell": 520,
+   "tabelle": [
+    {
+     "zeilen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zellen": [
+      "0 1 Rührei braten, raus",
+      "1 1 würfeln, dämpfen",
+      "3 1 in Ringe",
+      "4-5 1 Butter zerlassen, Reis anbraten",
+      "0-5 2 alles zusammen braten",
+      "0-8 3 würzen * Ist es zu trocken, einen Schuss Wasser dazugeben.",
+      "0-9 4! mit Limette servieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/fried-rice.jpg",
    "thumb": "bilder/rezepte/fried-rice.thumb.jpg",
    "kcal": 520,
@@ -1635,6 +1945,27 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-7 1 kneten bis Fenstertest * Teigtemperatur etwa 26 °C.",
+      "0-7 2 10–12 Std. Kühlschrank",
+      "0-7 3 dehnen, falten, 90-g-Stücke abstechen",
+      "0-7 4 auf Tuch gehen lassen ⏱60 * Mit der Oberseite nach unten auf ein bemehltes Tuch.",
+      "0-7 5! einschneiden, backen ⏱20 * Mit dem Sägemesser tief schräg einschneiden, bei 250 °C mit Dampf einschießen, auf 230 °C reduzieren, nach 10 Min. Dampf ablassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/fruehstuecks-broetchen.jpg",
    "thumb": "bilder/rezepte/fruehstuecks-broetchen.thumb.jpg",
    "kcal": 200,
@@ -1839,6 +2170,42 @@
     }
    ],
    "hinzugefuegt": "2026-12-01",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      6,
+      1,
+      7,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "zellen": [
+      "0 1+2 knapp garen * Nach Packung, aber 1 Minute kürzer, sie ziehen in der Pfanne nach.",
+      "2 1 fein hacken",
+      "4 1 Scheiben",
+      "5-7 1 dünne Streifen",
+      "1-3 2 anbraten ⏱2",
+      "1-10 3 Gemüse mitbraten, würzen ⏱5 * Bis es Farbe hat, aber noch Biss.",
+      "11-15 1+3 glatt verrühren",
+      "0-15 4 Sauce rein, binden lassen, Nudeln dazu ⏱1 ⏱3 * Sauce kurz köcheln, bis sie bindet, dann die Nudeln untermengen und unter Rühren weiterbraten.",
+      "16 1+3 in Ringe",
+      "0-17 5! bestreuen, servieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/gebratene-nudeln.jpg",
    "thumb": "bilder/rezepte/gebratene-nudeln.thumb.jpg",
    "kcal": 480,
@@ -1941,6 +2308,26 @@
     }
    ],
    "hinzugefuegt": "2026-12-02",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0-4 1 glatt verkneten",
+      "0-4 2 unter warmer Schüssel ruhen ⏱15",
+      "0-4 3 kleine spitze Würstchen rollen * Walnussgroße Stücke abtrennen und mit den Handflächen rollen, den Rest unter der Schüssel lassen.",
+      "0-4 4 in Salzwasser garen, abtropfen ⏱9",
+      "5 1+4 in der Pfanne aufschäumen",
+      "0-5 5! schwenken, Farbe nehmen ⏱4"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/geschupfte-teignudeln.jpg",
    "thumb": "bilder/rezepte/geschupfte-teignudeln.thumb.jpg",
    "kcal": 610,
@@ -2117,6 +2504,32 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "zeilen": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "zellen": [
+      "0-3 1 kräftig anbraten",
+      "0-6 2 Tomatenmark, dann Paprika rösten * Rösten, bis eine einheitliche Masse entsteht, darf leicht am Boden ansetzen. Paprika nur kurz unter Rühren.",
+      "0-8 3 ablöschen, aufkochen",
+      "0-10 4 schmoren ⏱120 * Fleisch roh dazugeben, nicht anbraten! Aufkochen, Lorbeer dazu, mit Deckel bei kleiner Hitze.",
+      "0-12 5! binden, abschmecken * Lorbeer raus. Ist die Sauce zu dünn, 1 EL Stärke in kaltem Wasser anrühren und einrühren."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/gulasch-oma-magda.jpg",
    "thumb": "bilder/rezepte/gulasch-oma-magda.thumb.jpg",
    "kcal": 440,
@@ -2210,6 +2623,24 @@
     "arbeit": 10,
     "gesamt": 10
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0 1 schälen, dünne Scheiben",
+      "0-7 2! alles drüber, umrühren – gut ist!"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/gurkensalat-omi.jpg",
    "thumb": "bilder/rezepte/gurkensalat-omi.thumb.jpg",
    "kcal": 90,
@@ -2365,6 +2796,37 @@
     20,
     "Stück"
    ],
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 180 °C · Blech fetten"
+     ],
+     "zeilen": [
+      2,
+      4,
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "zellen": [
+      "0-1 1 lauwarm, Hefe auflösen",
+      "0-5 2 glatt kneten, gehen ⏱45",
+      "6-7 1+2 nach Packung kochen, abkühlen",
+      "8-13 1+2 krümelig verkneten",
+      "0-13 3 Teig aufs Blech, Pudding drauf, Streusel drüber",
+      "0-13 4! backen ⏱32"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/hefekuchen-pudding-streusel.jpg",
    "thumb": "bilder/rezepte/hefekuchen-pudding-streusel.thumb.jpg",
    "kcal": 300,
@@ -2492,6 +2954,30 @@
    ],
    "bild": "bilder/rezepte/hollandaise.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "kopf": [
+      "Wasserbad: Schüssel über leise siedendes Wasser, ohne es zu berühren"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zellen": [
+      "0-2 1 auf 2 EL einkochen, absieben ⏱5",
+      "0-3 2 über dem Wasserbad aufschlagen ⏱5 * Kräftig schlagen, bis die Masse hell, dicklich und luftig ist wie Pudding.",
+      "0-4 3 vom Wasserbad, Butter unterschlagen * Erst tropfenweise, dann in dünnem Strahl, wie bei Mayonnaise.",
+      "0-8 4! geschmeidig rühren, abschmecken, sofort servieren"
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/hollandaise.thumb.jpg",
    "kcal": 430,
    "kcal_basis": "Portion"
@@ -2630,6 +3116,29 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "zeilen": [
+      5,
+      6,
+      0,
+      7,
+      3,
+      2,
+      4,
+      8,
+      9,
+      1
+     ],
+     "zellen": [
+      "0-1 1 goldgelb anschwitzen * Unter ständigem Rühren mit dem Schneebesen.",
+      "0-2 2 Brühe nach und nach einrühren, aufkochen",
+      "0-6 3 köcheln ⏱8 * Ab und zu umrühren.",
+      "9 1+3 klein würfeln",
+      "0-9 4! abschmecken, Hähnchen warm ziehen lassen ⏱5"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/huehnerfrikassee.jpg",
    "thumb": "bilder/rezepte/huehnerfrikassee.thumb.jpg",
    "kcal": 300,
@@ -2762,6 +3271,34 @@
     12,
     "Stück"
    ],
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 150 °C · Springform fetten"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      6,
+      9,
+      10,
+      11
+     ],
+     "zellen": [
+      "0-5 1+3 verkneten, in die Form drücken, Rand hochziehen",
+      "6-7 1 schaumig rühren",
+      "6-10 2 übrige Zutaten langsam dazu",
+      "6-11 3 Sahne unterheben",
+      "0-11 4! Füllung rein, backen ⏱60 * Auf der unteren Schiene."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/kaesekuchen-pauli.jpg",
    "thumb": "bilder/rezepte/kaesekuchen-pauli.thumb.jpg",
    "kcal": 400,
@@ -2868,6 +3405,27 @@
     "kochen": 10,
     "gesamt": 35
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      2,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zellen": [
+      "0-6 1 Eigelb mit allem glatt rühren, ruhen ⏱10",
+      "0-6 2 Eiweiß steif schlagen, unterheben",
+      "0-7 3 in Butter knusprig braten, wenden, zerreißen * Bei mittlerer Hitze.",
+      "0-8 4! mit Puderzucker bestäuben"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/kaiserschmarrn.jpg",
    "thumb": "bilder/rezepte/kaiserschmarrn.thumb.jpg",
    "kcal": 260,
@@ -2989,6 +3547,30 @@
     }
    ],
    "hinzugefuegt": "2026-12-05",
+   "tabelle": [
+    {
+     "zeilen": [
+      2,
+      0,
+      1,
+      5,
+      6,
+      3,
+      4,
+      7,
+      8
+     ],
+     "zellen": [
+      "1-2 1 klein würfeln",
+      "0-1 2 glasig anschwitzen ⏱3",
+      "0-4 3 Knoblauch kurz mit, ablöschen",
+      "5 1+2 schälen, würfeln",
+      "6 1+2 in Röschen",
+      "0-8 4 würzen, weich köcheln ⏱20",
+      "0-8 5! fein pürieren, abschmecken"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/kartoffel-brokkoli-suppe.jpg",
    "thumb": "bilder/rezepte/kartoffel-brokkoli-suppe.thumb.jpg",
    "kcal": 350,
@@ -3137,6 +3719,34 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 180 °C Ober-/Unterhitze"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      6,
+      8,
+      3,
+      4,
+      5,
+      7,
+      9
+     ],
+     "zellen": [
+      "0-1 1 Form fetten, Knoblauch hinein",
+      "2 1 fein hobeln * Nicht waschen, die Stärke bindet die Sauce.",
+      "0-4 2 schichten, dazwischen würzen * Die Hälfte der Scheiben einschichten, leicht mit Kräutersalz und Muskat würzen, Rest drauf.",
+      "5-8 1+2 mischen, kräftig würzen",
+      "0-9 3 drübergießen, Flöckchen drauf * Die Kartoffeln sollen nur knapp bedeckt sein.",
+      "0-9 4 backen ⏱60 * Bis die Oberfläche goldgelb ist. Wird sie zu dunkel, mit Alufolie abdecken.",
+      "0-9 5! ruhen lassen ⏱10"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/kartoffelgratin.jpg",
    "thumb": "bilder/rezepte/kartoffelgratin.thumb.jpg",
    "kcal": 500,
@@ -3241,6 +3851,27 @@
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 670,
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0 1 entrinden, jede Sorte reiben",
+      "1-2 1 Topf mit Knoblauch ausreiben, Wein rein",
+      "0-2 2 erst harte, dann weiche Sorten schmelzen * Die härtere Hälfte unter Rühren langsam erhitzen, fast geschmolzen die weicheren dazu. Nur leicht köcheln.",
+      "3 1+2 mit kaltem Wasser anrühren",
+      "0-3 3 einrühren, glatt rühren",
+      "0-6 4! abschmecken, auf dem Rechaud servieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/klassisches-kaesefondue.jpg",
    "thumb": "bilder/rezepte/klassisches-kaesefondue.thumb.jpg",
    "kcal": 670,
@@ -3357,6 +3988,28 @@
    ],
    "bild": "bilder/rezepte/kraeutersalsa-speck.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0 1 knusprig auslassen ⏱12 * In kalter Pfanne bei niedriger Hitze. Das Fett aufheben.",
+      "1 1 angrillen, klein schneiden * Nur die Wurzel abschneiden, im Sieb über der Flamme oder auf dem Grill rundum angrillen, bis dunkle Stellen da sind.",
+      "2 1 fein hacken * Samt den feinen Stielen, harte Strünke weglassen.",
+      "0 2 fein hacken",
+      "1-7 2 mischen, Schluck Speckfett dazu",
+      "0-7 3! unterheben, zu Gegrilltem"
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/kraeutersalsa-speck.thumb.jpg",
    "kcal": 260,
    "kcal_basis": "Portion"
@@ -3458,6 +4111,27 @@
     "kochen": 60,
     "gesamt": 80
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      6,
+      1,
+      0,
+      3,
+      4,
+      7,
+      2,
+      5,
+      8
+     ],
+     "zellen": [
+      "0-2 1 Zwiebel + ¼ Kürbis anbraten * Das Gemüse vorher würfeln.",
+      "3-4 1 würfeln",
+      "0-5 2 Rest dazu, mit Wasser bedecken, weich kochen ⏱60",
+      "0-8 3! pürieren, Rest rein, kurz aufkochen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/kuerbiscremesuppe.jpg",
    "thumb": "bilder/rezepte/kuerbiscremesuppe.thumb.jpg",
    "kcal": 330,
@@ -3604,6 +4278,46 @@
     "gesamt": 80
    },
    "kcal_manuell": 800,
+   "tabelle": [
+    {
+     "titel": "Linsen",
+     "zeilen": [
+      2,
+      3,
+      1,
+      4,
+      0,
+      6,
+      8,
+      7,
+      5
+     ],
+     "zellen": [
+      "0-1 1 anbraten",
+      "0-3 2 Gemüse dazu, mit Brühe ablöschen",
+      "0-4 3 köcheln ⏱45 * Linsen waschen (je nach Sorte vorher einweichen). Etwa 2 Teile Wasser auf 1 Teil Linsen.",
+      "0-5 4 Würstchen mitziehen * 15 Minuten vor Ende.",
+      "6-7 1+3 braun anschwitzen",
+      "0-8 5! einrühren, mit Essig abschmecken"
+     ]
+    },
+    {
+     "titel": "Spätzle",
+     "kopf": [
+      "Salzwasser aufsetzen"
+     ],
+     "zeilen": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "zellen": [
+      "0-3 1 verrühren, ruhen, öfter schlagen ⏱30 * Nicht zu flüssig und nicht zu fest. Schlagen, bis er Blasen wirft.",
+      "0-3 2! vom Brett ins Wasser schaben * Fertig, sobald sie oben schwimmen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/linsen-mit-spaetzle.jpg",
    "thumb": "bilder/rezepte/linsen-mit-spaetzle.thumb.jpg",
    "kcal": 800,
@@ -3746,6 +4460,33 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "zeilen": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      4,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "zellen": [
+      "1-4 1 klein würfeln",
+      "0-4 2 glasig dünsten ⏱3",
+      "0-7 3 kurz mitrösten",
+      "0-10 4 aufgießen, weich köcheln ⏱18 * Nach Wunsch pürieren.",
+      "0-13 5! abschmecken, bestreuen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/linsensuppe-kokos-curry.jpg",
    "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg",
    "kcal": 390,
@@ -3835,6 +4576,26 @@
     "gesamt": 30
    },
    "kcal_manuell": 650,
+   "tabelle": [
+    {
+     "zeilen": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-1 1 Gemüse klein schneiden, anbraten",
+      "0-2 2 Paste kurz mitbraten",
+      "0-3 3 Kokosmilch, klümpchenfrei rühren",
+      "6 1+3 kochen",
+      "0-6 4! aufkochen, würzen, mit Reis servieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/lisas-curry.jpg",
    "thumb": "bilder/rezepte/lisas-curry.thumb.jpg",
    "kcal": 650,
@@ -3993,6 +4754,58 @@
     "gesamt": 95
    },
    "kcal_manuell": 850,
+   "tabelle": [
+    {
+     "titel": "Soße",
+     "zeilen": [
+      7,
+      0,
+      1,
+      3,
+      2,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-1 1 Hack anbraten",
+      "0-3 2 Zwiebel & Petersilie mit",
+      "0-5 3 Knoblauch & Tomatenmark mit",
+      "0-7 4 salzen, köcheln ⏱30"
+     ]
+    },
+    {
+     "titel": "Béchamel",
+     "zeilen": [
+      9,
+      10,
+      8,
+      11,
+      12
+     ],
+     "zellen": [
+      "0-1 1 Butter schmelzen, Mehl einrühren",
+      "0-2 2 Milch dazu, glatt rühren",
+      "0-4 3 würzen"
+     ]
+    },
+    {
+     "titel": "Zusammensetzen",
+     "kopf": [
+      "Ofen auf 180 °C"
+     ],
+     "zeilen": [
+      "Soße",
+      "Béchamel",
+      13,
+      14
+     ],
+     "zellen": [
+      "0-3 1 abwechselnd schichten, Käse drauf",
+      "0-3 2! backen ⏱35"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/lisas-lasagne.jpg",
    "thumb": "bilder/rezepte/lisas-lasagne.thumb.jpg",
    "kcal": 850,
@@ -4086,6 +4899,23 @@
     11,
     "Waffel"
    ],
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-6 1 glatt verrühren",
+      "0-6 2! im heißen Waffeleisen goldbraun backen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/mamas-waffeln.jpg",
    "thumb": "bilder/rezepte/mamas-waffeln.thumb.jpg",
    "kcal": 190,
@@ -4155,6 +4985,21 @@
     "arbeit": 5,
     "gesamt": 5
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0-5 1! im Mixer fein mixen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/mango-himbeer-smoothie.jpg",
    "thumb": "bilder/rezepte/mango-himbeer-smoothie.thumb.jpg",
    "kcal": 170,
@@ -4216,6 +5061,20 @@
     "arbeit": 5,
     "gesamt": 5
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "zellen": [
+      "0-4 1! im Mixer fein pürieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/mango-kokos-smoothie.jpg",
    "thumb": "bilder/rezepte/mango-kokos-smoothie.thumb.jpg",
    "kcal": 160,
@@ -4376,6 +5235,35 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 180 °C Ober-/Unterhitze · Bleche mit Backpapier"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "0-7 1 rasch verkneten, kühlen ⏱30 * Flach drücken und in Folie wickeln.",
+      "0-7 2 3 mm ausrollen, ~60 Kekse ausstechen",
+      "0-7 3 backen, auskühlen ⏱11 * Blech für Blech auf der mittleren Schiene.",
+      "8 1+3 glatt rühren",
+      "0-8 4 Hälfte bestreichen, zusammensetzen",
+      "9-10 1+4 über dem Wasserbad schmelzen",
+      "0-10 5! eintauchen, fest werden lassen * Mit einer Ecke oder Seite eintauchen, abtropfen lassen, auf Backpapier legen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/muerbteigkekse-marille.jpg",
    "thumb": "bilder/rezepte/muerbteigkekse-marille.thumb.jpg",
    "kcal": 130,
@@ -4467,6 +5355,22 @@
     }
    ],
    "hinzugefuegt": "2026-12-02",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "zellen": [
+      "0-3 1 Mulde, Eier, Öl & Salz hinein",
+      "0-3 2 mit der Gabel von innen einarbeiten",
+      "0-3 3 Rand drüber, kräftig kneten ⏱10 * Ist der Teig bröckelig, bis zu 1 EL Wasser einarbeiten. Kneten, bis er glatt und geschmeidig ist.",
+      "0-3 4! in Folie ruhen ⏱60"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/nudelteig-grundrezept.jpg",
    "thumb": "bilder/rezepte/nudelteig-grundrezept.thumb.jpg",
    "kcal": 360,
@@ -4552,6 +5456,27 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 150 °C"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0 1 waschen, trocken tupfen, in die Form",
+      "0-2 2 beträufeln, würzen",
+      "0-5 3 Gemüse dazulegen",
+      "0-5 4! garen ⏱120 * Zwischendurch evtl. etwas Öl oder Gewürze nachgeben."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/ofen-haehnchen.jpg",
    "thumb": "bilder/rezepte/ofen-haehnchen.thumb.jpg",
    "kcal": 740,
@@ -4675,6 +5600,27 @@
     }
    ],
    "hinzugefuegt": "2026-11-30",
+   "tabelle": [
+    {
+     "kopf": [
+      "2 l Wasser aufkochen, kräftig salzen"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "zellen": [
+      "0-3 1 kräftig schlagen, bis Blasen * Der Teig soll zäh vom Löffel fließen und Blasen werfen. Für Spätzle vom Brett eher 200 ml Wasser nehmen.",
+      "0-3 2 ruhen ⏱15 * Danach kurz durchrühren. Ist er zu fest, 1–2 TL Wasser unterrühren.",
+      "0-3 3 portionsweise ins Wasser ⏱2 * Nur so viel, dass die Oberfläche locker bedeckt ist. Raus, sobald sie schwimmen und kurz aufgekocht sind.",
+      "4 1+3 Schüssel buttern, Ofen 70 °C",
+      "0-4 4! in die Schüssel, warm halten, servieren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/omas-spaetzle.jpg",
    "thumb": "bilder/rezepte/omas-spaetzle.thumb.jpg",
    "kcal": 460,
@@ -4776,6 +5722,29 @@
     12,
     "Stück"
    ],
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 190 °C · Springform mit Backpapier"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-4 1 schaumig schlagen * Von 3 Eiern das Eiweiß abtrennen und separat steif schlagen, der Rest kommt hier hinein.",
+      "5-7 1 sieben",
+      "0-7 2 unterheben, zuletzt Eischnee",
+      "0-7 3! backen ⏱32 * Auf der mittleren Schiene."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/omas-tortenboden.jpg",
    "thumb": "bilder/rezepte/omas-tortenboden.thumb.jpg",
    "kcal": 170,
@@ -4856,6 +5825,23 @@
     "kochen": 15,
     "gesamt": 20
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-6 1 alles in einen Topf",
+      "0-6 2! kochen, bis die Nudeln gar sind * Gelegentlich umrühren."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/one-pot-pasta.jpg",
    "thumb": "bilder/rezepte/one-pot-pasta.thumb.jpg",
    "kcal": 370,
@@ -5088,6 +6074,53 @@
     "gesamt": 35
    },
    "untertitel": "Thailands berühmtes Nudelgericht aus dem Wok, mit Garnelen, Räuchertofu und Ei",
+   "tabelle": [
+    {
+     "titel": "Soße",
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-6 1 verrühren, bis der Zucker gelöst ist"
+     ]
+    },
+    {
+     "titel": "Wok",
+     "zeilen": [
+      7,
+      18,
+      8,
+      11,
+      14,
+      9,
+      15,
+      12,
+      13,
+      10,
+      "Soße",
+      16,
+      17,
+      19,
+      20,
+      21,
+      22
+     ],
+     "zellen": [
+      "0 1 einweichen, abgießen, Tropfen Öl ⏱10 * In heißem Wasser, bis sie biegsam sind. Das Öl verhindert, dass sie kleben.",
+      "1-2 1 Wok sehr heiß, goldbraun anbraten ⏱4",
+      "1-4 2 Eier stocken lassen, Karotte dazu * Eier direkt in den Wok schlagen und leicht verrühren, bis Fetzen von Eigelb und Eiweiß entstehen.",
+      "1-9 3 bei voller Hitze braten ⏱2 * Unter Schwenken, bis die Garnelen rosa sind.",
+      "0-10 4 Nudeln, dann Soße, schwenken ⏱2 * Weiterschwenken, bis die Nudeln die Soße aufgesogen haben.",
+      "0-16 5! Sprossen unterheben, bestreuen, servieren * Vor dem Essen kräftig Limette darüberpressen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/pad-thai.jpg",
    "thumb": "bilder/rezepte/pad-thai.thumb.jpg",
    "kcal": 900,
@@ -5245,6 +6278,58 @@
    ],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 620,
+   "tabelle": [
+    {
+     "titel": "Nudelplatten",
+     "zeilen": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "zellen": [
+      "0-3 1 Nudelteig machen * Wie im Nudelteig-Grundrezept.",
+      "0-3 2 4 hauchdünne Platten (30 × 20 cm)",
+      "0-3 3 blanchieren, abschrecken, ölen * In Salzwasser, trocken tupfen und mit etwas Olivenöl beträufeln, damit sie nicht kleben."
+     ]
+    },
+    {
+     "titel": "Füllung",
+     "zeilen": [
+      4,
+      5,
+      7,
+      6,
+      8
+     ],
+     "zellen": [
+      "0 1 in Wasser einweichen",
+      "1 1 Scheiben, salzen, Wasser ziehen lassen ⏱10",
+      "2 1 andrücken, in Öl angehen lassen",
+      "3 1 verlesen, waschen, schleudern",
+      "2-4 2 Spinat rein, würzen, zusammenfallen lassen"
+     ]
+    },
+    {
+     "titel": "Schichten und backen",
+     "kopf": [
+      "Form mit Olivenöl auspinseln · später Ofen auf 180 °C"
+     ],
+     "zeilen": [
+      "Nudelplatten",
+      "Spinat, Mozzarella, Rosinen",
+      9,
+      10,
+      11,
+      12
+     ],
+     "zellen": [
+      "0-4 1 3× schichten * Platte, etwas Tomaten- und Béchamelsauce, ein Drittel Spinat und trocken getupften Mozzarella, Pinienkerne und ausgedrückte Rosinen.",
+      "0-5 2 letzte Platte, Béchamel, Parmesan, kalt stellen ⏱120 * Damit sich die Schichten verbinden.",
+      "0-5 3! backen ⏱18 * Mittlere Schiene, bis es knusprig ist."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/pasticcio-spinat-bueffelmozzarella.jpg",
    "thumb": "bilder/rezepte/pasticcio-spinat-bueffelmozzarella.thumb.jpg",
    "kcal": 620,
@@ -5379,6 +6464,31 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 180 °C Ober-/Unterhitze · Bleche mit Backpapier"
+     ],
+     "zeilen": [
+      0,
+      2,
+      4,
+      5,
+      3,
+      1,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-3 1 mischen, sieben",
+      "0-5 2 Mulde, zügig verkneten, kühlen ⏱60",
+      "0-5 3 dünn ausrollen, ausstechen * Immer nur ein Stück Teig aus dem Kühlschrank nehmen.",
+      "6 1+3 verquirlen",
+      "0-7 4 bestreichen, verzieren",
+      "0-7 5! backen ⏱10 * Bis die Ränder leicht golden sind. Erst etwas abkühlen lassen, warm brechen sie leicht."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/pater-pius-butterplaetzchen.jpg",
    "thumb": "bilder/rezepte/pater-pius-butterplaetzchen.thumb.jpg",
    "kcal": 80,
@@ -5547,6 +6657,47 @@
    ],
    "bild": "bilder/rezepte/pfefferrahmsauce.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "titel": "Steaks",
+     "zeilen": [
+      0,
+      1
+     ],
+     "zellen": [
+      "0 1 Stunden vorher salzen, trocken tupfen * Nur trockenes Fleisch bräunt.",
+      "0-1 2 je Seite 2–3 Min. braten ⏱3 * Edelstahlpfanne sehr heiß, Hitze etwas zurück, Öl rein. Mit einem kleinen Topf beschweren.",
+      "0-1 3 im warmen Ofen ruhen"
+     ]
+    },
+    {
+     "titel": "Sauce",
+     "kopf": [
+      "Pfanne nicht spülen, der Bratensatz ist die Basis"
+     ],
+     "zeilen": [
+      4,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      7,
+      10,
+      11,
+      12,
+      "Fleischsaft der Steaks"
+     ],
+     "zellen": [
+      "0-2 1 anschwitzen, Satz lösen ⏱1 * Der Knoblauch darf nicht dunkel werden.",
+      "0-4 2 Portwein: fast ganz einkochen, Pfeffer mitrösten",
+      "0-6 3 aufkochen, um die Hälfte einkochen ⏱6",
+      "0-10 4 abschmecken, Butterflocken einschwenken",
+      "0-11 5! mit den Steaks servieren"
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/pfefferrahmsauce.thumb.jpg",
    "kcal": 850,
    "kcal_basis": "Portion"
@@ -5718,6 +6869,57 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "titel": "Brühe",
+     "zeilen": [
+      5,
+      6,
+      3,
+      2,
+      4,
+      9,
+      10,
+      11,
+      8,
+      13,
+      7
+     ],
+     "zellen": [
+      "2-4 1 Scheiben, Streifen",
+      "0-8 2 andünsten, Zucker karamellisieren ⏱3",
+      "0-10 3 köcheln, abschmecken, sieben ⏱12 * Danach heiß halten."
+     ]
+    },
+    {
+     "titel": "In der Schüssel",
+     "kopf": [
+      "Schüsseln vorwärmen"
+     ],
+     "zeilen": [
+      0,
+      1,
+      18,
+      "Brühe",
+      15,
+      16,
+      17,
+      19,
+      12,
+      14
+     ],
+     "zellen": [
+      "0 1 trocken tupfen, ins Gefrierfach ⏱30",
+      "1 1 mit kochendem Wasser übergießen",
+      "2 1 waschen",
+      "0 2 hauchdünn schneiden",
+      "0-3 3 Nudeln & Sprossen rein, heiße Brühe drüber, Fleisch roh hinein",
+      "4-7 1+2 schneiden",
+      "9 1+2 halbieren",
+      "0-9 4! abschmecken, Limette dazu"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/pho-bo.jpg",
    "thumb": "bilder/rezepte/pho-bo.thumb.jpg",
    "kcal": 490,
@@ -5853,6 +7055,30 @@
    ],
    "bild": "bilder/rezepte/pilz-lauch-rahmsauce.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      4,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "0 1 ohne Fett rösten ⏱2 * Pfanne sehr heiß, bis sie Farbe bekommen.",
+      "0-4 2 Butter, Lauch, dann Schalotte & Knoblauch mit",
+      "0-5 3 ablöschen, halb einkochen ⏱3 * Den Bodensatz lösen.",
+      "0-7 4 leise köcheln ⏱5 * Die Kräuter samt Stielen schon jetzt dazu, damit sie Aroma abgeben.",
+      "0-10 5! abschmecken * Nudeln oder Knödel darin kurz durchziehen lassen."
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/pilz-lauch-rahmsauce.thumb.jpg",
    "kcal": 310,
    "kcal_basis": "Portion"
@@ -6068,6 +7294,29 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "zellen": [
+      "0-11 1 gründlich verrühren * Klümpchen im Paprikapulver mit dem Löffelrücken zerdrücken.",
+      "0-11 2 abschmecken * Für mehr Schärfe Chili, für mehr Rauch geräuchertes Paprikapulver nachlegen.",
+      "0-11 3! luftdicht, dunkel lagern"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/pommes-gewuerzsalz.jpg",
    "thumb": "bilder/rezepte/pommes-gewuerzsalz.thumb.jpg"
   },
@@ -6178,6 +7427,25 @@
     }
    ],
    "hinzugefuegt": "2026-11-30",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "zellen": [
+      "0 1 gleich dicke Stifte (0,5–1 cm)",
+      "0-1 2 mit Wasser aufkochen ⏱5 * Der Essig sorgt dafür, dass sie nicht zerfallen.",
+      "0-1 3 abspülen, trocken tupfen, abkühlen ⏱15 * Auf einem Küchentuch auf dem Blech verteilen und mit der anderen Tuchhälfte gut trocken tupfen.",
+      "2 1+3 Fritteuse auf 150 °C",
+      "0-2 4 bei 150 °C vor-, bei 180 °C fertig frittieren ⏱4 ⏱8 * In kleinen Portionen vorfrittieren und abtropfen lassen, dann alle zusammen goldbraun und knusprig.",
+      "0-4 5! sofort würzen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/pommes-selbst-gemacht.jpg",
    "thumb": "bilder/rezepte/pommes-selbst-gemacht.thumb.jpg",
    "kcal": 470,
@@ -6307,6 +7575,45 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "titel": "Gebackenes Natron (einmalig, Vorrat)",
+     "zeilen": [
+      0
+     ],
+     "zellen": [
+      "0 1 bei 150 °C backen ⏱60 * Auf einem Blech mit Backpapier. Danach stärker alkalisch: nicht in die Augen bringen, am besten mit Handschuhen arbeiten.",
+      "0 2 abkühlen, luftdicht abfüllen"
+     ]
+    },
+    {
+     "titel": "Teig",
+     "zeilen": [
+      2,
+      3,
+      4,
+      1
+     ],
+     "zellen": [
+      "0-2 1 zu Lauge verrühren",
+      "0-3 2 kneten, bleibt krümelig ⏱8 * Erst zwei Drittel der Lauge, dann den Rest. Krümelig wie grobe Streusel ist richtig, zusammengedrückt muss er halten.",
+      "0-3 3 im Beutel zum Block pressen, ruhen ⏱60"
+     ]
+    },
+    {
+     "titel": "Nudeln",
+     "zeilen": [
+      "Teig",
+      5
+     ],
+     "zellen": [
+      "0 1 durch den Fleischwolf drehen * Lochscheibe 4–5 mm. Ist er zu bröselig, einmal grob durchlassen, zusammendrücken und dann fein drehen.",
+      "0-1 2 abschneiden, bestäuben, Nester * Alle 25–30 cm abschneiden und sofort mit Stärke bestäuben, damit nichts klebt.",
+      "0-1 3 im Kühlschrank ruhen * Ein paar Stunden oder über Nacht, dann werden sie fester und bissiger.",
+      "0-1 4! ohne Salz kochen ⏱4 * In reichlich sprudelndem Wasser, mit Stäbchen auflockern, dann sofort in die heiße Brühe."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/ramen-nudeln-fleischwolf.jpg",
    "thumb": "bilder/rezepte/ramen-nudeln-fleischwolf.thumb.jpg",
    "kcal": 440,
@@ -6489,6 +7796,56 @@
     "gesamt": 75
    },
    "kcal_manuell": 650,
+   "tabelle": [
+    {
+     "titel": "Fleisch",
+     "zeilen": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "zellen": [
+      "1-7 1 Marinade mischen",
+      "0-7 2 ziehen lassen, anbraten, in Scheiben"
+     ]
+    },
+    {
+     "titel": "Toppings",
+     "zeilen": [
+      14,
+      12,
+      13,
+      15,
+      16
+     ],
+     "zellen": [
+      "0 1 kochen, schälen, in dunkler Sojasauce einlegen",
+      "1 1 in Butter schwenken",
+      "2 1 anbraten",
+      "3-4 1 schneiden"
+     ]
+    },
+    {
+     "titel": "Brühe und Schüssel",
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      "Fleisch und Toppings"
+     ],
+     "zellen": [
+      "0-2 1 erhitzen, einrühren, abschmecken",
+      "3 1 nach Packung garen",
+      "0-4 2! Nudeln in die Schüssel, Brühe drüber, belegen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/ramen.jpg",
    "thumb": "bilder/rezepte/ramen.thumb.jpg",
    "kcal": 650,
@@ -6712,6 +8069,53 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "titel": "Rouladen",
+     "kopf": [
+      "Ofen auf 160 °C Umluft · alles schneiden und bereitstellen"
+     ],
+     "zeilen": [
+      0,
+      6,
+      3,
+      1,
+      2,
+      4,
+      7,
+      5
+     ],
+     "zellen": [
+      "0 1 dünn klopfen * Zwischen Frischhaltefolie 0,5–1 cm dünn und gleichmäßig.",
+      "0-2 2 würzen, je 2 TL Senf",
+      "0-5 3 Speck, Gurke, Schalotte drauf",
+      "0-6 4 Seiten einschlagen, aufrollen, binden",
+      "0-7 5 rundum kräftig anbraten, raus"
+     ]
+    },
+    {
+     "titel": "Schmoren und Soße",
+     "zeilen": [
+      "Rouladen",
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      15
+     ],
+     "zellen": [
+      "1-4 1 anschwitzen ⏱5",
+      "1-5 2 Wein in 3 Portionen einkochen",
+      "0-6 3 schmoren ⏱90 * Mit Deckel bei 160 °C, mittlere Schiene. Garprobe: noch zäh? Dann weiter schmoren (ca. 20 Min.).",
+      "0-6 4 Rouladen raus, Garn ab, Soße sieben, einkochen ⏱4",
+      "0-9 5! vom Herd, Butter einrühren, abschmecken, Schnittlauch drüber"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/rinderrouladen.jpg",
    "thumb": "bilder/rezepte/rinderrouladen.thumb.jpg",
    "kcal": 990,
@@ -6872,6 +8276,32 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 80 °C Ober-/Unterhitze · Fleisch rechtzeitig aus dem Kühlschrank"
+     ],
+     "zeilen": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      8,
+      7,
+      6
+     ],
+     "zellen": [
+      "0-1 1 rundum kräftig anbraten",
+      "0-5 2 Kräuter kurz mitbraten ⏱3",
+      "6 1+2 Blech mit Alufolie, dünn ölen",
+      "0-8 3 aufs Blech, salzen, Senf, Kräuter drauf * Nicht einwickeln. Erst jetzt salzen und pfeffern.",
+      "0-8 4 langsam garen ⏱150 * Bei ca. 55 °C Kerntemperatur ist es schön rosa.",
+      "0-8 5! ruhen, dünn aufschneiden ⏱5 * Ofen aus, Tür offen. Quer zur Faser schneiden."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/roastbeef-80-grad.jpg",
    "thumb": "bilder/rezepte/roastbeef-80-grad.thumb.jpg",
    "kcal": 850,
@@ -7021,6 +8451,35 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "kopf": [
+      "Roastbeef ruhen lassen, Pfanne mit Bratensatz weiterverwenden"
+     ],
+     "zeilen": [
+      1,
+      0,
+      8,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      "Fleischsaft vom Roastbeef",
+      10,
+      11,
+      9
+     ],
+     "zellen": [
+      "0-2 1 anschwitzen ⏱3 * Bei mittlerer Hitze, Butterschmalz nur bei Bedarf.",
+      "0-3 2 dunkel anrösten ⏱2",
+      "0-5 3 ablöschen, auf ⅓ einkochen ⏱8 * Den Bratensatz lösen.",
+      "0-9 4 offen sämig köcheln ⏱15",
+      "0-12 5! sieben, abschmecken, Butter einrühren * Vom Herd nehmen, die kalte Butter einrühren bis die Sauce glänzt. Nicht mehr aufkochen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/rotwein-rosmarin-jus.jpg",
    "thumb": "bilder/rezepte/rotwein-rosmarin-jus.thumb.jpg",
    "kcal": 150,
@@ -7204,6 +8663,49 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "titel": "Wickel",
+     "zeilen": [
+      9,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zellen": [
+      "0 1 gut waschen",
+      "1-9 1 mit der Hand verkneten",
+      "0-9 2 aufs Blatt, fest einrollen"
+     ]
+    },
+    {
+     "titel": "Schmoren",
+     "zeilen": [
+      "Wickel",
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "zellen": [
+      "0-1 1 einschichten, gut anbraten",
+      "0-3 2 Geräuchertes & Karotten dazu",
+      "4-6 1+2 verrühren",
+      "0-6 3 ablöschen, köcheln ⏱60 * Sie sollen gut bedeckt sein. Aufkochen, dann Hitze reduzieren.",
+      "7 1+3 mit Wasser glatt rühren",
+      "0-7 4! binden, abschmecken * 2–3 Sarma herausnehmen, Mehl einrühren, aufkochen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/sarma.jpg",
    "thumb": "bilder/rezepte/sarma.thumb.jpg",
    "kcal": 700,
@@ -7375,6 +8877,24 @@
     8,
     "Brötchen"
    ],
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      4,
+      3,
+      2
+     ],
+     "zellen": [
+      "0-1 1 1 Min. kneten, ruhen ⏱30",
+      "0-3 2 Sauerteig, dann Sirup einkneten",
+      "0-4 3 Salz, kneten bis Fenstertest * Salz nach etwa 2½ Min. Der Teig muss matt sein: Weizen ca. 10 Min., Dinkel 4–5, Roggen 4.",
+      "0-4 4 bei 30 °C gehen, dehnen & falten, formen * Nach 1, 2 und 3 Std. dehnen und falten, beim zweiten Mal Brötchen formen. Insgesamt ca. 6 Std.",
+      "0-4 5! backen ⏱20 * 10 Min. bei 230 °C mit Dampf, dann 10 Min. bei 200 °C."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/sauerteig-broetchen.jpg",
    "thumb": "bilder/rezepte/sauerteig-broetchen.thumb.jpg",
    "kcal": 220,
@@ -7437,6 +8957,20 @@
    ],
    "hinzugefuegt": "2026-11-27",
    "ohne_kcal": true,
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2
+     ],
+     "zellen": [
+      "0-1 1 gut verrühren, kurz warten ⏱10",
+      "0-2 2 Mehl rein, stehen lassen ⏱60 * Mindestens 1 Stunde bei Zimmertemperatur.",
+      "0-2 3! in den Kühlschrank, wöchentlich füttern"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/sauerteig-fuettern.jpg",
    "thumb": "bilder/rezepte/sauerteig-fuettern.thumb.jpg"
   },
@@ -7544,6 +9078,27 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      3,
+      4,
+      7
+     ],
+     "zellen": [
+      "0-2 1 verrühren, quellen lassen ⏱60 * Autolyse.",
+      "0-6 2 kurz zu Teig verarbeiten * Teigtemperatur etwa 26 °C.",
+      "0-6 3 warm gehen, 2× dehnen & falten ⏱90 * Nach 30 und 60 Minuten.",
+      "0-7 4 halbieren, formen, ins Körbchen ⏱45 * Länglich formen, mit dem Rollholz quer mehrere Rillen und einmal längs eindrücken. Körbchen mit Saaten ausstreuen.",
+      "0-7 5! backen ⏱45 * Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Min. Dampf ablassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/schnelles-dinkelvollkornbrot.jpg",
    "thumb": "bilder/rezepte/schnelles-dinkelvollkornbrot.thumb.jpg",
    "kcal": 4310,
@@ -7638,6 +9193,27 @@
    "stueck": [
     8,
     "Stück"
+   ],
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 200 °C · Form fetten"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-7 1 vermengen, in die Form",
+      "0-7 2! backen ⏱40"
+     ]
+    }
    ],
    "bild": "bilder/rezepte/schoko-tassenkuchen.jpg",
    "thumb": "bilder/rezepte/schoko-tassenkuchen.thumb.jpg",
@@ -7841,6 +9417,63 @@
    ],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 860,
+   "tabelle": [
+    {
+     "titel": "Teig",
+     "zeilen": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "zellen": [
+      "0-3 1 Nudelteig kneten, ruhen ⏱30 * Wie Nudelteig-Grundrezept, bei Bedarf 1 EL Wasser einarbeiten. In Folie ruhen lassen."
+     ]
+    },
+    {
+     "titel": "Füllung",
+     "zeilen": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "zellen": [
+      "0 1 blanchieren, ausdrücken, hacken",
+      "1-2 1 würfeln, einweichen, ausdrücken * Brötchen in 1–2 cm Würfel, Milch leicht erwärmen.",
+      "3-4 1 klein würfeln",
+      "3-5 2 glasig dünsten",
+      "0-10 3 mischen, kräftig würzen"
+     ]
+    },
+    {
+     "titel": "Füllen, garen, anrichten",
+     "zeilen": [
+      "Teig",
+      "Füllung",
+      4,
+      16,
+      17,
+      18,
+      19
+     ],
+     "zellen": [
+      "0 1 dünn ausrollen, 6 × 12 cm ausrädeln",
+      "0-2 2 füllen, Ränder bestreichen, zuklappen",
+      "3 1+2 aufkochen, Hitze runter",
+      "0-3 3 gar ziehen lassen ⏱12",
+      "4-5 1+3 Zwiebel fein würfeln, in Butter bräunen",
+      "0-6 4! mit etwas Fond anrichten, bestreuen * Mit dem Schaumlöffel herausheben."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/schwaebische-maultaschen.jpg",
    "thumb": "bilder/rezepte/schwaebische-maultaschen.thumb.jpg",
    "kcal": 860,
@@ -7969,6 +9602,29 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 160 °C Ober-/Unterhitze · Filet 30 Min. vorher aus dem Kühlschrank"
+     ],
+     "zeilen": [
+      0,
+      2,
+      1,
+      4,
+      5,
+      6,
+      3
+     ],
+     "zellen": [
+      "0-1 1 parieren, trocken tupfen, salzen * Silberhaut und Sehnen mit einem spitzen Messer entfernen.",
+      "0-2 2 rundum braun anbraten ⏱4 * In einer ofenfesten Pfanne.",
+      "0-2 3 im Ofen garen ⏱15 * Kerntemperatur 60–62 °C zartrosa, 65 °C durch. Je nach Dicke 12–18 Min.",
+      "0-5 4 auf dem Herd mit Butter übergießen ⏱1",
+      "0-6 5! in Folie ruhen, pfeffern, aufschneiden ⏱5 * In 2–3 cm dicke Scheiben."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/schweinefilet-pfanne-ofen.jpg",
    "thumb": "bilder/rezepte/schweinefilet-pfanne-ofen.thumb.jpg",
    "kcal": 470,
@@ -8049,6 +9705,22 @@
     "arbeit": 5,
     "gesamt": 5
    },
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-6 1! verrühren oder im Glas schütteln"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/senf-honig-dressing.jpg",
    "thumb": "bilder/rezepte/senf-honig-dressing.thumb.jpg",
    "kcal": 150,
@@ -8175,6 +9847,29 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "0-10 1 glatt kneten * Teigtemperatur etwa 26 °C.",
+      "0-10 2 gehen, 2× dehnen & falten ⏱120 * Nach 30 und 60 Minuten.",
+      "0-10 3 länglich einschlagen, Gärkörbchen ⏱50 * Etwas Roggenmehl in den Schluss streuen, damit er schön aufreißt. Schluss nach unten.",
+      "0-10 4! backen ⏱70 * Schluss oben auf Backpapier stürzen, bei 250 °C mit Dampf einschießen, auf 200 °C, nach 20 Min. Dampf ablassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/sonntags-mischbrot.jpg",
    "thumb": "bilder/rezepte/sonntags-mischbrot.thumb.jpg",
    "kcal": 4130,
@@ -8262,6 +9957,23 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "zellen": [
+      "0-2 1 Mulde, Eier & Salz hinein",
+      "0-3 2 mit ca. 50 ml Wasser glatt rühren",
+      "0-3 3 kräftig schlagen, ruhen ⏱30 * Bis er in dicken Tropfen vom Löffel fällt. Bei Bedarf bis 50 ml Wasser nachgeben.",
+      "0-3 4 portionsweise ins Salzwasser ⏱3 * Schaben, pressen oder hobeln, damit sie Platz haben. Gar, sobald sie oben schwimmen.",
+      "0-3 5! abbrausen oder in Butter schwenken * Für Kässpätzle nur kurz abtropfen lassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/spaetzleteig-grundrezept.jpg",
    "thumb": "bilder/rezepte/spaetzleteig-grundrezept.thumb.jpg",
    "kcal": 540,
@@ -8380,6 +10092,27 @@
     }
    ],
    "hinzugefuegt": "2026-11-27",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zellen": [
+      "0-9 1 gut mischen, Klumpen zerdrücken",
+      "0-9 2 im dichten Glas trocken lagern",
+      "0-9 3! 28 g auf 500 g Hack und 100 ml Wasser ⏱5 * Gut 3 gestrichene EL auf 400–500 g angebratenes Hackfleisch, köcheln lassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/taco-gewuerz.jpg",
    "thumb": "bilder/rezepte/taco-gewuerz.thumb.jpg"
   },
@@ -8520,6 +10253,35 @@
    ],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 330,
+   "tabelle": [
+    {
+     "zeilen": [
+      7,
+      1,
+      2,
+      6,
+      8,
+      9,
+      10,
+      11,
+      3,
+      0,
+      4,
+      5
+     ],
+     "zellen": [
+      "1 1 dünn schälen, flach klopfen",
+      "2 1 putzen, 5-cm-Stücke, flach klopfen",
+      "8 1 putzen, große halbieren",
+      "0-8 2 aufkochen, ziehen lassen ⏱10 * Nur 200 ml Kokosmilch mit 150 ml Wasser. Vom Herd nehmen und zugedeckt ziehen lassen.",
+      "9 1+2 5-mm-Streifen",
+      "0-9 3 aufkochen, Hähnchen gar ziehen ⏱4",
+      "10 1+3 Blätter zupfen",
+      "11 1+3 halbieren, entkernen",
+      "0-11 4! restliche Kokosmilch, abschmecken, bestreuen * Galgant, Zitronengras und Limettenblätter nach Belieben herausnehmen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/tom-kha-gai.jpg",
    "thumb": "bilder/rezepte/tom-kha-gai.thumb.jpg",
    "kcal": 330,
@@ -8709,6 +10471,52 @@
     "kochen": 15,
     "gesamt": 40
    },
+   "tabelle": [
+    {
+     "titel": "Chilipaste",
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0-4 1 ohne Öl rösten, fein mörsern",
+      "0-5 2 im Öl kurz anbraten"
+     ]
+    },
+    {
+     "titel": "Suppe",
+     "kopf": [
+      "Großen Topf Wasser aufkochen"
+     ],
+     "zeilen": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      7,
+      8,
+      9,
+      6,
+      "Chilipaste",
+      16,
+      15,
+      17,
+      18
+     ],
+     "zellen": [
+      "0 1 in Scheiben",
+      "0-4 2 im Wasser kochen ⏱10",
+      "0-10 3 Gemüse, Garnelen, Paste, würzen ⏱1 * Erst Pilze, Tomaten und Zwiebel, dann die Garnelen. Paste nach Geschmack.",
+      "0-11 4 abschmecken * Die Suppe soll richtig sauer und salzig sein.",
+      "0-13 5! Kondensmilch & Koriander unterrühren"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/tom-yum-goong.jpg",
    "thumb": "bilder/rezepte/tom-yum-goong.thumb.jpg",
    "kcal": 240,
@@ -8823,6 +10631,26 @@
    ],
    "bild": "bilder/rezepte/tomatensauce-kirschtomaten.jpg",
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      6
+     ],
+     "zellen": [
+      "0-2 1 Zwiebel glasig, Knoblauch kurz mit",
+      "0-3 2 kurz mitrösten * Bevor Zwiebel und Knoblauch zu dunkel werden.",
+      "0-5 3 Tomaten zerdrücken, Bündel rein, köcheln ⏱30 * Bei niedriger Hitze mindestens 30 Minuten.",
+      "0-7 4! Bündel raus, abschmecken * Zucker gegen die Säure. Wer es glatt mag: durch die Flotte Lotte drehen statt pürieren."
+     ]
+    }
+   ],
    "thumb": "bilder/rezepte/tomatensauce-kirschtomaten.thumb.jpg",
    "kcal": 200,
    "kcal_basis": "Portion"
@@ -8928,6 +10756,28 @@
     }
    ],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0 1 klein schneiden",
+      "1 1 Blätter zupfen, Stiele aufheben",
+      "2-3 1 schälen, grob zerkleinern",
+      "2-4 2 andünsten ⏱5 * Ohne dass sie Farbe nehmen.",
+      "0-4 3 Tomaten & Stiele rein, offen kochen ⏱60",
+      "0-4 4 durch ein Sieb streichen, etwas einkochen",
+      "0-6 5! abschmecken, Basilikumblätter dazu"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/tomatensugo.jpg",
    "thumb": "bilder/rezepte/tomatensugo.thumb.jpg",
    "kcal": 140,
@@ -9044,6 +10894,28 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 175 °C Ober-/Unterhitze · Blech mit Backpapier"
+     ],
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0-3 1 zügig verkneten, kühlen ⏱60",
+      "0-3 2 Rollen, Stücke, Kipferl formen",
+      "0-3 3 goldgelb backen ⏱15 * Auf der zweiten Schiene von unten.",
+      "4-5 1+3 mischen",
+      "0-5 4! kurz anziehen lassen, warm darin wenden"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/vanillekipferl.jpg",
    "thumb": "bilder/rezepte/vanillekipferl.thumb.jpg",
    "kcal": 70,
@@ -9146,6 +11018,24 @@
    "stueck": [
     8,
     "Waffel"
+   ],
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-7 1 glatt verrühren",
+      "0-7 2! im heißen, leicht gefetteten Eisen goldbraun backen"
+     ]
+    }
    ],
    "bild": "bilder/rezepte/waffelteig-klassisch.jpg",
    "thumb": "bilder/rezepte/waffelteig-klassisch.thumb.jpg",
@@ -9257,6 +11147,27 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zellen": [
+      "0-6 1 kneten bis Fenstertest * Teigtemperatur etwa 26 °C.",
+      "0-6 2 ruhen ⏱60",
+      "0-7 3 halbieren, formen, ins Körbchen, gehen ⏱135 * Straff länglich formen, mit dem Schluss nach oben in das mit Kartoffelstärke ausgestreute Körbchen.",
+      "0-7 4 stürzen, besprühen, backen ⏱40 * Ofen mit Backstein auf 250 °C. Einschießen, sofort Dampf, auf 200 °C. Nach 20 Min. Dampf ablassen, insgesamt 35–40 Min.",
+      "0-7 5! heiß besprühen, auskühlen"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/weisser-laib.jpg",
    "thumb": "bilder/rezepte/weisser-laib.thumb.jpg",
    "kcal": 4020,
@@ -9358,6 +11269,26 @@
    ],
    "passt_dazu": [],
    "hinzugefuegt": "2026-12-03",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-6 1 nur vermischen * Bis kein trockenes Mehl mehr zu sehen ist. Teigtemperatur etwa 26 °C.",
+      "0-6 2 gehen, 3× dehnen & falten ⏱120 * Nach 30, 60 und 90 Min. eine Seite hochziehen und zur Mitte legen, rundherum.",
+      "0-6 3 10–14 Std. Kühlschrank",
+      "0-6 4 länglich formen, Gärkörbchen ⏱60 * Mit dem Schluss nach unten.",
+      "0-6 5! backen ⏱50 * Schluss oben auf Backpapier, bei 250 °C einschießen, Dampf, auf 210 °C, nach 20 Min. Dampf ablassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/weizenbrot-ueber-nacht.jpg",
    "thumb": "bilder/rezepte/weizenbrot-ueber-nacht.thumb.jpg",
    "kcal": 2440,
@@ -9499,6 +11430,52 @@
    ],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 420,
+   "tabelle": [
+    {
+     "titel": "Teig",
+     "zeilen": [
+      0,
+      1,
+      "150 ml kochendes Wasser",
+      2
+     ],
+     "zellen": [
+      "0-2 1 verrühren, quellen ⏱20",
+      "0-3 2 Mehl unterkneten, ruhen ⏱30",
+      "0-3 3 dünn ausrollen, 8 × 8 cm Stücke"
+     ]
+    },
+    {
+     "titel": "Füllung",
+     "zeilen": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zellen": [
+      "0 1 sehr fein hacken",
+      "1 1 fein würfeln",
+      "0-5 2 verrühren, abschmecken"
+     ]
+    },
+    {
+     "titel": "Formen und frittieren",
+     "zeilen": [
+      "Teigblätter",
+      "Füllung",
+      10,
+      9
+     ],
+     "zellen": [
+      "0-2 1 füllen, rollen, Enden verkleben * Je 2 Blätter übereinander, Füllung drauf, von der unteren Spitze zu zwei Dritteln aufrollen. Enden mit Eiweiß bestreichen, übereinanderlegen, andrücken, Spitzen auseinanderziehen.",
+      "3 1 erhitzen",
+      "0-3 2! goldbraun frittieren ⏱4 * Auf Küchenpapier abtropfen lassen und heiß servieren."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/won-tans-mit-gefluegel.jpg",
    "thumb": "bilder/rezepte/won-tans-mit-gefluegel.thumb.jpg",
    "kcal": 420,
@@ -9645,6 +11622,47 @@
    ],
    "hinzugefuegt": "2026-12-03",
    "kcal_manuell": 500,
+   "tabelle": [
+    {
+     "titel": "Füllung",
+     "zeilen": [
+      1,
+      2,
+      4,
+      5,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "0 1 klein schneiden",
+      "1 1 feine Streifen",
+      "4 1 feine Streifen",
+      "0-3 2 bei großer Hitze anbraten",
+      "0-9 3 Lauch & Nudeln dazu, abschmecken, abkühlen"
+     ]
+    },
+    {
+     "titel": "Rollen und frittieren",
+     "zeilen": [
+      11,
+      0,
+      "Füllung",
+      12
+     ],
+     "zellen": [
+      "0 1 entgräten, 4 Stücke, salzen",
+      "1 1 auftauen lassen",
+      "0-2 2 4 Blätter, Füllung, Zander drauf * Rundum 2 cm Rand frei lassen.",
+      "0-2 3 Rand befeuchten, einschlagen, aufrollen * Jede Rolle noch einmal in ein zweites Teigblatt wickeln.",
+      "3 1+3 auf 150–160 °C",
+      "0-3 4! goldbraun frittieren ⏱7"
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/zander-fruehlingsrolle.jpg",
    "thumb": "bilder/rezepte/zander-fruehlingsrolle.thumb.jpg",
    "kcal": 500,
@@ -9790,6 +11808,31 @@
     }
    ],
    "hinzugefuegt": "2026-11-29",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zellen": [
+      "0-1 1 verrühren",
+      "0-4 2 Zucker, Vanillezucker, Eigelb unterrühren",
+      "5-6 1+2 mischen, darübersieben",
+      "0-7 3 unterrühren, 20 × 30 cm ausrollen, mit Butter bestreichen * Zwischen zwei Lagen Frischhaltefolie ausrollen, die obere Folie abziehen.",
+      "8-9 1+2 mischen, 1 EL beiseite",
+      "0-9 4 bestreuen, aufrollen, wälzen, kühlen ⏱180 * Mit der Folie von der schmalen Seite her aufrollen, im restlichen Zimtzucker wälzen, fest in Folie wickeln.",
+      "0-9 5! ½ cm Scheiben, backen ⏱12 * 180 °C Ober-/Unterhitze, mittlere Schiene, hell backen. Auf dem Gitter auskühlen lassen."
+     ]
+    }
+   ],
    "bild": "bilder/rezepte/zimtschnecken-plaetzchen.jpg",
    "thumb": "bilder/rezepte/zimtschnecken-plaetzchen.thumb.jpg",
    "kcal": 50,

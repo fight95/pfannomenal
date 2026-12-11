@@ -141,5 +141,34 @@
       "id": "kartoffelgratin"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "kopf": [
+        "Roastbeef ruhen lassen, Pfanne mit Bratensatz weiterverwenden"
+      ],
+      "zeilen": [
+        1,
+        0,
+        8,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        "Fleischsaft vom Roastbeef",
+        10,
+        11,
+        9
+      ],
+      "zellen": [
+        "0-2 1 anschwitzen ⏱3 * Bei mittlerer Hitze, Butterschmalz nur bei Bedarf.",
+        "0-3 2 dunkel anrösten ⏱2",
+        "0-5 3 ablöschen, auf ⅓ einkochen ⏱8 * Den Bratensatz lösen.",
+        "0-9 4 offen sämig köcheln ⏱15",
+        "0-12 5! sieben, abschmecken, Butter einrühren * Vom Herd nehmen, die kalte Butter einrühren bis die Sauce glänzt. Nicht mehr aufkochen."
+      ]
+    }
+  ]
 }

@@ -96,5 +96,24 @@
     }
   ],
   "bild": "bilder/rezepte/beurre-blanc.jpg",
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-2 1 fast ganz einkochen ⏱8",
+        "0-3 2 Hitze runter, Butter Würfel für Würfel unterschlagen * Ab jetzt nicht mehr kochen lassen, sonst trennen sich Fett und Wasser.",
+        "0-6 3 abschmecken",
+        "0-6 4! Schalotten absieben, sofort servieren"
+      ]
+    }
+  ]
 }

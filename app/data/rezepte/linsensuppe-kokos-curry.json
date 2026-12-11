@@ -134,5 +134,32 @@
       "id": "fladenbrot"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "zeilen": [
+        5,
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "zellen": [
+        "1-4 1 klein würfeln",
+        "0-4 2 glasig dünsten ⏱3",
+        "0-7 3 kurz mitrösten",
+        "0-10 4 aufgießen, weich köcheln ⏱18 * Nach Wunsch pürieren.",
+        "0-13 5! abschmecken, bestreuen"
+      ]
+    }
+  ]
 }

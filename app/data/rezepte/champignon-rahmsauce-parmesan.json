@@ -143,5 +143,33 @@
       "name": "Gemüse"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "kopf": [
+        "Frikadellen raus, warm halten · Fett bis auf 1 EL abgießen"
+      ],
+      "zeilen": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5,
+        8,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "zellen": [
+        "0-1 1 goldbraun anbraten ⏱5 * Bei hoher Hitze, ohne viel zu rühren.",
+        "0-3 2 Zwiebel glasig, Knoblauch kurz mit ⏱3 * Hitze auf mittel. Der Knoblauch soll nicht braun werden.",
+        "0-6 3 ablöschen, Sahne & Senf sämig köcheln ⏱5 * Erst mit Brühe ablöschen, Bratensatz lösen und 2 Min. einkochen, dann Sahne und Senf einrühren.",
+        "0-10 4 Herd aus, einrühren, abschmecken * Nach Schmand und Parmesan nicht mehr kochen.",
+        "0-11 5! Frikadellen rein, bestreuen"
+      ]
+    }
+  ]
 }

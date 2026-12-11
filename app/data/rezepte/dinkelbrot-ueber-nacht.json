@@ -103,5 +103,26 @@
     "Etwas Vitamin C (Acerola) stärkt das Klebergerüst des Dinkels."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-7 1 mischen * Teigtemperatur etwa 27 °C.",
+        "0-7 2 warm gehen, 3× dehnen & falten ⏱90 * Nach 30, 60 und 90 Minuten.",
+        "0-7 3 12 Std. Kühlschrank",
+        "0-7 4 rund formen, Gärkörbchen ⏱60",
+        "0-7 5! backen ⏱45 * Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Min. Dampf ablassen."
+      ]
+    }
+  ]
 }

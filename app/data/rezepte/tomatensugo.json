@@ -98,5 +98,27 @@
       "id": "pasticcio-spinat-bueffelmozzarella"
     }
   ],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0 1 klein schneiden",
+        "1 1 Blätter zupfen, Stiele aufheben",
+        "2-3 1 schälen, grob zerkleinern",
+        "2-4 2 andünsten ⏱5 * Ohne dass sie Farbe nehmen.",
+        "0-4 3 Tomaten & Stiele rein, offen kochen ⏱60",
+        "0-4 4 durch ein Sieb streichen, etwas einkochen",
+        "0-6 5! abschmecken, Basilikumblätter dazu"
+      ]
+    }
+  ]
 }

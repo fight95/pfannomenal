@@ -121,5 +121,44 @@
       "id": "ramen"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "titel": "Gebackenes Natron (einmalig, Vorrat)",
+      "zeilen": [
+        0
+      ],
+      "zellen": [
+        "0 1 bei 150 °C backen ⏱60 * Auf einem Blech mit Backpapier. Danach stärker alkalisch: nicht in die Augen bringen, am besten mit Handschuhen arbeiten.",
+        "0 2 abkühlen, luftdicht abfüllen"
+      ]
+    },
+    {
+      "titel": "Teig",
+      "zeilen": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "zellen": [
+        "0-2 1 zu Lauge verrühren",
+        "0-3 2 kneten, bleibt krümelig ⏱8 * Erst zwei Drittel der Lauge, dann den Rest. Krümelig wie grobe Streusel ist richtig, zusammengedrückt muss er halten.",
+        "0-3 3 im Beutel zum Block pressen, ruhen ⏱60"
+      ]
+    },
+    {
+      "titel": "Nudeln",
+      "zeilen": [
+        "Teig",
+        5
+      ],
+      "zellen": [
+        "0 1 durch den Fleischwolf drehen * Lochscheibe 4–5 mm. Ist er zu bröselig, einmal grob durchlassen, zusammendrücken und dann fein drehen.",
+        "0-1 2 abschneiden, bestäuben, Nester * Alle 25–30 cm abschneiden und sofort mit Stärke bestäuben, damit nichts klebt.",
+        "0-1 3 im Kühlschrank ruhen * Ein paar Stunden oder über Nacht, dann werden sie fester und bissiger.",
+        "0-1 4! ohne Salz kochen ⏱4 * In reichlich sprudelndem Wasser, mit Stäbchen auflockern, dann sofort in die heiße Brühe."
+      ]
+    }
+  ]
 }

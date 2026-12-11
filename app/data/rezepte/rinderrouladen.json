@@ -215,5 +215,52 @@
       "name": "Salzkartoffeln"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "titel": "Rouladen",
+      "kopf": [
+        "Ofen auf 160 °C Umluft · alles schneiden und bereitstellen"
+      ],
+      "zeilen": [
+        0,
+        6,
+        3,
+        1,
+        2,
+        4,
+        7,
+        5
+      ],
+      "zellen": [
+        "0 1 dünn klopfen * Zwischen Frischhaltefolie 0,5–1 cm dünn und gleichmäßig.",
+        "0-2 2 würzen, je 2 TL Senf",
+        "0-5 3 Speck, Gurke, Schalotte drauf",
+        "0-6 4 Seiten einschlagen, aufrollen, binden",
+        "0-7 5 rundum kräftig anbraten, raus"
+      ]
+    },
+    {
+      "titel": "Schmoren und Soße",
+      "zeilen": [
+        "Rouladen",
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        15
+      ],
+      "zellen": [
+        "1-4 1 anschwitzen ⏱5",
+        "1-5 2 Wein in 3 Portionen einkochen",
+        "0-6 3 schmoren ⏱90 * Mit Deckel bei 160 °C, mittlere Schiene. Garprobe: noch zäh? Dann weiter schmoren (ca. 20 Min.).",
+        "0-6 4 Rouladen raus, Garn ab, Soße sieben, einkochen ⏱4",
+        "0-9 5! vom Herd, Butter einrühren, abschmecken, Schnittlauch drüber"
+      ]
+    }
+  ]
 }

@@ -3,33 +3,136 @@
   "titel": "Gulasch nach Oma Magda",
   "untertitel": "Zartes Rindergulasch, ohne Anbraten geschmort",
   "kategorie": "Hauptgerichte",
-  "tags": ["Rind", "Schmoren", "Vorbereiten", "Einfrieren", "Klassiker"],
-  "quelle": { "name": "chefkoch.de (voege)", "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html", "bewertung": "4,8 / 5 (2427)" },
+  "tags": [
+    "Rind",
+    "Schmoren",
+    "Vorbereiten",
+    "Einfrieren",
+    "Klassiker"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (voege)",
+    "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html",
+    "bewertung": "4,8 / 5 (2427)"
+  },
   "portionen": 6,
-  "zeiten": { "arbeit": 30, "kochen": 130, "gesamt": 160 },
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 130,
+    "gesamt": 160
+  },
   "schwierigkeit": "normal",
-  "naehrwerte_pro_portion": { "kcal": 427, "eiweiss": 35.1, "fett": 19.5, "kh": 9.9 },
+  "naehrwerte_pro_portion": {
+    "kcal": 427,
+    "eiweiss": 35.1,
+    "fett": 19.5,
+    "kh": 9.9
+  },
   "zutaten": [
-    { "menge": 4, "einheit": "Stk.", "name": "Zwiebeln, groß", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
-    { "menge": 1, "einheit": "Stk.", "name": "Karotte", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
-    { "menge": 50, "einheit": "g", "name": "Knollensellerie", "hinweis": "gewürfelt", "abteilung": "Obst & Gemüse" },
-    { "menge": 2, "einheit": "EL", "name": "Butterschmalz", "abteilung": "Kühlregal" },
-    { "menge": 2, "einheit": "EL", "name": "Tomatenmark", "abteilung": "Konserven & Vorrat" },
-    { "menge": 1, "einheit": "TL", "name": "Paprikapulver edelsüß", "hinweis": "gehäuft", "abteilung": "Gewürze" },
-    { "menge": 1, "einheit": "TL", "name": "Paprikapulver rosenscharf", "hinweis": "gehäuft", "abteilung": "Gewürze" },
-    { "menge": 700, "einheit": "ml", "name": "Rotwein", "hinweis": "trocken", "abteilung": "Getränke" },
-    { "menge": 300, "einheit": "ml", "name": "Rinderbrühe", "abteilung": "Konserven & Vorrat" },
-    { "menge": 1000, "einheit": "g", "name": "Rindfleisch (Wade, Bug oder Schulter)", "hinweis": "gewürfelt", "abteilung": "Fleisch" },
-    { "menge": 2, "einheit": "Stk.", "name": "Lorbeerblätter", "abteilung": "Gewürze" },
-    { "menge": null, "einheit": "", "name": "Saucenbinder oder Speisestärke", "hinweis": "nach Bedarf", "abteilung": "Konserven & Vorrat" },
-    { "menge": null, "einheit": "", "name": "Salz und Pfeffer", "abteilung": "Gewürze" }
+    {
+      "menge": 4,
+      "einheit": "Stk.",
+      "name": "Zwiebeln, groß",
+      "hinweis": "gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Karotte",
+      "hinweis": "gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Knollensellerie",
+      "hinweis": "gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Butterschmalz",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Paprikapulver edelsüß",
+      "hinweis": "gehäuft",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Paprikapulver rosenscharf",
+      "hinweis": "gehäuft",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 700,
+      "einheit": "ml",
+      "name": "Rotwein",
+      "hinweis": "trocken",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 300,
+      "einheit": "ml",
+      "name": "Rinderbrühe",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1000,
+      "einheit": "g",
+      "name": "Rindfleisch (Wade, Bug oder Schulter)",
+      "hinweis": "gewürfelt",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Lorbeerblätter",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Saucenbinder oder Speisestärke",
+      "hinweis": "nach Bedarf",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    }
   ],
   "schritte": [
-    { "text": "Zwiebeln, Karotte und Sellerie fein würfeln (ca. 0,5 cm). Butterschmalz in einem großen Topf oder Bräter erhitzen und das Gemüse kräftig anbraten." },
-    { "text": "Tomatenmark dazugeben und rösten, bis eine einheitliche Masse entsteht. Es darf leicht am Boden ansetzen, das gibt Farbe und Geschmack." },
-    { "text": "Paprikapulver kurz mitrösten, dabei rühren. Mit Rotwein und Brühe ablöschen und aufkochen." },
-    { "text": "Das rohe Fleisch dazugeben (nicht anbraten!), erneut aufkochen, Lorbeer dazu und mit Deckel bei kleiner Hitze schmoren.", "timer_min": 120 },
-    { "text": "Ist die Sauce zu dünn, 1 EL Stärke in kaltem Wasser anrühren und einrühren. Mit Salz und Pfeffer abschmecken, Lorbeer herausnehmen." }
+    {
+      "text": "Zwiebeln, Karotte und Sellerie fein würfeln (ca. 0,5 cm). Butterschmalz in einem großen Topf oder Bräter erhitzen und das Gemüse kräftig anbraten."
+    },
+    {
+      "text": "Tomatenmark dazugeben und rösten, bis eine einheitliche Masse entsteht. Es darf leicht am Boden ansetzen, das gibt Farbe und Geschmack."
+    },
+    {
+      "text": "Paprikapulver kurz mitrösten, dabei rühren. Mit Rotwein und Brühe ablöschen und aufkochen."
+    },
+    {
+      "text": "Das rohe Fleisch dazugeben (nicht anbraten!), erneut aufkochen, Lorbeer dazu und mit Deckel bei kleiner Hitze schmoren.",
+      "timer_min": 120
+    },
+    {
+      "text": "Ist die Sauce zu dünn, 1 EL Stärke in kaltem Wasser anrühren und einrühren. Mit Salz und Pfeffer abschmecken, Lorbeer herausnehmen."
+    }
   ],
   "tipps": [
     "Paprikapulver nur kurz rösten und dabei rühren, sonst wird es bitter.",
@@ -40,12 +143,56 @@
     "Für eine Beilage im Topf: eine halbe Stunde vor Ende Kartoffelstücke und einen Schuss Sahne dazugeben."
   ],
   "passt_dazu": [
-    { "typ": "Beilage", "name": "Semmelknödel" },
-    { "typ": "Beilage", "name": "Kartoffelknödel" },
-    { "typ": "Beilage", "name": "Spätzle" },
-    { "typ": "Beilage", "name": "Salzkartoffeln" },
-    { "typ": "Beilage", "name": "Bauernbrot" },
-    { "typ": "Getränk", "name": "Der Rotwein, mit dem gekocht wurde" }
+    {
+      "typ": "Beilage",
+      "name": "Semmelknödel"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Kartoffelknödel"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Spätzle"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Salzkartoffeln"
+    },
+    {
+      "typ": "Beilage",
+      "name": "Bauernbrot"
+    },
+    {
+      "typ": "Getränk",
+      "name": "Der Rotwein, mit dem gekocht wurde"
+    }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "zeilen": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "zellen": [
+        "0-3 1 kräftig anbraten",
+        "0-6 2 Tomatenmark, dann Paprika rösten * Rösten, bis eine einheitliche Masse entsteht, darf leicht am Boden ansetzen. Paprika nur kurz unter Rühren.",
+        "0-8 3 ablöschen, aufkochen",
+        "0-10 4 schmoren ⏱120 * Fleisch roh dazugeben, nicht anbraten! Aufkochen, Lorbeer dazu, mit Deckel bei kleiner Hitze.",
+        "0-12 5! binden, abschmecken * Lorbeer raus. Ist die Sauce zu dünn, 1 EL Stärke in kaltem Wasser anrühren und einrühren."
+      ]
+    }
+  ]
 }

@@ -101,5 +101,26 @@
     "Kerne vorher trocken in der Pfanne rösten: Das Aroma wird deutlich nussiger."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        3,
+        4,
+        7
+      ],
+      "zellen": [
+        "0-2 1 verrühren, quellen lassen ⏱60 * Autolyse.",
+        "0-6 2 kurz zu Teig verarbeiten * Teigtemperatur etwa 26 °C.",
+        "0-6 3 warm gehen, 2× dehnen & falten ⏱90 * Nach 30 und 60 Minuten.",
+        "0-7 4 halbieren, formen, ins Körbchen ⏱45 * Länglich formen, mit dem Rollholz quer mehrere Rillen und einmal längs eindrücken. Körbchen mit Saaten ausstreuen.",
+        "0-7 5! backen ⏱45 * Bei 250 °C mit Dampf einschießen, auf 220 °C reduzieren, nach 20 Min. Dampf ablassen."
+      ]
+    }
+  ]
 }

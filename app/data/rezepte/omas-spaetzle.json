@@ -115,5 +115,26 @@
       "id": "champignon-rahmsauce"
     }
   ],
-  "hinzugefuegt": "2026-11-30"
+  "hinzugefuegt": "2026-11-30",
+  "tabelle": [
+    {
+      "kopf": [
+        "2 l Wasser aufkochen, kräftig salzen"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zellen": [
+        "0-3 1 kräftig schlagen, bis Blasen * Der Teig soll zäh vom Löffel fließen und Blasen werfen. Für Spätzle vom Brett eher 200 ml Wasser nehmen.",
+        "0-3 2 ruhen ⏱15 * Danach kurz durchrühren. Ist er zu fest, 1–2 TL Wasser unterrühren.",
+        "0-3 3 portionsweise ins Wasser ⏱2 * Nur so viel, dass die Oberfläche locker bedeckt ist. Raus, sobald sie schwimmen und kurz aufgekocht sind.",
+        "4 1+3 Schüssel buttern, Ofen 70 °C",
+        "0-4 4! in die Schüssel, warm halten, servieren"
+      ]
+    }
+  ]
 }

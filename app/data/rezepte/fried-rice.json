@@ -106,5 +106,30 @@
     "kochen": 10,
     "gesamt": 25
   },
-  "kcal_manuell": 520
+  "kcal_manuell": 520,
+  "tabelle": [
+    {
+      "zeilen": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        6,
+        7,
+        8,
+        9
+      ],
+      "zellen": [
+        "0 1 Rührei braten, raus",
+        "1 1 würfeln, dämpfen",
+        "3 1 in Ringe",
+        "4-5 1 Butter zerlassen, Reis anbraten",
+        "0-5 2 alles zusammen braten",
+        "0-8 3 würzen * Ist es zu trocken, einen Schuss Wasser dazugeben.",
+        "0-9 4! mit Limette servieren"
+      ]
+    }
+  ]
 }

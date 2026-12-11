@@ -79,5 +79,22 @@
       "id": "allgaeuer-kaesspaetzle"
     }
   ],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zellen": [
+        "0-2 1 Mulde, Eier & Salz hinein",
+        "0-3 2 mit ca. 50 ml Wasser glatt rühren",
+        "0-3 3 kräftig schlagen, ruhen ⏱30 * Bis er in dicken Tropfen vom Löffel fällt. Bei Bedarf bis 50 ml Wasser nachgeben.",
+        "0-3 4 portionsweise ins Salzwasser ⏱3 * Schaben, pressen oder hobeln, damit sie Platz haben. Gar, sobald sie oben schwimmen.",
+        "0-3 5! abbrausen oder in Butter schwenken * Für Kässpätzle nur kurz abtropfen lassen."
+      ]
+    }
+  ]
 }

@@ -133,5 +133,51 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 420
+  "kcal_manuell": 420,
+  "tabelle": [
+    {
+      "titel": "Teig",
+      "zeilen": [
+        0,
+        1,
+        "150 ml kochendes Wasser",
+        2
+      ],
+      "zellen": [
+        "0-2 1 verrühren, quellen ⏱20",
+        "0-3 2 Mehl unterkneten, ruhen ⏱30",
+        "0-3 3 dünn ausrollen, 8 × 8 cm Stücke"
+      ]
+    },
+    {
+      "titel": "Füllung",
+      "zeilen": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "zellen": [
+        "0 1 sehr fein hacken",
+        "1 1 fein würfeln",
+        "0-5 2 verrühren, abschmecken"
+      ]
+    },
+    {
+      "titel": "Formen und frittieren",
+      "zeilen": [
+        "Teigblätter",
+        "Füllung",
+        10,
+        9
+      ],
+      "zellen": [
+        "0-2 1 füllen, rollen, Enden verkleben * Je 2 Blätter übereinander, Füllung drauf, von der unteren Spitze zu zwei Dritteln aufrollen. Enden mit Eiweiß bestreichen, übereinanderlegen, andrücken, Spitzen auseinanderziehen.",
+        "3 1 erhitzen",
+        "0-3 2! goldbraun frittieren ⏱4 * Auf Küchenpapier abtropfen lassen und heiß servieren."
+      ]
+    }
+  ]
 }

@@ -3,30 +3,115 @@
   "titel": "Hühnerfrikassee",
   "untertitel": "Schnell, cremig und perfekt für Hähnchenreste",
   "kategorie": "Hauptgerichte",
-  "tags": ["Hähnchen", "Schnell", "Resteverwertung", "Familie", "Einfrieren"],
-  "quelle": { "name": "emmikochteinfach.de", "url": "https://emmikochteinfach.de/huehnerfrikassee-schnell-und-einfach-gemacht/", "bewertung": "5,0 / 5 (573)" },
+  "tags": [
+    "Hähnchen",
+    "Schnell",
+    "Resteverwertung",
+    "Familie",
+    "Einfrieren"
+  ],
+  "quelle": {
+    "name": "emmikochteinfach.de",
+    "url": "https://emmikochteinfach.de/huehnerfrikassee-schnell-und-einfach-gemacht/",
+    "bewertung": "5,0 / 5 (573)"
+  },
   "portionen": 4,
-  "zeiten": { "arbeit": 15, "kochen": 15, "gesamt": 30 },
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 15,
+    "gesamt": 30
+  },
   "schwierigkeit": "einfach",
-  "naehrwerte_pro_portion": { "kcal": 277, "eiweiss": 21, "fett": 15, "kh": 13 },
+  "naehrwerte_pro_portion": {
+    "kcal": 277,
+    "eiweiss": 21,
+    "fett": 15,
+    "kh": 13
+  },
   "zutaten": [
-    { "menge": 400, "einheit": "ml", "name": "Hühnerbrühe oder Geflügelfond", "abteilung": "Konserven & Vorrat" },
-    { "menge": 250, "einheit": "g", "name": "Hähnchenfleisch, gegart", "hinweis": "ohne Knochen und Haut, z. B. Reste", "abteilung": "Fleisch" },
-    { "menge": 150, "einheit": "g", "name": "Möhren", "hinweis": "sehr fein gewürfelt", "abteilung": "Obst & Gemüse" },
-    { "menge": 150, "einheit": "g", "name": "Champignons, weiß", "hinweis": "geviertelt", "abteilung": "Obst & Gemüse" },
-    { "menge": 150, "einheit": "g", "name": "Erbsen (TK)", "abteilung": "Tiefkühl" },
-    { "menge": 25, "einheit": "g", "name": "Butter", "abteilung": "Kühlregal" },
-    { "menge": 25, "einheit": "g", "name": "Mehl", "abteilung": "Konserven & Vorrat" },
-    { "menge": 100, "einheit": "ml", "name": "Sahne", "abteilung": "Kühlregal" },
-    { "menge": 1, "einheit": "TL", "name": "Zitronensaft", "hinweis": "nach Geschmack mehr", "abteilung": "Obst & Gemüse" },
-    { "menge": null, "einheit": "", "name": "Salz und Pfeffer", "abteilung": "Gewürze" }
+    {
+      "menge": 400,
+      "einheit": "ml",
+      "name": "Hühnerbrühe oder Geflügelfond",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Hähnchenfleisch, gegart",
+      "hinweis": "ohne Knochen und Haut, z. B. Reste",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Möhren",
+      "hinweis": "sehr fein gewürfelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Champignons, weiß",
+      "hinweis": "geviertelt",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 150,
+      "einheit": "g",
+      "name": "Erbsen (TK)",
+      "abteilung": "Tiefkühl"
+    },
+    {
+      "menge": 25,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 25,
+      "einheit": "g",
+      "name": "Mehl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Sahne",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Zitronensaft",
+      "hinweis": "nach Geschmack mehr",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": null,
+      "einheit": "",
+      "name": "Salz und Pfeffer",
+      "abteilung": "Gewürze"
+    }
   ],
   "schritte": [
-    { "text": "Hähnchenfleisch klein würfeln. Möhren schälen und sehr fein würfeln, Champignons putzen und vierteln, Erbsen abwiegen." },
-    { "text": "Butter im Topf schmelzen, Mehl einrühren und unter ständigem Rühren mit dem Schneebesen goldgelb anschwitzen." },
-    { "text": "Brühe nach und nach einrühren, dabei kräftig weiterrühren. Kurz aufkochen." },
-    { "text": "Sahne, Champignons, Möhren und Erbsen dazugeben und köcheln lassen, ab und zu umrühren.", "timer_min": 8 },
-    { "text": "Mit Zitronensaft, Salz und Pfeffer abschmecken. Hähnchen dazugeben und darin warm ziehen lassen.", "timer_min": 5 }
+    {
+      "text": "Hähnchenfleisch klein würfeln. Möhren schälen und sehr fein würfeln, Champignons putzen und vierteln, Erbsen abwiegen."
+    },
+    {
+      "text": "Butter im Topf schmelzen, Mehl einrühren und unter ständigem Rühren mit dem Schneebesen goldgelb anschwitzen."
+    },
+    {
+      "text": "Brühe nach und nach einrühren, dabei kräftig weiterrühren. Kurz aufkochen."
+    },
+    {
+      "text": "Sahne, Champignons, Möhren und Erbsen dazugeben und köcheln lassen, ab und zu umrühren.",
+      "timer_min": 8
+    },
+    {
+      "text": "Mit Zitronensaft, Salz und Pfeffer abschmecken. Hähnchen dazugeben und darin warm ziehen lassen.",
+      "timer_min": 5
+    }
   ],
   "tipps": [
     "Keine Angst vor der Mehlschwitze: Die Temperatur der Brühe ist egal, wichtig ist zügiges Rühren mit dem Schneebesen.",
@@ -37,8 +122,37 @@
     "Hält 3 Tage im Kühlschrank, eingefroren bis zu 6 Monate. Beim Aufwärmen im Topf ein paar EL Wasser dazugeben."
   ],
   "passt_dazu": [
-    { "typ": "Beilage", "name": "Reis" },
-    { "typ": "Vorspeise", "name": "Hühnersuppe (liefert Brühe und Fleisch gleich mit)" }
+    {
+      "typ": "Beilage",
+      "name": "Reis"
+    },
+    {
+      "typ": "Vorspeise",
+      "name": "Hühnersuppe (liefert Brühe und Fleisch gleich mit)"
+    }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "zeilen": [
+        5,
+        6,
+        0,
+        7,
+        3,
+        2,
+        4,
+        8,
+        9,
+        1
+      ],
+      "zellen": [
+        "0-1 1 goldgelb anschwitzen * Unter ständigem Rühren mit dem Schneebesen.",
+        "0-2 2 Brühe nach und nach einrühren, aufkochen",
+        "0-6 3 köcheln ⏱8 * Ab und zu umrühren.",
+        "9 1+3 klein würfeln",
+        "0-9 4! abschmecken, Hähnchen warm ziehen lassen ⏱5"
+      ]
+    }
+  ]
 }

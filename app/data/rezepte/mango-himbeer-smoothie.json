@@ -61,5 +61,20 @@
   "zeiten": {
     "arbeit": 5,
     "gesamt": 5
-  }
+  },
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0-5 1! im Mixer fein mixen"
+      ]
+    }
+  ]
 }

@@ -29,6 +29,19 @@
 - Abteilungen (Einkaufsliste): Obst & Gemüse, Fleisch, Fisch, Kühlregal, Tiefkühl, Brot & Backwaren, Konserven & Vorrat, Gewürze, Getränke, Sonstiges.
 - „Passt dazu“: Wenn das passende Gericht im Kochbuch ist, `id` setzen. Die App zeigt die Verknüpfung dann in beiden Rezepten.
 
+## 2b. Rezept-Tabelle (Feld `tabelle`)
+Jedes Rezept bekommt zusätzlich eine Tabellen-Ansicht (Zutaten links, Arbeitsschritte als Kästen rechts daneben, von links nach rechts zu lesen). Ausnahmen: Rechner-Rezepte (`rechner`) und reine Mehrtages-Abläufe wie „Sauerteig ansetzen“ bekommen keine.
+`tabelle` ist eine Liste von Teilen. Ein Rezept mit Gruppen (Soße, Béchamel, …) bekommt pro Gruppe einen Teil, dazu oft einen Teil „Zusammensetzen“.
+```json
+"tabelle": [{"titel": "Soße", "kopf": ["Ofen auf 180 °C"], "zeilen": [7, 0, 1, "Soße von oben"],
+  "zellen": ["0-1 1 Hack anbraten", "0-3 2 köcheln ⏱30 * Fußnote mit Details", "0-3 3! backen ⏱35"]}]
+```
+- `zeilen`: Reihenfolge der Zeilen. Eine Zahl ist der Index in `zutaten`. Ein Text ist eine freie Zeile, z. B. ein vorheriger Teil. Jede Zutat genau einmal über alle Teile.
+- `zellen`: `"<von>-<bis> <spalte>[+<breite>][!] <Text>"`. Zeilen zählen ab 0, Spalten ab 1. `!` markiert den letzten Schritt (dunkel). `⏱15` wird ein Timer-Knopf. Was nach ` * ` steht, wird eine Fußnote mit Sternchen unter der Tabelle (für Details, die nicht in den Kasten passen). Leere Stellen bleiben frei.
+- `kopf` und `fuss`: Zeilen über die ganze Breite, z. B. „Ofen vorheizen“.
+- Kästen kurz halten (2–5 Wörter), höchstens 5 Spalten pro Teil, damit es hochkant aufs Handy passt.
+- `python werkzeuge/build.py` prüft die Tabellen und meldet Fehler als „Tabelle <id>: …“ (fehlende/doppelte Zutaten, Überlappungen). Diese immer beheben.
+
 ## 3. Bild (Stil P5 „Wabi-Sabi“, immer gleich)
 fal-Konnektor, Modell `meta/muse-image/text-to-image` (0,01 $ pro Bild), `aspect_ratio` "4:3", `output_format` "jpeg". Reicht das Ergebnis nicht, einmal mit `microsoft/mai-image-2.7/text-to-image` (`image_size` "landscape_4_3") erzeugen. Nano Banana Pro oder GPT Sunburst nur, wenn der User zugestimmt hat. Prompt-Vorlage:
 > `<Gericht mit kurzer Beschreibung>` in/auf einer rauen handgemachten graublauen Wabi-Sabi-Keramikschale (bzw. -teller), leicht schräg von der Seite fotografiert, vor einer cremefarbenen Lehmputzwand, warmes seitliches Licht, ruhige Stimmung, minimalistisch japanisch, realistisches Food-Foto, keine Schrift

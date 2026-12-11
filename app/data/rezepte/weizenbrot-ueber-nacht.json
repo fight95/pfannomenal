@@ -93,5 +93,25 @@
     "Die lange kalte Gare macht das Aroma: Die Hefe arbeitet langsam und der Teig entwickelt Geschmack und Bekömmlichkeit."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-6 1 nur vermischen * Bis kein trockenes Mehl mehr zu sehen ist. Teigtemperatur etwa 26 °C.",
+        "0-6 2 gehen, 3× dehnen & falten ⏱120 * Nach 30, 60 und 90 Min. eine Seite hochziehen und zur Mitte legen, rundherum.",
+        "0-6 3 10–14 Std. Kühlschrank",
+        "0-6 4 länglich formen, Gärkörbchen ⏱60 * Mit dem Schluss nach unten.",
+        "0-6 5! backen ⏱50 * Schluss oben auf Backpapier, bei 250 °C einschießen, Dampf, auf 210 °C, nach 20 Min. Dampf ablassen."
+      ]
+    }
+  ]
 }

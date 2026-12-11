@@ -149,5 +149,57 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 620
+  "kcal_manuell": 620,
+  "tabelle": [
+    {
+      "titel": "Nudelplatten",
+      "zeilen": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zellen": [
+        "0-3 1 Nudelteig machen * Wie im Nudelteig-Grundrezept.",
+        "0-3 2 4 hauchdünne Platten (30 × 20 cm)",
+        "0-3 3 blanchieren, abschrecken, ölen * In Salzwasser, trocken tupfen und mit etwas Olivenöl beträufeln, damit sie nicht kleben."
+      ]
+    },
+    {
+      "titel": "Füllung",
+      "zeilen": [
+        4,
+        5,
+        7,
+        6,
+        8
+      ],
+      "zellen": [
+        "0 1 in Wasser einweichen",
+        "1 1 Scheiben, salzen, Wasser ziehen lassen ⏱10",
+        "2 1 andrücken, in Öl angehen lassen",
+        "3 1 verlesen, waschen, schleudern",
+        "2-4 2 Spinat rein, würzen, zusammenfallen lassen"
+      ]
+    },
+    {
+      "titel": "Schichten und backen",
+      "kopf": [
+        "Form mit Olivenöl auspinseln · später Ofen auf 180 °C"
+      ],
+      "zeilen": [
+        "Nudelplatten",
+        "Spinat, Mozzarella, Rosinen",
+        9,
+        10,
+        11,
+        12
+      ],
+      "zellen": [
+        "0-4 1 3× schichten * Platte, etwas Tomaten- und Béchamelsauce, ein Drittel Spinat und trocken getupften Mozzarella, Pinienkerne und ausgedrückte Rosinen.",
+        "0-5 2 letzte Platte, Béchamel, Parmesan, kalt stellen ⏱120 * Damit sich die Schichten verbinden.",
+        "0-5 3! backen ⏱18 * Mittlere Schiene, bis es knusprig ist."
+      ]
+    }
+  ]
 }

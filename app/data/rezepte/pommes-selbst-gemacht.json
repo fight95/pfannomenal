@@ -104,5 +104,24 @@
       "name": "Ketchup oder Mayonnaise"
     }
   ],
-  "hinzugefuegt": "2026-11-30"
+  "hinzugefuegt": "2026-11-30",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zellen": [
+        "0 1 gleich dicke Stifte (0,5–1 cm)",
+        "0-1 2 mit Wasser aufkochen ⏱5 * Der Essig sorgt dafür, dass sie nicht zerfallen.",
+        "0-1 3 abspülen, trocken tupfen, abkühlen ⏱15 * Auf einem Küchentuch auf dem Blech verteilen und mit der anderen Tuchhälfte gut trocken tupfen.",
+        "2 1+3 Fritteuse auf 150 °C",
+        "0-2 4 bei 150 °C vor-, bei 180 °C fertig frittieren ⏱4 ⏱8 * In kleinen Portionen vorfrittieren und abtropfen lassen, dann alle zusammen goldbraun und knusprig.",
+        "0-4 5! sofort würzen"
+      ]
+    }
+  ]
 }

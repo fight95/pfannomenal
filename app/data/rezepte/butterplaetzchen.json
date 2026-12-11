@@ -99,5 +99,27 @@
       "id": "pater-pius-butterplaetzchen"
     }
   ],
-  "hinzugefuegt": "2026-11-29"
+  "hinzugefuegt": "2026-11-29",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 180 °C Ober-/Unterhitze · Bleche mit Backpapier"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0-3 1 verrühren",
+        "0-4 2 Mehl unterkneten, kühlen ⏱90",
+        "0-4 3 3 mm dick ausrollen, ausstechen",
+        "0-4 4 backen ⏱8 * Mittlere Schiene, hell goldgelb. Dabeibleiben, sie sind schnell fertig.",
+        "0-5 5! auskühlen, verzieren"
+      ]
+    }
+  ]
 }

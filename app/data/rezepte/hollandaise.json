@@ -119,5 +119,29 @@
     }
   ],
   "bild": "bilder/rezepte/hollandaise.jpg",
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "kopf": [
+        "Wasserbad: Schüssel über leise siedendes Wasser, ohne es zu berühren"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "zellen": [
+        "0-2 1 auf 2 EL einkochen, absieben ⏱5",
+        "0-3 2 über dem Wasserbad aufschlagen ⏱5 * Kräftig schlagen, bis die Masse hell, dicklich und luftig ist wie Pudding.",
+        "0-4 3 vom Wasserbad, Butter unterschlagen * Erst tropfenweise, dann in dünnem Strahl, wie bei Mayonnaise.",
+        "0-8 4! geschmeidig rühren, abschmecken, sofort servieren"
+      ]
+    }
+  ]
 }

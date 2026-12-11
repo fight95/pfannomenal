@@ -124,5 +124,33 @@
   "stueck": [
     12,
     "Stück"
+  ],
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 150 °C · Springform fetten"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        6,
+        9,
+        10,
+        11
+      ],
+      "zellen": [
+        "0-5 1+3 verkneten, in die Form drücken, Rand hochziehen",
+        "6-7 1 schaumig rühren",
+        "6-10 2 übrige Zutaten langsam dazu",
+        "6-11 3 Sahne unterheben",
+        "0-11 4! Füllung rein, backen ⏱60 * Auf der unteren Schiene."
+      ]
+    }
   ]
 }

@@ -85,5 +85,22 @@
   "stueck": [
     11,
     "Waffel"
+  ],
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-6 1 glatt verrühren",
+        "0-6 2! im heißen Waffeleisen goldbraun backen"
+      ]
+    }
   ]
 }

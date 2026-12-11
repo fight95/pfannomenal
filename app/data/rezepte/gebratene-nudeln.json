@@ -196,5 +196,41 @@
       "id": "ramen-nudeln-fleischwolf"
     }
   ],
-  "hinzugefuegt": "2026-12-01"
+  "hinzugefuegt": "2026-12-01",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        6,
+        1,
+        7,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "zellen": [
+        "0 1+2 knapp garen * Nach Packung, aber 1 Minute kürzer, sie ziehen in der Pfanne nach.",
+        "2 1 fein hacken",
+        "4 1 Scheiben",
+        "5-7 1 dünne Streifen",
+        "1-3 2 anbraten ⏱2",
+        "1-10 3 Gemüse mitbraten, würzen ⏱5 * Bis es Farbe hat, aber noch Biss.",
+        "11-15 1+3 glatt verrühren",
+        "0-15 4 Sauce rein, binden lassen, Nudeln dazu ⏱1 ⏱3 * Sauce kurz köcheln, bis sie bindet, dann die Nudeln untermengen und unter Rühren weiterbraten.",
+        "16 1+3 in Ringe",
+        "0-17 5! bestreuen, servieren"
+      ]
+    }
+  ]
 }

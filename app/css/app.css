@@ -622,3 +622,27 @@ body[data-muster="seite"]::before,body[data-muster="rezept"]::before{display:non
 .kar .zl{background:transparent;border-bottom:0}.kar .zl.zieht{background:var(--hanko)}
 .kar .zl .zi{border-bottom:1px solid var(--rule)}.kar .zl:last-child .zi{border-bottom:0}
 .kar .zl::after{display:none}.kar .zl.zieht::after{display:block}
+/* Rezept als Tabelle */
+.ansicht{display:flex;gap:0;margin:18px 0 0;border:1px solid var(--ink);border-radius:var(--r);overflow:hidden;width:max-content}
+.ansicht button{display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:8px 16px;font:inherit;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);cursor:pointer}
+.ansicht button.on{background:var(--ink);color:var(--on)}
+#tabview{display:none}.v-tab #tabview{display:block}.v-tab #klassisch{display:none}
+.v-quer .ansicht{display:none}
+.tb-titel{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--hanko);margin:16px 0 6px}
+.tb-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+table.rtab{border-collapse:collapse;width:100%;background:var(--paper);font-size:13.5px;line-height:1.28;color:var(--ink);border:1.5px solid var(--ink)}
+.rtab td{border:1.5px solid var(--ink);padding:6px 4px;vertical-align:middle;hyphens:auto;overflow-wrap:break-word}
+.rtab td.z{width:34%;min-width:100px;padding-left:7px}.rtab td.z b{font-weight:700;white-space:nowrap}.rtab td.z small{display:block;color:var(--muted);font-size:11.5px;margin-top:1px}
+.rtab td.z.frei{font-style:italic;color:var(--muted)}
+.rtab td.a{text-align:center;font-size:12px;min-width:44px}
+.rtab td.o{border-style:none}
+.rtab td.kopf{text-align:center;background:var(--bg);font-size:13px}
+.rtab td.end{background:var(--ink);color:var(--on);font-weight:700}
+.rtab sup{color:var(--hanko);font-weight:700;font-size:10px;margin-left:1px}
+.rtab .timer{display:inline-flex;align-items:center;gap:2px;margin:3px auto 0;padding:1px 5px;font-size:11px;line-height:1.3;border-radius:99px;border:1px solid var(--hanko);color:var(--hanko);background:none;white-space:nowrap}
+.rtab td.end .timer{color:#F4B9A9;border-color:#F4B9A9}.rtab .timer.run{background:var(--hanko);color:#fff}
+.tb-noten{margin:8px 0 4px;font-size:13px;line-height:1.5;color:var(--ink)}.tb-noten p{margin:4px 0}.tb-noten b{color:var(--hanko);margin-right:3px}
+.tb-hint{font-size:12px;color:var(--muted);margin-top:10px}
+.v-quer table.rtab{font-size:14.5px}.v-quer .rtab td.a{font-size:13.5px}.v-quer .rtab td.z{width:30%}
+@media print{#tabview{display:none!important}#klassisch{display:block!important}}
+.tb-mehr{display:none;font-size:11.5px;color:var(--hanko);text-align:right;margin-top:3px}.tb-wrap.mehr+.tb-mehr{display:block}

@@ -61,5 +61,19 @@
     "arbeit": 20,
     "kochen": 15,
     "gesamt": 50
-  }
+  },
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2
+      ],
+      "zellen": [
+        "0-2 1 verkneten, ruhen ⏱15",
+        "0-2 2 kleine Kugeln, hauchdünn ausrollen",
+        "0-2 3! in heißer Pfanne ohne Öl braten * Wenden, sobald der Fladen Blasen wirft."
+      ]
+    }
+  ]
 }

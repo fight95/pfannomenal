@@ -83,5 +83,21 @@
       "id": "geschupfte-teignudeln"
     }
   ],
-  "hinzugefuegt": "2026-12-02"
+  "hinzugefuegt": "2026-12-02",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zellen": [
+        "0-3 1 Mulde, Eier, Öl & Salz hinein",
+        "0-3 2 mit der Gabel von innen einarbeiten",
+        "0-3 3 Rand drüber, kräftig kneten ⏱10 * Ist der Teig bröckelig, bis zu 1 EL Wasser einarbeiten. Kneten, bis er glatt und geschmeidig ist.",
+        "0-3 4! in Folie ruhen ⏱60"
+      ]
+    }
+  ]
 }

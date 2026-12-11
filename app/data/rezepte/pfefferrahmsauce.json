@@ -160,5 +160,46 @@
     }
   ],
   "bild": "bilder/rezepte/pfefferrahmsauce.jpg",
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "titel": "Steaks",
+      "zeilen": [
+        0,
+        1
+      ],
+      "zellen": [
+        "0 1 Stunden vorher salzen, trocken tupfen * Nur trockenes Fleisch bräunt.",
+        "0-1 2 je Seite 2–3 Min. braten ⏱3 * Edelstahlpfanne sehr heiß, Hitze etwas zurück, Öl rein. Mit einem kleinen Topf beschweren.",
+        "0-1 3 im warmen Ofen ruhen"
+      ]
+    },
+    {
+      "titel": "Sauce",
+      "kopf": [
+        "Pfanne nicht spülen, der Bratensatz ist die Basis"
+      ],
+      "zeilen": [
+        4,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        7,
+        10,
+        11,
+        12,
+        "Fleischsaft der Steaks"
+      ],
+      "zellen": [
+        "0-2 1 anschwitzen, Satz lösen ⏱1 * Der Knoblauch darf nicht dunkel werden.",
+        "0-4 2 Portwein: fast ganz einkochen, Pfeffer mitrösten",
+        "0-6 3 aufkochen, um die Hälfte einkochen ⏱6",
+        "0-10 4 abschmecken, Butterflocken einschwenken",
+        "0-11 5! mit den Steaks servieren"
+      ]
+    }
+  ]
 }

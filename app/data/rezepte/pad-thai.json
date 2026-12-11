@@ -224,5 +224,52 @@
     "kochen": 10,
     "gesamt": 35
   },
-  "untertitel": "Thailands berühmtes Nudelgericht aus dem Wok, mit Garnelen, Räuchertofu und Ei"
+  "untertitel": "Thailands berühmtes Nudelgericht aus dem Wok, mit Garnelen, Räuchertofu und Ei",
+  "tabelle": [
+    {
+      "titel": "Soße",
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-6 1 verrühren, bis der Zucker gelöst ist"
+      ]
+    },
+    {
+      "titel": "Wok",
+      "zeilen": [
+        7,
+        18,
+        8,
+        11,
+        14,
+        9,
+        15,
+        12,
+        13,
+        10,
+        "Soße",
+        16,
+        17,
+        19,
+        20,
+        21,
+        22
+      ],
+      "zellen": [
+        "0 1 einweichen, abgießen, Tropfen Öl ⏱10 * In heißem Wasser, bis sie biegsam sind. Das Öl verhindert, dass sie kleben.",
+        "1-2 1 Wok sehr heiß, goldbraun anbraten ⏱4",
+        "1-4 2 Eier stocken lassen, Karotte dazu * Eier direkt in den Wok schlagen und leicht verrühren, bis Fetzen von Eigelb und Eiweiß entstehen.",
+        "1-9 3 bei voller Hitze braten ⏱2 * Unter Schwenken, bis die Garnelen rosa sind.",
+        "0-10 4 Nudeln, dann Soße, schwenken ⏱2 * Weiterschwenken, bis die Nudeln die Soße aufgesogen haben.",
+        "0-16 5! Sprossen unterheben, bestreuen, servieren * Vor dem Essen kräftig Limette darüberpressen."
+      ]
+    }
+  ]
 }

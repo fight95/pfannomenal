@@ -84,5 +84,23 @@
     "kochen": 25,
     "gesamt": 45
   },
-  "kcal_manuell": 450
+  "kcal_manuell": 450,
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-1 1 kochen, würfeln",
+        "0-2 2 warm übergießen",
+        "0-6 3! alles unterrühren"
+      ]
+    }
+  ]
 }

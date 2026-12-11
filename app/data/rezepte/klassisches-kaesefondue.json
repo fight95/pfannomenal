@@ -96,5 +96,26 @@
   ],
   "passt_dazu": [],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 670
+  "kcal_manuell": 670,
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0 1 entrinden, jede Sorte reiben",
+        "1-2 1 Topf mit Knoblauch ausreiben, Wein rein",
+        "0-2 2 erst harte, dann weiche Sorten schmelzen * Die härtere Hälfte unter Rühren langsam erhitzen, fast geschmolzen die weicheren dazu. Nur leicht köcheln.",
+        "3 1+2 mit kaltem Wasser anrühren",
+        "0-3 3 einrühren, glatt rühren",
+        "0-6 4! abschmecken, auf dem Rechaud servieren"
+      ]
+    }
+  ]
 }

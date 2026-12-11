@@ -118,5 +118,28 @@
     "Älteres Anstellgut direkt aus dem Kühlschrank bringt hier vor allem Geschmack, die Hefe übernimmt die Lockerung."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "zellen": [
+        "0-10 1 glatt kneten * Teigtemperatur etwa 26 °C.",
+        "0-10 2 gehen, 2× dehnen & falten ⏱120 * Nach 30 und 60 Minuten.",
+        "0-10 3 länglich einschlagen, Gärkörbchen ⏱50 * Etwas Roggenmehl in den Schluss streuen, damit er schön aufreißt. Schluss nach unten.",
+        "0-10 4! backen ⏱70 * Schluss oben auf Backpapier stürzen, bei 250 °C mit Dampf einschießen, auf 200 °C, nach 20 Min. Dampf ablassen."
+      ]
+    }
+  ]
 }

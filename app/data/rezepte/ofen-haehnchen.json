@@ -77,5 +77,26 @@
       "name": "Couscous (Grundrezept)"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 150 °C"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0 1 waschen, trocken tupfen, in die Form",
+        "0-2 2 beträufeln, würzen",
+        "0-5 3 Gemüse dazulegen",
+        "0-5 4! garen ⏱120 * Zwischendurch evtl. etwas Öl oder Gewürze nachgeben."
+      ]
+    }
+  ]
 }

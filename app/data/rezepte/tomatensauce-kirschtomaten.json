@@ -106,5 +106,25 @@
     }
   ],
   "bild": "bilder/rezepte/tomatensauce-kirschtomaten.jpg",
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        6
+      ],
+      "zellen": [
+        "0-2 1 Zwiebel glasig, Knoblauch kurz mit",
+        "0-3 2 kurz mitrösten * Bevor Zwiebel und Knoblauch zu dunkel werden.",
+        "0-5 3 Tomaten zerdrücken, Bündel rein, köcheln ⏱30 * Bei niedriger Hitze mindestens 30 Minuten.",
+        "0-7 4! Bündel raus, abschmecken * Zucker gegen die Säure. Wer es glatt mag: durch die Flotte Lotte drehen statt pürieren."
+      ]
+    }
+  ]
 }

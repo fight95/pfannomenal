@@ -194,5 +194,62 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 860
+  "kcal_manuell": 860,
+  "tabelle": [
+    {
+      "titel": "Teig",
+      "zeilen": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zellen": [
+        "0-3 1 Nudelteig kneten, ruhen ⏱30 * Wie Nudelteig-Grundrezept, bei Bedarf 1 EL Wasser einarbeiten. In Folie ruhen lassen."
+      ]
+    },
+    {
+      "titel": "Füllung",
+      "zeilen": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "zellen": [
+        "0 1 blanchieren, ausdrücken, hacken",
+        "1-2 1 würfeln, einweichen, ausdrücken * Brötchen in 1–2 cm Würfel, Milch leicht erwärmen.",
+        "3-4 1 klein würfeln",
+        "3-5 2 glasig dünsten",
+        "0-10 3 mischen, kräftig würzen"
+      ]
+    },
+    {
+      "titel": "Füllen, garen, anrichten",
+      "zeilen": [
+        "Teig",
+        "Füllung",
+        4,
+        16,
+        17,
+        18,
+        19
+      ],
+      "zellen": [
+        "0 1 dünn ausrollen, 6 × 12 cm ausrädeln",
+        "0-2 2 füllen, Ränder bestreichen, zuklappen",
+        "3 1+2 aufkochen, Hitze runter",
+        "0-3 3 gar ziehen lassen ⏱12",
+        "4-5 1+3 Zwiebel fein würfeln, in Butter bräunen",
+        "0-6 4! mit etwas Fond anrichten, bestreuen * Mit dem Schaumlöffel herausheben."
+      ]
+    }
+  ]
 }

@@ -152,5 +152,31 @@
       "name": "Frischer grüner Salat"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 80 °C Ober-/Unterhitze · Fleisch rechtzeitig aus dem Kühlschrank"
+      ],
+      "zeilen": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        8,
+        7,
+        6
+      ],
+      "zellen": [
+        "0-1 1 rundum kräftig anbraten",
+        "0-5 2 Kräuter kurz mitbraten ⏱3",
+        "6 1+2 Blech mit Alufolie, dünn ölen",
+        "0-8 3 aufs Blech, salzen, Senf, Kräuter drauf * Nicht einwickeln. Erst jetzt salzen und pfeffern.",
+        "0-8 4 langsam garen ⏱150 * Bei ca. 55 °C Kerntemperatur ist es schön rosa.",
+        "0-8 5! ruhen, dünn aufschneiden ⏱5 * Ofen aus, Tür offen. Quer zur Faser schneiden."
+      ]
+    }
+  ]
 }

@@ -140,5 +140,33 @@
       "name": "Grüner Salat"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 180 °C Ober-/Unterhitze"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "zellen": [
+        "0-1 1 Form fetten, Knoblauch hinein",
+        "2 1 fein hobeln * Nicht waschen, die Stärke bindet die Sauce.",
+        "0-4 2 schichten, dazwischen würzen * Die Hälfte der Scheiben einschichten, leicht mit Kräutersalz und Muskat würzen, Rest drauf.",
+        "5-8 1+2 mischen, kräftig würzen",
+        "0-9 3 drübergießen, Flöckchen drauf * Die Kartoffeln sollen nur knapp bedeckt sein.",
+        "0-9 4 backen ⏱60 * Bis die Oberfläche goldgelb ist. Wird sie zu dunkel, mit Alufolie abdecken.",
+        "0-9 5! ruhen lassen ⏱10"
+      ]
+    }
+  ]
 }

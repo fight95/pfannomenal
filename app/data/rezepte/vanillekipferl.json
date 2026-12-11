@@ -108,5 +108,27 @@
       "id": "zimtschnecken-plaetzchen"
     }
   ],
-  "hinzugefuegt": "2026-11-29"
+  "hinzugefuegt": "2026-11-29",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 175 °C Ober-/Unterhitze · Blech mit Backpapier"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0-3 1 zügig verkneten, kühlen ⏱60",
+        "0-3 2 Rollen, Stücke, Kipferl formen",
+        "0-3 3 goldgelb backen ⏱15 * Auf der zweiten Schiene von unten.",
+        "4-5 1+3 mischen",
+        "0-5 4! kurz anziehen lassen, warm darin wenden"
+      ]
+    }
+  ]
 }

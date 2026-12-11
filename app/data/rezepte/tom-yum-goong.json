@@ -181,5 +181,51 @@
     "arbeit": 25,
     "kochen": 15,
     "gesamt": 40
-  }
+  },
+  "tabelle": [
+    {
+      "titel": "Chilipaste",
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0-4 1 ohne Öl rösten, fein mörsern",
+        "0-5 2 im Öl kurz anbraten"
+      ]
+    },
+    {
+      "titel": "Suppe",
+      "kopf": [
+        "Großen Topf Wasser aufkochen"
+      ],
+      "zeilen": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        7,
+        8,
+        9,
+        6,
+        "Chilipaste",
+        16,
+        15,
+        17,
+        18
+      ],
+      "zellen": [
+        "0 1 in Scheiben",
+        "0-4 2 im Wasser kochen ⏱10",
+        "0-10 3 Gemüse, Garnelen, Paste, würzen ⏱1 * Erst Pilze, Tomaten und Zwiebel, dann die Garnelen. Paste nach Geschmack.",
+        "0-11 4 abschmecken * Die Suppe soll richtig sauer und salzig sein.",
+        "0-13 5! Kondensmilch & Koriander unterrühren"
+      ]
+    }
+  ]
 }

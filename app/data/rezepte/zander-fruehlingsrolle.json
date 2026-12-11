@@ -138,5 +138,46 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 500
+  "kcal_manuell": 500,
+  "tabelle": [
+    {
+      "titel": "Füllung",
+      "zeilen": [
+        1,
+        2,
+        4,
+        5,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "zellen": [
+        "0 1 klein schneiden",
+        "1 1 feine Streifen",
+        "4 1 feine Streifen",
+        "0-3 2 bei großer Hitze anbraten",
+        "0-9 3 Lauch & Nudeln dazu, abschmecken, abkühlen"
+      ]
+    },
+    {
+      "titel": "Rollen und frittieren",
+      "zeilen": [
+        11,
+        0,
+        "Füllung",
+        12
+      ],
+      "zellen": [
+        "0 1 entgräten, 4 Stücke, salzen",
+        "1 1 auftauen lassen",
+        "0-2 2 4 Blätter, Füllung, Zander drauf * Rundum 2 cm Rand frei lassen.",
+        "0-2 3 Rand befeuchten, einschlagen, aufrollen * Jede Rolle noch einmal in ein zweites Teigblatt wickeln.",
+        "3 1+3 auf 150–160 °C",
+        "0-3 4! goldbraun frittieren ⏱7"
+      ]
+    }
+  ]
 }

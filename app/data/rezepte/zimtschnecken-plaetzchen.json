@@ -137,5 +137,30 @@
       "id": "vanillekipferl"
     }
   ],
-  "hinzugefuegt": "2026-11-29"
+  "hinzugefuegt": "2026-11-29",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "zellen": [
+        "0-1 1 verrühren",
+        "0-4 2 Zucker, Vanillezucker, Eigelb unterrühren",
+        "5-6 1+2 mischen, darübersieben",
+        "0-7 3 unterrühren, 20 × 30 cm ausrollen, mit Butter bestreichen * Zwischen zwei Lagen Frischhaltefolie ausrollen, die obere Folie abziehen.",
+        "8-9 1+2 mischen, 1 EL beiseite",
+        "0-9 4 bestreuen, aufrollen, wälzen, kühlen ⏱180 * Mit der Folie von der schmalen Seite her aufrollen, im restlichen Zimtzucker wälzen, fest in Folie wickeln.",
+        "0-9 5! ½ cm Scheiben, backen ⏱12 * 180 °C Ober-/Unterhitze, mittlere Schiene, hell backen. Auf dem Gitter auskühlen lassen."
+      ]
+    }
+  ]
 }

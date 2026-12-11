@@ -110,5 +110,26 @@
       "name": "Burritos mit Hack"
     }
   ],
-  "hinzugefuegt": "2026-11-27"
+  "hinzugefuegt": "2026-11-27",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "zellen": [
+        "0-9 1 gut mischen, Klumpen zerdrücken",
+        "0-9 2 im dichten Glas trocken lagern",
+        "0-9 3! 28 g auf 500 g Hack und 100 ml Wasser ⏱5 * Gut 3 gestrichene EL auf 400–500 g angebratenes Hackfleisch, köcheln lassen."
+      ]
+    }
+  ]
 }

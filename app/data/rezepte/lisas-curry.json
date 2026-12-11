@@ -81,5 +81,25 @@
     "kochen": 15,
     "gesamt": 30
   },
-  "kcal_manuell": 650
+  "kcal_manuell": 650,
+  "tabelle": [
+    {
+      "zeilen": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0-1 1 Gemüse klein schneiden, anbraten",
+        "0-2 2 Paste kurz mitbraten",
+        "0-3 3 Kokosmilch, klümpchenfrei rühren",
+        "6 1+3 kochen",
+        "0-6 4! aufkochen, würzen, mit Reis servieren"
+      ]
+    }
+  ]
 }

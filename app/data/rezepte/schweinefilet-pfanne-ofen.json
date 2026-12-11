@@ -120,5 +120,28 @@
       "name": "Reis"
     }
   ],
-  "hinzugefuegt": "2026-11-29"
+  "hinzugefuegt": "2026-11-29",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 160 °C Ober-/Unterhitze · Filet 30 Min. vorher aus dem Kühlschrank"
+      ],
+      "zeilen": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        6,
+        3
+      ],
+      "zellen": [
+        "0-1 1 parieren, trocken tupfen, salzen * Silberhaut und Sehnen mit einem spitzen Messer entfernen.",
+        "0-2 2 rundum braun anbraten ⏱4 * In einer ofenfesten Pfanne.",
+        "0-2 3 im Ofen garen ⏱15 * Kerntemperatur 60–62 °C zartrosa, 65 °C durch. Je nach Dicke 12–18 Min.",
+        "0-5 4 auf dem Herd mit Butter übergießen ⏱1",
+        "0-6 5! in Folie ruhen, pfeffern, aufschneiden ⏱5 * In 2–3 cm dicke Scheiben."
+      ]
+    }
+  ]
 }

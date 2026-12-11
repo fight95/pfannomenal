@@ -114,5 +114,27 @@
     }
   ],
   "bild": "bilder/rezepte/bechamel.jpg",
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-1 1 glasig anschwitzen * Bei kleiner Hitze, die Zwiebel soll keine Farbe nehmen.",
+        "0-4 2 fast aufkochen, ziehen lassen ⏱10 * Kurz vor dem Kochen vom Herd nehmen.",
+        "5-6 1+2 Butter schmelzen, Mehl hell anschwitzen",
+        "0-6 3 Gewürze raus, Milch nach und nach einrühren",
+        "0-6 4 leise köcheln ⏱10 * Gelegentlich rühren, bis der Mehlgeschmack weg und die Sauce samtig und dick ist.",
+        "0-7 5! abschmecken * Weißer Pfeffer hält die Sauce hell."
+      ]
+    }
+  ]
 }

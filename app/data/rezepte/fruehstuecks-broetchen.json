@@ -105,5 +105,26 @@
     "Das Backmalz sorgt für eine schöne Bräune und eine knusprige, rösche Kruste."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-7 1 kneten bis Fenstertest * Teigtemperatur etwa 26 °C.",
+        "0-7 2 10–12 Std. Kühlschrank",
+        "0-7 3 dehnen, falten, 90-g-Stücke abstechen",
+        "0-7 4 auf Tuch gehen lassen ⏱60 * Mit der Oberseite nach unten auf ein bemehltes Tuch.",
+        "0-7 5! einschneiden, backen ⏱20 * Mit dem Sägemesser tief schräg einschneiden, bei 250 °C mit Dampf einschießen, auf 230 °C reduzieren, nach 10 Min. Dampf ablassen."
+      ]
+    }
+  ]
 }

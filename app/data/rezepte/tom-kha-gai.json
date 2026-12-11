@@ -134,5 +134,34 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 330
+  "kcal_manuell": 330,
+  "tabelle": [
+    {
+      "zeilen": [
+        7,
+        1,
+        2,
+        6,
+        8,
+        9,
+        10,
+        11,
+        3,
+        0,
+        4,
+        5
+      ],
+      "zellen": [
+        "1 1 dünn schälen, flach klopfen",
+        "2 1 putzen, 5-cm-Stücke, flach klopfen",
+        "8 1 putzen, große halbieren",
+        "0-8 2 aufkochen, ziehen lassen ⏱10 * Nur 200 ml Kokosmilch mit 150 ml Wasser. Vom Herd nehmen und zugedeckt ziehen lassen.",
+        "9 1+2 5-mm-Streifen",
+        "0-9 3 aufkochen, Hähnchen gar ziehen ⏱4",
+        "10 1+3 Blätter zupfen",
+        "11 1+3 halbieren, entkernen",
+        "0-11 4! restliche Kokosmilch, abschmecken, bestreuen * Galgant, Zitronengras und Limettenblätter nach Belieben herausnehmen."
+      ]
+    }
+  ]
 }

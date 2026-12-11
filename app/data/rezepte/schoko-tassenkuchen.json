@@ -87,5 +87,26 @@
   "stueck": [
     8,
     "Stück"
+  ],
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 200 °C · Form fetten"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-7 1 vermengen, in die Form",
+        "0-7 2! backen ⏱40"
+      ]
+    }
   ]
 }

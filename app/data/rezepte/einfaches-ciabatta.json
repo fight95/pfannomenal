@@ -113,5 +113,36 @@
     "Der winzige Hefeanteil im Vorteig reicht völlig. Lange Zeit statt viel Hefe ergibt das typische Aroma."
   ],
   "passt_dazu": [],
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "titel": "Vorteig (am Vortag)",
+      "zeilen": [
+        0,
+        1,
+        2
+      ],
+      "zellen": [
+        "0-2 1 verrühren, 12 Std. stehen lassen * Abgedeckt bei Raumtemperatur."
+      ]
+    },
+    {
+      "titel": "Hauptteig",
+      "zeilen": [
+        "Vorteig",
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-5 1 kneten bis Fenstertest * Teigtemperatur etwa 26 °C.",
+        "0-5 2 gehen, nach 30′ dehnen & falten ⏱90",
+        "0-5 3 in 3 Stücke schneiden, ruhen ⏱30 * Auf die kräftig bemehlte Fläche gleiten lassen, nicht formen. Stücke à ca. 350 g auf ein bemehltes Tuch legen.",
+        "0-5 4 Mulden drücken, gehen ⏱30 * Mit den Fingerspitzen bis zur halben Teighöhe, das Gas nicht herausdrücken.",
+        "0-5 5! backen ⏱25 * Umgedreht auf Backpapier, bei 270 °C mit Dampf einschießen, nach 5 Min. auf 230 °C, nach 10 Min. Dampf ablassen."
+      ]
+    }
+  ]
 }

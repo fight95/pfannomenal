@@ -138,5 +138,45 @@
     "kochen": 45,
     "gesamt": 80
   },
-  "kcal_manuell": 800
+  "kcal_manuell": 800,
+  "tabelle": [
+    {
+      "titel": "Linsen",
+      "zeilen": [
+        2,
+        3,
+        1,
+        4,
+        0,
+        6,
+        8,
+        7,
+        5
+      ],
+      "zellen": [
+        "0-1 1 anbraten",
+        "0-3 2 Gemüse dazu, mit Brühe ablöschen",
+        "0-4 3 köcheln ⏱45 * Linsen waschen (je nach Sorte vorher einweichen). Etwa 2 Teile Wasser auf 1 Teil Linsen.",
+        "0-5 4 Würstchen mitziehen * 15 Minuten vor Ende.",
+        "6-7 1+3 braun anschwitzen",
+        "0-8 5! einrühren, mit Essig abschmecken"
+      ]
+    },
+    {
+      "titel": "Spätzle",
+      "kopf": [
+        "Salzwasser aufsetzen"
+      ],
+      "zeilen": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "zellen": [
+        "0-3 1 verrühren, ruhen, öfter schlagen ⏱30 * Nicht zu flüssig und nicht zu fest. Schlagen, bis er Blasen wirft.",
+        "0-3 2! vom Brett ins Wasser schaben * Fertig, sobald sie oben schwimmen."
+      ]
+    }
+  ]
 }

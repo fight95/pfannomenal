@@ -113,5 +113,29 @@
       "id": "schnelles-dinkelvollkornbrot"
     }
   ],
-  "hinzugefuegt": "2026-12-05"
+  "hinzugefuegt": "2026-12-05",
+  "tabelle": [
+    {
+      "zeilen": [
+        2,
+        0,
+        1,
+        5,
+        6,
+        3,
+        4,
+        7,
+        8
+      ],
+      "zellen": [
+        "1-2 1 klein würfeln",
+        "0-1 2 glasig anschwitzen ⏱3",
+        "0-4 3 Knoblauch kurz mit, ablöschen",
+        "5 1+2 schälen, würfeln",
+        "6 1+2 in Röschen",
+        "0-8 4 würzen, weich köcheln ⏱20",
+        "0-8 5! fein pürieren, abschmecken"
+      ]
+    }
+  ]
 }

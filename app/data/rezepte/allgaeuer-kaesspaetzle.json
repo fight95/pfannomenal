@@ -109,5 +109,30 @@
     }
   ],
   "hinzugefuegt": "2026-12-03",
-  "kcal_manuell": 730
+  "kcal_manuell": 730,
+  "tabelle": [
+    {
+      "kopf": [
+        "Salzwasser aufsetzen · Servierschüssel vorwärmen"
+      ],
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0-3 1 zäh schlagen, ruhen ⏱30 * Teig wie bei Omas Spätzle kräftig schlagen, bis er Blasen wirft.",
+        "0-3 2 ins Salzwasser hobeln, raus, wenn sie schwimmen * Wasser sprudelnd kochen, nach dem Hobeln nur noch simmern lassen.",
+        "4 1+2 entrinden, reiben",
+        "5 1+2 dünne Scheiben",
+        "6-7 1+2 Zwiebelringe in Butter braun braten ⏱10",
+        "0-7 3! abwechselnd schichten, Zwiebeln drauf * In der vorgewärmten Schüssel Spätzle und Käse abwechselnd einschichten und sofort servieren."
+      ]
+    }
+  ]
 }

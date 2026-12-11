@@ -108,5 +108,27 @@
     }
   ],
   "bild": "bilder/rezepte/kraeutersalsa-speck.jpg",
-  "hinzugefuegt": "2026-12-03"
+  "hinzugefuegt": "2026-12-03",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zellen": [
+        "0 1 knusprig auslassen ⏱12 * In kalter Pfanne bei niedriger Hitze. Das Fett aufheben.",
+        "1 1 angrillen, klein schneiden * Nur die Wurzel abschneiden, im Sieb über der Flamme oder auf dem Grill rundum angrillen, bis dunkle Stellen da sind.",
+        "2 1 fein hacken * Samt den feinen Stielen, harte Strünke weglassen.",
+        "0 2 fein hacken",
+        "1-7 2 mischen, Schluck Speckfett dazu",
+        "0-7 3! unterheben, zu Gegrilltem"
+      ]
+    }
+  ]
 }
