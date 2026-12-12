@@ -104,12 +104,12 @@ function planAdd(date, id, port) { const p = planGet(); (p[date] ||= []).push({ 
 
 /* ---------- Ansichten ---------- */
 const view = () => $('#view');
-const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r), kcalText(r)].filter(Boolean).join(' · ')}${ampMini(r)}</small></div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
+const card = r => `<a class="item" href="#/rezept/${r.id}">${r.thumb ? `<img src="${r.thumb}" alt="" loading="lazy">` : '<span class="ph"></span>'}<div><b>${esc(r.titel)}</b><small>${[zeit(r), portKurz(r), kcalText(r)].filter(Boolean).join(' · ')}</small>${ampMini(r)}</div>${favs().includes(r.id) ? `<span class="favmark">${ic('heart', 15)}</span>` : ''}</a>`;
 const favs = () => store.get('fav', []);
 const kcalText = (r, lang) => {
   const h = r.nw ? `≈ ${r.nw.g[0]} kcal/100 g` : '', pro = r.kcal && r.kcal_basis !== 'gesamt' ? `${r.kcal} kcal pro ${r.kcal_basis}` : '';
   if (!h) return !r.kcal ? '' : `≈ ${r.kcal} kcal${lang ? (pro ? ' pro ' + r.kcal_basis : ' gesamt') : r.kcal_basis === 'Portion' ? '' : ' / ' + r.kcal_basis}`;
-  return lang && pro ? `${h} · ${pro}` : h;
+  return !lang ? '' : pro ? `${h} · ${pro}` : h;
 };
 const portKurz = r => r.rechner ? '' : r.skala === 'faktor' ? '' : r.portion_label ? '' : r.portionen + (r.portionen === 1 ? ' Portion' : ' Portionen');
 function zeit(r) { const m = r.zeiten?.gesamt; if (!m) return ''; return m >= 60 ? `${Math.floor(m / 60)} Std.${m % 60 ? ' ' + (m % 60) : ''}` : `${m} Min.`; }
@@ -208,7 +208,9 @@ const NW_NAMEN = ['Energie', 'Fett', 'davon ges. Fettsäuren', 'Kohlenhydrate', 
 const AMP_I = [1, 2, 4, 7], AMP_K = ['F', 'gF', 'Z', 'S'], AMP_N = ['Fett', 'ges. Fett', 'Zucker', 'Salz'], STUFE = { g: 'niedrig', o: 'mittel', r: 'hoch' };
 const ampHoch = r => r.kategorie === 'Getränke' ? [8.75, 2.5, 11.25, .75] : [17.5, 5, 22.5, 1.5];
 const nwWert = (v, i) => i === 0 ? `${Math.round(v)} kcal` : `${nf(v < 10 ? v.toFixed(1) : Math.round(v))} g`;
-const ampMini = r => r.nw ? `<span class="ampel" title="Ampel je 100 g: ${AMP_N.map((n, i) => n + ' ' + STUFE[r.nw.amp[i]]).join(', ')}">${[...r.nw.amp].map((c, i) => `<i class="${c}">${AMP_K[i]}</i>`).join('')}</span>` : '';
+const ampMini = r => { if (!r.nw) return ''; const g = r.nw.g, z = v => nf(v < 10 ? v.toFixed(1) : Math.round(v));
+  const T = [['kcal', Math.round(g[0]), 'n'], ['Fett', z(g[1]), r.nw.amp[0]], ['KH', z(g[3]), 'n'], ['Zucker', z(g[4]), r.nw.amp[2]], ['Eiweiß', z(g[6]), 'n']];
+  return `<span class="nwm" title="je 100 g">${T.map(([n, v, c]) => `<span class="${c}"><small>${n}</small><em>${v}</em></span>`).join('')}</span>`; };
 const nwModus = r => r.nw.p && store.get('nwmodus', 'g') === 'p' ? 'p' : 'g';
 const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', '100 g'], ['p', r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">100 g</button></div>';
 const AMP_LO = [3, 1.5, 5, .3];
@@ -297,7 +299,7 @@ function vRezept(id) {
     <div id="klassisch"><div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
     <div class="lbl">Zubereitung <span class="k">作り方</span></div>
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
-    ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Handy quer halten für mehr Platz.</p></div>` : ''}
+    ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><button class="tb-gross-btn noprint" id="tabGrossBtn">⤢ Groß ansehen</button><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Doppelt tippen zum Vergrößern. Handy quer halten für mehr Platz.</p></div>` : ''}
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
@@ -317,7 +319,38 @@ function vRezept(id) {
   $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
   view().querySelectorAll('#klassisch .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
   const bindTabTimer = () => { view().querySelectorAll('#tabs .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, b.dataset.x)); requestAnimationFrame(() => view().querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8))); };
+  const tabGross = async () => {
+    const t = $('#tabs'); if (!t || t.closest('.tb-gross')) return;
+    const platz = document.createElement('div'), ov = document.createElement('div');
+    t.before(platz); ov.className = 'tb-gross';
+    ov.innerHTML = `<div class="tb-gk"><b>${esc(r.titel)}</b><button class="tb-zu" aria-label="Schließen">✕</button></div>`;
+    ov.append(t); document.body.append(ov); document.body.classList.add('tb-offen');
+    let lock = null, zu = false;
+    const wach = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch { } };
+    const sicht = () => { if (document.visibilityState === 'visible' && !zu) wach(); };
+    const schliessen = () => {
+      if (zu) return; zu = true;
+      document.removeEventListener('visibilitychange', sicht); document.removeEventListener('fullscreenchange', fsWeg);
+      try { screen.orientation?.unlock?.(); } catch { }
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => { });
+      lock?.release?.().catch(() => { });
+      platz.replaceWith(t); ov.remove(); document.body.classList.remove('tb-offen'); bindTabTimer();
+    };
+    const fsWeg = () => { if (!document.fullscreenElement) schliessen(); };
+    ov.querySelector('.tb-zu').onclick = schliessen;
+    ov.addEventListener('dblclick', e => { if (!e.target.closest('.timer')) schliessen(); });
+    document.addEventListener('visibilitychange', sicht); wach();
+    const breit = [...t.querySelectorAll('.tb-wrap')].some(w => w.scrollWidth > w.clientWidth + 8);
+    try {
+      await ov.requestFullscreen?.({ navigationUI: 'hide' });
+      document.addEventListener('fullscreenchange', fsWeg);
+      if (breit && innerHeight > innerWidth) await screen.orientation?.lock?.('landscape');
+    } catch { }
+    requestAnimationFrame(() => t.querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8)));
+  };
   if (tab) {
+    $('#tabs').addEventListener('dblclick', e => { if (!e.target.closest('.timer') && !e.currentTarget.closest('.tb-gross')) tabGross(); });
+    $('#tabGrossBtn').onclick = tabGross;
     bindTabTimer();
     const w = view().querySelector('.wrap'), zeig = () => { const v = QUER.matches ? 'tabelle' : store.get('ansicht', 'tabelle'); w.classList.toggle('v-tab', v === 'tabelle'); w.classList.toggle('v-quer', QUER.matches); w.querySelectorAll('.ansicht button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); bindTabTimer(); };
     w.querySelectorAll('.ansicht button').forEach(b => b.onclick = () => { store.set('ansicht', b.dataset.v); zeig(); });
