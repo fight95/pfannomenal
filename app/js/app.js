@@ -210,13 +210,15 @@ const ampHoch = r => r.kategorie === 'Getränke' ? [8.75, 2.5, 11.25, .75] : [17
 const nwWert = (v, i) => i === 0 ? `${Math.round(v)} kcal` : `${nf(v < 10 ? v.toFixed(1) : Math.round(v))} g`;
 const ampMini = r => r.nw ? `<span class="ampel" title="Ampel je 100 g: ${AMP_N.map((n, i) => n + ' ' + STUFE[r.nw.amp[i]]).join(', ')}">${[...r.nw.amp].map((c, i) => `<i class="${c}">${AMP_K[i]}</i>`).join('')}</span>` : '';
 const nwModus = r => r.nw.p && store.get('nwmodus', 'g') === 'p' ? 'p' : 'g';
-const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', 'pro 100 g'], ['p', 'pro ' + r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">pro 100 g</button></div>';
+const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', '100 g'], ['p', r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">100 g</button></div>';
+const AMP_LO = [3, 1.5, 5, .3];
+// Skala grün–gelb–rot (je 100 g): Strich an der Stelle des Gerichts, rechts endet die Skala beim Doppelten von „hoch“
+const ampPos = (r, k) => { const x = r.nw.g[AMP_I[k]], lo = r.kategorie === 'Getränke' ? [1.5, .75, 2.5, .3][k] : AMP_LO[k], hi = ampHoch(r)[k];
+  return x <= lo ? x / lo * 33.3 : x <= hi ? 33.3 + (x - lo) / (hi - lo) * 33.3 : Math.min(98, 66.6 + (x - hi) / hi * 33.3); };
+const skala = (r, k) => `<div class="sk"><span></span><span></span><span></span><i style="left:${ampPos(r, k).toFixed(1)}%"></i></div>`;
 const nwKacheln = r => { const v = r.nw[nwModus(r)];
-  return `<div class="kach"><div class="n"><small>Energie</small><b>${Math.round(v[0])} kcal</b></div>${AMP_I.map((i, k) => { const c = r.nw.amp[k]; return `<div class="${c}" title="${STUFE[c]}"><small>${AMP_N[k]}</small><b>${nwWert(v[i], i)}</b></div>`; }).join('')}</div>`; };
-const nwTabelle = r => { const v = r.nw[nwModus(r)], hoch = ampHoch(r);
-  return `<table class="nt">${NW_NAMEN.map((n, i) => { const k = AMP_I.indexOf(i), c = k < 0 ? 'n' : r.nw.amp[k];
-    const bar = k < 0 ? '' : `<div class="bar"><i class="${c}" style="width:${Math.max(3, Math.min(100, r.nw.g[i] / hoch[k] * 100)).toFixed(0)}%"></i></div>`;
-    return `<tr${n.startsWith('davon') ? ' class="sub"' : ''}><td class="p"><span class="pk ${c}"></span></td><td class="nm">${n}</td><td class="b">${bar}</td><td class="v">${i === 0 ? `${Math.round(v[0] * 4.184)} kJ / ` : ''}${nwWert(v[i], i)}</td></tr>`; }).join('')}</table>`; };
+  const T = [['Energie', `${Math.round(v[0])} kcal <em>· ${Math.round(v[0] * 4.184)} kJ</em>`, -1, 1], ['Fett', nwWert(v[1], 1), 0], ['ges. Fett', nwWert(v[2], 2), 1], ['Kohlenhydrate', nwWert(v[3], 3), -1], ['davon Zucker', nwWert(v[4], 4), 2], ['Eiweiß', nwWert(v[6], 6), -1], ['Salz', nwWert(v[7], 7), 3]];
+  return `<div class="ra">${T.map(([n, x, k, w]) => `<div${w ? ' class="w2"' : ''}${k >= 0 ? ` title="${AMP_N[k]} je 100 g: ${STUFE[r.nw.amp[k]]}"` : ''}><small>${n}</small><b>${x}</b>${k >= 0 ? skala(r, k) : ''}</div>`).join('')}</div>`; };
 // einfache deutsche Silbentrennung mit weichen Trennstrichen (für schmale Tabellenkästen)
 const ANLAUT = ['schw', 'schl', 'schm', 'schn', 'schr', 'spr', 'str', 'sch', 'chr', 'pfl', 'pfr', 'bl', 'br', 'dr', 'fl', 'fr', 'gl', 'gr', 'kl', 'kn', 'kr', 'pl', 'pr', 'tr', 'zw', 'sp', 'st', 'ch', 'ck', 'ph', 'pf', 'qu', 'th'];
 const trennWort = w => {
@@ -288,7 +290,7 @@ function vRezept(id) {
       <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
-    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div></div>` : ''}
+    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw">Skala grün–gelb–rot nach der Lebensmittelampel, je 100 g. Aus den Zutaten geschätzt.</p></div>` : ''}
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
     ${tab ? `<div class="ansicht noprint"><button data-v="tabelle">${ic('grid', 14)} Tabelle</button><button data-v="schritte">${ic('list', 14)} Schritte</button></div>` : ''}
@@ -297,7 +299,6 @@ function vRezept(id) {
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
     ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Handy quer halten für mehr Platz.</p></div>` : ''}
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
-    ${r.nw ? `<div class="nw" id="nwUnten"><div class="kopf"><div class="lbl">Nährwerttabelle</div>${nwTg(r)}</div><div class="nwt">${nwTabelle(r)}</div><p class="hinw">Ampel je 100 g (britische Grenzwerte): grün niedrig, gelb mittel, rot hoch. Aus den Zutaten geschätzt.</p></div>` : ''}
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
     <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
@@ -307,7 +308,7 @@ function vRezept(id) {
   </div>`;
   const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
-  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelector('#nwUnten .nwt').innerHTML = nwTabelle(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); });
+  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); });
   if (r.nw) nwBind();
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);

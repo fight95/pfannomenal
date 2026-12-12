@@ -670,3 +670,10 @@ table.rtab{border-collapse:collapse;width:100%;background:var(--paper);font-size
 .druck .ampel{display:flex;justify-content:center;margin:5px 0 0}
 .ampel i.g{background:var(--ag)}.ampel i.o{background:var(--ao)}.ampel i.r{background:var(--ar)}
 @media print{.nw-tg{display:none}.kach div{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Nährwert-Raster mit Ampel-Skala */
+.ra{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.ra>div{background:var(--paper);border:1px solid var(--rule);border-radius:7px;padding:5px 7px 7px;line-height:1.15;min-width:0}
+.ra .w2{grid-column:span 2}.ra small{display:block;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ra b{font-size:14px;white-space:nowrap}.ra b em{font-style:normal;font-weight:400;font-size:11px;color:var(--muted)}
+.sk{height:5px;margin-top:6px;position:relative;display:flex;gap:1px}.sk span{flex:1;opacity:.35}.sk span:nth-child(1){background:var(--ag);border-radius:3px 0 0 3px}.sk span:nth-child(2){background:var(--ao)}.sk span:nth-child(3){background:var(--ar);border-radius:0 3px 3px 0}
+.sk i{position:absolute;top:-3px;width:3px;height:11px;border-radius:2px;background:var(--ink);transform:translateX(-1.5px)}
+@media print{.sk span{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
