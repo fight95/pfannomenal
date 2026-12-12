@@ -283,13 +283,12 @@ function vRezept(id) {
     <div class="rimg"><img src="${r.bild}" alt=""><button class="back" onclick="history.length>1?history.back():location.hash='#/'" aria-label="Zurück">${ic('back')}</button></div>
     <div class="lbl" style="margin-top:0">${esc(r.kategorie)} <span class="k">${kanji(r.kategorie)}</span></div>
     <div class="rt">${esc(r.titel)}</div>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}
-    <div class="meta">${[zeit(r), r.zeiten?.arbeit ? r.zeiten.arbeit + ' Min. Arbeit' : '', r.schwierigkeit, kcalText(r, true)].filter(Boolean).join(' · ')}</div>
+    <div class="meta">${[zeit(r), r.zeiten?.arbeit ? r.zeiten.arbeit + ' Min. Arbeit' : '', r.nw ? '' : kcalText(r, true)].filter(Boolean).join(' · ')}</div>
     <div class="actions">
       <button class="btn red" id="cookBtn">${ic('play', 14)} Kochmodus</button>
       <button class="btn" id="planBtn">${ic('cal', 14)} Einplanen</button>
       <button class="btn" id="listBtn">${ic('cart', 14)} Auf die Liste</button>
       <button class="btn${favs().includes(id) ? ' on' : ''}" id="favBtn">${ic('heart', 14)} <span>${favs().includes(id) ? 'Favorit' : 'Merken'}</span></button>
-      <button class="btn" onclick="print()">${ic('print', 14)} Drucken</button>
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
     ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw">Skala grün–gelb–rot nach der Lebensmittelampel, je 100 g. Aus den Zutaten geschätzt.</p></div>` : ''}
