@@ -680,7 +680,7 @@ table.rtab{border-collapse:collapse;width:100%;background:var(--paper);font-size
 @media print{.sk span{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 
 /* Rezept-Tabelle groß */
-#tabview .lbl{position:relative}.tb-gross-btn{all:unset;cursor:pointer;float:right;margin:-30px 0 8px;font-size:12px;color:var(--hanko);padding:4px 2px}
+#tabview{position:relative}.tb-gross-btn{all:unset;cursor:pointer;position:absolute;right:0;top:-4px;font-size:12px;color:var(--hanko);padding:4px 0 4px 8px;background:var(--bg);z-index:1}
 .tb-gross{position:fixed;inset:0;z-index:1000;background:var(--bg);overflow:auto;padding:10px 12px 28px;-webkit-overflow-scrolling:touch}
 .tb-gk{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-family:var(--fh);font-size:18px}
 .tb-zu{all:unset;cursor:pointer;font-size:20px;line-height:1;padding:6px 10px;border:1px solid var(--rule2);border-radius:99px;background:var(--paper)}
