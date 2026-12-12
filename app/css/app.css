@@ -649,21 +649,22 @@ table.rtab{border-collapse:collapse;width:100%;background:var(--paper);font-size
 
 /* Nährwerte mit Ampel */
 :root{--ag:#5C8A4E;--ao:#D6A033;--ar:#C8432B}
-.nw{margin:18px 0 6px}.nw .kopf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}.nw .kopf .lbl{margin:0;flex:1}
+.nw{margin:12px 0 4px}.nw .kopf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.nw .kopf .lbl{margin:0;flex:1}
 .nw-tg{display:flex;flex:none;border:1px solid var(--rule2);border-radius:99px;overflow:hidden;font-size:12px}
-.nw-tg button{all:unset;cursor:pointer;padding:4px 11px;white-space:nowrap;color:var(--ink)}.nw-tg button.on{background:var(--ink);color:var(--on)}
-.kach{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px}
-.kach div{border-radius:12px;padding:9px 2px 8px;text-align:center;color:#fff;line-height:1.15;min-width:0}
-.kach small{display:block;font-size:10.5px;letter-spacing:.02em;opacity:.95;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.kach b{display:block;font-size:16px;margin:4px 0 2px;white-space:nowrap}.kach em{font-style:normal;font-size:10.5px;opacity:.9}
+.nw-tg button{all:unset;cursor:pointer;padding:3px 10px;white-space:nowrap;color:var(--ink)}.nw-tg button.on{background:var(--ink);color:var(--on)}
+.kach{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:6px}
+.kach div{border-radius:9px;padding:5px 2px 6px;text-align:center;color:#fff;line-height:1.1;min-width:0}
+.kach small{display:block;font-size:10px;letter-spacing:.02em;opacity:.95;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kach b{display:block;font-size:14px;margin-top:3px;white-space:nowrap}
 .kach .g{background:var(--ag)}.kach .o{background:var(--ao)}.kach .r{background:var(--ar)}.kach .n{background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
-.nt{width:100%;border-collapse:collapse;font-size:15px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
-.nt td{padding:9px 12px;border-bottom:1px solid var(--rule)}.nt tr:last-child td{border-bottom:0}.nt td.v{text-align:right;font-weight:700;white-space:nowrap}
-.nt tr.sub td:nth-child(2){padding-left:24px;color:var(--muted);font-size:14px}.nt td.p{width:16px;padding-right:0}
-.pk{display:inline-block;width:11px;height:11px;border-radius:50%}.pk.g{background:var(--ag)}.pk.o{background:var(--ao)}.pk.r{background:var(--ar)}.pk.n{background:transparent;border:1.5px solid var(--rule2)}
-.bar{height:4px;background:var(--rule);border-radius:2px;margin-top:5px;position:relative}.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:2px}
+.nt{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--paper);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+.nt td{padding:5px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}.nt tr:last-child td{border-bottom:0}
+.nt td.nm{white-space:nowrap}.nt td.b{width:28%;padding-left:0;padding-right:0}.nt td.v{text-align:right;font-weight:700;white-space:nowrap}
+.nt tr.sub td.nm{padding-left:18px;color:var(--muted);font-size:12.5px}.nt tr.sub td.v{font-weight:500}.nt td.p{width:10px;padding-right:0}
+.pk{display:inline-block;width:9px;height:9px;border-radius:50%;vertical-align:middle}.pk.g{background:var(--ag)}.pk.o{background:var(--ao)}.pk.r{background:var(--ar)}.pk.n{background:transparent;border:1.5px solid var(--rule2)}
+.bar{height:4px;background:var(--rule);border-radius:2px;position:relative}.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:2px}
 .bar i.g{background:var(--ag)}.bar i.o{background:var(--ao)}.bar i.r{background:var(--ar)}
-.nw .hinw{font-size:12.5px;color:var(--muted);margin-top:8px}
+.nw .hinw{font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:5px}
 .ampel{display:inline-flex;gap:3px;vertical-align:1px;margin-left:7px}
 .ampel>i{all:unset;font:700 9px/1 var(--fb,system-ui),sans-serif;color:#fff;padding:2px 4px;border-radius:99px;letter-spacing:0;text-transform:none}
 .druck .ampel{display:flex;justify-content:center;margin:5px 0 0}
