@@ -1123,13 +1123,77 @@ async function vDojo(id) {
   if (b) zeige(b);
 }
 
+
+/* ---------- Vorschau: Bücher-Register, Umschalter Art/Region, Kombinieren (nur zum Ausprobieren) ---------- */
+const VS_REG = [
+  ['r-deutsch', 'Deutsche Küche', '独', ['gulasch-oma-magda', 'huehnerfrikassee', 'rinderrouladen', 'roastbeef-80-grad', 'schweinefilet-pfanne-ofen', 'ofen-haehnchen', 'kartoffel-brokkoli-suppe', 'kuerbiscremesuppe']],
+  ['r-asien', 'Asien', '亜', ['fried-rice', 'gebratene-nudeln', 'lisas-curry', 'pad-thai', 'won-tans-mit-gefluegel', 'zander-fruehlingsrolle', 'pho-bo', 'ramen', 'tom-kha-gai', 'tom-yum-goong', 'linsensuppe-kokos-curry']],
+  ['r-schwaben', 'Schwaben & Alpen', '山', ['allgaeuer-kaesspaetzle', 'linsen-mit-spaetzle', 'schwaebische-maultaschen', 'klassisches-kaesefondue']],
+  ['r-italien', 'Italien', '伊', ['lisas-lasagne', 'pasticcio-spinat-bueffelmozzarella', 'one-pot-pasta']],
+  ['r-balkan', 'Balkan', '東', ['sarma']]];
+const VS_HELL = { A: ['saucen', 'suppen', 'brot', 'r-deutsch', 'r-asien', 'r-italien', 'r-balkan'], B: ['saucen', 'suppen', 'r-deutsch', 'r-asien', 'r-italien', 'r-balkan'] };
+const VS_FARBE = { hauptgerichte: '#EFE6D2', backen: '#E3B04B', saucen: '#B9502F', suppen: '#1F3550', brot: '#2F6E78', beilagen: '#EFE6D2', 'r-deutsch': '#3E5B3A', 'r-asien': '#8E2B23', 'r-schwaben': '#D9C8A6', 'r-italien': '#6B7440', 'r-balkan': '#6E4A5E' };
+// Grund-Beilagen, die noch eingepflegt werden sollen (in der Vorschau gestrichelt)
+const VS_NEU = [['Salzkartoffeln', 'deutsch'], ['Kartoffelpüree', 'deutsch'], ['Bratkartoffeln', 'deutsch'], ['Semmelknödel', 'deutsch schwaben'], ['Kartoffelknödel', 'deutsch'], ['Rotkohl', 'deutsch'], ['Basmati-Reis', 'asien'], ['Jasmin-Reis', 'asien'], ['Asia-Gemüse aus dem Wok', 'asien'], ['Ofengemüse', 'italien deutsch'], ['Polenta', 'italien'], ['Grüner Salat', 'alle'], ['Couscous', 'balkan'], ['Djuvec-Reis', 'balkan']];
+let VS = { stil: 'A', modus: 'art', buch: null };
+function vVorschau() {
+  const anz = k => R.filter(r => r.kategorie === k).length, KEY = k => KATICON[k] || k.toLowerCase();
+  const bild = key => `bilder/vorschau/${VS.stil === 'B' && !key.startsWith('r-') ? 'B' : 'A'}/${key}.jpg`;
+  const buch = (key, name, n) => `<button class="vb${VS_HELL[VS.stil].includes(key) ? ' hell' : ''}" data-b="${key}" style="--f:${VS_FARBE[key] || '#ddd'}"><img src="${bild(key)}" alt="" onerror="this.remove()"><span class="vt"><b>${esc(name)}</b><small>${n} Rezepte</small></span></button>`;
+  const knopf = (key, name, n, k) => `<button class="vk" data-b="${key}">${KATICON[k] ? `<img src="icons/kat/${KATICON[k]}.png" alt="">` : `<span class="kk">${esc(k)}</span>`}<b>${esc(name)}</b><small>${n} ${n === 1 ? 'Rezept' : 'Rezepte'}</small></button>`;
+  const katKnopf = k => knopf('k:' + k, k, anz(k), k);
+  let inhalt;
+  if (VS.buch) {
+    const b = VS.buch, reg = VS_REG.find(x => x[0] === b), kat = b.startsWith('k:') ? b.slice(2) : Object.keys(KATICON).find(k => KEY(k) === b);
+    const liste = reg ? reg[3].map(byId).filter(Boolean) : R.filter(r => r.kategorie === kat).sort((a, c) => a.titel.localeCompare(c.titel, 'de'));
+    const komb = r => ['Hauptgerichte', 'Suppen'].includes(r.kategorie);
+    inhalt = `<button class="vs-zur" data-zur>‹ Zurück</button><div class="lbl" style="margin-top:6px">${esc(reg ? reg[1] : kat)} <span class="k">${reg ? reg[2] : kanji(kat)}</span></div>
+      ${komb(liste[0] || {}) ? '<p class="vs-hinw">Tippe ein Gericht an und wähle eine Beilage dazu.</p>' : ''}
+      <div class="drucke">${liste.map(r => `<button class="druck vs-g" data-r="${r.id}"><span class="bild"><img src="${r.thumb}" alt="" loading="lazy"></span><b>${esc(r.titel)}</b><small>${zeit(r)}</small>${ampMini(r)}</button>`).join('')}</div>`;
+  } else if (VS.modus === 'art') {
+    const gross = ['Hauptgerichte', 'Backen', 'Saucen', 'Brot', 'Suppen', 'Beilagen'], rest = kats().filter(k => !gross.includes(k) && !NUR_BUCH.includes(k));
+    inhalt = `<div class="vb-r">${gross.map(k => buch(KEY(k), k, anz(k))).join('')}</div><div class="vk-r">${rest.map(katKnopf).join('')}</div>`;
+  } else {
+    const gross = VS_REG.filter(x => x[3].length >= 3), klein = VS_REG.filter(x => x[3].length < 3);
+    inhalt = `<div class="vb-r">${gross.map(([key, name, , ids]) => buch(key, name, ids.length)).join('')}</div>
+      <div class="lbl">Dazu kombinieren <span class="k">添</span></div><div class="vk-r">${['Beilagen', 'Saucen', 'Salate', 'Brot'].map(katKnopf).join('')}</div>
+      <div class="lbl">Weitere <span class="k">他</span></div><div class="vk-r">${klein.map(([key, name, kj, ids]) => knopf(key, name, ids.length, kj)).join('')}${['Backen', 'Desserts', 'Getränke'].map(katKnopf).join('')}</div>`;
+  }
+  view().innerHTML = `<div class="wrap vs vs-${VS.stil}">
+    <div class="vs-stil"><span>Vorschau-Stil</span>${['A', 'B'].map(x => `<button data-s="${x}" class="${VS.stil === x ? 'on' : ''}">${x === 'A' ? 'A · Azulejo' : 'B · Japan'}</button>`).join('')}</div>
+    <div class="vs-um">${[['art', 'Nach Art', '種類'], ['region', 'Nach Region', '地域']].map(([m, t, k]) => `<button data-m="${m}" class="${VS.modus === m ? 'on' : ''}">${t} <span>${k}</span></button>`).join('')}</div>
+    ${inhalt}</div>`;
+  const v = view();
+  v.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { VS.stil = b.dataset.s; vVorschau(); });
+  v.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { VS.modus = b.dataset.m; VS.buch = null; vVorschau(); });
+  v.querySelectorAll('[data-b]').forEach(b => b.onclick = () => { VS.buch = b.dataset.b; vVorschau(); scrollTo(0, 0); });
+  v.querySelector('[data-zur]')?.addEventListener('click', () => { VS.buch = null; vVorschau(); });
+  v.querySelectorAll('.vs-g').forEach(b => b.onclick = () => { const r = byId(b.dataset.r); ['Hauptgerichte', 'Suppen'].includes(r.kategorie) ? vsKombi(r) : (location.hash = '#/rezept/' + r.id); });
+}
+function vsKombi(r) {
+  const reg = (VS_REG.find(x => x[3].includes(r.id)) || [''])[0].replace('r-', '');
+  const pd = r.passt_dazu || [], seiten = R.filter(x => ['Beilagen', 'Salate'].includes(x.kategorie) || x.id === 'fladenbrot')
+    .sort((a, b) => pd.includes(b.id) - pd.includes(a.id) || (reg === 'schwaben' && b.tags?.includes('Schwäbisch')) - (reg === 'schwaben' && a.tags?.includes('Schwäbisch')));
+  const neu = VS_NEU.filter(([, z]) => z.includes(reg) || z === 'alle').concat(VS_NEU.filter(([, z]) => !z.includes(reg) && z !== 'alle'));
+  const sh = document.createElement('div'); sh.className = 'vs-sheet';
+  sh.innerHTML = `<div class="vs-blatt"><div class="vs-kopf"><img src="${r.thumb}" alt=""><div><small>Hauptgericht</small><b>${esc(r.titel)}</b></div><button class="vs-x" aria-label="Schließen">✕</button></div>
+    <div class="lbl" style="margin-top:12px">Beilage dazu <span class="k">副菜</span></div>
+    <div class="vs-band">${seiten.map(x => `<button class="vs-s${pd.includes(x.id) ? ' tipp' : ''}" data-id="${x.id}"><img src="${x.thumb}" alt=""><b>${esc(x.titel)}</b>${pd.includes(x.id) ? '<i>passt</i>' : ''}</button>`).join('')}
+      ${neu.map(([t]) => `<span class="vs-s neu"><span class="ph">＋</span><b>${t}</b><i>kommt noch</i></span>`).join('')}</div>
+    <div class="vs-akt"><a class="btn" href="#/rezept/${r.id}">Rezept öffnen</a><button class="btn pri" id="vsPlan" disabled>Zusammen einplanen</button></div></div>`;
+  document.body.append(sh);
+  let wahl = null; const zu = () => sh.remove();
+  sh.onclick = e => { if (e.target === sh) zu(); }; sh.querySelector('.vs-x').onclick = zu; sh.querySelector('a').onclick = zu;
+  sh.querySelectorAll('button.vs-s').forEach(b => b.onclick = () => { sh.querySelectorAll('.vs-s.on').forEach(x => x.classList.remove('on')); b.classList.add('on'); wahl = byId(b.dataset.id); const p = $('#vsPlan'); p.disabled = false; p.textContent = 'Zusammen einplanen'; });
+  $('#vsPlan').onclick = () => { toast(`Vorschau: ${r.titel} + ${wahl.titel} würden zusammen für heute eingeplant`); zu(); };
+}
 /* ---------- Router ---------- */
 const NAV = [['home', 'Start', '#/'], ['plus', 'Neues Rezept', '#/neu'], ['cal', 'Wochenplan', '#/plan'], ['cart', 'Liste', '#/liste']];
 function route() {
   const h = location.hash || '#/', [, a, b] = h.split('/');
   const tab = { '': 'Start', register: 'Start', kategorie: 'Start', rezept: 'Start', dojo: 'Start', neu: 'Neues Rezept', sync: 'Liste', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
-  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, neu: vNeu, sync: () => vSync(), werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, neu: vNeu, sync: () => vSync(), vorschau: vVorschau, werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
   seitenMuster(a === 'kategorie' ? decodeURIComponent(b) : a === 'rezept' ? byId(b)?.kategorie : null, !a || a === 'register' ? 'start' : a === 'rezept' ? 'rezept' : a === 'dojo' ? 'dojo' : 'seite');
   window.scrollTo(0, 0);
 }
