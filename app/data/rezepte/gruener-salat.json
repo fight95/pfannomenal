@@ -1,0 +1,158 @@
+{
+  "id": "gruener-salat",
+  "titel": "Grüner Salat",
+  "untertitel": "Blattsalat mit Gurke, Radieschen und einer einfachen Vinaigrette",
+  "kategorie": "Salate",
+  "tags": [
+    "Salat",
+    "Grundrezept",
+    "Vegetarisch",
+    "Schnell",
+    "Dressing"
+  ],
+  "regionen": [
+    "deutsch",
+    "italien",
+    "schwaben",
+    "balkan"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 0,
+    "gesamt": 15
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Kopfsalat",
+      "hinweis": "oder Eichblatt, Lollo, Feldsalat",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Stk.",
+      "name": "Salatgurke",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Bund",
+      "name": "Radieschen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Schalotte",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1.5,
+      "einheit": "EL",
+      "name": "Weißweinessig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Senf",
+      "hinweis": "mittelscharf",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Honig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Salat waschen, gut trocken schleudern und in mundgerechte Stücke zupfen."
+    },
+    {
+      "text": "Gurke und Radieschen in dünne Scheiben schneiden, Schalotte fein würfeln."
+    },
+    {
+      "text": "Essig, Senf, Honig, Salz und Pfeffer verrühren, dann das Öl unterschlagen. Schalotte dazugeben."
+    },
+    {
+      "text": "Erst kurz vor dem Servieren alles mit dem Dressing mischen."
+    }
+  ],
+  "tipps": [
+    "Nasser Salat nimmt kein Dressing an. Gut trocken schleudern lohnt sich.",
+    "Das Dressing hält sich im Schraubglas eine Woche im Kühlschrank.",
+    "Mit gerösteten Kernen, Croûtons oder Ei wird er sättigender."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Allgäuer Kässpätzle",
+      "id": "allgaeuer-kaesspaetzle"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Schwäbische Maultaschen",
+      "id": "schwaebische-maultaschen"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Lisas Lasagne",
+      "id": "lisas-lasagne"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Klassisches Käsefondue",
+      "id": "klassisches-kaesefondue"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "zellen": [
+        "0 1 waschen, trocknen, zupfen",
+        "1-2 1 in Scheiben",
+        "3 1 fein würfeln",
+        "3-9 2 zu Dressing verrühren",
+        "0-9 3! kurz vor dem Servieren mischen"
+      ]
+    }
+  ]
+}

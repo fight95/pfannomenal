@@ -1,0 +1,155 @@
+{
+  "id": "ofengemuese",
+  "titel": "Ofengemüse",
+  "untertitel": "Bunt vom Blech mit Olivenöl, Knoblauch und Rosmarin",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Gemüse",
+    "Ofen",
+    "Vegan",
+    "Mediterran"
+  ],
+  "regionen": [
+    "italien",
+    "deutsch"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 35,
+    "gesamt": 50
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zucchini",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Paprika",
+      "hinweis": "rot und gelb",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "rote Zwiebeln",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Karotten",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Kirschtomaten",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 4,
+      "einheit": "EL",
+      "name": "Olivenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Rosmarinzweige",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Gemüse außer den Tomaten in mundgerechte Stücke schneiden, die Karotten etwas kleiner."
+    },
+    {
+      "text": "Mit Öl, angedrücktem Knoblauch, Rosmarinnadeln, Salz und Pfeffer mischen und auf einem Blech verteilen."
+    },
+    {
+      "text": "Im Ofen rösten, nach der Hälfte einmal wenden.",
+      "timer_min": 25
+    },
+    {
+      "text": "Tomaten dazugeben und weiterrösten, bis das Gemüse Röstspuren hat.",
+      "timer_min": 10
+    }
+  ],
+  "tipps": [
+    "Das Gemüse nicht stapeln. Liegt es zu eng, wird es weich statt geröstet. Lieber zwei Bleche nehmen.",
+    "Je nach Saison mit Kürbis, Süßkartoffel, Fenchel oder Aubergine.",
+    "Mit Feta obendrauf in den letzten 10 Minuten wird es ein vegetarisches Hauptgericht."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Ofen-Hähnchen",
+      "id": "ofen-haehnchen"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Schweinefilet aus Pfanne und Ofen",
+      "id": "schweinefilet-pfanne-ofen"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Roastbeef bei 80 Grad",
+      "id": "roastbeef-80-grad"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "kopf": [
+        "Ofen auf 220 °C Ober-/Unterhitze"
+      ],
+      "zeilen": [
+        3,
+        0,
+        1,
+        2,
+        6,
+        7,
+        5,
+        8,
+        9,
+        4
+      ],
+      "zellen": [
+        "0-3 1 in Stücke schneiden",
+        "4-5 1 andrücken, zupfen",
+        "0-8 2 mischen, aufs Blech",
+        "0-8 3 rösten, einmal wenden ⏱25",
+        "9 1+2 halbieren",
+        "0-9 4! Tomaten dazu, fertig rösten ⏱10"
+      ]
+    }
+  ]
+}

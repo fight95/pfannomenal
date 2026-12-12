@@ -1,0 +1,156 @@
+{
+  "id": "rotkohl",
+  "titel": "Rotkohl",
+  "untertitel": "Mit Äpfeln, Rotwein und Nelken langsam geschmort",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Kohl",
+    "Festlich",
+    "Vegetarisch",
+    "Vorbereiten",
+    "Einfrieren"
+  ],
+  "regionen": [
+    "deutsch"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 6,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 60,
+    "gesamt": 80
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1000,
+      "einheit": "g",
+      "name": "Rotkohl",
+      "hinweis": "1 kleiner Kopf",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Äpfel",
+      "hinweis": "säuerlich, z. B. Boskop",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Butterschmalz",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Zucker",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "ml",
+      "name": "Rotwein",
+      "hinweis": "oder Apfelsaft",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Rotweinessig",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Lorbeerblätter",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Nelken",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Preiselbeeren",
+      "hinweis": "aus dem Glas",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Rotkohl vierteln, den Strunk herausschneiden und den Kohl fein hobeln. Zwiebel und Äpfel würfeln."
+    },
+    {
+      "text": "Butterschmalz im Topf erhitzen, den Zucker darin leicht karamellisieren und Zwiebel und Äpfel kurz andünsten."
+    },
+    {
+      "text": "Rotkohl, Rotwein, Essig, Lorbeer, Nelken und Salz dazugeben, gut mischen und zugedeckt bei kleiner Hitze schmoren. Gelegentlich umrühren und bei Bedarf einen Schluck Wasser nachgießen.",
+      "timer_min": 60
+    },
+    {
+      "text": "Lorbeer und Nelken herausnehmen, Preiselbeeren unterrühren und mit Salz, Zucker und Essig abschmecken."
+    }
+  ],
+  "tipps": [
+    "Am nächsten Tag aufgewärmt schmeckt Rotkohl noch besser. Er lässt sich auch gut einfrieren.",
+    "Ein Stück Zimtstange oder etwas abgeriebene Orangenschale macht ihn weihnachtlich.",
+    "Der Essig hält die Farbe schön rot."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Klassische Rinderrouladen",
+      "id": "rinderrouladen"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Roastbeef bei 80 Grad",
+      "id": "roastbeef-80-grad"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        3,
+        4,
+        2,
+        1,
+        0,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "zellen": [
+        "0-1 1 karamellisieren",
+        "2-3 1 würfeln",
+        "0-3 2 andünsten",
+        "4 1 fein hobeln",
+        "0-9 3 zugedeckt schmoren ⏱60 * Gelegentlich umrühren und bei Bedarf einen Schluck Wasser nachgießen.",
+        "0-10 4! Gewürze raus, abschmecken"
+      ]
+    }
+  ]
+}

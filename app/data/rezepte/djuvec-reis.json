@@ -1,0 +1,157 @@
+{
+  "id": "djuvec-reis",
+  "titel": "Djuvec-Reis",
+  "untertitel": "Balkan-Reis mit Paprika, Erbsen und Ajvar",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Reis",
+    "Balkan",
+    "Vegan",
+    "Gemüse"
+  ],
+  "regionen": [
+    "balkan"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 25,
+    "gesamt": 40
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Pflanzenöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Paprika",
+      "hinweis": "rot",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Karotte",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Tomatenmark",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Ajvar",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Paprikapulver edelsüß",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Langkornreis",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 500,
+      "einheit": "ml",
+      "name": "Gemüsebrühe",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Erbsen",
+      "hinweis": "tiefgekühlt",
+      "abteilung": "Tiefkühl"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Zwiebel, Paprika und Karotte klein würfeln."
+    },
+    {
+      "text": "Im Öl andünsten.",
+      "timer_min": 5
+    },
+    {
+      "text": "Tomatenmark, Ajvar, Paprikapulver und den Reis dazugeben und kurz mitrösten."
+    },
+    {
+      "text": "Mit der Brühe ablöschen, aufkochen und zugedeckt bei kleiner Hitze garen.",
+      "timer_min": 15
+    },
+    {
+      "text": "Erbsen unterheben, salzen und zugedeckt ziehen lassen, bis der Reis gar ist.",
+      "timer_min": 5
+    }
+  ],
+  "tipps": [
+    "Ajvar gibt es im Glas, mild oder scharf. Ohne Ajvar einfach etwas mehr Tomatenmark nehmen.",
+    "Klassisch wird Djuvec im Ofen fertig gegart: nach dem Ablöschen 30 Minuten bei 180 °C.",
+    "Passt zu Ćevapčići, Grillfleisch und Sarma."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Sarma",
+      "id": "sarma"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Ofen-Hähnchen",
+      "id": "ofen-haehnchen"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "zellen": [
+        "1-3 1 würfeln",
+        "0-3 2 andünsten ⏱5",
+        "0-7 3 kurz mitrösten",
+        "0-8 4 zugedeckt garen ⏱15",
+        "0-10 5! Erbsen dazu, ziehen lassen ⏱5"
+      ]
+    }
+  ]
+}

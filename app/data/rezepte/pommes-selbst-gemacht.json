@@ -10,6 +10,9 @@
     "Snack",
     "Kinder"
   ],
+  "regionen": [
+    "deutsch"
+  ],
   "quelle": {
     "name": "chefkoch.de (TVV)",
     "url": "https://www.chefkoch.de/rezepte/3740941568031096/Pommes-selbst-gemacht.html",

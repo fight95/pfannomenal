@@ -6,6 +6,9 @@
     "Familienrezept",
     "Kartoffelsalat"
   ],
+  "regionen": [
+    "balkan"
+  ],
   "quelle": {
     "name": "Jackys Kochbuch, S. 63"
   },

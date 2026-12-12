@@ -9,6 +9,10 @@
     "Selbstgemacht",
     "Schwäbisch"
   ],
+  "regionen": [
+    "schwaben",
+    "deutsch"
+  ],
   "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 512–513 (Handwerk 道場 · Nudeln)"
   },

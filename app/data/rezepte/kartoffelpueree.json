@@ -1,0 +1,114 @@
+{
+  "id": "kartoffelpueree",
+  "titel": "Kartoffelpüree",
+  "untertitel": "Cremig mit warmer Milch, Butter und einem Hauch Muskat",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Kartoffeln",
+    "Grundrezept",
+    "Vegetarisch",
+    "Kinder"
+  ],
+  "regionen": [
+    "deutsch"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 20,
+    "gesamt": 35
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1000,
+      "einheit": "g",
+      "name": "Kartoffeln",
+      "hinweis": "mehligkochend",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 200,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 60,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Muskatnuss",
+      "hinweis": "frisch gerieben",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Kartoffeln schälen, vierteln und in Salzwasser weich kochen.",
+      "timer_min": 20
+    },
+    {
+      "text": "Milch und Butter in einem kleinen Topf erwärmen, nicht kochen."
+    },
+    {
+      "text": "Kartoffeln abgießen, kurz ausdampfen lassen und durch die Presse drücken oder stampfen. Die warme Milch nach und nach unterrühren, bis das Püree cremig ist."
+    },
+    {
+      "text": "Mit Salz und Muskat abschmecken."
+    }
+  ],
+  "tipps": [
+    "Nie mit dem Pürierstab arbeiten, sonst wird das Püree zäh und klebrig.",
+    "Die Milch muss warm sein. Kalte Milch macht das Püree grau und lauwarm.",
+    "Für mehr Geschmack eine Knoblauchzehe in der Milch mit erwärmen und dann herausnehmen."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Gulasch nach Oma Magda",
+      "id": "gulasch-oma-magda"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Sarma",
+      "id": "sarma"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Ofen-Hähnchen",
+      "id": "ofen-haehnchen"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zellen": [
+        "0-1 1 schälen, weich kochen ⏱20",
+        "2-3 1 erwärmen",
+        "0-3 2 abgießen, stampfen, Milch unterrühren",
+        "0-4 3! mit Muskat abschmecken"
+      ]
+    }
+  ]
+}

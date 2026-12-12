@@ -1,0 +1,184 @@
+{
+  "id": "asia-wokgemuese",
+  "titel": "Asia-Gemüse aus dem Wok",
+  "untertitel": "Knackig pfannengerührt mit Knoblauch, Ingwer und Sojasauce",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Gemüse",
+    "Wok",
+    "Asiatisch",
+    "Schnell",
+    "Vegetarisch"
+  ],
+  "regionen": [
+    "asien"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 8,
+    "gesamt": 30
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Brokkoli",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Pak Choi",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Karotten",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Zuckerschoten",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Paprika",
+      "hinweis": "rot",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "Stk.",
+      "name": "Knoblauchzehen",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 15,
+      "einheit": "g",
+      "name": "Ingwer",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Pflanzenöl",
+      "hinweis": "neutral, hoch erhitzbar",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Sojasauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Austernsauce",
+      "hinweis": "vegetarisch: Pilzsauce",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Sesamöl",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Speisestärke",
+      "hinweis": "mit 3 EL Wasser angerührt",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Sesam",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Brokkoli in kleine Röschen teilen, Karotten in dünne Scheiben, Paprika in Streifen schneiden. Pak Choi in Stiele und Blätter trennen. Knoblauch und Ingwer fein hacken."
+    },
+    {
+      "text": "Sojasauce, Austernsauce, Sesamöl und die angerührte Stärke verrühren."
+    },
+    {
+      "text": "Öl im Wok sehr heiß werden lassen, Knoblauch und Ingwer kurz anbraten."
+    },
+    {
+      "text": "Karotten und Brokkoli dazugeben und unter ständigem Rühren braten.",
+      "timer_min": 3
+    },
+    {
+      "text": "Paprika, Zuckerschoten und Pak Choi dazugeben und weiterbraten, bis alles bissfest ist.",
+      "timer_min": 2
+    },
+    {
+      "text": "Sauce angießen, kurz durchschwenken, bis sie bindet, und mit Sesam bestreuen."
+    }
+  ],
+  "tipps": [
+    "Alles vorher schneiden. Im Wok geht es so schnell, dass keine Zeit zum Schnippeln bleibt.",
+    "Lieber in zwei Portionen braten, sonst kühlt der Wok ab und das Gemüse dünstet.",
+    "Mit Tofu oder Hähnchenstreifen wird es eine eigene Mahlzeit."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Fried Rice",
+      "id": "fried-rice"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Won Tans mit Geflügel",
+      "id": "won-tans-mit-gefluegel"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Zander-Frühlingsrolle",
+      "id": "zander-fruehlingsrolle"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        7,
+        5,
+        6,
+        2,
+        0,
+        4,
+        3,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "zellen": [
+        "0 1 sehr heiß werden lassen",
+        "1-2 1 fein hacken",
+        "0-2 2 kurz anbraten",
+        "3-7 1 schneiden",
+        "0-4 3 Karotten, Brokkoli dazu ⏱3",
+        "0-7 4 Rest dazu, rühren ⏱2",
+        "8-11 1+3 Sauce verrühren",
+        "0-12 5! Sauce dazu, Sesam"
+      ]
+    }
+  ]
+}

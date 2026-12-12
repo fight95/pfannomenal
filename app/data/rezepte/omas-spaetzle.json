@@ -10,6 +10,10 @@
     "Grundrezept",
     "Nudeln"
   ],
+  "regionen": [
+    "schwaben",
+    "deutsch"
+  ],
   "quelle": {
     "name": "Kombination aus emmikochteinfach.de (5,0 / 226) und chefkoch.de Schwäbischer Spätzleteig (4,5 / 271)",
     "url": "https://emmikochteinfach.de/omas-spaetzle-rezept-spaetzleteig-selber-machen/"

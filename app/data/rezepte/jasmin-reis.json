@@ -1,0 +1,100 @@
+{
+  "id": "jasmin-reis",
+  "titel": "Jasmin-Reis",
+  "untertitel": "Duftig und leicht klebrig, wie er zu Thai-Gerichten gehört",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Reis",
+    "Grundrezept",
+    "Vegan",
+    "Thai",
+    "Asiatisch"
+  ],
+  "regionen": [
+    "asien"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 30
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Jasminreis",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 330,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Reis zwei- bis dreimal in kaltem Wasser waschen und abtropfen lassen."
+    },
+    {
+      "text": "Mit Wasser und Salz aufkochen."
+    },
+    {
+      "text": "Deckel drauf und bei kleinster Hitze quellen lassen.",
+      "timer_min": 12
+    },
+    {
+      "text": "Vom Herd nehmen, zugedeckt ruhen lassen und dann auflockern.",
+      "timer_min": 10
+    }
+  ],
+  "tipps": [
+    "Jasminreis braucht weniger Wasser als Basmati: etwa 1 Teil Reis auf 1,3 Teile Wasser.",
+    "Mit einem Reiskocher gelingt er immer gleich.",
+    "Übrigen Reis am nächsten Tag für Fried Rice verwenden."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Lisas Curry",
+      "id": "lisas-curry"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Won Tans mit Geflügel",
+      "id": "won-tans-mit-gefluegel"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Zander-Frühlingsrolle",
+      "id": "zander-fruehlingsrolle"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2
+      ],
+      "zellen": [
+        "0 1 waschen",
+        "0-2 2 aufkochen",
+        "0-2 3 quellen ⏱12",
+        "0-2 4! ruhen, auflockern ⏱10"
+      ]
+    }
+  ]
+}

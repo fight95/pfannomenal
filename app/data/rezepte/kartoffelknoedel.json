@@ -1,0 +1,133 @@
+{
+  "id": "kartoffelknoedel",
+  "titel": "Kartoffelknödel",
+  "untertitel": "Aus gekochten Kartoffeln, mit Butterbröseln obendrauf",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Knödel",
+    "Kartoffeln",
+    "Vegetarisch",
+    "Festlich"
+  ],
+  "regionen": [
+    "deutsch"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 30,
+    "kochen": 45,
+    "gesamt": 90
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 1000,
+      "einheit": "g",
+      "name": "Kartoffeln",
+      "hinweis": "mehligkochend",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Kartoffelstärke",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Ei",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Muskatnuss",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 2,
+      "einheit": "EL",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Semmelbrösel",
+      "abteilung": "Konserven & Vorrat"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Kartoffeln mit Schale weich kochen, pellen und gut ausdampfen lassen.",
+      "timer_min": 25
+    },
+    {
+      "text": "Noch warm durch die Kartoffelpresse drücken und abkühlen lassen."
+    },
+    {
+      "text": "Stärke, Ei, Salz und Muskat dazugeben und rasch zu einem glatten Teig verkneten. Mit nassen Händen 8 Knödel formen."
+    },
+    {
+      "text": "In siedendem Salzwasser ziehen lassen, bis sie oben schwimmen.",
+      "timer_min": 20
+    },
+    {
+      "text": "Butter in einer Pfanne schmelzen, die Semmelbrösel darin goldbraun rösten und über die Knödel geben."
+    }
+  ],
+  "tipps": [
+    "Am besten Kartoffeln vom Vortag nehmen. Je trockener die Kartoffeln, desto weniger Stärke braucht der Teig.",
+    "Mit einem in Butter gerösteten Brotwürfel in der Mitte werden es Knödel nach Thüringer Art.",
+    "Wasser nur sieden lassen, sonst zerfallen die Knödel."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Klassische Rinderrouladen",
+      "id": "rinderrouladen"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Gulasch nach Oma Magda",
+      "id": "gulasch-oma-magda"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Roastbeef bei 80 Grad",
+      "id": "roastbeef-80-grad"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zellen": [
+        "0 1 kochen, pellen ⏱25",
+        "0 2 durchpressen, abkühlen",
+        "0-4 3 verkneten, 8 Knödel formen",
+        "0-4 4 in Salzwasser ziehen ⏱20",
+        "5-6 1+3 Brösel in Butter rösten",
+        "0-6 5! Brösel darüber, servieren"
+      ]
+    }
+  ]
+}

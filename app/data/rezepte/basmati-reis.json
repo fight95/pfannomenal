@@ -1,0 +1,111 @@
+{
+  "id": "basmati-reis",
+  "titel": "Basmati-Reis",
+  "untertitel": "Locker und körnig nach der Quellmethode",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Reis",
+    "Grundrezept",
+    "Vegan",
+    "Indisch"
+  ],
+  "regionen": [
+    "asien"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 30
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Basmatireis",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 375,
+      "einheit": "ml",
+      "name": "Wasser",
+      "abteilung": "Getränke"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Butter",
+      "hinweis": "optional",
+      "abteilung": "Kühlregal"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Reis in einem Sieb waschen, bis das Wasser klar bleibt."
+    },
+    {
+      "text": "Mit Wasser und Salz in einem Topf aufkochen."
+    },
+    {
+      "text": "Deckel drauf, Hitze auf die kleinste Stufe und den Reis quellen lassen. Nicht umrühren und den Deckel zu lassen.",
+      "timer_min": 12
+    },
+    {
+      "text": "Vom Herd nehmen und zugedeckt ruhen lassen.",
+      "timer_min": 10
+    },
+    {
+      "text": "Butter dazugeben und den Reis mit einer Gabel auflockern."
+    }
+  ],
+  "tipps": [
+    "Faustregel: 1 Teil Reis auf 1,5 Teile Wasser.",
+    "Ein Lorbeerblatt oder ein paar Kardamomkapseln im Wasser machen ihn duftiger.",
+    "Für 2 Personen einfach die Hälfte nehmen, die Zeiten bleiben gleich."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Lisas Curry",
+      "id": "lisas-curry"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Hühnerfrikassee",
+      "id": "huehnerfrikassee"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Linsensuppe mit Kokos und Curry",
+      "id": "linsensuppe-kokos-curry"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zellen": [
+        "0 1 waschen, bis klar",
+        "0-2 2 aufkochen",
+        "0-2 3 zugedeckt quellen ⏱12",
+        "0-2 4 ruhen lassen ⏱10",
+        "0-3 5! auflockern"
+      ]
+    }
+  ]
+}

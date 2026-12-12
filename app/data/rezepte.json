@@ -1,5 +1,5 @@
 {
- "version": "20261212-191152",
+ "version": "20261212-192959",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -13,6 +13,7 @@
     "Vegetarisch",
     "Schwäbisch"
    ],
+   "region": "schwaben",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 535"
    },
@@ -164,6 +165,218 @@
     ],
     "pl": "Portion",
     "amp": "orgo"
+   }
+  },
+  {
+   "id": "asia-wokgemuese",
+   "titel": "Asia-Gemüse aus dem Wok",
+   "untertitel": "Knackig pfannengerührt mit Knoblauch, Ingwer und Sojasauce",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Gemüse",
+    "Wok",
+    "Asiatisch",
+    "Schnell",
+    "Vegetarisch"
+   ],
+   "regionen": [
+    "asien"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 8,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Brokkoli",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Pak Choi",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Karotten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Zuckerschoten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Paprika",
+     "hinweis": "rot",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "name": "Ingwer",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Pflanzenöl",
+     "hinweis": "neutral, hoch erhitzbar",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Sojasauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Austernsauce",
+     "hinweis": "vegetarisch: Pilzsauce",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Sesamöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Speisestärke",
+     "hinweis": "mit 3 EL Wasser angerührt",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Sesam",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Brokkoli in kleine Röschen teilen, Karotten in dünne Scheiben, Paprika in Streifen schneiden. Pak Choi in Stiele und Blätter trennen. Knoblauch und Ingwer fein hacken."
+    },
+    {
+     "text": "Sojasauce, Austernsauce, Sesamöl und die angerührte Stärke verrühren."
+    },
+    {
+     "text": "Öl im Wok sehr heiß werden lassen, Knoblauch und Ingwer kurz anbraten."
+    },
+    {
+     "text": "Karotten und Brokkoli dazugeben und unter ständigem Rühren braten.",
+     "timer_min": 3
+    },
+    {
+     "text": "Paprika, Zuckerschoten und Pak Choi dazugeben und weiterbraten, bis alles bissfest ist.",
+     "timer_min": 2
+    },
+    {
+     "text": "Sauce angießen, kurz durchschwenken, bis sie bindet, und mit Sesam bestreuen."
+    }
+   ],
+   "tipps": [
+    "Alles vorher schneiden. Im Wok geht es so schnell, dass keine Zeit zum Schnippeln bleibt.",
+    "Lieber in zwei Portionen braten, sonst kühlt der Wok ab und das Gemüse dünstet.",
+    "Mit Tofu oder Hähnchenstreifen wird es eine eigene Mahlzeit."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Fried Rice",
+     "id": "fried-rice"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Won Tans mit Geflügel",
+     "id": "won-tans-mit-gefluegel"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Zander-Frühlingsrolle",
+     "id": "zander-fruehlingsrolle"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      7,
+      5,
+      6,
+      2,
+      0,
+      4,
+      3,
+      1,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "zellen": [
+      "0 1 sehr heiß werden lassen",
+      "1-2 1 fein hacken",
+      "0-2 2 kurz anbraten",
+      "3-7 1 schneiden",
+      "0-4 3 Karotten, Brokkoli dazu ⏱3",
+      "0-7 4 Rest dazu, rühren ⏱2",
+      "8-11 1+3 Sauce verrühren",
+      "0-12 5! Sauce dazu, Sesam"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/asia-wokgemuese.jpg",
+   "thumb": "bilder/rezepte/asia-wokgemuese.thumb.jpg",
+   "kcal": 170,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     61,
+     3.3,
+     0.4,
+     4.8,
+     2.7,
+     2.1,
+     2.4,
+     0.8
+    ],
+    "p": [
+     174,
+     9.4,
+     1.1,
+     13.6,
+     7.7,
+     6.0,
+     6.9,
+     2.4
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
    }
   },
   {
@@ -332,6 +545,145 @@
     ],
     "pl": "Scheibe",
     "amp": "ooog"
+   }
+  },
+  {
+   "id": "basmati-reis",
+   "titel": "Basmati-Reis",
+   "untertitel": "Locker und körnig nach der Quellmethode",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Reis",
+    "Grundrezept",
+    "Vegan",
+    "Indisch"
+   ],
+   "regionen": [
+    "asien"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Basmatireis",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 375,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Butter",
+     "hinweis": "optional",
+     "abteilung": "Kühlregal"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Reis in einem Sieb waschen, bis das Wasser klar bleibt."
+    },
+    {
+     "text": "Mit Wasser und Salz in einem Topf aufkochen."
+    },
+    {
+     "text": "Deckel drauf, Hitze auf die kleinste Stufe und den Reis quellen lassen. Nicht umrühren und den Deckel zu lassen.",
+     "timer_min": 12
+    },
+    {
+     "text": "Vom Herd nehmen und zugedeckt ruhen lassen.",
+     "timer_min": 10
+    },
+    {
+     "text": "Butter dazugeben und den Reis mit einer Gabel auflockern."
+    }
+   ],
+   "tipps": [
+    "Faustregel: 1 Teil Reis auf 1,5 Teile Wasser.",
+    "Ein Lorbeerblatt oder ein paar Kardamomkapseln im Wasser machen ihn duftiger.",
+    "Für 2 Personen einfach die Hälfte nehmen, die Zeiten bleiben gleich."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Lisas Curry",
+     "id": "lisas-curry"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Hühnerfrikassee",
+     "id": "huehnerfrikassee"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Linsensuppe mit Kokos und Curry",
+     "id": "linsensuppe-kokos-curry"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "zellen": [
+      "0 1 waschen, bis klar",
+      "0-2 2 aufkochen",
+      "0-2 3 zugedeckt quellen ⏱12",
+      "0-2 4 ruhen lassen ⏱10",
+      "0-3 5! auflockern"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/basmati-reis.jpg",
+   "thumb": "bilder/rezepte/basmati-reis.thumb.jpg",
+   "kcal": 230,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     144,
+     0.9,
+     0.5,
+     30.8,
+     0.0,
+     0.6,
+     2.8,
+     0.5
+    ],
+    "p": [
+     228,
+     1.4,
+     0.8,
+     48.8,
+     0.1,
+     0.9,
+     4.4,
+     0.8
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
    }
   },
   {
@@ -645,6 +997,159 @@
     ],
     "pl": "Portion",
     "amp": "rrgo"
+   }
+  },
+  {
+   "id": "bratkartoffeln",
+   "titel": "Bratkartoffeln",
+   "untertitel": "Aus Pellkartoffeln vom Vortag, knusprig mit Speck und Zwiebeln",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Kartoffeln",
+    "Resteverwertung",
+    "Klassiker",
+    "Speck"
+   ],
+   "regionen": [
+    "deutsch"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 25,
+    "gesamt": 40
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "hinweis": "festkochend, am Vortag mit Schale gekocht",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Speckwürfel",
+     "abteilung": "Fleisch"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Butterschmalz",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Die gekochten Kartoffeln pellen und in gut fingerdicke Scheiben schneiden. Zwiebel in Streifen schneiden."
+    },
+    {
+     "text": "Butterschmalz in einer großen Pfanne erhitzen, die Kartoffeln in einer Lage hineingeben und ohne Wenden braun braten.",
+     "timer_min": 8
+    },
+    {
+     "text": "Wenden und weiterbraten, bis auch die zweite Seite knusprig ist.",
+     "timer_min": 8
+    },
+    {
+     "text": "Speck und Zwiebel dazugeben und mitbraten, bis die Zwiebeln weich und leicht gebräunt sind.",
+     "timer_min": 5
+    },
+    {
+     "text": "Mit Salz und Pfeffer würzen."
+    }
+   ],
+   "tipps": [
+    "Frisch gekochte Kartoffeln zerfallen. Am Vortag gekochte sind fester und werden viel knuspriger.",
+    "Nicht zu viele Kartoffeln auf einmal: Liegen sie übereinander, dämpfen sie statt zu braten. Lieber in zwei Pfannen arbeiten.",
+    "Vegetarisch einfach ohne Speck, dafür etwas Kümmel oder Majoran."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Schweinefilet aus Pfanne und Ofen",
+     "id": "schweinefilet-pfanne-ofen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Roastbeef bei 80 Grad",
+     "id": "roastbeef-80-grad"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "kopf": [
+      "Am Vortag Pellkartoffeln kochen (ca. 25 Min.)"
+     ],
+     "zeilen": [
+      0,
+      3,
+      2,
+      1,
+      4,
+      5
+     ],
+     "zellen": [
+      "0 1 pellen, in Scheiben",
+      "0-1 2 braten, nicht wenden ⏱8",
+      "0-1 3 wenden, weiterbraten ⏱8",
+      "3 1 in Streifen",
+      "2-3 4 dazu, mitbraten ⏱5",
+      "0-5 5! salzen, pfeffern"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/bratkartoffeln.jpg",
+   "thumb": "bilder/rezepte/bratkartoffeln.thumb.jpg",
+   "kcal": 390,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     124,
+     6.3,
+     3.1,
+     12.8,
+     1.0,
+     1.7,
+     2.9,
+     0.7
+    ],
+    "p": [
+     385,
+     19.5,
+     9.5,
+     39.5,
+     3.2,
+     5.4,
+     9.1,
+     2.2
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
    }
   },
   {
@@ -1201,6 +1706,179 @@
    }
   },
   {
+   "id": "couscous",
+   "titel": "Couscous mit Kräutern",
+   "untertitel": "In fünf Minuten gequollen, mit Gemüse, Minze und Zitrone",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Couscous",
+    "Schnell",
+    "Vegan",
+    "Orientalisch"
+   ],
+   "regionen": [
+    "balkan"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 5,
+    "gesamt": 20
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Couscous",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Gemüsebrühe",
+     "hinweis": "kochend heiß",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zitrone",
+     "hinweis": "Saft",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk.",
+     "name": "Salatgurke",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Tomaten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Petersilie",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Minze",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Couscous mit dem Öl mischen, mit der heißen Brühe übergießen und zugedeckt quellen lassen.",
+     "timer_min": 5
+    },
+    {
+     "text": "Gurke und Tomaten klein würfeln, Kräuter hacken."
+    },
+    {
+     "text": "Couscous mit einer Gabel auflockern, Gemüse und Kräuter unterheben."
+    },
+    {
+     "text": "Mit Zitronensaft, Salz und Pfeffer abschmecken."
+    }
+   ],
+   "tipps": [
+    "Warm als Beilage oder kalt als Salat, beides funktioniert.",
+    "Ein Teelöffel Ras el Hanout oder Kreuzkümmel in der Brühe gibt orientalisches Aroma.",
+    "Mit Kichererbsen und Feta wird es ein schnelles Mittagessen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Ofen-Hähnchen",
+     "id": "ofen-haehnchen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Sarma",
+     "id": "sarma"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      2,
+      1,
+      4,
+      5,
+      6,
+      7,
+      3,
+      8,
+      9
+     ],
+     "zellen": [
+      "0-2 1 übergießen, quellen ⏱5",
+      "3-4 1 würfeln",
+      "5-6 1 hacken",
+      "0-6 2 auflockern, mischen",
+      "0-9 3! abschmecken"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/couscous.jpg",
+   "thumb": "bilder/rezepte/couscous.thumb.jpg",
+   "kcal": 310,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     125,
+     3.1,
+     0.4,
+     19.9,
+     1.3,
+     1.9,
+     3.6,
+     0.7
+    ],
+    "p": [
+     310,
+     7.8,
+     1.0,
+     49.4,
+     3.3,
+     4.6,
+     8.9,
+     1.7
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
+  },
+  {
    "id": "crepes",
    "titel": "Crêpes",
    "kategorie": "Desserts",
@@ -1455,6 +2133,191 @@
     ],
     "p": null,
     "pl": "gesamt",
+    "amp": "gggo"
+   }
+  },
+  {
+   "id": "djuvec-reis",
+   "titel": "Djuvec-Reis",
+   "untertitel": "Balkan-Reis mit Paprika, Erbsen und Ajvar",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Reis",
+    "Balkan",
+    "Vegan",
+    "Gemüse"
+   ],
+   "regionen": [
+    "balkan"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 25,
+    "gesamt": 40
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Pflanzenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Paprika",
+     "hinweis": "rot",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Karotte",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Tomatenmark",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Ajvar",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Paprikapulver edelsüß",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Langkornreis",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "name": "Gemüsebrühe",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Erbsen",
+     "hinweis": "tiefgekühlt",
+     "abteilung": "Tiefkühl"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Zwiebel, Paprika und Karotte klein würfeln."
+    },
+    {
+     "text": "Im Öl andünsten.",
+     "timer_min": 5
+    },
+    {
+     "text": "Tomatenmark, Ajvar, Paprikapulver und den Reis dazugeben und kurz mitrösten."
+    },
+    {
+     "text": "Mit der Brühe ablöschen, aufkochen und zugedeckt bei kleiner Hitze garen.",
+     "timer_min": 15
+    },
+    {
+     "text": "Erbsen unterheben, salzen und zugedeckt ziehen lassen, bis der Reis gar ist.",
+     "timer_min": 5
+    }
+   ],
+   "tipps": [
+    "Ajvar gibt es im Glas, mild oder scharf. Ohne Ajvar einfach etwas mehr Tomatenmark nehmen.",
+    "Klassisch wird Djuvec im Ofen fertig gegart: nach dem Ablöschen 30 Minuten bei 180 °C.",
+    "Passt zu Ćevapčići, Grillfleisch und Sarma."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Sarma",
+     "id": "sarma"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Ofen-Hähnchen",
+     "id": "ofen-haehnchen"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "1-3 1 würfeln",
+      "0-3 2 andünsten ⏱5",
+      "0-7 3 kurz mitrösten",
+      "0-8 4 zugedeckt garen ⏱15",
+      "0-10 5! Erbsen dazu, ziehen lassen ⏱5"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/djuvec-reis.jpg",
+   "thumb": "bilder/rezepte/djuvec-reis.thumb.jpg",
+   "kcal": 350,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     109,
+     2.5,
+     0.3,
+     18.8,
+     2.1,
+     1.4,
+     2.5,
+     0.7
+    ],
+    "p": [
+     347,
+     8.0,
+     1.1,
+     59.8,
+     6.8,
+     4.5,
+     8.0,
+     2.2
+    ],
+    "pl": "Portion",
     "amp": "gggo"
    }
   },
@@ -1761,6 +2624,9 @@
     "Dürüm",
     "Wraps"
    ],
+   "regionen": [
+    "balkan"
+   ],
    "quelle": {
     "name": "Jackys Kochbuch, S. 75"
    },
@@ -1864,6 +2730,9 @@
    "tags": [
     "Familienrezept",
     "Kartoffelsalat"
+   ],
+   "regionen": [
+    "balkan"
    ],
    "quelle": {
     "name": "Jackys Kochbuch, S. 63"
@@ -2006,6 +2875,7 @@
     "Asiatisch",
     "Resteverwertung"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 37"
    },
@@ -2337,6 +3207,7 @@
     "Schnell",
     "Resteverwertung"
    ],
+   "region": "asien",
    "quelle": {
     "name": "YAZIO",
     "url": "https://applink.yazio.com/PRuR/kvb1knft"
@@ -2600,6 +3471,10 @@
     "Selbstgemacht",
     "Schwäbisch"
    ],
+   "regionen": [
+    "schwaben",
+    "deutsch"
+   ],
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 512–513 (Handwerk 道場 · Nudeln)"
    },
@@ -2736,6 +3611,192 @@
    }
   },
   {
+   "id": "gruener-salat",
+   "titel": "Grüner Salat",
+   "untertitel": "Blattsalat mit Gurke, Radieschen und einer einfachen Vinaigrette",
+   "kategorie": "Salate",
+   "tags": [
+    "Salat",
+    "Grundrezept",
+    "Vegetarisch",
+    "Schnell",
+    "Dressing"
+   ],
+   "regionen": [
+    "deutsch",
+    "italien",
+    "schwaben",
+    "balkan"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 0,
+    "gesamt": 15
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Kopfsalat",
+     "hinweis": "oder Eichblatt, Lollo, Feldsalat",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk.",
+     "name": "Salatgurke",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "name": "Radieschen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Schalotte",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "name": "Weißweinessig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Senf",
+     "hinweis": "mittelscharf",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Honig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Salat waschen, gut trocken schleudern und in mundgerechte Stücke zupfen."
+    },
+    {
+     "text": "Gurke und Radieschen in dünne Scheiben schneiden, Schalotte fein würfeln."
+    },
+    {
+     "text": "Essig, Senf, Honig, Salz und Pfeffer verrühren, dann das Öl unterschlagen. Schalotte dazugeben."
+    },
+    {
+     "text": "Erst kurz vor dem Servieren alles mit dem Dressing mischen."
+    }
+   ],
+   "tipps": [
+    "Nasser Salat nimmt kein Dressing an. Gut trocken schleudern lohnt sich.",
+    "Das Dressing hält sich im Schraubglas eine Woche im Kühlschrank.",
+    "Mit gerösteten Kernen, Croûtons oder Ei wird er sättigender."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Allgäuer Kässpätzle",
+     "id": "allgaeuer-kaesspaetzle"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Schwäbische Maultaschen",
+     "id": "schwaebische-maultaschen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Lisas Lasagne",
+     "id": "lisas-lasagne"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassisches Käsefondue",
+     "id": "klassisches-kaesefondue"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zellen": [
+      "0 1 waschen, trocknen, zupfen",
+      "1-2 1 in Scheiben",
+      "3 1 fein würfeln",
+      "3-9 2 zu Dressing verrühren",
+      "0-9 3! kurz vor dem Servieren mischen"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/gruener-salat.jpg",
+   "thumb": "bilder/rezepte/gruener-salat.thumb.jpg",
+   "kcal": 120,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     67,
+     5.7,
+     0.6,
+     2.6,
+     2.2,
+     1.1,
+     0.9,
+     0.7
+    ],
+    "p": [
+     118,
+     10.0,
+     1.1,
+     4.5,
+     3.9,
+     1.9,
+     1.7,
+     1.2
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
+  },
+  {
    "id": "gulasch-oma-magda",
    "titel": "Gulasch nach Oma Magda",
    "untertitel": "Zartes Rindergulasch, ohne Anbraten geschmort",
@@ -2747,6 +3808,7 @@
     "Einfrieren",
     "Klassiker"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "chefkoch.de (voege)",
     "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html",
@@ -2968,6 +4030,10 @@
    "tags": [
     "Vegetarisch",
     "Familienrezept"
+   ],
+   "regionen": [
+    "deutsch",
+    "balkan"
    ],
    "quelle": {
     "name": "Jackys Kochbuch, S. 44"
@@ -3492,6 +4558,7 @@
     "Familie",
     "Einfrieren"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "emmikochteinfach.de",
     "url": "https://emmikochteinfach.de/huehnerfrikassee-schnell-und-einfach-gemacht/",
@@ -3664,6 +4731,134 @@
     ],
     "pl": "Portion",
     "amp": "oogo"
+   }
+  },
+  {
+   "id": "jasmin-reis",
+   "titel": "Jasmin-Reis",
+   "untertitel": "Duftig und leicht klebrig, wie er zu Thai-Gerichten gehört",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Reis",
+    "Grundrezept",
+    "Vegan",
+    "Thai",
+    "Asiatisch"
+   ],
+   "regionen": [
+    "asien"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 5,
+    "kochen": 15,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Jasminreis",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 330,
+     "einheit": "ml",
+     "name": "Wasser",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Reis zwei- bis dreimal in kaltem Wasser waschen und abtropfen lassen."
+    },
+    {
+     "text": "Mit Wasser und Salz aufkochen."
+    },
+    {
+     "text": "Deckel drauf und bei kleinster Hitze quellen lassen.",
+     "timer_min": 12
+    },
+    {
+     "text": "Vom Herd nehmen, zugedeckt ruhen lassen und dann auflockern.",
+     "timer_min": 10
+    }
+   ],
+   "tipps": [
+    "Jasminreis braucht weniger Wasser als Basmati: etwa 1 Teil Reis auf 1,3 Teile Wasser.",
+    "Mit einem Reiskocher gelingt er immer gleich.",
+    "Übrigen Reis am nächsten Tag für Fried Rice verwenden."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Lisas Curry",
+     "id": "lisas-curry"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Won Tans mit Geflügel",
+     "id": "won-tans-mit-gefluegel"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Zander-Frühlingsrolle",
+     "id": "zander-fruehlingsrolle"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2
+     ],
+     "zellen": [
+      "0 1 waschen",
+      "0-2 2 aufkochen",
+      "0-2 3 quellen ⏱12",
+      "0-2 4! ruhen, auflockern ⏱10"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/jasmin-reis.jpg",
+   "thumb": "bilder/rezepte/jasmin-reis.thumb.jpg",
+   "kcal": 220,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     151,
+     0.3,
+     0.1,
+     33.6,
+     0.0,
+     0.6,
+     3.0,
+     0.1
+    ],
+    "p": [
+     219,
+     0.4,
+     0.1,
+     48.8,
+     0.1,
+     0.9,
+     4.4,
+     0.1
+    ],
+    "pl": "Portion",
+    "amp": "gggg"
    }
   },
   {
@@ -4012,6 +5207,7 @@
     "Schnell",
     "Gemüse"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "YAZIO"
    },
@@ -4181,6 +5377,9 @@
     "Ofen",
     "Festlich",
     "Klassiker"
+   ],
+   "regionen": [
+    "deutsch"
    ],
    "quelle": {
     "name": "chefkoch.de (etikette)",
@@ -4371,6 +5570,309 @@
    }
   },
   {
+   "id": "kartoffelknoedel",
+   "titel": "Kartoffelknödel",
+   "untertitel": "Aus gekochten Kartoffeln, mit Butterbröseln obendrauf",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Knödel",
+    "Kartoffeln",
+    "Vegetarisch",
+    "Festlich"
+   ],
+   "regionen": [
+    "deutsch"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 30,
+    "kochen": 45,
+    "gesamt": 90
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "hinweis": "mehligkochend",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Kartoffelstärke",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ei",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Muskatnuss",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Semmelbrösel",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Kartoffeln mit Schale weich kochen, pellen und gut ausdampfen lassen.",
+     "timer_min": 25
+    },
+    {
+     "text": "Noch warm durch die Kartoffelpresse drücken und abkühlen lassen."
+    },
+    {
+     "text": "Stärke, Ei, Salz und Muskat dazugeben und rasch zu einem glatten Teig verkneten. Mit nassen Händen 8 Knödel formen."
+    },
+    {
+     "text": "In siedendem Salzwasser ziehen lassen, bis sie oben schwimmen.",
+     "timer_min": 20
+    },
+    {
+     "text": "Butter in einer Pfanne schmelzen, die Semmelbrösel darin goldbraun rösten und über die Knödel geben."
+    }
+   ],
+   "tipps": [
+    "Am besten Kartoffeln vom Vortag nehmen. Je trockener die Kartoffeln, desto weniger Stärke braucht der Teig.",
+    "Mit einem in Butter gerösteten Brotwürfel in der Mitte werden es Knödel nach Thüringer Art.",
+    "Wasser nur sieden lassen, sonst zerfallen die Knödel."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassische Rinderrouladen",
+     "id": "rinderrouladen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Gulasch nach Oma Magda",
+     "id": "gulasch-oma-magda"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Roastbeef bei 80 Grad",
+     "id": "roastbeef-80-grad"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0 1 kochen, pellen ⏱25",
+      "0 2 durchpressen, abkühlen",
+      "0-4 3 verkneten, 8 Knödel formen",
+      "0-4 4 in Salzwasser ziehen ⏱20",
+      "5-6 1+3 Brösel in Butter rösten",
+      "0-6 5! Brösel darüber, servieren"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/kartoffelknoedel.jpg",
+   "thumb": "bilder/rezepte/kartoffelknoedel.thumb.jpg",
+   "kcal": 370,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     123,
+     2.7,
+     1.4,
+     20.9,
+     0.8,
+     1.8,
+     2.5,
+     0.5
+    ],
+    "p": [
+     374,
+     8.1,
+     4.2,
+     63.5,
+     2.4,
+     5.5,
+     7.6,
+     1.6
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
+  },
+  {
+   "id": "kartoffelpueree",
+   "titel": "Kartoffelpüree",
+   "untertitel": "Cremig mit warmer Milch, Butter und einem Hauch Muskat",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Kartoffeln",
+    "Grundrezept",
+    "Vegetarisch",
+    "Kinder"
+   ],
+   "regionen": [
+    "deutsch"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 20,
+    "gesamt": 35
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "hinweis": "mehligkochend",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Muskatnuss",
+     "hinweis": "frisch gerieben",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Kartoffeln schälen, vierteln und in Salzwasser weich kochen.",
+     "timer_min": 20
+    },
+    {
+     "text": "Milch und Butter in einem kleinen Topf erwärmen, nicht kochen."
+    },
+    {
+     "text": "Kartoffeln abgießen, kurz ausdampfen lassen und durch die Presse drücken oder stampfen. Die warme Milch nach und nach unterrühren, bis das Püree cremig ist."
+    },
+    {
+     "text": "Mit Salz und Muskat abschmecken."
+    }
+   ],
+   "tipps": [
+    "Nie mit dem Pürierstab arbeiten, sonst wird das Püree zäh und klebrig.",
+    "Die Milch muss warm sein. Kalte Milch macht das Püree grau und lauwarm.",
+    "Für mehr Geschmack eine Knoblauchzehe in der Milch mit erwärmen und dann herausnehmen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Gulasch nach Oma Magda",
+     "id": "gulasch-oma-magda"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Sarma",
+     "id": "sarma"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Ofen-Hähnchen",
+     "id": "ofen-haehnchen"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "zellen": [
+      "0-1 1 schälen, weich kochen ⏱20",
+      "2-3 1 erwärmen",
+      "0-3 2 abgießen, stampfen, Milch unterrühren",
+      "0-4 3! mit Muskat abschmecken"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/kartoffelpueree.jpg",
+   "thumb": "bilder/rezepte/kartoffelpueree.thumb.jpg",
+   "kcal": 330,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     104,
+     4.5,
+     2.7,
+     12.6,
+     1.4,
+     1.6,
+     2.1,
+     0.5
+    ],
+    "p": [
+     331,
+     14.4,
+     8.6,
+     40.1,
+     4.6,
+     5.0,
+     6.8,
+     1.6
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
+  },
+  {
    "id": "klassisches-kaesefondue",
    "titel": "Klassisches Käsefondue",
    "untertitel": "Mehrere Käsesorten in Weißwein geschmolzen, mit Kirschwasser abgeschmeckt",
@@ -4383,6 +5885,7 @@
     "Geselligkeit",
     "Winter"
    ],
+   "region": "schwaben",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 251"
    },
@@ -4687,6 +6190,7 @@
     "Vegetarisch",
     "Herbst"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "Jackys Kochbuch, S. 16"
    },
@@ -4835,6 +6339,7 @@
     "Fleisch",
     "Klassiker"
    ],
+   "region": "schwaben",
    "quelle": {
     "name": "Jackys Kochbuch, S. 27"
    },
@@ -5050,6 +6555,7 @@
     "Vegetarisch",
     "Vegan"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 20"
    },
@@ -5243,6 +6749,7 @@
     "Vegetarisch",
     "Asiatisch"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 23"
    },
@@ -5383,6 +6890,7 @@
     "Ofen",
     "Familienrezept"
    ],
+   "region": "italien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 35"
    },
@@ -6177,6 +7685,9 @@
     "Italienisch",
     "Teig"
    ],
+   "regionen": [
+    "italien"
+   ],
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 512–513 (Handwerk 道場 · Nudeln)"
    },
@@ -6304,6 +7815,7 @@
     "Fleisch",
     "Ofen"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "Jackys Kochbuch, S. 22"
    },
@@ -6427,6 +7939,189 @@
    }
   },
   {
+   "id": "ofengemuese",
+   "titel": "Ofengemüse",
+   "untertitel": "Bunt vom Blech mit Olivenöl, Knoblauch und Rosmarin",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Gemüse",
+    "Ofen",
+    "Vegan",
+    "Mediterran"
+   ],
+   "regionen": [
+    "italien",
+    "deutsch"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 15,
+    "kochen": 35,
+    "gesamt": 50
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zucchini",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Paprika",
+     "hinweis": "rot und gelb",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "rote Zwiebeln",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Karotten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Kirschtomaten",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "name": "Olivenöl",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Knoblauchzehen",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Rosmarinzweige",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Gemüse außer den Tomaten in mundgerechte Stücke schneiden, die Karotten etwas kleiner."
+    },
+    {
+     "text": "Mit Öl, angedrücktem Knoblauch, Rosmarinnadeln, Salz und Pfeffer mischen und auf einem Blech verteilen."
+    },
+    {
+     "text": "Im Ofen rösten, nach der Hälfte einmal wenden.",
+     "timer_min": 25
+    },
+    {
+     "text": "Tomaten dazugeben und weiterrösten, bis das Gemüse Röstspuren hat.",
+     "timer_min": 10
+    }
+   ],
+   "tipps": [
+    "Das Gemüse nicht stapeln. Liegt es zu eng, wird es weich statt geröstet. Lieber zwei Bleche nehmen.",
+    "Je nach Saison mit Kürbis, Süßkartoffel, Fenchel oder Aubergine.",
+    "Mit Feta obendrauf in den letzten 10 Minuten wird es ein vegetarisches Hauptgericht."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Ofen-Hähnchen",
+     "id": "ofen-haehnchen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Schweinefilet aus Pfanne und Ofen",
+     "id": "schweinefilet-pfanne-ofen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Roastbeef bei 80 Grad",
+     "id": "roastbeef-80-grad"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "kopf": [
+      "Ofen auf 220 °C Ober-/Unterhitze"
+     ],
+     "zeilen": [
+      3,
+      0,
+      1,
+      2,
+      6,
+      7,
+      5,
+      8,
+      9,
+      4
+     ],
+     "zellen": [
+      "0-3 1 in Stücke schneiden",
+      "4-5 1 andrücken, zupfen",
+      "0-8 2 mischen, aufs Blech",
+      "0-8 3 rösten, einmal wenden ⏱25",
+      "9 1+2 halbieren",
+      "0-9 4! Tomaten dazu, fertig rösten ⏱10"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/ofengemuese.jpg",
+   "thumb": "bilder/rezepte/ofengemuese.thumb.jpg",
+   "kcal": 200,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     66,
+     4.5,
+     0.5,
+     5.1,
+     3.6,
+     1.5,
+     1.1,
+     0.5
+    ],
+    "p": [
+     202,
+     13.7,
+     1.6,
+     15.6,
+     10.9,
+     4.7,
+     3.5,
+     1.6
+    ],
+    "pl": "Portion",
+    "amp": "oggo"
+   }
+  },
+  {
    "id": "omas-spaetzle",
    "titel": "Omas Spätzle",
    "untertitel": "Das Beste aus zwei Omas-Rezepten: zäher, blasiger Teig, kurz gequollen, im siedenden Salzwasser gegart",
@@ -6437,6 +8132,10 @@
     "Vegetarisch",
     "Grundrezept",
     "Nudeln"
+   ],
+   "regionen": [
+    "schwaben",
+    "deutsch"
    ],
    "quelle": {
     "name": "Kombination aus emmikochteinfach.de (5,0 / 226) und chefkoch.de Schwäbischer Spätzleteig (4,5 / 271)",
@@ -6751,6 +8450,7 @@
     "Schnell",
     "Kinder"
    ],
+   "region": "italien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 25"
    },
@@ -6873,6 +8573,7 @@
     "Garnelen",
     "Wok"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 36, ergänzt nach deli:zioes (Bernd Zehner)",
     "url": "https://www.youtube.com/watch?v=63_1VWyXRbA"
@@ -7179,6 +8880,7 @@
     "Italienisch",
     "Spinat"
    ],
+   "region": "italien",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 523"
    },
@@ -7821,6 +9523,7 @@
     "Vietnamesisch",
     "Fleisch"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 18"
    },
@@ -8318,6 +10021,150 @@
    "thumb": "bilder/rezepte/pizzateig.thumb.jpg"
   },
   {
+   "id": "polenta",
+   "titel": "Cremige Polenta",
+   "untertitel": "Maisgrieß in Brühe gegart, mit Parmesan und Butter",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Mais",
+    "Italienisch",
+    "Vegetarisch",
+    "Glutenfrei"
+   ],
+   "regionen": [
+    "italien"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 5,
+    "kochen": 30,
+    "gesamt": 35
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "name": "Polenta",
+     "hinweis": "Maisgrieß, mittelfein",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 1000,
+     "einheit": "ml",
+     "name": "Gemüsebrühe",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Parmesan",
+     "hinweis": "gerieben",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": null,
+     "einheit": null,
+     "name": "Pfeffer",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Brühe aufkochen."
+    },
+    {
+     "text": "Polenta unter ständigem Rühren mit dem Schneebesen einrieseln lassen, damit keine Klümpchen entstehen."
+    },
+    {
+     "text": "Bei kleiner Hitze unter häufigem Rühren köcheln, bis sie dick und cremig ist. Wird sie zu fest, etwas heißes Wasser einrühren.",
+     "timer_min": 30
+    },
+    {
+     "text": "Parmesan und Butter unterrühren, mit Salz und Pfeffer abschmecken."
+    }
+   ],
+   "tipps": [
+    "Instant-Polenta ist schon nach 5 Minuten fertig, wird aber weniger aromatisch.",
+    "Reste in eine Form streichen, fest werden lassen, in Scheiben schneiden und in der Pfanne knusprig braten.",
+    "Dazu passen Ragù, Pilze oder geschmortes Fleisch."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Gulasch nach Oma Magda",
+     "id": "gulasch-oma-magda"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassische Rinderrouladen",
+     "id": "rinderrouladen"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zellen": [
+      "0 1 aufkochen",
+      "0-1 2 einrieseln, rühren",
+      "0-1 3 köcheln, oft rühren ⏱30",
+      "0-5 4! unterrühren, abschmecken"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/polenta.jpg",
+   "thumb": "bilder/rezepte/polenta.thumb.jpg",
+   "kcal": 340,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     103,
+     3.3,
+     1.9,
+     14.8,
+     0.4,
+     0.8,
+     3.1,
+     0.7
+    ],
+    "p": [
+     342,
+     11.1,
+     6.4,
+     49.2,
+     1.2,
+     2.5,
+     10.3,
+     2.3
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
+  },
+  {
    "id": "pommes-gewuerzsalz",
    "titel": "Pommes-Gewürzsalz",
    "untertitel": "Würzsalz wie von der Frittenbude",
@@ -8490,6 +10337,9 @@
     "Vegan",
     "Snack",
     "Kinder"
+   ],
+   "regionen": [
+    "deutsch"
    ],
    "quelle": {
     "name": "chefkoch.de (TVV)",
@@ -8839,6 +10689,7 @@
     "Fleisch",
     "Nudeln"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 21"
    },
@@ -9106,6 +10957,7 @@
     "Schmoren",
     "Klassiker"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "emmikochteinfach.de",
     "url": "https://emmikochteinfach.de/"
@@ -9404,6 +11256,7 @@
     "Low Carb",
     "Gelingsicher"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "chefkoch.de (Casado79)",
     "url": "https://www.chefkoch.de/rezepte/1590431266397184/Roastbeef-bei-80-C.html",
@@ -9599,6 +11452,190 @@
     ],
     "pl": "Portion",
     "amp": "oogo"
+   }
+  },
+  {
+   "id": "rotkohl",
+   "titel": "Rotkohl",
+   "untertitel": "Mit Äpfeln, Rotwein und Nelken langsam geschmort",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Kohl",
+    "Festlich",
+    "Vegetarisch",
+    "Vorbereiten",
+    "Einfrieren"
+   ],
+   "regionen": [
+    "deutsch"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 6,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 60,
+    "gesamt": 80
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Rotkohl",
+     "hinweis": "1 kleiner Kopf",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Äpfel",
+     "hinweis": "säuerlich, z. B. Boskop",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Butterschmalz",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "name": "Rotwein",
+     "hinweis": "oder Apfelsaft",
+     "abteilung": "Getränke"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "name": "Rotweinessig",
+     "abteilung": "Konserven & Vorrat"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk.",
+     "name": "Lorbeerblätter",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Nelken",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "name": "Preiselbeeren",
+     "hinweis": "aus dem Glas",
+     "abteilung": "Konserven & Vorrat"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Rotkohl vierteln, den Strunk herausschneiden und den Kohl fein hobeln. Zwiebel und Äpfel würfeln."
+    },
+    {
+     "text": "Butterschmalz im Topf erhitzen, den Zucker darin leicht karamellisieren und Zwiebel und Äpfel kurz andünsten."
+    },
+    {
+     "text": "Rotkohl, Rotwein, Essig, Lorbeer, Nelken und Salz dazugeben, gut mischen und zugedeckt bei kleiner Hitze schmoren. Gelegentlich umrühren und bei Bedarf einen Schluck Wasser nachgießen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Lorbeer und Nelken herausnehmen, Preiselbeeren unterrühren und mit Salz, Zucker und Essig abschmecken."
+    }
+   ],
+   "tipps": [
+    "Am nächsten Tag aufgewärmt schmeckt Rotkohl noch besser. Er lässt sich auch gut einfrieren.",
+    "Ein Stück Zimtstange oder etwas abgeriebene Orangenschale macht ihn weihnachtlich.",
+    "Der Essig hält die Farbe schön rot."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassische Rinderrouladen",
+     "id": "rinderrouladen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Roastbeef bei 80 Grad",
+     "id": "roastbeef-80-grad"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      3,
+      4,
+      2,
+      1,
+      0,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zellen": [
+      "0-1 1 karamellisieren",
+      "2-3 1 würfeln",
+      "0-3 2 andünsten",
+      "4 1 fein hobeln",
+      "0-9 3 zugedeckt schmoren ⏱60 * Gelegentlich umrühren und bei Bedarf einen Schluck Wasser nachgießen.",
+      "0-10 4! Gewürze raus, abschmecken"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/rotkohl.jpg",
+   "thumb": "bilder/rezepte/rotkohl.thumb.jpg",
+   "kcal": 160,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     59,
+     1.7,
+     1.0,
+     8.0,
+     7.0,
+     2.0,
+     1.0,
+     0.4
+    ],
+    "p": [
+     162,
+     4.8,
+     2.7,
+     22.1,
+     19.3,
+     5.5,
+     2.9,
+     1.0
+    ],
+    "pl": "Portion",
+    "amp": "ggoo"
    }
   },
   {
@@ -9804,6 +11841,141 @@
    }
   },
   {
+   "id": "salzkartoffeln",
+   "titel": "Salzkartoffeln",
+   "untertitel": "Die einfachste Beilage: geschält, gesalzen, mit Butter und Petersilie",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Kartoffeln",
+    "Grundrezept",
+    "Vegetarisch",
+    "Klassiker"
+   ],
+   "regionen": [
+    "deutsch"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 10,
+    "kochen": 20,
+    "gesamt": 30
+   },
+   "schwierigkeit": "einfach",
+   "zutaten": [
+    {
+     "menge": 1000,
+     "einheit": "g",
+     "name": "Kartoffeln",
+     "hinweis": "festkochend",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "hinweis": "fürs Kochwasser",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Petersilie",
+     "abteilung": "Obst & Gemüse"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Kartoffeln schälen und in gleich große Stücke schneiden, damit sie gleichzeitig gar werden."
+    },
+    {
+     "text": "In einem Topf knapp mit Wasser bedecken, salzen, aufkochen und zugedeckt köcheln, bis ein Messer leicht hineingleitet.",
+     "timer_min": 20
+    },
+    {
+     "text": "Abgießen und offen ein bis zwei Minuten ausdampfen lassen, dann werden sie mehlig statt wässrig."
+    },
+    {
+     "text": "Petersilie hacken, mit der Butter zu den Kartoffeln geben und den Topf vorsichtig schwenken."
+    }
+   ],
+   "tipps": [
+    "Kartoffeln kalt aufsetzen, nicht ins kochende Wasser geben. So garen sie gleichmäßig durch.",
+    "Reste am nächsten Tag zu Bratkartoffeln verarbeiten."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassische Rinderrouladen",
+     "id": "rinderrouladen"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Hühnerfrikassee",
+     "id": "huehnerfrikassee"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Gulasch nach Oma Magda",
+     "id": "gulasch-oma-magda"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "zellen": [
+      "0 1 schälen, schneiden",
+      "0-1 2 in Salzwasser köcheln ⏱20",
+      "0-1 3 abgießen, ausdampfen",
+      "3 1+3 hacken",
+      "0-3 4! in Butter schwenken"
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/salzkartoffeln.jpg",
+   "thumb": "bilder/rezepte/salzkartoffeln.thumb.jpg",
+   "kcal": 220,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     84,
+     1.3,
+     0.7,
+     14.6,
+     0.8,
+     2.0,
+     2.0,
+     0.6
+    ],
+    "p": [
+     217,
+     3.4,
+     1.9,
+     37.7,
+     2.1,
+     5.1,
+     5.1,
+     1.5
+    ],
+    "pl": "Portion",
+    "amp": "gggo"
+   }
+  },
+  {
    "id": "sarma",
    "titel": "Sarma (Krautwickel) von Mama",
    "kategorie": "Hauptgerichte",
@@ -9812,6 +11984,7 @@
     "Balkan",
     "Familienrezept"
    ],
+   "region": "balkan",
    "quelle": {
     "name": "Jackys Kochbuch, S. 26"
    },
@@ -10637,6 +12810,7 @@
     "Selbstgemacht",
     "Spinat"
    ],
+   "region": "schwaben",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 527"
    },
@@ -10922,6 +13096,7 @@
     "Schnell",
     "Gäste"
    ],
+   "region": "deutsch",
    "quelle": {
     "name": "eigenes Rezept"
    },
@@ -11080,6 +13255,171 @@
      0.1,
      55.3,
      3.4
+    ],
+    "pl": "Portion",
+    "amp": "oogo"
+   }
+  },
+  {
+   "id": "semmelknoedel",
+   "titel": "Semmelknödel",
+   "untertitel": "Aus altbackenen Brötchen, Milch, Ei und Petersilie",
+   "kategorie": "Beilagen",
+   "tags": [
+    "Knödel",
+    "Resteverwertung",
+    "Vegetarisch",
+    "Bayerisch"
+   ],
+   "regionen": [
+    "deutsch",
+    "schwaben"
+   ],
+   "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 20,
+    "gesamt": 55
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "name": "Knödelbrot",
+     "hinweis": "oder 6 altbackene Brötchen, gewürfelt",
+     "abteilung": "Brot & Backwaren"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk.",
+     "name": "Eier",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Zwiebel",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "name": "Butter",
+     "abteilung": "Kühlregal"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Bund",
+     "name": "Petersilie",
+     "abteilung": "Obst & Gemüse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "name": "Muskatnuss",
+     "abteilung": "Gewürze"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Zwiebel fein würfeln und in der Butter glasig dünsten. Petersilie hacken."
+    },
+    {
+     "text": "Milch erwärmen, über das Brot gießen, Zwiebel und Petersilie dazugeben und abgedeckt ziehen lassen.",
+     "timer_min": 15
+    },
+    {
+     "text": "Eier, Salz und Muskat dazugeben und alles mit den Händen gut verkneten. Ist der Teig zu weich, einen Löffel Semmelbrösel unterkneten."
+    },
+    {
+     "text": "Mit nassen Händen 8 Knödel formen und fest zusammendrücken."
+    },
+    {
+     "text": "In einem großen Topf Salzwasser aufkochen, Hitze reduzieren und die Knödel im nur siedenden Wasser ziehen lassen.",
+     "timer_min": 20
+    }
+   ],
+   "tipps": [
+    "Das Wasser darf nicht sprudeln, sonst zerfallen die Knödel.",
+    "Erst einen Probeknödel garen. Hält er nicht, noch etwas Semmelbrösel in den Teig.",
+    "Übrige Knödel in Scheiben schneiden und am nächsten Tag in Butter braten."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Hauptgericht",
+     "name": "Gulasch nach Oma Magda",
+     "id": "gulasch-oma-magda"
+    },
+    {
+     "typ": "Hauptgericht",
+     "name": "Klassische Rinderrouladen",
+     "id": "rinderrouladen"
+    }
+   ],
+   "hinzugefuegt": "2026-12-12",
+   "tabelle": [
+    {
+     "zeilen": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      6,
+      7,
+      2
+     ],
+     "zellen": [
+      "0-1 1 glasig dünsten",
+      "2 1 hacken",
+      "4 1 erwärmen",
+      "0-4 2 mischen, ziehen lassen ⏱15",
+      "5-7 2 dazu",
+      "0-7 3 verkneten, 8 Knödel formen",
+      "0-7 4! in Salzwasser ziehen lassen ⏱20 * Das Wasser darf nur sieden, nicht sprudeln, sonst zerfallen die Knödel."
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/semmelknoedel.jpg",
+   "thumb": "bilder/rezepte/semmelknoedel.thumb.jpg",
+   "kcal": 340,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     158,
+     5.3,
+     2.3,
+     20.1,
+     3.2,
+     1.3,
+     6.5,
+     1.2
+    ],
+    "p": [
+     339,
+     11.4,
+     4.9,
+     43.1,
+     6.9,
+     2.8,
+     13.9,
+     2.6
     ],
     "pl": "Portion",
     "amp": "oogo"
@@ -11382,6 +13722,10 @@
     "Selbstgemacht",
     "Vegetarisch"
    ],
+   "regionen": [
+    "schwaben",
+    "deutsch"
+   ],
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 534"
    },
@@ -11647,6 +13991,7 @@
     "Hähnchen",
     "Schnell"
    ],
+   "region": "asien",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 119"
    },
@@ -11840,6 +14185,7 @@
     "Fisch",
     "scharf"
    ],
+   "region": "asien",
    "quelle": {
     "name": "Jackys Kochbuch, S. 19"
    },
@@ -13014,6 +15360,7 @@
     "Fingerfood",
     "Vorspeise"
    ],
+   "region": "asien",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 528–529"
    },
@@ -13226,6 +15573,7 @@
     "Frühlingsrolle",
     "Frittiert"
    ],
+   "region": "asien",
    "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 529"
    },

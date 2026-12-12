@@ -9,6 +9,7 @@ import re
 
 N0 = (0, 0, 0, 0, 0, 0, 0, 0)
 TAB = [
+    (r'zuckerschoten|zuckererbsen', (42, .2, 0, 6, 4, 2.6, 3, 0), 8, 15, 1),
     # Salz zuerst (auch in „Salz und Pfeffer“)
     (r'kräutersalz|selleriesalz|salz', (0, 0, 0, 0, 0, 0, 0, 100), 1, 18, 1),
     (r'glutamat|msg', (0, 0, 0, 0, 0, 0, 0, 31), 1, 10, 1),
@@ -48,6 +49,18 @@ TAB = [
     (r'mayonnaise', (680, 75, 6, 1.5, 1, 0, 1.1, 1.5), 1, 15, 1),
     # Essig vor Reis (Reisessig)
     (r'essig', (20, 0, 0, .6, .6, 0, 0, 0), 1, 15, 1),
+    # Grund-Beilagen (2026-12-12)
+    (r'basmatireis|jasminreis|langkornreis', (350, .6, .2, 78, .1, 1.4, 7, 0), 1, 12, 1),
+    (r'couscous', (360, 1.5, .3, 72, 1, 5, 12, 0), 1, 12, 1),
+    (r'polenta|maisgrieß', (360, 1.5, .2, 77, 1, 4, 8, 0), 1, 12, 1),
+    (r'knödelbrot', (260, 2, .5, 50, 3, 3, 8, 1.2), 1, 8, 1),
+    (r'ajvar', (90, 6, .8, 7, 6, 2, 1.5, 1.2), 1, 15, 1),
+    (r'pak choi', (13, .2, 0, 1.2, 1, 1, 1.5, .1), 150, 15, 1),
+    (r'kopfsalat|eichblatt|blattsalat', (13, .2, 0, 1.1, 1, 1.4, 1.3, 0), 250, 15, 1),
+    (r'radieschen', (16, .1, 0, 2, 2, 1.6, 1, 0), 15, 15, 1),
+    (r'rotkohl', (25, .2, 0, 3.5, 3.3, 2.5, 1.5, 0), 1000, 15, 1),
+    (r'^äpfel|^apfel$', (55, .2, 0, 13, 10, 2, .3, 0), 150, 15, 1),
+    (r'preiselbeeren', (190, .3, 0, 45, 42, 2, .3, 0), 1, 20, 1),
     # Getreide, Mehl, Zucker, Backzutaten
     (r'reismehl', (360, 1, .3, 80, .1, 2, 6, 0), 1, 9, 1),
     (r'vollkorn|roggen', (325, 1.8, .3, 63, 1, 10, 9.5, 0), 1, 9, 1),
@@ -155,7 +168,7 @@ TAB = [
     (r'^gemüse', (25, .3, .1, 3.5, 2.5, 2.5, 2, 0), 1, 15, 1),
     (r'tomaten', (22, .2, 0, 3.5, 3, 1, 1.1, .1), 80, 15, 1),
 ]
-BUND = {'frühlingszwiebel': 100, 'petersilie': 30, 'koriander': 30, 'minze': 20, 'schnittlauch': 30, 'suppen': 400, 'kräuter': 30, 'basilikum': 30}
+BUND = {'radieschen': 150, 'frühlingszwiebel': 100, 'petersilie': 30, 'koriander': 30, 'minze': 20, 'schnittlauch': 30, 'suppen': 400, 'kräuter': 30, 'basilikum': 30}
 TASSE = {'mehl': 125, 'zucker': 200, 'butter': 225, 'kakao': 100, 'reis': 185, 'schoko': 150, 'milch': 245}
 PCK = {'hefe': 7, 'backpulver': 15, 'pudding': 37, 'vanillezucker': 8}
 IGNORIERT = re.compile(r'gewürze nach wahl|geräuchertes|milch und zucker|chili, limette')

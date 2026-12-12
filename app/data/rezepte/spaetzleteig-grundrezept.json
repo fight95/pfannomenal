@@ -11,6 +11,10 @@
     "Selbstgemacht",
     "Vegetarisch"
   ],
+  "regionen": [
+    "schwaben",
+    "deutsch"
+  ],
   "quelle": {
     "name": "TEUBNER Küchenpraxis, S. 534"
   },

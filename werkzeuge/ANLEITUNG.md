@@ -46,6 +46,11 @@ Jedes Rezept bekommt zusätzlich eine Tabellen-Ansicht (Zutaten links, Arbeitssc
 `build.py` berechnet Kalorien und Nährwerte (je 100 g und je Portion) samt Ampel automatisch aus den Zutaten über `werkzeuge/naehrwerte.py`. Meldet der Build „Kalorien <id>: ohne Werte für …“, die Zutat in `TAB` von naehrwerte.py ergänzen (Werte je 100 g: kcal, Fett, ges. FS, KH, Zucker, Ballaststoffe, Eiweiß, Salz).
 Stehen Hauptzutaten ohne Menge im Rezept (z. B. „Reis“, „Garnelen“), im Rezept `"nw_schaetz": {"<Index>": <Gramm>}` mit üblichen Mengen eintragen. Quellwasser, das nicht in der Zutatenliste steht (Reis, Nudeln, Linsen), als `"Wasser": <Gramm>` dazu. Bei starkem Wasserverlust (z. B. Pommes) `"nw_ausbeute": 0.55`.
 
+## 2d. Region (Startseite „Nach Region“)
+- Hauptgerichte und Suppen bekommen `"region"`: `deutsch` (Deutsche Küche), `asien`, `schwaben` (Schwaben & Alpen), `italien` oder `balkan`. Ohne Region erscheint das Gericht nur unter „Nach Art“.
+- Beilagen und Salate bekommen `"regionen": ["deutsch", …]`. Passende Beilagen stehen in der Auswahl „Beilage dazu“ weiter vorne; `passt_dazu` zählt noch stärker.
+- Neue Region: in `REGION` in app/js/app.js eintragen und ein Cover `app/bilder/buecher/r-<key>.jpg` (720 × 480, Azulejo-Buch, über Codex) anlegen. Ab 3 Gerichten wird sie ein großes Buch, darunter ein kleiner Knopf.
+
 ## 3. Bild (Stil P5 „Wabi-Sabi“, immer gleich)
 fal-Konnektor, Modell `meta/muse-image/text-to-image` (0,01 $ pro Bild), `aspect_ratio` "4:3", `output_format` "jpeg". Reicht das Ergebnis nicht, einmal mit `microsoft/mai-image-2.7/text-to-image` (`image_size` "landscape_4_3") erzeugen. Nano Banana Pro oder GPT Sunburst nur, wenn der User zugestimmt hat. Prompt-Vorlage:
 > `<Gericht mit kurzer Beschreibung>` in/auf einer rauen handgemachten graublauen Wabi-Sabi-Keramikschale (bzw. -teller), leicht schräg von der Seite fotografiert, vor einer cremefarbenen Lehmputzwand, warmes seitliches Licht, ruhige Stimmung, minimalistisch japanisch, realistisches Food-Foto, keine Schrift

@@ -6,6 +6,10 @@
     "Vegetarisch",
     "Familienrezept"
   ],
+  "regionen": [
+    "deutsch",
+    "balkan"
+  ],
   "quelle": {
     "name": "Jackys Kochbuch, S. 44"
   },

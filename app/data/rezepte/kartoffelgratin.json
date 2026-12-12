@@ -10,6 +10,9 @@
     "Festlich",
     "Klassiker"
   ],
+  "regionen": [
+    "deutsch"
+  ],
   "quelle": {
     "name": "chefkoch.de (etikette)",
     "url": "https://www.chefkoch.de/rezepte/644981165672475/Das-beste-Kartoffelgratin.html",

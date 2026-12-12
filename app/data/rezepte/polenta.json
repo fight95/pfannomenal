@@ -1,0 +1,116 @@
+{
+  "id": "polenta",
+  "titel": "Cremige Polenta",
+  "untertitel": "Maisgrieß in Brühe gegart, mit Parmesan und Butter",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Mais",
+    "Italienisch",
+    "Vegetarisch",
+    "Glutenfrei"
+  ],
+  "regionen": [
+    "italien"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 5,
+    "kochen": 30,
+    "gesamt": 35
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 250,
+      "einheit": "g",
+      "name": "Polenta",
+      "hinweis": "Maisgrieß, mittelfein",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 1000,
+      "einheit": "ml",
+      "name": "Gemüsebrühe",
+      "abteilung": "Konserven & Vorrat"
+    },
+    {
+      "menge": 50,
+      "einheit": "g",
+      "name": "Parmesan",
+      "hinweis": "gerieben",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 30,
+      "einheit": "g",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Brühe aufkochen."
+    },
+    {
+      "text": "Polenta unter ständigem Rühren mit dem Schneebesen einrieseln lassen, damit keine Klümpchen entstehen."
+    },
+    {
+      "text": "Bei kleiner Hitze unter häufigem Rühren köcheln, bis sie dick und cremig ist. Wird sie zu fest, etwas heißes Wasser einrühren.",
+      "timer_min": 30
+    },
+    {
+      "text": "Parmesan und Butter unterrühren, mit Salz und Pfeffer abschmecken."
+    }
+  ],
+  "tipps": [
+    "Instant-Polenta ist schon nach 5 Minuten fertig, wird aber weniger aromatisch.",
+    "Reste in eine Form streichen, fest werden lassen, in Scheiben schneiden und in der Pfanne knusprig braten.",
+    "Dazu passen Ragù, Pilze oder geschmortes Fleisch."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Gulasch nach Oma Magda",
+      "id": "gulasch-oma-magda"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Klassische Rinderrouladen",
+      "id": "rinderrouladen"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zellen": [
+        "0 1 aufkochen",
+        "0-1 2 einrieseln, rühren",
+        "0-1 3 köcheln, oft rühren ⏱30",
+        "0-5 4! unterrühren, abschmecken"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "bratkartoffeln",
+  "titel": "Bratkartoffeln",
+  "untertitel": "Aus Pellkartoffeln vom Vortag, knusprig mit Speck und Zwiebeln",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Kartoffeln",
+    "Resteverwertung",
+    "Klassiker",
+    "Speck"
+  ],
+  "regionen": [
+    "deutsch"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 25,
+    "gesamt": 40
+  },
+  "schwierigkeit": "einfach",
+  "zutaten": [
+    {
+      "menge": 1000,
+      "einheit": "g",
+      "name": "Kartoffeln",
+      "hinweis": "festkochend, am Vortag mit Schale gekocht",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 100,
+      "einheit": "g",
+      "name": "Speckwürfel",
+      "abteilung": "Fleisch"
+    },
+    {
+      "menge": 3,
+      "einheit": "EL",
+      "name": "Butterschmalz",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": null,
+      "einheit": null,
+      "name": "Pfeffer",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Die gekochten Kartoffeln pellen und in gut fingerdicke Scheiben schneiden. Zwiebel in Streifen schneiden."
+    },
+    {
+      "text": "Butterschmalz in einer großen Pfanne erhitzen, die Kartoffeln in einer Lage hineingeben und ohne Wenden braun braten.",
+      "timer_min": 8
+    },
+    {
+      "text": "Wenden und weiterbraten, bis auch die zweite Seite knusprig ist.",
+      "timer_min": 8
+    },
+    {
+      "text": "Speck und Zwiebel dazugeben und mitbraten, bis die Zwiebeln weich und leicht gebräunt sind.",
+      "timer_min": 5
+    },
+    {
+      "text": "Mit Salz und Pfeffer würzen."
+    }
+  ],
+  "tipps": [
+    "Frisch gekochte Kartoffeln zerfallen. Am Vortag gekochte sind fester und werden viel knuspriger.",
+    "Nicht zu viele Kartoffeln auf einmal: Liegen sie übereinander, dämpfen sie statt zu braten. Lieber in zwei Pfannen arbeiten.",
+    "Vegetarisch einfach ohne Speck, dafür etwas Kümmel oder Majoran."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Schweinefilet aus Pfanne und Ofen",
+      "id": "schweinefilet-pfanne-ofen"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Roastbeef bei 80 Grad",
+      "id": "roastbeef-80-grad"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "kopf": [
+        "Am Vortag Pellkartoffeln kochen (ca. 25 Min.)"
+      ],
+      "zeilen": [
+        0,
+        3,
+        2,
+        1,
+        4,
+        5
+      ],
+      "zellen": [
+        "0 1 pellen, in Scheiben",
+        "0-1 2 braten, nicht wenden ⏱8",
+        "0-1 3 wenden, weiterbraten ⏱8",
+        "3 1 in Streifen",
+        "2-3 4 dazu, mitbraten ⏱5",
+        "0-5 5! salzen, pfeffern"
+      ]
+    }
+  ]
+}

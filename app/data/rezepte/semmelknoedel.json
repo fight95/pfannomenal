@@ -1,0 +1,137 @@
+{
+  "id": "semmelknoedel",
+  "titel": "Semmelknödel",
+  "untertitel": "Aus altbackenen Brötchen, Milch, Ei und Petersilie",
+  "kategorie": "Beilagen",
+  "tags": [
+    "Knödel",
+    "Resteverwertung",
+    "Vegetarisch",
+    "Bayerisch"
+  ],
+  "regionen": [
+    "deutsch",
+    "schwaben"
+  ],
+  "quelle": {
+    "name": "Grundrezept, eigene Zusammenstellung"
+  },
+  "portionen": 4,
+  "zeiten": {
+    "arbeit": 20,
+    "kochen": 20,
+    "gesamt": 55
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    {
+      "menge": 300,
+      "einheit": "g",
+      "name": "Knödelbrot",
+      "hinweis": "oder 6 altbackene Brötchen, gewürfelt",
+      "abteilung": "Brot & Backwaren"
+    },
+    {
+      "menge": 250,
+      "einheit": "ml",
+      "name": "Milch",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 3,
+      "einheit": "Stk.",
+      "name": "Eier",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 1,
+      "einheit": "Stk.",
+      "name": "Zwiebel",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "EL",
+      "name": "Butter",
+      "abteilung": "Kühlregal"
+    },
+    {
+      "menge": 0.5,
+      "einheit": "Bund",
+      "name": "Petersilie",
+      "abteilung": "Obst & Gemüse"
+    },
+    {
+      "menge": 1,
+      "einheit": "TL",
+      "name": "Salz",
+      "abteilung": "Gewürze"
+    },
+    {
+      "menge": 1,
+      "einheit": "Prise",
+      "name": "Muskatnuss",
+      "abteilung": "Gewürze"
+    }
+  ],
+  "schritte": [
+    {
+      "text": "Zwiebel fein würfeln und in der Butter glasig dünsten. Petersilie hacken."
+    },
+    {
+      "text": "Milch erwärmen, über das Brot gießen, Zwiebel und Petersilie dazugeben und abgedeckt ziehen lassen.",
+      "timer_min": 15
+    },
+    {
+      "text": "Eier, Salz und Muskat dazugeben und alles mit den Händen gut verkneten. Ist der Teig zu weich, einen Löffel Semmelbrösel unterkneten."
+    },
+    {
+      "text": "Mit nassen Händen 8 Knödel formen und fest zusammendrücken."
+    },
+    {
+      "text": "In einem großen Topf Salzwasser aufkochen, Hitze reduzieren und die Knödel im nur siedenden Wasser ziehen lassen.",
+      "timer_min": 20
+    }
+  ],
+  "tipps": [
+    "Das Wasser darf nicht sprudeln, sonst zerfallen die Knödel.",
+    "Erst einen Probeknödel garen. Hält er nicht, noch etwas Semmelbrösel in den Teig.",
+    "Übrige Knödel in Scheiben schneiden und am nächsten Tag in Butter braten."
+  ],
+  "passt_dazu": [
+    {
+      "typ": "Hauptgericht",
+      "name": "Gulasch nach Oma Magda",
+      "id": "gulasch-oma-magda"
+    },
+    {
+      "typ": "Hauptgericht",
+      "name": "Klassische Rinderrouladen",
+      "id": "rinderrouladen"
+    }
+  ],
+  "hinzugefuegt": "2026-12-12",
+  "tabelle": [
+    {
+      "zeilen": [
+        3,
+        4,
+        5,
+        0,
+        1,
+        6,
+        7,
+        2
+      ],
+      "zellen": [
+        "0-1 1 glasig dünsten",
+        "2 1 hacken",
+        "4 1 erwärmen",
+        "0-4 2 mischen, ziehen lassen ⏱15",
+        "5-7 2 dazu",
+        "0-7 3 verkneten, 8 Knödel formen",
+        "0-7 4! in Salzwasser ziehen lassen ⏱20 * Das Wasser darf nur sieden, nicht sprudeln, sonst zerfallen die Knödel."
+      ]
+    }
+  ]
+}
