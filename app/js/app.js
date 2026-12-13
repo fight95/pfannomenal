@@ -214,16 +214,22 @@ const nwWert = (v, i) => i === 0 ? `${Math.round(v)} kcal` : `${nf(v < 10 ? v.to
 const ampMini = r => { if (!r.nw) return ''; const g = r.nw.g, z = v => nf(v < 10 ? v.toFixed(1) : Math.round(v));
   const T = [['kcal', Math.round(g[0]), 'n'], ['Fett', z(g[1]), r.nw.amp[0]], ['KH', z(g[3]), 'n'], ['Zucker', z(g[4]), r.nw.amp[2]], ['Eiweiß', z(g[6]), 'n']];
   return `<span class="nwm" title="je 100 g">${T.map(([n, v, c]) => `<span class="${c}"><small>${n}</small><em>${v}</em></span>`).join('')}</span>`; };
+const nwHinw = r => nwModus(r) === 'p' ? 'Skala pro Portion: grün bis 10 %, gelb bis 30 %, rot über 30 % vom Tagesbedarf. Aus den Zutaten geschätzt.' : 'Je 100 g, ohne Bewertung. Die Farben siehst du unter „Portion“. Aus den Zutaten geschätzt.';
 const nwModus = r => r.nw.p && store.get('nwmodus', 'g') === 'p' ? 'p' : 'g';
 const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', '100 g'], ['p', r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">100 g</button></div>';
 const AMP_LO = [3, 1.5, 5, .3];
 // Skala grün–gelb–rot (je 100 g): Strich an der Stelle des Gerichts, rechts endet die Skala beim Doppelten von „hoch“
+const P_LO = [7, 2, 9, .6], P_HI = [21, 6, 27, 1.8];
+const ampStufeP = (v, k) => v <= P_LO[k] ? 'g' : v <= P_HI[k] ? 'o' : 'r';
+const ampPosP = (r, k) => { const x = r.nw.p[AMP_I[k]], lo = P_LO[k], hi = P_HI[k];
+  return x <= lo ? x / lo * 33.3 : x <= hi ? 33.3 + (x - lo) / (hi - lo) * 33.3 : Math.min(98, 66.6 + (x - hi) / hi * 33.3); };
 const ampPos = (r, k) => { const x = r.nw.g[AMP_I[k]], lo = r.kategorie === 'Getränke' ? [1.5, .75, 2.5, .3][k] : AMP_LO[k], hi = ampHoch(r)[k];
   return x <= lo ? x / lo * 33.3 : x <= hi ? 33.3 + (x - lo) / (hi - lo) * 33.3 : Math.min(98, 66.6 + (x - hi) / hi * 33.3); };
-const skala = (r, k) => `<div class="sk"><span></span><span></span><span></span><i style="left:${ampPos(r, k).toFixed(1)}%"></i></div>`;
+const skala = (r, k) => `<div class="sk"><span></span><span></span><span></span><i style="left:${ampPosP(r, k).toFixed(1)}%"></i></div>`;
 const nwKacheln = r => { const v = r.nw[nwModus(r)];
   const T = [['Energie', `${Math.round(v[0])} kcal <em>· ${Math.round(v[0] * 4.184)} kJ</em>`, -1, 1], ['Fett', nwWert(v[1], 1), 0], ['ges. Fett', nwWert(v[2], 2), 1], ['Kohlenhydrate', nwWert(v[3], 3), -1], ['davon Zucker', nwWert(v[4], 4), 2], ['Eiweiß', nwWert(v[6], 6), -1], ['Salz', nwWert(v[7], 7), 3]];
-  return `<div class="ra">${T.map(([n, x, k, w]) => `<div${w ? ' class="w2"' : ''}${k >= 0 ? ` title="${AMP_N[k]} je 100 g: ${STUFE[r.nw.amp[k]]}"` : ''}><small>${n}</small><b>${x}</b>${k >= 0 ? skala(r, k) : ''}</div>`).join('')}</div>`; };
+  const p = nwModus(r) === 'p';
+  return `<div class="ra">${T.map(([n, x, k, w]) => `<div${w ? ' class="w2"' : ''}${p && k >= 0 ? ` title="${AMP_N[k]} pro Portion: ${STUFE[ampStufeP(r.nw.p[AMP_I[k]], k)]}"` : ''}><small>${n}</small><b>${x}</b>${p && k >= 0 ? skala(r, k) : ''}</div>`).join('')}</div>`; };
 // einfache deutsche Silbentrennung mit weichen Trennstrichen (für schmale Tabellenkästen)
 const ANLAUT = ['schw', 'schl', 'schm', 'schn', 'schr', 'spr', 'str', 'sch', 'chr', 'pfl', 'pfr', 'bl', 'br', 'dr', 'fl', 'fr', 'gl', 'gr', 'kl', 'kn', 'kr', 'pl', 'pr', 'tr', 'zw', 'sp', 'st', 'ch', 'ck', 'ph', 'pf', 'qu', 'th'];
 const trennWort = w => {
@@ -295,7 +301,7 @@ function vRezept(id) {
       ${['Hauptgerichte', 'Suppen'].includes(r.kategorie) ? `<button class="btn" id="beilBtn">${ic('plus', 14)} Beilage dazu</button>` : ''}
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
-    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw">Skala grün–gelb–rot nach der Lebensmittelampel, je 100 g. Aus den Zutaten geschätzt.</p><div id="nwBeil"></div></div>` : ''}
+    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw" id="nwHinw">${nwHinw(r)}</p><div id="nwBeil"></div></div>` : ''}
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
     ${tab ? `<div class="ansicht noprint"><button data-v="tabelle">${ic('grid', 14)} Tabelle</button><button data-v="schritte">${ic('list', 14)} Schritte</button></div>` : ''}
@@ -314,7 +320,7 @@ function vRezept(id) {
   </div>`;
   const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } beilZeig?.(); };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
-  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); beilZeig?.(); });
+  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); $('#nwHinw').innerHTML = nwHinw(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); beilZeig?.(); });
   if (r.nw) nwBind();
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
@@ -327,15 +333,15 @@ function vRezept(id) {
     nwo?.classList.toggle('mit-beil', !!mit);
     if (nb) nb.innerHTML = mit ? (() => {
       const m = store.get('nwmodus', 'g') === 'p' ? 'p' : 'g', I = [0, 1, 2, 3, 4, 6, 7], H = ['kcal', 'Fett', 'ges. FS', 'KH', 'Zucker', 'Eiweiß', 'Salz'];
-      const A = { 1: 0, 2: 1, 4: 2, 7: 3 }, LO = m === 'g' ? [3, 1.5, 5, .3] : [7, 2, 9, .6], HI = m === 'g' ? [17.5, 5, 22.5, 1.5] : [21, 6, 27, 1.8];
-      const fb = (v, i) => i in A ? (v <= LO[A[i]] ? 'g' : v <= HI[A[i]] ? 'o' : 'r') : '';
+      const A = { 1: 0, 2: 1, 4: 2, 7: 3 };
+      const fb = (v, i) => m === 'p' && i in A ? ampStufeP(v, A[i]) : '';
       const w = (v, i) => i === 0 ? Math.round(v) : nf(v < 10 ? v.toFixed(1) : Math.round(v));
       const gew = x => x.nw.p[0] / x.nw.g[0] * 100, G = alle.reduce((a, x) => a + gew(x), 0);
       const sumP = I.map(i => alle.reduce((a, x) => a + x.nw.p[i], 0)), sum = m === 'p' ? sumP : sumP.map(v => v / G * 100);
       const zeile = (name, v, kl) => `<tr${kl ? ` class="${kl}"` : ''}><td>${name}</td>${I.map((i, j) => `<td class="${fb(v[j], i)}"><span>${w(v[j], i)}</span></td>`).join('')}</tr>`;
       return `<div class="nwb"><div class="nwb-t">Mit ${liste.length} Beilage${liste.length > 1 ? 'n' : ''} · ${m === 'p' ? 'pro Portion' : 'je 100 g'}</div><table><tr><th></th>${H.map(h => `<th>${h}</th>`).join('')}</tr>
         ${alle.map(x => zeile(esc(x.titel), I.map(i => x.nw[m][i]))).join('')}${zeile('Zusammen', sum, 'sum')}</table>
-        <p class="hinw">Grün, gelb, rot nach der Lebensmittelampel${m === 'p' ? ' (pro Portion: rot ab 30 %, grün bis 10 % vom Tagesbedarf)' : ''}. Kalorien, Kohlenhydrate und Eiweiß werden nicht bewertet. Werte in g, Energie in kcal.</p></div>`; })() : '';
+        <p class="hinw">${m === 'p' ? 'Grün bis 10 %, gelb bis 30 %, rot über 30 % vom Tagesbedarf. Kalorien, Kohlenhydrate und Eiweiß werden nicht bewertet.' : 'Je 100 g, ohne Bewertung. Die Farben siehst du unter „Portion“.'} Werte in g, Energie in kcal.</p></div>`; })() : '';
     if (!liste.length) { el.innerHTML = ''; return; }
     el.innerHTML = `<div class="lbl">${liste.length > 1 ? 'Beilagen' : 'Beilage'} <span class="k">副菜</span></div>` + liste.map(b => {
       const bp = b.skala === 'faktor' ? b.portionen : port, bt = !b.rechner && b.tabelle?.length;
