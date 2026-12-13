@@ -47,9 +47,9 @@ Jedes Rezept bekommt zusätzlich eine Tabellen-Ansicht (Zutaten links, Arbeitssc
 Stehen Hauptzutaten ohne Menge im Rezept (z. B. „Reis“, „Garnelen“), im Rezept `"nw_schaetz": {"<Index>": <Gramm>}` mit üblichen Mengen eintragen. Quellwasser, das nicht in der Zutatenliste steht (Reis, Nudeln, Linsen), als `"Wasser": <Gramm>` dazu. Bei starkem Wasserverlust (z. B. Pommes) `"nw_ausbeute": 0.55`.
 
 ## 2d. Region (Startseite „Nach Region“)
-- Hauptgerichte und Suppen bekommen `"region"`: `deutsch` (Deutsche Küche), `asien`, `schwaben` (Schwaben & Alpen), `italien` oder `balkan`. Ohne Region erscheint das Gericht nur unter „Nach Art“.
+- Hauptgerichte und Suppen bekommen `"region"`: `deutsch` (Deutsche Küche, auch Schwaben und Alpen), `asien`, `italien` oder `balkan`. Ohne Region erscheint das Gericht nur unter „Nach Art“.
 - Beilagen und Salate bekommen `"regionen": ["deutsch", …]`. Passende Beilagen stehen in der Auswahl „Beilage dazu“ weiter vorne; `passt_dazu` zählt noch stärker.
-- Neue Region: in `REGION` in app/js/app.js eintragen und ein Cover `app/bilder/buecher/r-<key>.jpg` (720 × 480, Azulejo-Buch, über Codex) anlegen. Ab 3 Gerichten wird sie ein großes Buch, darunter ein kleiner Knopf.
+- Neue Region: in `REGION` in app/js/app.js eintragen und ein Cover `entwuerfe/buecher/A/r-<key>.png` (1536 × 1024, Azulejo-Buch, über Codex) anlegen. Jede Region ist ein großes Buch. Cover-Hintergrund mit `python werkzeuge/buch_freistellen.py 30` entfernen.
 
 ## 3. Bild (Stil P5 „Wabi-Sabi“, immer gleich)
 fal-Konnektor, Modell `meta/muse-image/text-to-image` (0,01 $ pro Bild), `aspect_ratio` "4:3", `output_format` "jpeg". Reicht das Ergebnis nicht, einmal mit `microsoft/mai-image-2.7/text-to-image` (`image_size` "landscape_4_3") erzeugen. Nano Banana Pro oder GPT Sunburst nur, wenn der User zugestimmt hat. Prompt-Vorlage:

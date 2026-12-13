@@ -286,8 +286,9 @@ function vRezept(id) {
     <div class="actions">
       <button class="btn red" id="cookBtn">${ic('play', 14)} Kochmodus</button>
       <button class="btn" id="planBtn">${ic('cal', 14)} Einplanen</button>
+      <button class="btn herz${favs().includes(id) ? ' on' : ''}" id="favBtn" aria-label="Merken">${ic('heart', 14)} <span>${favs().includes(id) ? 'Favorit' : 'Merken'}</span></button>
       <button class="btn" id="listBtn">${ic('cart', 14)} Auf die Liste</button>
-      <button class="btn${favs().includes(id) ? ' on' : ''}" id="favBtn">${ic('heart', 14)} <span>${favs().includes(id) ? 'Favorit' : 'Merken'}</span></button>
+      ${['Hauptgerichte', 'Suppen'].includes(r.kategorie) ? `<button class="btn" id="beilBtn">${ic('plus', 14)} Beilage dazu</button>` : ''}
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
     ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw">Skala grün–gelb–rot nach der Lebensmittelampel, je 100 g. Aus den Zutaten geschätzt.</p></div>` : ''}
@@ -314,6 +315,7 @@ function vRezept(id) {
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port);
+  $('#beilBtn')?.addEventListener('click', () => beilageWahl(r));
   $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
   view().querySelectorAll('#klassisch .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
   const bindTabTimer = () => { view().querySelectorAll('#tabs .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, b.dataset.x)); requestAnimationFrame(() => view().querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8))); };
@@ -1124,7 +1126,7 @@ async function vDojo(id) {
 
 
 /* ---------- Bücher-Register: nach Region oder nach Art, Beilage dazu wählen ---------- */
-const REGION = [['deutsch', 'Deutsche Küche', '独'], ['asien', 'Asien', '亜'], ['schwaben', 'Schwaben & Alpen', '山'], ['italien', 'Italien', '伊'], ['balkan', 'Balkan', '東']];
+const REGION = [['deutsch', 'Deutsche Küche', '独'], ['asien', 'Asien', '亜'], ['italien', 'Italien', '伊'], ['balkan', 'Balkan', '東']];
 const BUCH_HELL = ['saucen', 'suppen', 'brot', 'r-deutsch', 'r-asien', 'r-italien', 'r-balkan'];
 const BUCH_FARBE = { hauptgerichte: '#EFE6D2', backen: '#E3B04B', saucen: '#B9502F', suppen: '#1F3550', brot: '#2F6E78', beilagen: '#EFE6D2', 'r-deutsch': '#3E5B3A', 'r-asien': '#8E2B23', 'r-schwaben': '#D9C8A6', 'r-italien': '#6B7440', 'r-balkan': '#6E4A5E' };
 const BUCH_GROSS = ['Hauptgerichte', 'Backen', 'Saucen', 'Brot', 'Suppen', 'Beilagen'];
@@ -1132,7 +1134,7 @@ const regRez = k => R.filter(r => r.region === k);
 const anzKat = k => R.filter(r => r.kategorie === k).length;
 const anzText = n => `${n} ${n === 1 ? 'Rezept' : 'Rezepte'}`;
 function buch(key, name, n, href) {
-  return `<a class="vb${BUCH_HELL.includes(key) ? ' hell' : ''}" href="${href}" style="--f:${BUCH_FARBE[key] || '#ddd'}"><img src="bilder/buecher/${key}.jpg" alt="" onerror="this.remove()"><span class="vt"><b>${esc(name)}</b><small>${anzText(n)}</small></span></a>`;
+  return `<a class="vb${BUCH_HELL.includes(key) ? ' hell' : ''}" href="${href}" style="--f:${BUCH_FARBE[key] || '#ddd'}"><img src="bilder/buecher/${key}.webp" alt="" onerror="this.remove()"><span class="vt"><b>${esc(name)}</b><small>${anzText(n)}</small></span></a>`;
 }
 const knopf = (name, n, href, icon, kj) => `<a class="vk" href="${href}">${icon ? `<img src="icons/kat/${icon}.png" alt="">` : `<span class="kk">${kj}</span>`}<b>${esc(name)}</b><small>${anzText(n)}</small></a>`;
 const katKnopf = k => knopf(k, anzKat(k), `#/kategorie/${encodeURIComponent(k)}`, KATICON[k], kanji(k));
@@ -1143,21 +1145,27 @@ function buecher() {
     return `<div class="vb-r">${BUCH_GROSS.filter(anzKat).map(k => buch(KATICON[k], k, anzKat(k), `#/kategorie/${encodeURIComponent(k)}`)).join('')}</div>
       <div class="vk-r">${[...rest.map(katKnopf), alleKnopf()].join('')}</div>`;
   }
-  const n = REGION.map(([k]) => regRez(k).length), gross = REGION.filter((x, i) => n[i] >= 3), klein = REGION.filter((x, i) => n[i] && n[i] < 3);
-  return `<div class="vb-r">${gross.map(([k, name]) => buch('r-' + k, name, regRez(k).length, `#/region/${k}`)).join('')}</div>
-    <div class="lbl">Dazu kombinieren <span class="k">添</span></div><div class="vk-r">${['Beilagen', 'Saucen', 'Salate', 'Brot'].map(katKnopf).join('')}</div>
-    <div class="lbl">Weitere <span class="k">他</span></div><div class="vk-r">${[...klein.map(([k, name, kj]) => knopf(name, regRez(k).length, `#/region/${k}`, null, kj)), ...['Backen', 'Desserts', 'Getränke', 'Gewürze'].filter(anzKat).map(katKnopf), alleKnopf()].join('')}</div>`;
+  return `<div class="vb-r">${REGION.filter(([k]) => regRez(k).length).map(([k, name]) => buch('r-' + k, name, regRez(k).length, `#/region/${k}`)).join('')}</div>
+    <div class="lbl">Dazu &amp; mehr <span class="k">添</span></div><div class="vk-r">${[...['Beilagen', 'Saucen', 'Salate', 'Brot', 'Backen', 'Desserts', 'Getränke', 'Gewürze'].filter(anzKat).map(katKnopf), alleKnopf()].join('')}</div>`;
 }
 const umschalter = () => `<div class="vs-um">${[['region', 'Nach Region', '地域'], ['art', 'Nach Art', '種類']].map(([m, t, k]) => `<button data-rm="${m}" class="${store.get('regmodus', 'region') === m ? 'on' : ''}">${t} <span>${k}</span></button>`).join('')}</div>`;
+function regWechsel(m, von) {
+  if (store.get('regmodus', 'region') === m) return;
+  store.set('regmodus', m); const el = $('#buecher'); el.innerHTML = umschalter() + buecher(); bindUmschalter();
+  if (von) { el.classList.remove('rein-l', 'rein-r'); void el.offsetWidth; el.classList.add(von); }
+}
 function bindUmschalter() {
-  view().querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { store.set('regmodus', b.dataset.rm); $('#buecher').innerHTML = umschalter() + buecher(); bindUmschalter(); });
+  view().querySelectorAll('[data-rm]').forEach(b => b.onclick = () => regWechsel(b.dataset.rm));
+  const el = $('#buecher'); if (!el || el.dataset.wisch) return; el.dataset.wisch = 1;
+  let x0 = null, y0 = 0;
+  el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  el.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) regWechsel(dx < 0 ? 'art' : 'region', dx < 0 ? 'rein-r' : 'rein-l'); }, { passive: true });
 }
 function vRegion(key) {
   const reg = REGION.find(x => x[0] === key); if (!reg) { location.replace('#/'); return; }
   const list = regRez(key).sort((a, b) => (a.kategorie === 'Suppen') - (b.kategorie === 'Suppen') || a.titel.localeCompare(b.titel, 'de'));
-  view().innerHTML = `<div class="wrap register"><a class="back plain" href="#/">${ic('back', 16)} Start</a>${buchseite(reg[1], reg[2], list)}<p class="vs-hinw">Tippe ein Gericht an und wähle eine Beilage dazu.</p></div>`;
-  const h = $('.vs-hinw'), g = view().querySelector('.drucke'); if (g) g.before(h);
-  view().querySelectorAll('a[href^="#/rezept/"]').forEach(a => a.addEventListener('click', e => { const r = byId(a.getAttribute('href').split('/')[2]); if (r && ['Hauptgerichte', 'Suppen'].includes(r.kategorie)) { e.preventDefault(); beilageWahl(r); } }));
+  view().innerHTML = `<div class="wrap register"><a class="back plain" href="#/">${ic('back', 16)} Start</a>${buchseite(reg[1], reg[2], list)}</div>`;
 }
 // Hauptgericht + Beilage zusammen auswählen und am selben Tag einplanen
 function beilageWahl(r) {
@@ -1168,11 +1176,10 @@ function beilageWahl(r) {
   let wahl = null;
   const bg = sheet(`<div class="grip"></div><div class="vs-kopf"><img src="${r.thumb}" alt=""><div><small>${esc(r.kategorie === 'Suppen' ? 'Suppe' : 'Hauptgericht')}</small><b>${esc(r.titel)}</b></div></div>
     <div class="lbl" style="margin-top:12px">Beilage dazu <span class="k">副菜</span></div>
-    <div class="vs-band">${seiten.map(x => `<button class="vs-s" data-id="${x.id}"><img src="${x.thumb}" alt="" loading="lazy"><b>${esc(x.titel)}</b>${pass(x) >= 2 ? '<i>passt</i>' : ''}</button>`).join('')}</div>
-    <div class="vs-akt"><a class="btn" href="#/rezept/${r.id}">Nur Rezept öffnen</a><button class="btn pri" id="vsPlan" disabled>Zusammen einplanen</button></div>`, (e, close) => {
+    <div class="vs-raster">${seiten.map(x => `<button class="vs-s" data-id="${x.id}"><img src="${x.thumb}" alt="" loading="lazy"><b>${esc(x.titel)}</b>${pass(x) >= 2 ? '<i>passt</i>' : ''}</button>`).join('')}</div>
+    <div class="vs-akt"><button class="btn pri" id="vsPlan" disabled>Beilage wählen</button></div>`, (e, close) => {
     const s = e.target.closest('.vs-s');
-    if (s) { bg.querySelectorAll('.vs-s').forEach(x => x.classList.toggle('on', x === s)); wahl = byId(s.dataset.id); $('#vsPlan', bg).disabled = false; }
-    if (e.target.closest('a')) close();
+    if (s) { bg.querySelectorAll('.vs-s').forEach(x => x.classList.toggle('on', x === s)); wahl = byId(s.dataset.id); const pb = $('#vsPlan', bg); pb.disabled = false; pb.textContent = 'Zusammen einplanen'; }
     if (e.target.closest('#vsPlan') && wahl) { close(); zusammenPlanen(r, wahl); }
   });
   bg.classList.add('vs-sheet');
