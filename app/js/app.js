@@ -295,14 +295,14 @@ function vRezept(id) {
       ${['Hauptgerichte', 'Suppen'].includes(r.kategorie) ? `<button class="btn" id="beilBtn">${ic('plus', 14)} Beilage dazu</button>` : ''}
     </div>
     ${r.rechner === 'pizzateig' ? `<div class="lbl" style="margin-top:0">Teigrechner <span class="k">計算</span></div><div id="rechner">${pizzaHTML(pizzaState())}</div><p class="info" style="margin-top:10px">Berechnung wie im Pizzateig-Rechner von pizzapastabros.ch.</p>` : `
-    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw">Skala grün–gelb–rot nach der Lebensmittelampel, je 100 g. Aus den Zutaten geschätzt.</p></div>` : ''}
+    ${r.nw ? `<div class="nw" id="nwOben"><div class="kopf"><div class="lbl">Nährwerte <span class="k">栄養</span></div>${nwTg(r)}</div><div class="nwk">${nwKacheln(r)}</div><p class="hinw">Skala grün–gelb–rot nach der Lebensmittelampel, je 100 g. Aus den Zutaten geschätzt.</p><div id="nwBeil"></div></div>` : ''}
     <div class="stepper"><button id="pm" aria-label="Weniger">−</button><b id="pv">${portText(port)}</b><button id="pp" aria-label="Mehr">+</button></div>
     ${r.form ? `<p class="hint">Original für ${esc(r.form)}</p>` : ''}${r.ergibt ? `<p class="hint">${esc(r.ergibt)}</p>` : ''}
     ${tab ? `<div class="ansicht noprint"><button data-v="tabelle">${ic('grid', 14)} Tabelle</button><button data-v="schritte">${ic('list', 14)} Schritte</button></div>` : ''}
     <div id="klassisch"><div class="lbl">Zutaten <span class="k">材料</span></div><div id="ings">${rIng()}</div>`}
     <div class="lbl">Zubereitung <span class="k">作り方</span></div>
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
-    ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><button class="tb-gross-btn noprint" id="tabGrossBtn">⤢ Groß ansehen</button><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Doppelt tippen zum Vergrößern. Handy quer halten für mehr Platz.</p></div>` : ''}
+    ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><button class="tb-gross-btn noprint" id="tabGrossBtn">⤢ Kochmodus</button><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Doppelt tippen öffnet den Kochmodus.</p></div>` : ''}
     <div id="beil"></div>
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
@@ -323,6 +323,12 @@ function vRezept(id) {
   const beilZeig = () => {
     const el = $('#beil'), liste = beilGet(id), knopf = $('#beilBtn'); if (!el) return;
     if (knopf) knopf.innerHTML = `${ic('plus', 14)} ${liste.length ? 'Beilagen ändern' : 'Beilage dazu'}`;
+    const nb = $('#nwBeil'), alle = [r, ...liste];
+    if (nb) nb.innerHTML = liste.length && alle.every(x => x.nw?.p) ? (() => { const I = [0, 1, 3, 4, 6, 7], H = ['kcal', 'Fett', 'KH', 'Zucker', 'Eiweiß', 'Salz'];
+      const w = (v, i) => i === 0 ? Math.round(v) : nf(v < 10 ? v.toFixed(1) : Math.round(v)), sum = I.map(i => alle.reduce((a, x) => a + x.nw.p[i], 0));
+      return `<div class="nwb"><div class="nwb-t">Pro Portion mit Beilage${liste.length > 1 ? 'n' : ''}</div><table><tr><th></th>${H.map(h => `<th>${h}</th>`).join('')}</tr>
+        ${alle.map(x => `<tr><td>${esc(x.titel)}</td>${I.map((i, j) => `<td>${w(x.nw.p[i], j)}</td>`).join('')}</tr>`).join('')}
+        <tr class="sum"><td>Zusammen</td>${sum.map((v, j) => `<td>${w(v, j)}</td>`).join('')}</tr></table><p class="hinw">kcal, übrige Werte in g</p></div>`; })() : '';
     if (!liste.length) { el.innerHTML = ''; return; }
     el.innerHTML = `<div class="lbl">${liste.length > 1 ? 'Beilagen' : 'Beilage'} <span class="k">副菜</span></div>` + liste.map(b => {
       const bp = b.skala === 'faktor' ? b.portionen : port, bt = !b.rechner && b.tabelle?.length;
@@ -340,38 +346,7 @@ function vRezept(id) {
   $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
   view().querySelectorAll('#klassisch .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
   const bindTabTimer = () => { view().querySelectorAll('#tabs .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, b.dataset.x)); requestAnimationFrame(() => view().querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8))); };
-  const tabGross = async () => {
-    const t = $('#tabs'); if (!t || t.closest('.tb-gross')) return;
-    const platz = document.createElement('div'), ov = document.createElement('div');
-    t.before(platz); ov.className = 'tb-gross';
-    ov.innerHTML = `<div class="tb-gk"><b>${esc(r.titel)}</b><button class="tb-zu" aria-label="Schließen">✕</button></div>`;
-    ov.append(t);
-    view().querySelectorAll('#beil .bl').forEach(bl => { const inh = bl.querySelector('.bl-tab') || bl.querySelector('.bl-kl'), bb = byId(bl.dataset.id); if (!inh || !bb) return;
-      const z = document.createElement('div'); z.className = 'tb-beil'; z.innerHTML = `<div class="tb-gk"><b>+ ${esc(bb.titel)}</b></div>${inh.innerHTML}`; ov.append(z); z.querySelectorAll('.timer').forEach(x => x.onclick = () => startTimer(x, +x.dataset.min, x.dataset.x)); });
-    document.body.append(ov); document.body.classList.add('tb-offen');
-    let lock = null, zu = false;
-    const wach = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch { } };
-    const sicht = () => { if (document.visibilityState === 'visible' && !zu) wach(); };
-    const schliessen = () => {
-      if (zu) return; zu = true;
-      document.removeEventListener('visibilitychange', sicht); document.removeEventListener('fullscreenchange', fsWeg);
-      try { screen.orientation?.unlock?.(); } catch { }
-      if (document.fullscreenElement) document.exitFullscreen().catch(() => { });
-      lock?.release?.().catch(() => { });
-      platz.replaceWith(t); ov.remove(); document.body.classList.remove('tb-offen'); bindTabTimer();
-    };
-    const fsWeg = () => { if (!document.fullscreenElement) schliessen(); };
-    ov.querySelector('.tb-zu').onclick = schliessen;
-    ov.addEventListener('dblclick', e => { if (!e.target.closest('.timer')) schliessen(); });
-    document.addEventListener('visibilitychange', sicht); wach();
-    const breit = [...t.querySelectorAll('.tb-wrap')].some(w => w.scrollWidth > w.clientWidth + 8);
-    try {
-      await ov.requestFullscreen?.({ navigationUI: 'hide' });
-      document.addEventListener('fullscreenchange', fsWeg);
-      if (breit && innerHeight > innerWidth) await screen.orientation?.lock?.('landscape');
-    } catch { }
-    requestAnimationFrame(() => t.querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8)));
-  };
+  const tabGross = () => kochmodus(r, port, 'tabelle');
   if (tab) {
     $('#tabs').addEventListener('dblclick', e => { if (!e.target.closest('.timer') && !e.currentTarget.closest('.tb-gross')) tabGross(); });
     $('#tabGrossBtn').onclick = tabGross;
@@ -446,26 +421,36 @@ function startTimer(btn, min, text) {
 }
 
 /* --- Kochmodus --- */
-async function kochmodus(r, port) {
-  let i = 0, lock = null;
-  try { lock = await navigator.wakeLock?.request('screen'); } catch { }
-  const el = document.createElement('div'); el.className = 'cook'; document.body.append(el);
-  const f = port / r.portionen;
-  const draw = () => {
-    const s = r.schritte[i];
-    const used = r.zutaten.filter(z => z.name && s.text.toLowerCase().includes(z.name.split(/[ ,(]/)[0].toLowerCase()));
-    el.innerHTML = `<div class="top"><span>${esc(r.titel)} · ${port} Port.</span><button id="cx">Beenden</button></div>
-      <span class="num">${String(i + 1).padStart(2, '0')}<small style="font-size:18px;color:var(--on);opacity:.5"> / ${String(r.schritte.length).padStart(2, '0')}</small></span>
-      <div class="txt">${esc(s.text)}
-        ${used.length ? `<div class="ingmini">${used.map(z => { const x = scaleIng(z, f); return `${fmt(x.menge, x.einheit)} ${esc(x.name)}`; }).join(' · ')}</div>` : ''}
-        ${s.timer_min ? `<div><button class="timer" id="ct">${ic('clock', 16)} <span>${s.timer_min} Min. Timer</span></button></div>` : ''}</div>
-      <div class="nav2"><button id="cp" ${i ? '' : 'style="visibility:hidden"'}>Zurück</button><button class="fill" id="cn">${i < r.schritte.length - 1 ? 'Weiter' : 'Fertig'}</button></div>`;
-    $('#cx', el).onclick = close;
-    $('#cp', el).onclick = () => { i--; draw(); };
-    $('#cn', el).onclick = () => { if (i < r.schritte.length - 1) { i++; draw(); } else close(); };
-    if (s.timer_min) $('#ct', el).onclick = e => startTimer(e.currentTarget, s.timer_min, s.text);
+async function kochmodus(r, port, ansicht) {
+  let lock = null, zu = false;
+  const hatTab = !r.rechner && r.tabelle?.length;
+  let modus = ansicht || store.get('kochansicht', 'tabelle'); if (modus !== 'tabelle' || !hatTab) modus = hatTab && modus === 'tabelle' ? 'tabelle' : 'liste';
+  const wach = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch { } };
+  const sicht = () => { if (document.visibilityState === 'visible' && !zu) wach(); };
+  document.addEventListener('visibilitychange', sicht); wach();
+  const el = document.createElement('div'); el.className = 'cook'; document.body.append(el); document.body.classList.add('tb-offen');
+  try { await el.requestFullscreen?.({ navigationUI: 'hide' }); } catch { }
+  const kopf = () => `<div class="top"><span>${esc(r.titel)}</span><div class="km-um">${(hatTab ? [['tabelle', 'Tabelle'], ['liste', 'Rezept']] : []).map(([k, l]) => `<button data-m="${k}" class="${modus === k ? 'on' : ''}">${l}</button>`).join('')}</div><button id="cx" aria-label="Beenden">✕</button></div>`;
+  const tabelle = () => {
+    const beil = beilGet(r.id).map(b => { const bp = b.skala === 'faktor' ? b.portionen : port;
+      return `<div class="km-beil"><div class="km-bt">+ ${esc(b.titel)}</div>${!b.rechner && b.tabelle?.length ? tabelleHTML(b, bp) : `<ol class="km-li">${b.schritte.map(x => `<li>${esc(x.text)}</li>`).join('')}</ol>`}</div>`; }).join('');
+    return `<div class="km-tab">${tabelleHTML(r, port)}${beil}</div>`;
   };
-  const close = () => { el.remove(); lock?.release?.(); };
+  const listeTeil = (x, xp) => { let g = null; const fx = xp / x.portionen;
+    return `<div class="km-ing">${x.zutaten.map(z => { const y = scaleIng(z, fx); const k = y.gruppe && y.gruppe !== g ? `<div class="grp">${esc(y.gruppe)}</div>` : ''; g = y.gruppe || g; return `${k}<div class="ing"><span>${esc(y.name)}${y.hinweis ? ` <small>${esc(y.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(y, x.loeffel)}</em></div>`; }).join('')}</div>
+      ${x.schritte.map((st, j) => `<div class="km-st"><i>${j + 1}</i><div>${esc(st.text)}${st.timer_min ? `<br><button class="timer" data-min="${st.timer_min}" data-x="${esc(st.text.slice(0, 40))}">${ic('clock', 14)} <span>${st.timer_min} Min.</span></button>` : ''}</div></div>`).join('')}`; };
+  const liste = () => `<div class="km-tab km-liste">${listeTeil(r, port)}${beilGet(r.id).map(b => `<div class="km-beil"><div class="km-bt">+ ${esc(b.titel)}</div>${listeTeil(b, b.skala === 'faktor' ? b.portionen : port)}</div>`).join('')}</div>`;
+  const draw = () => {
+    el.classList.add('km-t');
+    el.innerHTML = kopf() + (modus === 'tabelle' ? tabelle() : liste());
+    el.querySelectorAll('.km-tab .timer').forEach(t => t.onclick = () => startTimer(t, +t.dataset.min, t.dataset.x));
+    $('#cx', el).onclick = close;
+    el.querySelectorAll('.km-um button').forEach(b => b.onclick = () => { modus = b.dataset.m; store.set('kochansicht', modus); draw(); el.scrollTop = 0; });
+  };
+  const close = () => { if (zu) return; zu = true; document.removeEventListener('visibilitychange', sicht); document.removeEventListener('fullscreenchange', fsWeg);
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); el.remove(); document.body.classList.remove('tb-offen'); lock?.release?.().catch(() => { }); };
+  const fsWeg = () => { if (!document.fullscreenElement) close(); };
+  document.addEventListener('fullscreenchange', fsWeg);
   draw();
 }
 

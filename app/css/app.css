@@ -740,3 +740,22 @@ body.tb-offen{overflow:hidden}
 .bl+.bl{margin-top:22px}
 .vs-s u{display:none;position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;background:var(--hanko);color:#fff;font:700 13px/22px sans-serif;text-align:center;text-decoration:none}.vs-s.on u{display:block}
 .vs-akt .btn:first-child:not(:last-child){flex:0 0 auto}
+.cook .top{gap:10px}.cook .top>span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cook #cx{padding:6px 11px;font-size:15px;letter-spacing:0}
+.km-um{display:flex;border:1px solid rgba(244,238,225,.5);border-radius:99px;overflow:hidden}.km-um button{all:unset;cursor:pointer;padding:6px 12px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.km-um button.on{background:var(--on);color:var(--ink)}
+.cook.km-t{background:var(--bg);color:var(--ink);padding:0 0 var(--safe-b);overflow-y:auto;display:block;-webkit-overflow-scrolling:touch}
+.cook.km-t .top{position:sticky;top:0;z-index:3;background:var(--ink);color:var(--on);opacity:1;padding:calc(8px + env(safe-area-inset-top,0px)) 10px 8px}
+.km-tab{padding:0 3px 24px}
+.km-tab .tb-titel{margin:12px 6px 4px}.km-tab .tb-noten{padding:0 6px;font-size:14px}.km-tab .tb-mehr{display:none!important}
+.km-tab table.rtab{font-size:14.5px;line-height:1.22}.km-tab .rtab td{padding:5px 3px}.km-tab .rtab td.a{font-size:14px}.km-tab .rtab td.z{width:31%;padding-left:5px}.km-tab .rtab td.z small{font-size:11.5px}
+.km-tab .rtab .timer{font-size:13px;padding:2px 7px}
+.km-beil{margin-top:20px;border-top:2px solid var(--ink);padding-top:4px}.km-bt{font-family:var(--fh);font-size:20px;margin:6px 6px 8px}.km-li{font-size:16px;line-height:1.5;padding:0 10px 0 30px}
+.km-um button{padding:6px 10px}
+.km-liste{padding:6px 14px 30px}.km-ing{font-size:18px;margin:6px 0 14px}.km-ing .ing{padding:7px 0}.km-ing .grp{margin-top:12px}
+.km-st{display:flex;gap:12px;font-size:19px;line-height:1.45;padding:12px 0;border-top:1px solid var(--rule)}.km-st i{font-style:normal;font-family:var(--fh);color:var(--hanko);font-size:22px;min-width:22px}
+.km-liste .km-beil{margin-top:26px}.km-liste .km-bt{margin:8px 0}
+.nwb{margin-top:12px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:10px 10px 6px}
+.nwb-t{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.nwb table{width:100%;border-collapse:collapse;font-size:13px}.nwb th{font-weight:400;font-size:10.5px;color:var(--muted);text-align:right;padding:2px 3px}
+.nwb td{padding:5px 3px;text-align:right;border-top:1px solid var(--rule);white-space:nowrap}.nwb td:first-child{text-align:left;white-space:normal;line-height:1.2;max-width:120px}
+.nwb tr.sum td{font-weight:700;border-top:1.5px solid var(--ink)}.nwb .hinw{margin:4px 0 0}
