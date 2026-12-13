@@ -429,7 +429,6 @@ async function kochmodus(r, port, ansicht) {
   const sicht = () => { if (document.visibilityState === 'visible' && !zu) wach(); };
   document.addEventListener('visibilitychange', sicht); wach();
   const el = document.createElement('div'); el.className = 'cook'; document.body.append(el); document.body.classList.add('tb-offen');
-  try { await el.requestFullscreen?.({ navigationUI: 'hide' }); } catch { }
   const kopf = () => `<div class="top"><span>${esc(r.titel)}</span><div class="km-um">${(hatTab ? [['tabelle', 'Tabelle'], ['liste', 'Rezept']] : []).map(([k, l]) => `<button data-m="${k}" class="${modus === k ? 'on' : ''}">${l}</button>`).join('')}</div><button id="cx" aria-label="Beenden">✕</button></div>`;
   const tabelle = () => {
     const beil = beilGet(r.id).map(b => { const bp = b.skala === 'faktor' ? b.portionen : port;
@@ -447,10 +446,7 @@ async function kochmodus(r, port, ansicht) {
     $('#cx', el).onclick = close;
     el.querySelectorAll('.km-um button').forEach(b => b.onclick = () => { modus = b.dataset.m; store.set('kochansicht', modus); draw(); el.scrollTop = 0; });
   };
-  const close = () => { if (zu) return; zu = true; document.removeEventListener('visibilitychange', sicht); document.removeEventListener('fullscreenchange', fsWeg);
-    if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); el.remove(); document.body.classList.remove('tb-offen'); lock?.release?.().catch(() => { }); };
-  const fsWeg = () => { if (!document.fullscreenElement) close(); };
-  document.addEventListener('fullscreenchange', fsWeg);
+  const close = () => { if (zu) return; zu = true; document.removeEventListener('visibilitychange', sicht); el.remove(); document.body.classList.remove('tb-offen'); lock?.release?.().catch(() => { }); };
   draw();
 }
 
