@@ -736,3 +736,4 @@ body.tb-offen{overflow:hidden}
 .bl-auf{font-size:12px;color:var(--hanko);text-decoration:none;padding:6px}.bl-x{all:unset;cursor:pointer;padding:6px 8px;color:var(--muted);font-size:15px}
 .bl-tab{display:none}.v-tab .bl-tab{display:block}.v-tab .bl-kl:not(.immer){display:none}.ing-b{margin-bottom:10px}
 @media print{.bl-tab{display:none!important}.bl-kl{display:block!important}}
+.tb-beil{margin-top:22px;padding-top:12px;border-top:1px solid var(--rule)}

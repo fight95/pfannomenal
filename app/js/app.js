@@ -327,6 +327,7 @@ function vRezept(id) {
       ${bt ? `<div class="bl-tab">${tabelleHTML(b, bp)}</div>` : ''}
       <div class="bl-kl${bt ? '' : ' immer'}"><div class="ing-b">${ing()}</div>${b.schritte.map((x, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(x.text)}</div></div>`).join('')}</div>`;
     el.querySelector('.bl-x').onclick = () => { beilSet(id, null); beilZeig(); };
+    el.querySelector('.bl-tab')?.addEventListener('dblclick', e => { if (!e.target.closest('.timer')) tabGross?.(); });
     el.querySelectorAll('.bl-tab .timer').forEach(t => t.onclick = () => startTimer(t, +t.dataset.min, t.dataset.x));
   };
   beilZeig();
@@ -339,7 +340,10 @@ function vRezept(id) {
     const platz = document.createElement('div'), ov = document.createElement('div');
     t.before(platz); ov.className = 'tb-gross';
     ov.innerHTML = `<div class="tb-gk"><b>${esc(r.titel)}</b><button class="tb-zu" aria-label="Schließen">✕</button></div>`;
-    ov.append(t); document.body.append(ov); document.body.classList.add('tb-offen');
+    ov.append(t);
+    const bl = $('#beil .bl-tab') || $('#beil .bl-kl.immer'), bb = beilGet(id);
+    if (bl && bb) { const z = document.createElement('div'); z.className = 'tb-beil'; z.innerHTML = `<div class="tb-gk"><b>+ ${esc(bb.titel)}</b></div>${bl.innerHTML}`; ov.append(z); z.querySelectorAll('.timer').forEach(x => x.onclick = () => startTimer(x, +x.dataset.min, x.dataset.x)); }
+    document.body.append(ov); document.body.classList.add('tb-offen');
     let lock = null, zu = false;
     const wach = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch { } };
     const sicht = () => { if (document.visibilityState === 'visible' && !zu) wach(); };
