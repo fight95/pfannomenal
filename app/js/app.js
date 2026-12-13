@@ -211,18 +211,18 @@ const NW_NAMEN = ['Energie', 'Fett', 'davon ges. Fettsäuren', 'Kohlenhydrate', 
 const AMP_I = [1, 2, 4, 7], AMP_K = ['F', 'gF', 'Z', 'S'], AMP_N = ['Fett', 'ges. Fett', 'Zucker', 'Salz'], STUFE = { g: 'niedrig', o: 'mittel', r: 'hoch' };
 const ampHoch = r => r.kategorie === 'Getränke' ? [8.75, 2.5, 11.25, .75] : [17.5, 5, 22.5, 1.5];
 const nwWert = (v, i) => i === 0 ? `${Math.round(v)} kcal` : `${nf(v < 10 ? v.toFixed(1) : Math.round(v))} g`;
-const ampMini = r => { if (!r.nw) return ''; const g = r.nw.g, z = v => nf(v < 10 ? v.toFixed(1) : Math.round(v));
-  const T = [['kcal', Math.round(g[0]), 'n'], ['Fett', z(g[1]), r.nw.amp[0]], ['KH', z(g[3]), 'n'], ['Zucker', z(g[4]), r.nw.amp[2]], ['Eiweiß', z(g[6]), 'n']];
-  return `<span class="nwm" title="je 100 g">${T.map(([n, v, c]) => `<span class="${c}"><small>${n}</small><em>${v}</em></span>`).join('')}</span>`; };
+const P_LO = [7, 2, 9, .6], P_HI = [21, 6, 27, 1.8];
+const ampStufeP = (v, k) => v <= P_LO[k] ? 'g' : v <= P_HI[k] ? 'o' : 'r';
+const ampPosP = (r, k) => { const x = r.nw.p[AMP_I[k]], lo = P_LO[k], hi = P_HI[k];
+  return x <= lo ? x / lo * 33.3 : x <= hi ? 33.3 + (x - lo) / (hi - lo) * 33.3 : Math.min(98, 66.6 + (x - hi) / hi * 33.3); };
+const ampMini = r => { if (!r.nw) return ''; const pp = !!r.nw.p, g = pp ? r.nw.p : r.nw.g, z = v => nf(v < 10 ? v.toFixed(1) : Math.round(v));
+  const T = [['kcal', Math.round(g[0]), 'n'], ['Fett', z(g[1]), pp ? ampStufeP(g[1], 0) : 'n'], ['KH', z(g[3]), 'n'], ['Zucker', z(g[4]), pp ? ampStufeP(g[4], 2) : 'n'], ['Eiweiß', z(g[6]), 'n']];
+  return `<span class="nwm" title="${pp ? 'pro Portion' : 'je 100 g'}">${T.map(([n, v, c]) => `<span class="${c}"><small>${n}</small><em>${v}</em></span>`).join('')}</span>`; };
 const nwHinw = r => nwModus(r) === 'p' ? 'Skala pro Portion: grün bis 10 %, gelb bis 30 %, rot über 30 % vom Tagesbedarf. Aus den Zutaten geschätzt.' : 'Je 100 g, ohne Bewertung. Die Farben siehst du unter „Portion“. Aus den Zutaten geschätzt.';
 const nwModus = r => r.nw.p && store.get('nwmodus', 'g') === 'p' ? 'p' : 'g';
 const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', '100 g'], ['p', r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">100 g</button></div>';
 const AMP_LO = [3, 1.5, 5, .3];
 // Skala grün–gelb–rot (je 100 g): Strich an der Stelle des Gerichts, rechts endet die Skala beim Doppelten von „hoch“
-const P_LO = [7, 2, 9, .6], P_HI = [21, 6, 27, 1.8];
-const ampStufeP = (v, k) => v <= P_LO[k] ? 'g' : v <= P_HI[k] ? 'o' : 'r';
-const ampPosP = (r, k) => { const x = r.nw.p[AMP_I[k]], lo = P_LO[k], hi = P_HI[k];
-  return x <= lo ? x / lo * 33.3 : x <= hi ? 33.3 + (x - lo) / (hi - lo) * 33.3 : Math.min(98, 66.6 + (x - hi) / hi * 33.3); };
 const ampPos = (r, k) => { const x = r.nw.g[AMP_I[k]], lo = r.kategorie === 'Getränke' ? [1.5, .75, 2.5, .3][k] : AMP_LO[k], hi = ampHoch(r)[k];
   return x <= lo ? x / lo * 33.3 : x <= hi ? 33.3 + (x - lo) / (hi - lo) * 33.3 : Math.min(98, 66.6 + (x - hi) / hi * 33.3); };
 const skala = (r, k) => `<div class="sk"><span></span><span></span><span></span><i style="left:${ampPosP(r, k).toFixed(1)}%"></i></div>`;
