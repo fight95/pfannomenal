@@ -299,6 +299,7 @@ function vRezept(id) {
     <div class="lbl">Zubereitung <span class="k">作り方</span></div>
     ${r.schritte.map((s, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(s.text)}${s.timer_min ? `<br><button class="timer" data-t="${i}" data-min="${s.timer_min}">${ic('clock', 14)} <span>${s.timer_min} Min. Timer</span></button>` : ''}</div></div>`).join('')}
     ${!r.rechner ? '</div>' : ''}${tab ? `<div id="tabview"><div class="lbl">Rezept auf einen Blick <span class="k">一覧</span></div><button class="tb-gross-btn noprint" id="tabGrossBtn">⤢ Groß ansehen</button><div id="tabs">${rTab()}</div><p class="tb-hint">Von links nach rechts lesen: Was in einem Kasten zusammensteht, kommt in diesem Schritt zusammen. Doppelt tippen zum Vergrößern. Handy quer halten für mehr Platz.</p></div>` : ''}
+    <div id="beil"></div>
     ${r.tipps?.length ? `<div class="lbl">Tipps und Tricks <span class="k">技</span></div>${r.tipps.map(t => `<div class="tip"><span class="stamp">技</span><div>${esc(t)}</div></div>`).join('')}` : ''}
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
@@ -307,15 +308,29 @@ function vRezept(id) {
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
     <button class="del noprint" id="delBtn">Rezept löschen</button>
   </div>`;
-  const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } };
+  const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } beilZeig?.(); };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
   const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); });
   if (r.nw) nwBind();
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
-  $('#planBtn').onclick = () => planPicker(id, port);
-  $('#beilBtn')?.addEventListener('click', () => beilageWahl(r));
+  $('#planBtn').onclick = () => planPicker(id, port, beilGet(id));
+  const beilZeig = () => {
+    const el = $('#beil'), b = beilGet(id), knopf = $('#beilBtn'); if (!el) return;
+    if (knopf) knopf.innerHTML = `${ic('plus', 14)} ${b ? 'Beilage ändern' : 'Beilage dazu'}`;
+    if (!b) { el.innerHTML = ''; return; }
+    const bp = b.skala === 'faktor' ? b.portionen : port, bt = !b.rechner && b.tabelle?.length;
+    const ing = () => { let g = null; return b.zutaten.map(z => { const x = scaleIng(z, bp / b.portionen); const k = x.gruppe && x.gruppe !== g ? `<div class="grp">${esc(x.gruppe)}</div>` : ''; g = x.gruppe || g; return `${k}<div class="ing"><span>${esc(x.name)}${x.hinweis ? ` <small>${esc(x.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(x, b.loeffel)}</em></div>`; }).join(''); };
+    el.innerHTML = `<div class="lbl">Beilage <span class="k">副菜</span></div>
+      <div class="bl-kopf"><img src="${b.thumb}" alt=""><div><b>${esc(b.titel)}</b><small>${b.skala === 'faktor' ? '' : `für ${nf(bp)} Portionen · `}${zeit(b)}</small></div><a class="bl-auf" href="#/rezept/${b.id}">Öffnen</a><button class="bl-x" aria-label="Beilage entfernen">✕</button></div>
+      ${bt ? `<div class="bl-tab">${tabelleHTML(b, bp)}</div>` : ''}
+      <div class="bl-kl${bt ? '' : ' immer'}"><div class="ing-b">${ing()}</div>${b.schritte.map((x, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(x.text)}</div></div>`).join('')}</div>`;
+    el.querySelector('.bl-x').onclick = () => { beilSet(id, null); beilZeig(); };
+    el.querySelectorAll('.bl-tab .timer').forEach(t => t.onclick = () => startTimer(t, +t.dataset.min, t.dataset.x));
+  };
+  beilZeig();
+  $('#beilBtn')?.addEventListener('click', () => beilageWahl(r, () => { beilZeig(); $('#beil')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   $('#favBtn').onclick = e => { const f = favs(), b = e.currentTarget, an = !f.includes(id); store.set('fav', an ? [...f, id] : f.filter(x => x !== id)); b.classList.toggle('on', an); b.querySelector('span').textContent = an ? 'Favorit' : 'Merken'; toast(an ? 'Zu den Favoriten hinzugefügt' : 'Aus den Favoriten entfernt'); };
   view().querySelectorAll('#klassisch .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, r.schritte[+b.dataset.t].text));
   const bindTabTimer = () => { view().querySelectorAll('#tabs .timer').forEach(b => b.onclick = () => startTimer(b, +b.dataset.min, b.dataset.x)); requestAnimationFrame(() => view().querySelectorAll('.tb-wrap').forEach(x => x.classList.toggle('mehr', x.scrollWidth > x.clientWidth + 8))); };
@@ -398,11 +413,11 @@ function meldung(text, bild, aktionen) {
   document.body.append(d); setTimeout(() => d.remove(), 5000);
 }
 const tagName = k => new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'long' });
-function planPicker(id, port) {
-  const r = byId(id);
-  tagWahl({ titel: r.titel, unter: 'Wann gibt es das?', bild: r.thumb, port, knopf: 'Einplanen am', onWahl: (k, p) => {
-    planAdd(k, id, p);
-    meldung(`${new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })} eingeplant`, r.thumb, [['Rückgängig', () => { const pl = planGet(); const j = (pl[k] || []).findLastIndex(x => x.id === id); if (j >= 0) { pl[k].splice(j, 1); if (!pl[k].length) delete pl[k]; store.set('plan', pl); } toast('Zurückgenommen'); }],
+function planPicker(id, port, beil) {
+  const r = byId(id), ids = beil ? [id, beil.id] : [id];
+  tagWahl({ titel: beil ? `${r.titel} + ${beil.titel}` : r.titel, unter: 'Wann gibt es das?', bild: r.thumb, port, knopf: 'Einplanen am', onWahl: (k, p) => {
+    ids.forEach(x => planAdd(k, x, p));
+    meldung(`${new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })} eingeplant`, r.thumb, [['Rückgängig', () => { const pl = planGet(); ids.forEach(x => { const j = (pl[k] || []).findLastIndex(y => y.id === x); if (j >= 0) pl[k].splice(j, 1); }); if (!pl[k]?.length) delete pl[k]; store.set('plan', pl); toast('Zurückgenommen'); }],
       ['Zum Plan', () => { const m = monday(0), d = new Date(k + 'T12:00'); weekOff = Math.round((d - m) / 6048e5); location.hash = '#/plan'; }]]);
   } });
 }
@@ -1168,28 +1183,24 @@ function vRegion(key) {
   view().innerHTML = `<div class="wrap register"><a class="back plain" href="#/">${ic('back', 16)} Start</a>${buchseite(reg[1], reg[2], list)}</div>`;
 }
 // Hauptgericht + Beilage zusammen auswählen und am selben Tag einplanen
-function beilageWahl(r) {
+// gewählte Beilage gilt nur, solange die App offen ist (sessionStorage)
+const beilGet = id => { try { return byId(sessionStorage.getItem('beil.' + id)); } catch { return null; } };
+const beilSet = (id, b) => { try { b ? sessionStorage.setItem('beil.' + id, b) : sessionStorage.removeItem('beil.' + id); } catch { } };
+function beilageWahl(r, fertig) {
   const pd = [...(r.passt_dazu || []).map(x => x.id), ...R.filter(x => x.passt_dazu?.some(y => y.id === r.id)).map(x => x.id)];
   const pass = x => (pd.includes(x.id) ? 2 : 0) + ((x.regionen || []).includes(r.region) ? 1 : 0);
   const seiten = R.filter(x => ['Beilagen', 'Salate'].includes(x.kategorie) || x.id === 'fladenbrot').filter(x => !/grundrezept|nudelteig/.test(x.id))
     .sort((a, b) => pass(b) - pass(a) || a.titel.localeCompare(b.titel, 'de'));
-  let wahl = null;
+  const jetzt = beilGet(r.id)?.id;
   const bg = sheet(`<div class="grip"></div><div class="vs-kopf"><img src="${r.thumb}" alt=""><div><small>${esc(r.kategorie === 'Suppen' ? 'Suppe' : 'Hauptgericht')}</small><b>${esc(r.titel)}</b></div></div>
     <div class="lbl" style="margin-top:12px">Beilage dazu <span class="k">副菜</span></div>
-    <div class="vs-raster">${seiten.map(x => `<button class="vs-s" data-id="${x.id}"><img src="${x.thumb}" alt="" loading="lazy"><b>${esc(x.titel)}</b>${pass(x) >= 2 ? '<i>passt</i>' : ''}</button>`).join('')}</div>
-    <div class="vs-akt"><button class="btn pri" id="vsPlan" disabled>Beilage wählen</button></div>`, (e, close) => {
+    <div class="vs-raster">${seiten.map(x => `<button class="vs-s${x.id === jetzt ? ' on' : ''}" data-id="${x.id}"><img src="${x.thumb}" alt="" loading="lazy"><b>${esc(x.titel)}</b>${pass(x) >= 2 ? '<i>passt</i>' : ''}</button>`).join('')}</div>
+    ${jetzt ? '<div class="vs-akt"><button class="btn" id="vsOhne">Ohne Beilage</button></div>' : ''}`, (e, close) => {
     const s = e.target.closest('.vs-s');
-    if (s) { bg.querySelectorAll('.vs-s').forEach(x => x.classList.toggle('on', x === s)); wahl = byId(s.dataset.id); const pb = $('#vsPlan', bg); pb.disabled = false; pb.textContent = 'Zusammen einplanen'; }
-    if (e.target.closest('#vsPlan') && wahl) { close(); zusammenPlanen(r, wahl); }
+    if (s) { beilSet(r.id, s.dataset.id); close(); fertig?.(); }
+    if (e.target.closest('#vsOhne')) { beilSet(r.id, null); close(); fertig?.(); }
   });
   bg.classList.add('vs-sheet');
-}
-function zusammenPlanen(r, b) {
-  tagWahl({ titel: `${r.titel} + ${b.titel}`, unter: 'Wann gibt es das?', bild: r.thumb, port: r.portionen || 4, knopf: 'Einplanen am', onWahl: (k, p) => {
-    planAdd(k, r.id, p); planAdd(k, b.id, p);
-    meldung(`${new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })}: beides eingeplant`, r.thumb, [['Rückgängig', () => { const pl = planGet(); [b.id, r.id].forEach(id => { const j = (pl[k] || []).findLastIndex(x => x.id === id); if (j >= 0) pl[k].splice(j, 1); }); if (!pl[k]?.length) delete pl[k]; store.set('plan', pl); toast('Zurückgenommen'); }],
-      ['Zum Plan', () => { const m = monday(0), d = new Date(k + 'T12:00'); weekOff = Math.round((d - m) / 6048e5); location.hash = '#/plan'; }]]);
-  } });
 }
 
 /* ---------- Router ---------- */
