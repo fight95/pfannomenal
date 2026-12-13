@@ -83,7 +83,11 @@ function fmtZ(z, loeffel) {
   }
   return fmt(z.menge, z.einheit);
 }
-const scaleIng = (z, f) => ({ ...z, menge: z.menge == null ? null : z.menge * f, menge_bis: z.menge_bis == null ? null : z.menge_bis * f });
+// Stückzutaten bei höchstens 1 in die Einzahl: „1 Apfel“ statt „1 Äpfel“
+const einzahl = n => n.replace(/Eier$/, 'Ei').replace(/äpfel$/i, m => m[0] === 'Ä' ? 'Apfel' : 'apfel').replace(/blätter$/, 'blatt')
+  .replace(/(tte|ate|ane|one|urke|elke|ote|ehe|öhre|ine|ange|ere|el)n$/, '$1');
+const scaleIng = (z, f) => { const m = z.menge == null ? null : z.menge * f;
+  return { ...z, name: m != null && m <= 1 && ['Stk.', 'Stk', '', undefined].includes(z.einheit) && !z.menge_bis ? einzahl(z.name) : z.name, menge: m, menge_bis: z.menge_bis == null ? null : z.menge_bis * f }; };
 
 /* ---------- Toast & Sheet ---------- */
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2200); }
@@ -317,17 +321,18 @@ function vRezept(id) {
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port, beilGet(id));
   const beilZeig = () => {
-    const el = $('#beil'), b = beilGet(id), knopf = $('#beilBtn'); if (!el) return;
-    if (knopf) knopf.innerHTML = `${ic('plus', 14)} ${b ? 'Beilage ändern' : 'Beilage dazu'}`;
-    if (!b) { el.innerHTML = ''; return; }
-    const bp = b.skala === 'faktor' ? b.portionen : port, bt = !b.rechner && b.tabelle?.length;
-    const ing = () => { let g = null; return b.zutaten.map(z => { const x = scaleIng(z, bp / b.portionen); const k = x.gruppe && x.gruppe !== g ? `<div class="grp">${esc(x.gruppe)}</div>` : ''; g = x.gruppe || g; return `${k}<div class="ing"><span>${esc(x.name)}${x.hinweis ? ` <small>${esc(x.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(x, b.loeffel)}</em></div>`; }).join(''); };
-    el.innerHTML = `<div class="lbl">Beilage <span class="k">副菜</span></div>
-      <div class="bl-kopf"><img src="${b.thumb}" alt=""><div><b>${esc(b.titel)}</b><small>${b.skala === 'faktor' ? '' : `für ${nf(bp)} Portionen · `}${zeit(b)}</small></div><a class="bl-auf" href="#/rezept/${b.id}">Öffnen</a><button class="bl-x" aria-label="Beilage entfernen">✕</button></div>
+    const el = $('#beil'), liste = beilGet(id), knopf = $('#beilBtn'); if (!el) return;
+    if (knopf) knopf.innerHTML = `${ic('plus', 14)} ${liste.length ? 'Beilagen ändern' : 'Beilage dazu'}`;
+    if (!liste.length) { el.innerHTML = ''; return; }
+    el.innerHTML = `<div class="lbl">${liste.length > 1 ? 'Beilagen' : 'Beilage'} <span class="k">副菜</span></div>` + liste.map(b => {
+      const bp = b.skala === 'faktor' ? b.portionen : port, bt = !b.rechner && b.tabelle?.length;
+      let g = null; const ing = b.zutaten.map(z => { const x = scaleIng(z, bp / b.portionen); const k = x.gruppe && x.gruppe !== g ? `<div class="grp">${esc(x.gruppe)}</div>` : ''; g = x.gruppe || g; return `${k}<div class="ing"><span>${esc(x.name)}${x.hinweis ? ` <small>${esc(x.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(x, b.loeffel)}</em></div>`; }).join('');
+      return `<div class="bl" data-id="${b.id}"><div class="bl-kopf"><img src="${b.thumb}" alt=""><div><b>${esc(b.titel)}</b><small>${b.skala === 'faktor' ? '' : `für ${nf(bp)} Portionen · `}${zeit(b)}</small></div><a class="bl-auf" href="#/rezept/${b.id}">Öffnen</a><button class="bl-x" aria-label="Beilage entfernen">✕</button></div>
       ${bt ? `<div class="bl-tab">${tabelleHTML(b, bp)}</div>` : ''}
-      <div class="bl-kl${bt ? '' : ' immer'}"><div class="ing-b">${ing()}</div>${b.schritte.map((x, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(x.text)}</div></div>`).join('')}</div>`;
-    el.querySelector('.bl-x').onclick = () => { beilSet(id, null); beilZeig(); };
-    el.querySelector('.bl-tab')?.addEventListener('dblclick', e => { if (!e.target.closest('.timer')) tabGross?.(); });
+      <div class="bl-kl${bt ? '' : ' immer'}"><div class="ing-b">${ing}</div>${b.schritte.map((x, i) => `<div class="st"><i>${String(i + 1).padStart(2, '0')}</i><div>${esc(x.text)}</div></div>`).join('')}</div></div>`;
+    }).join('');
+    el.querySelectorAll('.bl-x').forEach(x => x.onclick = () => { const bid = x.closest('.bl').dataset.id; beilSet(id, beilGet(id).map(y => y.id).filter(y => y !== bid)); beilZeig(); });
+    el.querySelectorAll('.bl-tab').forEach(x => x.addEventListener('dblclick', e => { if (!e.target.closest('.timer')) tabGross?.(); }));
     el.querySelectorAll('.bl-tab .timer').forEach(t => t.onclick = () => startTimer(t, +t.dataset.min, t.dataset.x));
   };
   beilZeig();
@@ -341,8 +346,8 @@ function vRezept(id) {
     t.before(platz); ov.className = 'tb-gross';
     ov.innerHTML = `<div class="tb-gk"><b>${esc(r.titel)}</b><button class="tb-zu" aria-label="Schließen">✕</button></div>`;
     ov.append(t);
-    const bl = $('#beil .bl-tab') || $('#beil .bl-kl.immer'), bb = beilGet(id);
-    if (bl && bb) { const z = document.createElement('div'); z.className = 'tb-beil'; z.innerHTML = `<div class="tb-gk"><b>+ ${esc(bb.titel)}</b></div>${bl.innerHTML}`; ov.append(z); z.querySelectorAll('.timer').forEach(x => x.onclick = () => startTimer(x, +x.dataset.min, x.dataset.x)); }
+    view().querySelectorAll('#beil .bl').forEach(bl => { const inh = bl.querySelector('.bl-tab') || bl.querySelector('.bl-kl'), bb = byId(bl.dataset.id); if (!inh || !bb) return;
+      const z = document.createElement('div'); z.className = 'tb-beil'; z.innerHTML = `<div class="tb-gk"><b>+ ${esc(bb.titel)}</b></div>${inh.innerHTML}`; ov.append(z); z.querySelectorAll('.timer').forEach(x => x.onclick = () => startTimer(x, +x.dataset.min, x.dataset.x)); });
     document.body.append(ov); document.body.classList.add('tb-offen');
     let lock = null, zu = false;
     const wach = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch { } };
@@ -417,9 +422,9 @@ function meldung(text, bild, aktionen) {
   document.body.append(d); setTimeout(() => d.remove(), 5000);
 }
 const tagName = k => new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'long' });
-function planPicker(id, port, beil) {
-  const r = byId(id), ids = beil ? [id, beil.id] : [id];
-  tagWahl({ titel: beil ? `${r.titel} + ${beil.titel}` : r.titel, unter: 'Wann gibt es das?', bild: r.thumb, port, knopf: 'Einplanen am', onWahl: (k, p) => {
+function planPicker(id, port, beil = []) {
+  const r = byId(id), ids = [id, ...beil.map(x => x.id)];
+  tagWahl({ titel: [r, ...beil].map(x => x.titel).join(' + '), unter: 'Wann gibt es das?', bild: r.thumb, port, knopf: 'Einplanen am', onWahl: (k, p) => {
     ids.forEach(x => planAdd(k, x, p));
     meldung(`${new Date(k + 'T12:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })} eingeplant`, r.thumb, [['Rückgängig', () => { const pl = planGet(); ids.forEach(x => { const j = (pl[k] || []).findLastIndex(y => y.id === x); if (j >= 0) pl[k].splice(j, 1); }); if (!pl[k]?.length) delete pl[k]; store.set('plan', pl); toast('Zurückgenommen'); }],
       ['Zum Plan', () => { const m = monday(0), d = new Date(k + 'T12:00'); weekOff = Math.round((d - m) / 6048e5); location.hash = '#/plan'; }]]);
@@ -1188,22 +1193,24 @@ function vRegion(key) {
 }
 // Hauptgericht + Beilage zusammen auswählen und am selben Tag einplanen
 // gewählte Beilage gilt nur, solange die App offen ist (sessionStorage)
-const beilGet = id => { try { return byId(sessionStorage.getItem('beil.' + id)); } catch { return null; } };
-const beilSet = (id, b) => { try { b ? sessionStorage.setItem('beil.' + id, b) : sessionStorage.removeItem('beil.' + id); } catch { } };
+const beilGet = id => { try { return (sessionStorage.getItem('beil.' + id) || '').split(',').map(byId).filter(Boolean); } catch { return []; } };
+const beilSet = (id, l) => { try { l.length ? sessionStorage.setItem('beil.' + id, l.join(',')) : sessionStorage.removeItem('beil.' + id); } catch { } };
 function beilageWahl(r, fertig) {
   const pd = [...(r.passt_dazu || []).map(x => x.id), ...R.filter(x => x.passt_dazu?.some(y => y.id === r.id)).map(x => x.id)];
   const pass = x => (pd.includes(x.id) ? 2 : 0) + ((x.regionen || []).includes(r.region) ? 1 : 0);
   const seiten = R.filter(x => ['Beilagen', 'Salate'].includes(x.kategorie) || x.id === 'fladenbrot').filter(x => !/grundrezept|nudelteig/.test(x.id))
     .sort((a, b) => pass(b) - pass(a) || a.titel.localeCompare(b.titel, 'de'));
-  const jetzt = beilGet(r.id)?.id;
+  const wahl = beilGet(r.id).map(x => x.id);
   const bg = sheet(`<div class="grip"></div><div class="vs-kopf"><img src="${r.thumb}" alt=""><div><small>${esc(r.kategorie === 'Suppen' ? 'Suppe' : 'Hauptgericht')}</small><b>${esc(r.titel)}</b></div></div>
-    <div class="lbl" style="margin-top:12px">Beilage dazu <span class="k">副菜</span></div>
-    <div class="vs-raster">${seiten.map(x => `<button class="vs-s${x.id === jetzt ? ' on' : ''}" data-id="${x.id}"><img src="${x.thumb}" alt="" loading="lazy"><b>${esc(x.titel)}</b>${pass(x) >= 2 ? '<i>passt</i>' : ''}</button>`).join('')}</div>
-    ${jetzt ? '<div class="vs-akt"><button class="btn" id="vsOhne">Ohne Beilage</button></div>' : ''}`, (e, close) => {
+    <div class="lbl" style="margin-top:12px">Beilagen dazu <span class="k">副菜</span></div>
+    <div class="vs-raster">${seiten.map(x => `<button class="vs-s${wahl.includes(x.id) ? ' on' : ''}" data-id="${x.id}"><img src="${x.thumb}" alt="" loading="lazy"><b>${esc(x.titel)}</b>${pass(x) >= 2 ? '<i>passt</i>' : ''}<u>✓</u></button>`).join('')}</div>
+    <div class="vs-akt"><button class="btn" id="vsOhne">Keine</button><button class="btn pri" id="vsOk">Fertig</button></div>`, (e, close) => {
     const s = e.target.closest('.vs-s');
-    if (s) { beilSet(r.id, s.dataset.id); close(); fertig?.(); }
-    if (e.target.closest('#vsOhne')) { beilSet(r.id, null); close(); fertig?.(); }
+    if (s) { const i = wahl.indexOf(s.dataset.id); i < 0 ? wahl.push(s.dataset.id) : wahl.splice(i, 1); s.classList.toggle('on', i < 0); zahl(); }
+    if (e.target.closest('#vsOhne')) { beilSet(r.id, []); close(); fertig?.(); }
+    if (e.target.closest('#vsOk')) { beilSet(r.id, wahl); close(); fertig?.(); }
   });
+  const zahl = () => { $('#vsOk', bg).textContent = wahl.length ? `Fertig (${wahl.length})` : 'Fertig'; }; zahl();
   bg.classList.add('vs-sheet');
 }
 
