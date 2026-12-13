@@ -759,3 +759,8 @@ body.tb-offen{overflow:hidden}
 .nwb table{width:100%;border-collapse:collapse;font-size:13px}.nwb th{font-weight:400;font-size:10.5px;color:var(--muted);text-align:right;padding:2px 3px}
 .nwb td{padding:5px 3px;text-align:right;border-top:1px solid var(--rule);white-space:nowrap}.nwb td:first-child{text-align:left;white-space:normal;line-height:1.2;max-width:120px}
 .nwb tr.sum td{font-weight:700;border-top:1.5px solid var(--ink)}.nwb .hinw{margin:4px 0 0}
+.mit-beil .nwk,.mit-beil>.hinw{display:none}.mit-beil .nwb{margin-top:6px}
+.nwb table{font-size:12.5px}.nwb td span{display:inline-block;min-width:24px;padding:2px 3px;border-radius:5px;text-align:center}
+.nwb td.g span{background:#dcebd6}.nwb td.o span{background:#f6e2b8}.nwb td.r span{background:#f4cfc6}
+.nwb td:first-child{max-width:110px}
+.nwb th{white-space:nowrap}

@@ -314,7 +314,7 @@ function vRezept(id) {
   </div>`;
   const setPort = v => { port = Math.max(schritt, Math.min(faktor ? 10 : 1000, Math.round(v / schritt) * schritt)); store.set(portKey, port); $('#pv').textContent = portText(port); $('#ings').innerHTML = rIng(); if (tab) { $('#tabs').innerHTML = rTab(); bindTabTimer(); } beilZeig?.(); };
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
-  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); });
+  const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); beilZeig?.(); });
   if (r.nw) nwBind();
   $('#note').oninput = e => store.set('note.' + id, e.target.value);
   $('#cookBtn').onclick = () => kochmodus(r, port);
@@ -323,12 +323,19 @@ function vRezept(id) {
   const beilZeig = () => {
     const el = $('#beil'), liste = beilGet(id), knopf = $('#beilBtn'); if (!el) return;
     if (knopf) knopf.innerHTML = `${ic('plus', 14)} ${liste.length ? 'Beilagen ändern' : 'Beilage dazu'}`;
-    const nb = $('#nwBeil'), alle = [r, ...liste];
-    if (nb) nb.innerHTML = liste.length && alle.every(x => x.nw?.p) ? (() => { const I = [0, 1, 3, 4, 6, 7], H = ['kcal', 'Fett', 'KH', 'Zucker', 'Eiweiß', 'Salz'];
-      const w = (v, i) => i === 0 ? Math.round(v) : nf(v < 10 ? v.toFixed(1) : Math.round(v)), sum = I.map(i => alle.reduce((a, x) => a + x.nw.p[i], 0));
-      return `<div class="nwb"><div class="nwb-t">Pro Portion mit Beilage${liste.length > 1 ? 'n' : ''}</div><table><tr><th></th>${H.map(h => `<th>${h}</th>`).join('')}</tr>
-        ${alle.map(x => `<tr><td>${esc(x.titel)}</td>${I.map((i, j) => `<td>${w(x.nw.p[i], j)}</td>`).join('')}</tr>`).join('')}
-        <tr class="sum"><td>Zusammen</td>${sum.map((v, j) => `<td>${w(v, j)}</td>`).join('')}</tr></table><p class="hinw">kcal, übrige Werte in g</p></div>`; })() : '';
+    const nb = $('#nwBeil'), alle = [r, ...liste], nwo = $('#nwOben'), mit = liste.length && alle.every(x => x.nw?.p);
+    nwo?.classList.toggle('mit-beil', !!mit);
+    if (nb) nb.innerHTML = mit ? (() => {
+      const m = store.get('nwmodus', 'g') === 'p' ? 'p' : 'g', I = [0, 1, 2, 3, 4, 6, 7], H = ['kcal', 'Fett', 'ges. FS', 'KH', 'Zucker', 'Eiweiß', 'Salz'];
+      const A = { 1: 0, 2: 1, 4: 2, 7: 3 }, LO = m === 'g' ? [3, 1.5, 5, .3] : [7, 2, 9, .6], HI = m === 'g' ? [17.5, 5, 22.5, 1.5] : [21, 6, 27, 1.8];
+      const fb = (v, i) => i in A ? (v <= LO[A[i]] ? 'g' : v <= HI[A[i]] ? 'o' : 'r') : '';
+      const w = (v, i) => i === 0 ? Math.round(v) : nf(v < 10 ? v.toFixed(1) : Math.round(v));
+      const gew = x => x.nw.p[0] / x.nw.g[0] * 100, G = alle.reduce((a, x) => a + gew(x), 0);
+      const sumP = I.map(i => alle.reduce((a, x) => a + x.nw.p[i], 0)), sum = m === 'p' ? sumP : sumP.map(v => v / G * 100);
+      const zeile = (name, v, kl) => `<tr${kl ? ` class="${kl}"` : ''}><td>${name}</td>${I.map((i, j) => `<td class="${fb(v[j], i)}"><span>${w(v[j], i)}</span></td>`).join('')}</tr>`;
+      return `<div class="nwb"><div class="nwb-t">Mit ${liste.length} Beilage${liste.length > 1 ? 'n' : ''} · ${m === 'p' ? 'pro Portion' : 'je 100 g'}</div><table><tr><th></th>${H.map(h => `<th>${h}</th>`).join('')}</tr>
+        ${alle.map(x => zeile(esc(x.titel), I.map(i => x.nw[m][i]))).join('')}${zeile('Zusammen', sum, 'sum')}</table>
+        <p class="hinw">Grün, gelb, rot nach der Lebensmittelampel${m === 'p' ? ' (pro Portion: rot ab 30 %, grün bis 10 % vom Tagesbedarf)' : ''}. Kalorien, Kohlenhydrate und Eiweiß werden nicht bewertet. Werte in g, Energie in kcal.</p></div>`; })() : '';
     if (!liste.length) { el.innerHTML = ''; return; }
     el.innerHTML = `<div class="lbl">${liste.length > 1 ? 'Beilagen' : 'Beilage'} <span class="k">副菜</span></div>` + liste.map(b => {
       const bp = b.skala === 'faktor' ? b.portionen : port, bt = !b.rechner && b.tabelle?.length;
@@ -446,7 +453,8 @@ async function kochmodus(r, port, ansicht) {
     $('#cx', el).onclick = close;
     el.querySelectorAll('.km-um button').forEach(b => b.onclick = () => { modus = b.dataset.m; store.set('kochansicht', modus); draw(); el.scrollTop = 0; });
   };
-  const close = () => { if (zu) return; zu = true; document.removeEventListener('visibilitychange', sicht); el.remove(); document.body.classList.remove('tb-offen'); lock?.release?.().catch(() => { }); };
+  const weg = () => { if (zu) return; zu = true; document.removeEventListener('visibilitychange', sicht); el.remove(); document.body.classList.remove('tb-offen'); lock?.release?.().catch(() => { }); };
+  const close = overlayVerlauf(weg);
   draw();
 }
 
@@ -1205,7 +1213,43 @@ function route() {
   seitenMuster(a === 'kategorie' ? decodeURIComponent(b) : a === 'rezept' ? byId(b)?.kategorie : null, !a || a === 'register' ? 'start' : a === 'rezept' ? 'rezept' : a === 'dojo' ? 'dojo' : 'seite');
   window.scrollTo(0, 0);
 }
-window.addEventListener('hashchange', route);
+// Zurück geht stufenweise: Rezept → Übersicht → Start → (2× zurück) App zu.
+// Verlauf: [Wächter 0, Start 1, Übersicht 2, Rezept 3]; Überlagerungen (Kochmodus) bekommen einen eigenen Eintrag.
+const stufe = h => { const a = (h || '#/').split('/')[1] || ''; return !a ? 0 : a === 'rezept' ? 2 : 1; };
+let navAkt = null, navUm = null, wTimer = 0;
+const ovZu = [];
+function navZiel(h, alt) {
+  const l = stufe(h);
+  if (l === 0) return 1;
+  if (l === 1) return 2;
+  return alt?.l === 1 ? 3 : alt?.l === 2 ? alt.i : 2;
+}
+window.addEventListener('popstate', () => {
+  const st = history.state;
+  while (ovZu.length && !(st?.ov && st.ovN >= ovZu.length)) ovZu.pop()(true);
+  document.querySelectorAll('.sheet-bg').forEach(x => x.remove());
+  if (navUm || st?.i == null) return;
+  navAkt = st;
+  if (st.i === 0) { toast('Nochmal zurück zum Schließen'); clearTimeout(wTimer); wTimer = setTimeout(() => { if (history.state?.i === 0) { history.pushState({ i: 1, l: 0 }, '', '#/'); navAkt = history.state; } }, 2500); }
+});
+window.addEventListener('hashchange', () => {
+  if (navUm) { const u = navUm; navUm = null; history.replaceState({ i: u.i, l: stufe(u.h) }, '', u.h); navAkt = history.state; route(); return; }
+  const st = history.state;
+  if (st && st.i != null) {   // Zurück/Vor im Verlauf
+    navAkt = st; route(); return;
+  }
+  // neuer Link: Browser hat einen Eintrag bei navAkt.i + 1 angelegt
+  const h = location.hash || '#/', neu = (navAkt?.i ?? 1) + 1, t = navZiel(h, navAkt);
+  if (t === neu) { history.replaceState({ i: t, l: stufe(h) }, '', h); navAkt = history.state; route(); }
+  else if (t < neu) { navUm = { h, i: t }; history.go(t - neu); }
+  else { history.replaceState({ i: neu, l: 0 }, '', '#/'); history.pushState({ i: t, l: stufe(h) }, '', h); navAkt = history.state; route(); }
+});
+// Überlagerung mit Zurück schließbar machen; liefert schliessen() für eigene Knöpfe
+function overlayVerlauf(zu) {
+  history.pushState({ ...(history.state || {}), ov: 1, ovN: ovZu.length + 1 }, '', location.hash);
+  ovZu.push(zu);
+  return () => { if (history.state?.ov) history.back(); else { const j = ovZu.indexOf(zu); if (j >= 0) ovZu.splice(j, 1)[0](true); } };
+}
 // iOS ignoriert user-scalable=no: Zoom-Gesten zusätzlich abfangen
 ['gesturestart', 'gesturechange'].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
 
@@ -1224,6 +1268,12 @@ window.addEventListener('hashchange', route);
 /* ---------- Start ---------- */
 (async () => {
   await loadData();
+  if (!history.state || history.state.i == null) {
+    const h = location.hash || '#/';
+    history.replaceState({ i: 0, l: 0 }, '', '#/'); history.pushState({ i: 1, l: 0 }, '', '#/');
+    if (stufe(h) > 0) history.pushState({ i: 2, l: stufe(h) }, '', h);
+  }
+  navAkt = history.state;
   route();
   if ('serviceWorker' in navigator) {
     const hatteSW = !!navigator.serviceWorker.controller;
