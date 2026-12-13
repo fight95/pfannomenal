@@ -218,7 +218,8 @@ const ampPosP = (r, k) => { const x = r.nw.p[AMP_I[k]], lo = P_LO[k], hi = P_HI[
 const ampMini = r => { if (!r.nw) return ''; const pp = !!r.nw.p, g = pp ? r.nw.p : r.nw.g, z = v => nf(v < 10 ? v.toFixed(1) : Math.round(v));
   const T = [['kcal', Math.round(g[0]), 'n'], ['Fett', z(g[1]), pp ? ampStufeP(g[1], 0) : 'n'], ['KH', z(g[3]), 'n'], ['Zucker', z(g[4]), pp ? ampStufeP(g[4], 2) : 'n'], ['Eiweiß', z(g[6]), 'n']];
   return `<span class="nwm" title="${pp ? 'pro Portion' : 'je 100 g'}">${T.map(([n, v, c]) => `<span class="${c}"><small>${n}</small><em>${v}</em></span>`).join('')}</span>`; };
-const nwHinw = r => nwModus(r) === 'p' ? 'Skala pro Portion: grün bis 10 %, gelb bis 30 %, rot über 30 % vom Tagesbedarf. Aus den Zutaten geschätzt.' : 'Je 100 g, ohne Bewertung. Die Farben siehst du unter „Portion“. Aus den Zutaten geschätzt.';
+const portG = x => x.nw?.p && x.nw.g[0] ? Math.round(x.nw.p[0] / x.nw.g[0] * 100 / 10) * 10 : 0;
+const nwHinw = r => nwModus(r) === 'p' ? `${portG(r) ? `1 ${esc(r.nw.pl || 'Portion')} ≈ ${portG(r)} g. ` : ''}Skala pro Portion: grün bis 10 %, gelb bis 30 %, rot über 30 % vom Tagesbedarf. Aus den Zutaten geschätzt.` : 'Je 100 g, ohne Bewertung. Die Farben siehst du unter „Portion“. Aus den Zutaten geschätzt.';
 const nwModus = r => r.nw.p && store.get('nwmodus', 'g') === 'p' ? 'p' : 'g';
 const nwTg = r => r.nw.p ? `<div class="nw-tg noprint">${[['g', '100 g'], ['p', r.nw.pl]].map(([m, t]) => `<button data-m="${m}"${nwModus(r) === m ? ' class="on"' : ''}>${t}</button>`).join('')}</div>` : '<div class="nw-tg"><button class="on">100 g</button></div>';
 const AMP_LO = [3, 1.5, 5, .3];
@@ -338,9 +339,9 @@ function vRezept(id) {
       const w = (v, i) => i === 0 ? Math.round(v) : nf(v < 10 ? v.toFixed(1) : Math.round(v));
       const gew = x => x.nw.p[0] / x.nw.g[0] * 100, G = alle.reduce((a, x) => a + gew(x), 0);
       const sumP = I.map(i => alle.reduce((a, x) => a + x.nw.p[i], 0)), sum = m === 'p' ? sumP : sumP.map(v => v / G * 100);
-      const zeile = (name, v, kl) => `<tr${kl ? ` class="${kl}"` : ''}><td>${name}</td>${I.map((i, j) => `<td class="${fb(v[j], i)}"><span>${w(v[j], i)}</span></td>`).join('')}</tr>`;
+      const zeile = (name, v, kl, gr) => `<tr${kl ? ` class="${kl}"` : ''}><td>${name}${m === 'p' && gr ? `<small class="nwb-g">≈ ${gr} g</small>` : ''}</td>${I.map((i, j) => `<td class="${fb(v[j], i)}"><span>${w(v[j], i)}</span></td>`).join('')}</tr>`;
       return `<div class="nwb"><div class="nwb-t">Mit ${liste.length} Beilage${liste.length > 1 ? 'n' : ''} · ${m === 'p' ? 'pro Portion' : 'je 100 g'}</div><table><tr><th></th>${H.map(h => `<th>${h}</th>`).join('')}</tr>
-        ${alle.map(x => zeile(esc(x.titel), I.map(i => x.nw[m][i]))).join('')}${zeile('Zusammen', sum, 'sum')}</table>
+        ${alle.map(x => zeile(esc(x.titel), I.map(i => x.nw[m][i]), '', portG(x))).join('')}${zeile('Zusammen', sum, 'sum', alle.reduce((a, x) => a + portG(x), 0))}</table>
         <p class="hinw">${m === 'p' ? 'Grün bis 10 %, gelb bis 30 %, rot über 30 % vom Tagesbedarf. Kalorien, Kohlenhydrate und Eiweiß werden nicht bewertet.' : 'Je 100 g, ohne Bewertung. Die Farben siehst du unter „Portion“.'} Werte in g, Energie in kcal.</p></div>`; })() : '';
     if (!liste.length) { el.innerHTML = ''; return; }
     el.innerHTML = `<div class="lbl">${liste.length > 1 ? 'Beilagen' : 'Beilage'} <span class="k">副菜</span></div>` + liste.map(b => {

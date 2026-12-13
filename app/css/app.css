@@ -764,3 +764,4 @@ body.tb-offen{overflow:hidden}
 .nwb td.g span{background:#dcebd6}.nwb td.o span{background:#f6e2b8}.nwb td.r span{background:#f4cfc6}
 .nwb td:first-child{max-width:110px}
 .nwb th{white-space:nowrap}
+.nwb-g{display:block;font-size:10.5px;color:var(--muted);font-weight:400}
