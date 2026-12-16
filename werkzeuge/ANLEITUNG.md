@@ -63,3 +63,7 @@ python werkzeuge/build.py
 git add -A && git commit -m "Rezept: <Titel>" && git push
 ```
 Die Issue-Nummer in `werkzeuge/eingang-status.json` unter "erledigt" eintragen. Die geplante Aufgabe „pfannomenal-eingang“ (täglich 8, 12, 16, 20, 22 Uhr) arbeitet den Eingang automatisch ab.
+
+## 2e. Rezept-Notizen
+- Das Feld „Meine Notizen“ im Rezept wird unter dem Sync-Schlüssel `notizen` ({rezept-id: text}) zwischen beiden Nutzern abgeglichen.
+- `python werkzeuge/supabase_eingang.py notizen` zeigt unbearbeitete Notizen, `notiz-erledigt <id> "<was geändert>"` markiert sie (Schlüssel `_notizen`); die App zeigt den Text unter der Notiz.

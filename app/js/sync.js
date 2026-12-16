@@ -4,7 +4,7 @@
 const SB_URL = 'https://wkrzcyrgswdemiyiwloz.supabase.co';
 const SB_KEY = 'sb_publishable_pczdPL8VJGTwuHE0LzrOEA_CrqKpxAx';
 // Diese lokalen Schlüssel werden zwischen beiden Geräten geteilt
-const SYNC_KEYS = ['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat', 'weg', 'kmenge', 'oft'];
+const SYNC_KEYS = ['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat', 'weg', 'kmenge', 'oft', 'notizen'];
 
 const SB = (() => {
   const raw = {
@@ -190,7 +190,7 @@ const SB = (() => {
     catch { await idb('readwrite', st => st.put(e)); return 'wartet'; }
   }
   const eingangListe = () => api('/rest/v1/eingang?select=id,erstellt,von,art,link,notiz,rezept_id,fotos,erledigt,ergebnis&order=erstellt.desc&limit=8');
-  const stand = () => ({ abgeglichen: abgeglichen(), lauf: (meta._lauf || raw.get('meta')?._lauf)?.zeit || null });
+  const stand = () => ({ abgeglichen: abgeglichen(), lauf: (meta._lauf || raw.get('meta')?._lauf)?.zeit || null, notizen: (meta._notizen || raw.get('meta')?._notizen) || {} });
 
   setTimeout(sync, 500);
   return { auth, anmelden, abmelden, sync, pill, einreichen, eingangListe, wartend, stand };

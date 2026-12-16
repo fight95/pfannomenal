@@ -8,6 +8,9 @@ Das Skript gibt den Schlüssel nie aus.
   python werkzeuge/supabase_eingang.py foto <pfad> <ziel>    Foto aus dem Eingang herunterladen
   python werkzeuge/supabase_eingang.py erledigt <id> [text] [--rezept <rezept-id>]
                                                             Eintrag als erledigt markieren
+  python werkzeuge/supabase_eingang.py notizen               Rezept-Notizen, die noch nicht bearbeitet sind (JSON)
+  python werkzeuge/supabase_eingang.py notiz-erledigt <rezept-id> <text>
+                                                            Notiz als bearbeitet markieren (Text erscheint in der App)
   python werkzeuge/supabase_eingang.py eintraege             eigene Einkaufslisten-Einträge, die im
                                                             Wörterbuch app/data/einkauf.json fehlen
 
@@ -76,6 +79,24 @@ def main():
             daten['rezept_id'] = rid
         anfrage(f'/rest/v1/eingang?id=eq.{i}', 'PATCH', daten)
         print(f'Eintrag {i} erledigt')
+    elif cmd in ('notizen', 'notiz-erledigt'):
+        z = anfrage('/rest/v1/sync?schluessel=in.(notizen,_notizen)&select=schluessel,wert') or []
+        d = {e['schluessel']: (e.get('wert') or {}) for e in z}
+        notizen, status = d.get('notizen') or {}, d.get('_notizen') or {}
+        if cmd == 'notizen':
+            offen = {k: v for k, v in notizen.items() if isinstance(v, str) and v.strip() and (status.get(k) or {}).get('text') != v}
+            print(json.dumps(offen, ensure_ascii=False, indent=1))
+        else:
+            if len(sys.argv) < 4:
+                sys.exit(__doc__)
+            rid = sys.argv[2]
+            if rid not in notizen:
+                sys.exit(f'Keine Notiz zu {rid}')
+            status[rid] = {'text': notizen[rid], 'ergebnis': ' '.join(sys.argv[3:]),
+                           'zeit': datetime.datetime.now(datetime.timezone.utc).isoformat()}
+            anfrage('/rest/v1/sync', 'POST', {'schluessel': '_notizen', 'wert': status},
+                    prefer='resolution=merge-duplicates,return=minimal')
+            print(f'Notiz {rid} erledigt')
     elif cmd == 'eintraege':
         z = anfrage('/rest/v1/sync?schluessel=in.(manual,oft)&select=schluessel,wert') or []
         texte = set()

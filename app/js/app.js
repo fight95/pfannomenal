@@ -6,6 +6,12 @@ const store = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem('pf.' + k)) ?? d; } catch { return d; } },
   set: (k, v) => localStorage.setItem('pf.' + k, JSON.stringify(v))
 };
+// Rezept-Notizen liegen gesammelt unter „notizen“ (wird abgeglichen, die Eingangs-Aufgabe liest sie)
+(() => { try { const n = store.get('notizen', null); if (n) return; const o = {};
+  Object.keys(localStorage).filter(k => k.startsWith('pf.note.')).forEach(k => { const v = store.get(k.slice(3), ''); if (v) o[k.slice(8)] = v; });
+  store.set('notizen', o); } catch { } })();
+const notizGet = id => store.get('notizen', {})[id] || '';
+const notizSet = (id, t) => { const n = { ...store.get('notizen', {}) }; if (t.trim()) n[id] = t; else delete n[id]; store.set('notizen', n); };
 
 /* ---------- Icons ---------- */
 const P = {
@@ -281,7 +287,7 @@ function vRezept(id) {
   if (!r) { view().innerHTML = `<div class="wrap">${brand}<h2>Rezept nicht gefunden</h2><a class="btn" href="#/">Zur Startseite</a></div>`; return; }
   const portKey = 'port.' + id;
   let port = store.get(portKey, r.portionen);
-  const note = store.get('note.' + id, '');
+  const note = notizGet(id);
   const rIng = () => { let g = null; return r.zutaten.map(z => { const s = scaleIng(z, port / r.portionen); const kopf = s.gruppe && s.gruppe !== g ? `<div class="grp">${esc(s.gruppe)}</div>` : ''; g = s.gruppe || g; return `${kopf}<div class="ing"><span>${esc(s.name)}${s.hinweis ? ` <small>${esc(s.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(s, r.loeffel)}</em></div>`; }).join(''); };
   const faktor = r.skala === 'faktor', schritt = r.schritt || (faktor ? 0.5 : 1);
   const portText = p => faktor ? `Rezeptmenge ${nf(p)}×` : r.portion_label ? `${nf(p)} ${r.portion_label}` : p + (p === 1 ? ' Portion' : ' Portionen');
@@ -315,6 +321,7 @@ function vRezept(id) {
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
     <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
+    <p class="hinw noprint" id="notizStatus">${note ? 'Claude liest die Notiz beim nächsten Durchgang und passt das Rezept bei Bedarf an.' : ''}</p>
     ${r.originalfoto ? `<div class="lbl">Originalrezept</div><div class="origfoto"><img src="${r.originalfoto}" alt="Originalfoto" loading="lazy"></div>` : ''}
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
     <button class="del noprint" id="delBtn">Rezept löschen</button>
@@ -323,7 +330,9 @@ function vRezept(id) {
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
   const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); $('#nwHinw').innerHTML = nwHinw(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); beilZeig?.(); });
   if (r.nw) nwBind();
-  $('#note').oninput = e => store.set('note.' + id, e.target.value);
+  let notizT; $('#note').oninput = e => { clearTimeout(notizT); const v = e.target.value; notizT = setTimeout(() => notizSet(id, v), 600); };
+  const nst = SB.stand?.().notizen?.[id];
+  if (nst) $('#notizStatus').innerHTML = nst.text === note ? `✓ Übernommen${nst.zeit ? ' am ' + new Date(nst.zeit).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }) : ''}: ${esc(nst.ergebnis || 'Rezept angepasst')}` : '';
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port, beilGet(id));
