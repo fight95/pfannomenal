@@ -1,5 +1,5 @@
 {
- "version": "20261217-120532",
+ "version": "20261217-120612",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -1016,8 +1016,8 @@
     }
    ],
    "hinzugefuegt": "2026-12-17",
-   "bild": "icons/icon-512.png",
-   "thumb": "icons/icon-512.png",
+   "bild": "bilder/rezepte/belgische-waffeln.jpg",
+   "thumb": "bilder/rezepte/belgische-waffeln.thumb.jpg",
    "kcal": 320,
    "kcal_basis": "Waffel",
    "nw": {
