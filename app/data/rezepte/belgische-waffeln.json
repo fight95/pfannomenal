@@ -1,0 +1,71 @@
+{
+  "id": "belgische-waffeln",
+  "titel": "Belgische Waffeln",
+  "untertitel": "Luftig durch Eischnee und Mineralwasser",
+  "kategorie": "Backen",
+  "tags": [
+    "Frühstück",
+    "Waffeln",
+    "süß"
+  ],
+  "quelle": {
+    "name": "chefkoch.de (Chefkoch-Kitchen), Ausdruck"
+  },
+  "originalfoto": "bilder/original/belgische-waffeln.jpg",
+  "portionen": 1,
+  "ergibt": "Ergibt ca. 8 Waffeln.",
+  "skala": "faktor",
+  "stueck": [
+    8,
+    "Waffel"
+  ],
+  "zeiten": {
+    "arbeit": 15,
+    "kochen": 7,
+    "gesamt": 22
+  },
+  "schwierigkeit": "normal",
+  "zutaten": [
+    { "menge": 125, "einheit": "g", "name": "Butter", "hinweis": "weich", "abteilung": "Kühlregal" },
+    { "menge": 75, "einheit": "g", "name": "Zucker", "abteilung": "Konserven & Vorrat" },
+    { "menge": 1, "einheit": "Pck.", "name": "Vanillezucker", "abteilung": "Konserven & Vorrat" },
+    { "menge": 0.5, "einheit": "Prise", "name": "Salz", "abteilung": "Gewürze" },
+    { "menge": 3, "einheit": "Stk.", "name": "Eier", "hinweis": "getrennt", "abteilung": "Kühlregal" },
+    { "menge": 250, "einheit": "g", "name": "Mehl", "abteilung": "Konserven & Vorrat" },
+    { "menge": 0.25, "einheit": "TL", "name": "Backpulver", "abteilung": "Konserven & Vorrat" },
+    { "menge": 250, "einheit": "ml", "name": "Milch", "abteilung": "Kühlregal" },
+    { "menge": 125, "einheit": "ml", "name": "Mineralwasser", "hinweis": "mit Kohlensäure", "abteilung": "Getränke" },
+    { "menge": null, "einheit": "", "name": "Öl", "hinweis": "zum Einfetten des Waffeleisens, nach Bedarf", "abteilung": "Konserven & Vorrat" }
+  ],
+  "schritte": [
+    { "text": "Die Eier trennen und das Eiweiß zu festem Schnee aufschlagen." },
+    { "text": "Weiche Butter mit Zucker, Vanillezucker und Salz cremig rühren. Die Eigelbe dazugeben und so lange weiterschlagen, bis die Masse hell und schaumig ist und der Zucker sich gelöst hat." },
+    { "text": "Mehl und Backpulver vermischen und durchsieben. Im Wechsel mit der Milch nach und nach unter die Buttermasse rühren." },
+    { "text": "Das Mineralwasser einrühren und zum Schluss den Eischnee vorsichtig unterheben, damit der Teig luftig bleibt." },
+    { "text": "Das Waffeleisen aufheizen, bei Bedarf leicht einfetten und den Teig portionsweise goldbraun ausbacken.", "timer_min": 7 }
+  ],
+  "tipps": [
+    "Mit Puderzucker bestäuben und mit frischen Himbeeren und etwas Ahornsirup servieren.",
+    "Den Eischnee erst ganz zum Schluss unterheben und nicht mehr kräftig rühren, sonst fallen die Waffeln flach aus."
+  ],
+  "passt_dazu": [
+    { "typ": "Topping", "name": "Puderzucker" },
+    { "typ": "Topping", "name": "Frische Himbeeren" },
+    { "typ": "Topping", "name": "Ahornsirup" },
+    { "typ": "Variante", "name": "Waffelteig (klassisch)", "id": "waffelteig-klassisch" },
+    { "typ": "Variante", "name": "Mamas Waffeln", "id": "mamas-waffeln" }
+  ],
+  "tabelle": [
+    {
+      "zeilen": [4, 0, 1, 2, 3, 5, 6, 7, 8, 9],
+      "zellen": [
+        "0-0 1 trennen, Eiweiß steif schlagen",
+        "1-4 2 cremig rühren, Eigelb dazu",
+        "5-7 3 sieben, im Wechsel einrühren",
+        "8-8 4 einrühren, Eischnee unterheben",
+        "9-9 5! goldbraun backen ⏱7"
+      ]
+    }
+  ],
+  "hinzugefuegt": "2026-12-17"
+}
