@@ -1,5 +1,5 @@
 {
- "version": "20261217-120612",
+ "version": "20261219-080548",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -18102,6 +18102,9 @@
    "Gurken (klein)": {
     "a": "Obst & Gemüse"
    },
+   "Gurkenraspel": {
+    "a": "Haushalt"
+   },
    "Gyoza": {
     "a": "Tiefkühl"
    },
@@ -19622,6 +19625,9 @@
     ],
     "h": 18
    },
+   "Milchaufschäumer": {
+    "a": "Haushalt"
+   },
    "Milchbrei": {
     "a": "Baby"
    },
@@ -20271,6 +20277,9 @@
    },
    "Preiselbeeren": {
     "a": "Obst & Gemüse"
+   },
+   "Prepaid-Karte": {
+    "a": "Sonstiges"
    },
    "Pringles": {
     "a": "Süßes & Snacks"
@@ -22556,6 +22565,7 @@
    "Pommes frites": "Pommes",
    "Pommezz": "Pommes (TK)",
    "Powidl": "Pflaumenmus",
+   "Prepaid-Karte für Immobilien": "Prepaid-Karte",
    "Putenfleisch": "Putenbrust",
    "Quetchi": "Quetschies",
    "Quetchie": "Quetschies",
