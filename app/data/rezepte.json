@@ -1,5 +1,5 @@
 {
- "version": "20261219-080548",
+ "version": "20261220-160558",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -22698,6 +22698,8 @@
    "Vollmilch": "Milch",
    "Waschlappen einweg": "Einweg-Waschlappen",
    "Wasser": null,
+   "Wasser fü auto": "Scheibenwischwasser",
+   "Wasser für Auto": "Scheibenwischwasser",
    "Wasser still": "Stilles Wasser",
    "WC-Papier": "Toilettenpapier",
    "Wecken": "Brötchen",

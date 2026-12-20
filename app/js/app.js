@@ -48,7 +48,9 @@ let R = [], DATA_VERSION = '';
 const byId = id => R.find(r => r.id === id);
 async function loadData() {
   try {
-    const res = await fetch('data/rezepte.json', { cache: 'no-cache' });
+    // Bei schlechtem Netz nicht ewig warten: nach 5 s die gespeicherte Version nehmen
+    const ab = new AbortController(), t = setTimeout(() => ab.abort(), store.get('cache', null) ? 5000 : 30000);
+    const res = await fetch('data/rezepte.json', { cache: 'no-cache', signal: ab.signal }).finally(() => clearTimeout(t));
     const j = await res.json();
     R = j.rezepte; DATA_VERSION = j.version; EK = j.einkauf || EK;
     store.set('cache', j);

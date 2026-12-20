@@ -35,14 +35,26 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET') return;
-  // Rezeptdaten: erst Netz, dann Cache
+  // Rezeptdaten: erst Netz, aber höchstens 2,5 s warten, dann gespeicherte Version (schlechtes Netz)
   if (url.pathname.endsWith('/data/rezepte.json')) {
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(VERSION).then(x => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request)));
+    const netz = fetch(e.request).then(r => { if (r.ok) { const c = r.clone(); caches.open(VERSION).then(x => x.put('data/rezepte.json', c)); } return r; });
+    e.waitUntil(netz.catch(() => { }));
+    e.respondWith((async () => {
+      const alt = await caches.match('data/rezepte.json');
+      if (!alt) return netz;
+      const zeit = new Promise(ok => setTimeout(() => ok(alt), 2500));
+      return Promise.race([netz.then(r => r.ok ? r : alt).catch(() => alt), zeit]);
+    })());
+    return;
+  }
+  // Seitenaufruf: immer die gespeicherte App, nie aufs Netz warten
+  if (e.request.mode === 'navigate' && url.origin === location.origin) {
+    e.respondWith(caches.match('index.html').then(hit => hit || fetch(e.request)));
     return;
   }
   // Alles andere (App, Bilder, Schriften): erst Cache, dann Netz und merken
   if (url.origin === location.origin || url.hostname.endsWith('fonts.googleapis.com') || url.hostname.endsWith('fonts.gstatic.com')) {
-    e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request).then(r => {
+    e.respondWith(caches.match(e.request, { ignoreSearch: url.origin === location.origin }).then(hit => hit || fetch(e.request).then(r => {
       if (r.ok || r.type === 'opaque') { const c = r.clone(); caches.open(VERSION).then(x => x.put(e.request, c)); }
       return r;
     })));
