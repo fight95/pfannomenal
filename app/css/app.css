@@ -788,3 +788,14 @@ body.tb-offen{overflow:hidden}
 .notiz-senden{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}
 .notiz-senden .btn:disabled{opacity:.4;cursor:default}
 .notiz-senden .hinw{margin:0;flex:1;min-width:180px}
+/* Rezeptänderungen (Seite Neu) */
+.aend{margin-top:6px}.aend .lbl{margin-top:18px}
+.aend .ae{display:block;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.aend .ae b{display:block;font-size:14px;font-weight:600}
+.aend .ae q{display:block;font-size:13px;color:var(--ink);opacity:.85;margin:2px 0 3px;quotes:"„" "“"}
+.aend .ae small{display:block;font-size:11.5px;color:var(--muted)}
+.aend .ae small.w{color:#b5862a}.aend .ae small.d{color:#3E7B5A}
+.aend details.aed{margin-top:10px}
+.aend details.aed summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--muted);padding:6px 0;list-style:none}
+.aend details.aed summary::before{content:"▸ ";}.aend details.aed[open] summary::before{content:"▾ "}
+.aend details.aed summary::-webkit-details-marker{display:none}

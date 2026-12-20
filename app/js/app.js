@@ -11,6 +11,7 @@ const store = {
   Object.keys(localStorage).filter(k => k.startsWith('pf.note.')).forEach(k => { const v = store.get(k.slice(3), ''); if (v) o[k.slice(8)] = v; });
   store.set('notizen', o); } catch { } })();
 const notizGet = id => store.get('notizen', {})[id] || '';
+const gesText = v => typeof v === 'string' ? v : v?.text || '';   // gesendete Notiz: alt nur Text, neu {text, t}
 const notizSet = (id, t) => { const n = { ...store.get('notizen', {}) }; if (t.trim()) n[id] = t; else delete n[id]; store.set('notizen', n); };
 
 /* ---------- Icons ---------- */
@@ -334,7 +335,7 @@ function vRezept(id) {
   if (r.nw) nwBind();
   // Notiz wird beim Tippen gespeichert; erst „An Claude senden“ gibt sie zum Umsetzen frei
   const notizZeig = () => {
-    const t = $('#note').value.trim(), ges = store.get('notizGesendet', {})[id] || '', nst = SB.stand?.().notizen?.[id], btn = $('#notizSend');
+    const t = $('#note').value.trim(), ges = gesText(store.get('notizGesendet', {})[id]), nst = SB.stand?.().notizen?.[id], btn = $('#notizSend');
     const datum = z => z ? ' am ' + new Date(z).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }) : '';
     btn.disabled = !t || t === ges.trim();
     btn.textContent = ges && t !== ges.trim() ? 'Änderung senden' : 'An Claude senden';
@@ -347,7 +348,7 @@ function vRezept(id) {
   $('#notizSend').onclick = () => {
     if (!SB.auth?.()) { toast('Zum Senden bitte zuerst anmelden (Liste → „Nicht geteilt · anmelden“)'); return; }
     const v = $('#note').value; clearTimeout(notizT); notizSet(id, v);
-    const g = { ...store.get('notizGesendet', {}) }; g[id] = v.trim(); store.set('notizGesendet', g);
+    const g = { ...store.get('notizGesendet', {}) }; g[id] = { text: v.trim(), t: Date.now() }; store.set('notizGesendet', g);
     toast('Notiz an Claude gesendet'); notizZeig();
   };
   notizZeig();
@@ -896,6 +897,22 @@ const tagText = t => { const d = new Date(t), h = new Date(); const g = new Date
   return d.toDateString() === h.toDateString() ? 'heute ' + z : d.toDateString() === g.toDateString() ? 'gestern ' + z : d.toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }); };
 const naechsterLauf = () => { const h = new Date().getHours(), n = LAEUFE.find(x => x > h); return n ? `ab ${n} Uhr` : `morgen ab ${LAEUFE[0]} Uhr`; };
 
+// Rezeptänderungen aus den Notizen: offen oben, erledigte eingeklappt darunter (ganzer Verlauf)
+function aenderungen() {
+  const box = $('#na'); if (!box) return;
+  const tag = z => z ? new Date(z).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+  const titel = id => byId(id)?.titel || id;
+  const st = SB.stand?.() || {}, status = st.notizen || {}, ges = store.get('notizGesendet', {});
+  const offen = Object.entries(ges).map(([id, v]) => ({ id, text: gesText(v), t: v?.t })).filter(x => x.text && status[x.id]?.text !== x.text).sort((a, b) => (b.t || 0) - (a.t || 0));
+  const fertig = [...(st.aenderungen || [])];
+  Object.entries(status).forEach(([id, x]) => { if (!fertig.some(f => f.rezept === id && f.text === x.text)) fertig.push({ rezept: id, ...x }); });
+  fertig.sort((a, b) => String(b.zeit || '').localeCompare(String(a.zeit || '')));
+  if (!offen.length && !fertig.length) { box.innerHTML = ''; return; }
+  const eintrag = (id, text, unten) => `<a class="ae" href="#/rezept/${encodeURIComponent(id)}"><b>${esc(titel(id))}</b><q>${esc(text)}</q>${unten}</a>`;
+  box.innerHTML = `<div class="lbl">Rezeptänderungen <span class="k">改</span></div>
+    ${offen.length ? offen.map(x => eintrag(x.id, x.text, `<small class="w">gesendet${x.t ? ' am ' + tag(x.t) : ''} · Claude ${naechsterLauf()}</small>`)).join('') : '<p class="hinw">Nichts offen.</p>'}
+    ${fertig.length ? `<details class="aed"><summary>Erledigt (${fertig.length})</summary>${fertig.map(x => eintrag(x.rezept, x.text, `<small class="d">✓ geändert am ${tag(x.zeit)}: ${esc(x.ergebnis || 'Rezept angepasst')}</small>`)).join('')}</details>` : ''}`;
+}
 function vNeuGeteilt() {
   const seiten = [];
   view().innerHTML = `<div class="wrap neu">${brand}<h1>Neues Rezept</h1>${SB.pill()}
@@ -910,7 +927,9 @@ function vNeuGeteilt() {
     <div class="feld"><textarea id="nn" rows="2" placeholder="Notiz, z. B. „Kategorie Beilagen“ oder „mit weniger Zucker“"></textarea></div>
     <button class="senden" id="ns"><span class="st">送</span><b>Ab in den Eingang</b></button>
     <div class="eingang" id="nh"></div>
+    <div class="aend" id="na"></div>
   </div>`;
+  aenderungen();
 
   // Seiten (Fotos): kleine Vorschau-Leiste, einzeln entfernbar, „+“ öffnet wieder die Kamera
   const zeigeSeiten = () => {
@@ -949,7 +968,7 @@ function vNeuGeteilt() {
   };
   verlauf();
   window.onpfEingang && window.removeEventListener('pf-eingang', window.onpfEingang);
-  window.onpfEingang = () => verlauf(); window.addEventListener('pf-eingang', window.onpfEingang);
+  window.onpfEingang = () => { verlauf(); aenderungen(); }; window.addEventListener('pf-eingang', window.onpfEingang);
 
   $('#ns').onclick = async () => {
     const link = $('#nl').value.trim(), frei = $('#nn').value.trim();

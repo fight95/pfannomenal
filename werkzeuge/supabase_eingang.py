@@ -80,9 +80,11 @@ def main():
         anfrage(f'/rest/v1/eingang?id=eq.{i}', 'PATCH', daten)
         print(f'Eintrag {i} erledigt')
     elif cmd in ('notizen', 'notiz-erledigt'):
-        z = anfrage('/rest/v1/sync?schluessel=in.(notizGesendet,_notizen)&select=schluessel,wert') or []
+        z = anfrage('/rest/v1/sync?schluessel=in.(notizGesendet,_notizen,_aenderungen)&select=schluessel,wert') or []
         d = {e['schluessel']: (e.get('wert') or {}) for e in z}
-        notizen, status = d.get('notizGesendet') or {}, d.get('_notizen') or {}  # nur per Knopf gesendete Notizen
+        roh, status = d.get('notizGesendet') or {}, d.get('_notizen') or {}  # nur per Knopf gesendete Notizen
+        notizen = {k: (v.get('text') if isinstance(v, dict) else v) for k, v in roh.items()}
+        gesendet = {k: v.get('t') for k, v in roh.items() if isinstance(v, dict)}
         if cmd == 'notizen':
             offen = {k: v for k, v in notizen.items() if isinstance(v, str) and v.strip() and (status.get(k) or {}).get('text') != v}
             print(json.dumps(offen, ensure_ascii=False, indent=1))
@@ -95,6 +97,12 @@ def main():
             status[rid] = {'text': notizen[rid], 'ergebnis': ' '.join(sys.argv[3:]),
                            'zeit': datetime.datetime.now(datetime.timezone.utc).isoformat()}
             anfrage('/rest/v1/sync', 'POST', {'schluessel': '_notizen', 'wert': status},
+                    prefer='resolution=merge-duplicates,return=minimal')
+            # Verlauf aller Änderungen (für die Liste „Rezeptänderungen“ in der App)
+            verlauf = d.get('_aenderungen') or []
+            verlauf.append({'rezept': rid, 'text': notizen[rid], 'gesendet': gesendet.get(rid),
+                            'ergebnis': status[rid]['ergebnis'], 'zeit': status[rid]['zeit']})
+            anfrage('/rest/v1/sync', 'POST', {'schluessel': '_aenderungen', 'wert': verlauf},
                     prefer='resolution=merge-duplicates,return=minimal')
             print(f'Notiz {rid} erledigt')
     elif cmd == 'eintraege':

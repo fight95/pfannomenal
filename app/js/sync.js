@@ -190,7 +190,7 @@ const SB = (() => {
     catch { await idb('readwrite', st => st.put(e)); return 'wartet'; }
   }
   const eingangListe = () => api('/rest/v1/eingang?select=id,erstellt,von,art,link,notiz,rezept_id,fotos,erledigt,ergebnis&order=erstellt.desc&limit=8');
-  const stand = () => ({ abgeglichen: abgeglichen(), lauf: (meta._lauf || raw.get('meta')?._lauf)?.zeit || null, notizen: (meta._notizen || raw.get('meta')?._notizen) || {} });
+  const stand = () => ({ abgeglichen: abgeglichen(), lauf: (meta._lauf || raw.get('meta')?._lauf)?.zeit || null, notizen: (meta._notizen || raw.get('meta')?._notizen) || {}, aenderungen: (meta._aenderungen || raw.get('meta')?._aenderungen) || [] });
 
   setTimeout(sync, 500);
   return { auth, anmelden, abmelden, sync, pill, einreichen, eingangListe, wartend, stand };
