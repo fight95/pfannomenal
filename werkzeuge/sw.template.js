@@ -42,6 +42,7 @@ self.addEventListener('fetch', e => {
     e.respondWith((async () => {
       const alt = await caches.match('data/rezepte.json');
       if (!alt) return netz;
+      if (!navigator.onLine) return alt;
       const zeit = new Promise(ok => setTimeout(() => ok(alt), 2500));
       return Promise.race([netz.then(r => r.ok ? r : alt).catch(() => alt), zeit]);
     })());
