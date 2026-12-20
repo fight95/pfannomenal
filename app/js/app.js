@@ -1244,7 +1244,7 @@ function route() {
 // Zurück geht stufenweise: Rezept → Übersicht → Start → (2× zurück) App zu.
 // Verlauf: [Wächter 0, Start 1, Übersicht 2, Rezept 3]; Überlagerungen (Kochmodus) bekommen einen eigenen Eintrag.
 const stufe = h => { const a = (h || '#/').split('/')[1] || ''; return !a ? 0 : a === 'rezept' ? 2 : 1; };
-let navAkt = null, navUm = null, wTimer = 0;
+let navAkt = null, navUm = null, wTimer = 0, navEben = 0;
 const ovZu = [];
 function navZiel(h, alt) {
   const l = stufe(h);
@@ -1256,12 +1256,14 @@ window.addEventListener('popstate', () => {
   const st = history.state;
   while (ovZu.length && !(st?.ov && st.ovN >= ovZu.length)) ovZu.pop()(true);
   document.querySelectorAll('.sheet-bg').forEach(x => x.remove());
-  if (navUm || st?.i == null) return;
+  // Umleitung über den Verlauf (z. B. Liste → Start): hier erledigen, weil bei gleicher Adresse kein hashchange kommt
+  if (navUm) { const u = navUm; navUm = null; history.replaceState({ i: u.i, l: stufe(u.h) }, '', u.h); navAkt = history.state; navEben = Date.now(); route(); return; }
+  if (st?.i == null) return;
   navAkt = st;
   if (st.i === 0) { toast('Nochmal zurück zum Schließen'); clearTimeout(wTimer); wTimer = setTimeout(() => { if (history.state?.i === 0) { history.pushState({ i: 1, l: 0 }, '', '#/'); navAkt = history.state; } }, 2500); }
 });
 window.addEventListener('hashchange', () => {
-  if (navUm) { const u = navUm; navUm = null; history.replaceState({ i: u.i, l: stufe(u.h) }, '', u.h); navAkt = history.state; route(); return; }
+  if (Date.now() - navEben < 300) return;   // schon im popstate erledigt
   const st = history.state;
   if (st && st.i != null) {   // Zurück/Vor im Verlauf
     navAkt = st; route(); return;
