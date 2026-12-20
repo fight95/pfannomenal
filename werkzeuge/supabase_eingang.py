@@ -80,9 +80,9 @@ def main():
         anfrage(f'/rest/v1/eingang?id=eq.{i}', 'PATCH', daten)
         print(f'Eintrag {i} erledigt')
     elif cmd in ('notizen', 'notiz-erledigt'):
-        z = anfrage('/rest/v1/sync?schluessel=in.(notizen,_notizen)&select=schluessel,wert') or []
+        z = anfrage('/rest/v1/sync?schluessel=in.(notizGesendet,_notizen)&select=schluessel,wert') or []
         d = {e['schluessel']: (e.get('wert') or {}) for e in z}
-        notizen, status = d.get('notizen') or {}, d.get('_notizen') or {}
+        notizen, status = d.get('notizGesendet') or {}, d.get('_notizen') or {}  # nur per Knopf gesendete Notizen
         if cmd == 'notizen':
             offen = {k: v for k, v in notizen.items() if isinstance(v, str) and v.strip() and (status.get(k) or {}).get('text') != v}
             print(json.dumps(offen, ensure_ascii=False, indent=1))

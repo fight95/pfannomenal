@@ -785,3 +785,6 @@ body.tb-offen{overflow:hidden}
 /* Zeilen wie gefärbtes Washi-Papier */
 .liste .kar .zl .zi{border-bottom:1.5px solid #fbf8f0!important;background-color:#fbf8f0;background-size:300px,auto;background-position:center;background-blend-mode:multiply}
 .zl .eig{display:inline-flex;align-items:center;justify-content:center;font:500 11px "Noto Serif JP",serif;color:#fff;background:#6E7955;border-radius:3px;padding:1px 4px;margin-left:7px;vertical-align:1px}
+.notiz-senden{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}
+.notiz-senden .btn:disabled{opacity:.4;cursor:default}
+.notiz-senden .hinw{margin:0;flex:1;min-width:180px}

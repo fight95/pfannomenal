@@ -323,7 +323,7 @@ function vRezept(id) {
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
     <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
-    <p class="hinw noprint" id="notizStatus">${note ? 'Claude liest die Notiz beim nächsten Durchgang und passt das Rezept bei Bedarf an.' : ''}</p>
+    <div class="notiz-senden noprint"><button class="btn fill" id="notizSend">An Claude senden</button><p class="hinw" id="notizStatus"></p></div>
     ${r.originalfoto ? `<div class="lbl">Originalrezept</div><div class="origfoto"><img src="${r.originalfoto}" alt="Originalfoto" loading="lazy"></div>` : ''}
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
     <button class="del noprint" id="delBtn">Rezept löschen</button>
@@ -332,9 +332,25 @@ function vRezept(id) {
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
   const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); $('#nwHinw').innerHTML = nwHinw(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); beilZeig?.(); });
   if (r.nw) nwBind();
-  let notizT; $('#note').oninput = e => { clearTimeout(notizT); const v = e.target.value; notizT = setTimeout(() => notizSet(id, v), 600); };
-  const nst = SB.stand?.().notizen?.[id];
-  if (nst) $('#notizStatus').innerHTML = nst.text === note ? `✓ Übernommen${nst.zeit ? ' am ' + new Date(nst.zeit).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }) : ''}: ${esc(nst.ergebnis || 'Rezept angepasst')}` : '';
+  // Notiz wird beim Tippen gespeichert; erst „An Claude senden“ gibt sie zum Umsetzen frei
+  const notizZeig = () => {
+    const t = $('#note').value.trim(), ges = store.get('notizGesendet', {})[id] || '', nst = SB.stand?.().notizen?.[id], btn = $('#notizSend');
+    const datum = z => z ? ' am ' + new Date(z).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }) : '';
+    btn.disabled = !t || t === ges.trim();
+    btn.textContent = ges && t !== ges.trim() ? 'Änderung senden' : 'An Claude senden';
+    $('#notizStatus').innerHTML = !t ? 'Schreib eine Bemerkung und sende sie. Claude passt das Rezept dann an.'
+      : t !== ges.trim() ? 'Noch nicht gesendet.'
+      : nst && nst.text === ges ? `✓ Übernommen${datum(nst.zeit)}: ${esc(nst.ergebnis || 'Rezept angepasst')}`
+      : 'Gesendet. Claude bearbeitet es beim nächsten Durchgang (8, 12, 16, 20, 22 Uhr).';
+  };
+  let notizT; $('#note').oninput = e => { clearTimeout(notizT); const v = e.target.value; notizT = setTimeout(() => notizSet(id, v), 600); notizZeig(); };
+  $('#notizSend').onclick = () => {
+    if (!SB.auth?.()) { toast('Zum Senden bitte zuerst anmelden (Liste → „Nicht geteilt · anmelden“)'); return; }
+    const v = $('#note').value; clearTimeout(notizT); notizSet(id, v);
+    const g = { ...store.get('notizGesendet', {}) }; g[id] = v.trim(); store.set('notizGesendet', g);
+    toast('Notiz an Claude gesendet'); notizZeig();
+  };
+  notizZeig();
   $('#cookBtn').onclick = () => kochmodus(r, port);
   $('#listBtn').onclick = () => { const x = store.get('extra', []); x.push({ id, port }); store.set('extra', x); toast(r.rechner ? `${r.titel} ist auf der Liste` : `${r.titel} (${port} Port.) ist auf der Liste`); };
   $('#planBtn').onclick = () => planPicker(id, port, beilGet(id));

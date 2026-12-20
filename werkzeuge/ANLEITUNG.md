@@ -66,4 +66,4 @@ Die Issue-Nummer in `werkzeuge/eingang-status.json` unter "erledigt" eintragen. 
 
 ## 2e. Rezept-Notizen
 - Das Feld „Meine Notizen“ im Rezept wird unter dem Sync-Schlüssel `notizen` ({rezept-id: text}) zwischen beiden Nutzern abgeglichen.
-- `python werkzeuge/supabase_eingang.py notizen` zeigt unbearbeitete Notizen, `notiz-erledigt <id> "<was geändert>"` markiert sie (Schlüssel `_notizen`); die App zeigt den Text unter der Notiz.
+- Gesendet wird eine Notiz erst mit dem Knopf „An Claude senden“ (Sync-Schlüssel `notizGesendet`). `python werkzeuge/supabase_eingang.py notizen` zeigt unbearbeitete gesendete Notizen, `notiz-erledigt <id> "<was geändert>"` markiert sie (Schlüssel `_notizen`); die App zeigt den Text unter der Notiz.
