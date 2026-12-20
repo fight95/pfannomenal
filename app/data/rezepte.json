@@ -1,5 +1,5 @@
 {
- "version": "20261220-182819",
+ "version": "20261220-200554",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -2807,14 +2807,15 @@
   },
   {
    "id": "fladenbrot",
-   "titel": "Yufka-Fladen",
+   "titel": "Yufka-Fladen (Naan)",
    "untertitel": "Hauchdünne Pfannenfladen wie für Gyros oder Dürüm",
    "kategorie": "Brot",
    "tags": [
     "Beilage",
     "Gyros",
     "Dürüm",
-    "Wraps"
+    "Wraps",
+    "Naan"
    ],
    "regionen": [
     "balkan"
@@ -6755,72 +6756,72 @@
    },
    "zutaten": [
     {
-     "menge": 1,
+     "menge": 2,
      "einheit": "Stk.",
      "name": "Zwiebel",
      "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": 1,
+     "menge": 2,
      "einheit": "Stk.",
      "name": "Knoblauchzehe",
      "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": 1,
+     "menge": 2,
      "einheit": "Stk.",
      "name": "Ingwer",
      "hinweis": "frisch",
      "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": 1,
+     "menge": 2,
      "einheit": "Stk.",
      "name": "Möhre",
      "abteilung": "Obst & Gemüse"
     },
     {
-     "menge": 110,
+     "menge": 220,
      "einheit": "g",
      "name": "rote Linsen",
      "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": 0.5,
+     "menge": 1,
      "einheit": "EL",
      "name": "Öl",
      "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": 0.5,
+     "menge": 1,
      "einheit": "TL",
      "name": "Curry",
-     "menge_bis": 1.5,
+     "menge_bis": 3,
      "abteilung": "Gewürze"
     },
     {
-     "menge": 0.5,
+     "menge": 1,
      "einheit": "TL",
      "name": "Kreuzkümmel",
      "abteilung": "Gewürze"
     },
     {
-     "menge": 0.5,
+     "menge": 1,
      "einheit": "EL",
      "name": "Tomatenmark",
      "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": 300,
+     "menge": 600,
      "einheit": "ml",
      "name": "Kokosmilch",
      "abteilung": "Konserven & Vorrat"
     },
     {
-     "menge": 300,
+     "menge": 600,
      "einheit": "ml",
      "name": "Gemüsebrühe",
-     "menge_bis": 375,
+     "menge_bis": 750,
      "abteilung": "Konserven & Vorrat"
     },
     {
@@ -6865,12 +6866,13 @@
    ],
    "tipps": [
     "Variationen: etwas Zimt oder Kurkuma, ein Schuss Sojasauce oder Miso, oder eine Kartoffel bzw. Süßkartoffel mitkochen.",
-    "Rote Linsen müssen nicht eingeweicht werden."
+    "Rote Linsen müssen nicht eingeweicht werden.",
+    "Die Mengen sind großzügig gerechnet: Eine Portion ist ein richtiger Teller zum Sattessen."
    ],
    "passt_dazu": [
     {
      "typ": "Beilage",
-     "name": "Yufka-Fladen",
+     "name": "Yufka-Fladen (Naan)",
      "id": "fladenbrot"
     }
    ],
@@ -6904,7 +6906,7 @@
    ],
    "bild": "bilder/rezepte/linsensuppe-kokos-curry.jpg",
    "thumb": "bilder/rezepte/linsensuppe-kokos-curry.thumb.jpg",
-   "kcal": 370,
+   "kcal": 740,
    "kcal_basis": "Portion",
    "nw": {
     "g": [
@@ -6918,14 +6920,14 @@
      0.7
     ],
     "p": [
-     371,
-     22.1,
-     17.4,
-     27.8,
-     6.3,
-     6.3,
-     12.3,
-     2.2
+     742,
+     44.1,
+     34.8,
+     55.5,
+     12.7,
+     12.6,
+     24.5,
+     4.3
     ],
     "pl": "Portion",
     "amp": "orgo"
