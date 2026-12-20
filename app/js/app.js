@@ -688,7 +688,7 @@ function vListe() {
   const auf = new Set(all.map(x => x.name.toLowerCase()));
   const sug = [...new Set([...Object.entries(oft).sort((a, b) => b[1] - a[1]).map(([t]) => t), ...Object.entries(EK.produkte).filter(([, d]) => d.h).sort((a, b) => b[1].h - a[1].h).map(([t]) => t)])]
     .filter(t => !hat.has(t.toLowerCase()) && !auf.has(t.toLowerCase())).slice(0, 5);
-  const zFarbe = x => { const fs = x.manual ? [EIGEN] : (x.ids || []).map(id => farbe[id]).filter(Boolean); return fs.length ? ` style="background-image:url(bilder/washi.jpg),${pinsel(fs)}"` : ''; };
+  const zFarbe = x => { const fs = x.manual ? [] : (x.ids || []).map(id => farbe[id]).filter(Boolean); return fs.length ? ` style="background-image:url(bilder/washi.jpg),${pinsel(fs)}"` : ''; };
   const zeile = x => { const f = listeFokus ? ((x.ids || []).includes(listeFokus) ? ' hi' : ' dim') : '';
     return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><div class="zi"${zFarbe(x)}><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}${x.manual ? '<b class="eig" title="Selbst hinzugefügt">自</b>' : ''}</span><button class="mz" aria-label="Menge ändern"><span class="m">${esc(x.kauf) || '<i>Menge</i>'}</span></button>${x.manual ? '<span class="vh0"></span>' : `<button class="vh" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div></div>`; };
   view().innerHTML = `<div class="wrap liste">
