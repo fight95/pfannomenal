@@ -765,3 +765,23 @@ body.tb-offen{overflow:hidden}
 .nwb td:first-child{max-width:110px}
 .nwb th{white-space:nowrap}
 .nwb-g{display:block;font-size:10.5px;color:var(--muted);font-weight:400}
+
+/* ---- Einkaufsliste: Gerichte-Farbleiste, Washi-Überschriften, Pinsel-Zeilen (20.12.2026) ---- */
+.gstr-l{font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--muted);margin:2px 0 6px}
+.gstr-l button{border:0;background:none;padding:0;font:inherit;color:var(--hanko);text-decoration:underline;cursor:pointer}
+.gstr{display:flex;gap:3px;overflow-x:auto;margin:0 -20px 12px;padding:3px 20px 4px;scrollbar-width:none}.gstr::-webkit-scrollbar{display:none}
+.gstr button{flex:1 1 0;min-width:22px;max-width:58px;height:96px;border:0;border-radius:9px;padding:6px 0;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;
+  background:var(--c) url(../bilder/washi.jpg) center/220px;background-blend-mode:multiply;box-shadow:0 2px 5px rgba(60,40,20,.22),inset 0 0 0 1px rgba(255,255,255,.15);transition:opacity .15s,transform .15s}
+.gstr button span{writing-mode:vertical-rl;transform:rotate(180deg);font:700 11.5px/1 var(--fb);color:#fff;letter-spacing:.02em;line-height:1.12;text-shadow:0 1px 2px rgba(0,0,0,.35);overflow:hidden;max-height:84px;text-align:start}
+.gstr.fok button{opacity:.4}
+.gstr button.on{opacity:1;outline:2.5px solid var(--ink);outline-offset:2px;transform:translateY(-2px)}
+/* Abteilungs-Überschriften: schmal, Washi-Muster, kleine fette Schrift */
+.liste .kar .kh{background-blend-mode:soft-light!important;padding:6px 12px;border-bottom:0;gap:8px}
+.liste .kar .kh b{font:700 11.5px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:#F4EEE1}
+.liste .kar .kh small{color:#fff;font-size:11.5px;font-weight:600;opacity:.9;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.liste .kar .kh .kj{width:20px;height:20px;font-size:12px;border-radius:4px}
+.liste .kar .ring{width:16px;height:16px}.liste .kar .ring::after{width:10px;height:10px;background:var(--hb,#1F3550)}
+.liste .kar.wagen .kh{background:#3E5A4A}.liste .kar.wagen .kh .pf{color:#e3e9e5}
+/* Zeilen wie gefärbtes Washi-Papier */
+.liste .kar .zl .zi{border-bottom:1.5px solid #fbf8f0!important;background-color:#fbf8f0;background-size:300px,auto;background-position:center;background-blend-mode:multiply}
+.zl .eig{display:inline-flex;align-items:center;justify-content:center;font:500 11px "Noto Serif JP",serif;color:#fff;background:#6E7955;border-radius:3px;padding:1px 4px;margin-left:7px;vertical-align:1px}

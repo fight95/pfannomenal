@@ -657,7 +657,16 @@ function kaufText(x) {
   }).join(' + ');
 }
 const ABT_KJ = { 'Obst & Gemüse': '青', Fleisch: '肉', Fisch: '魚', Kühlregal: '冷', Tiefkühl: '氷', 'Brot & Backwaren': '麦', 'Konserven & Vorrat': '缶', Gewürze: '香', 'Süßes & Snacks': '菓', Getränke: '飲', Drogerie: '薬', Baby: '児', Haushalt: '家', Sonstiges: '他' };
-const FARBEN = ['#c8432b', '#d9a441', '#4f9a5c', '#3d6fa8', '#8a5aa8', '#2f8f8a', '#b5651d', '#6b7a8f'];
+// Edo-Farben je Gericht (bis 14): Ebicha, Yamabuki-cha, Tokusa, Ai, Edo-murasaki, Aotake, Kaki-cha, Toki, Hanada-nezumi, Koke, Kurumi, Fuji, Rikyū-cha, Sumi
+const FARBEN = ['#9E3D3F', '#C89932', '#3E7B5A', '#2E4F8A', '#745399', '#2F7F7A', '#B5652A', '#C97586', '#5B7A99', '#6E8B3D', '#8C5A3C', '#8A7FB8', '#8C7F4C', '#4A4A48'];
+const EIGEN = '#6E7955';  // Rikyū-nezumi: selbst hinzugefügte Einträge
+// Washi-Muster je Abteilung: [Muster, Grundfarbe, Mustergröße]
+const ABT_MUSTER = { 'Obst & Gemüse': ['seigaiha', '#1F3550', 60], Fleisch: ['asanoha', '#5B2C35', 70], Fisch: ['nami', '#203A5C', 90], Kühlregal: ['kikko', '#2F4A3A', 50], Tiefkühl: ['uroko', '#2E4250', 40], 'Brot & Backwaren': ['yagasuri', '#6A3B22', 46], 'Konserven & Vorrat': ['shippo', '#3A3550', 56], Gewürze: ['sakura', '#7A3443', 80], 'Süßes & Snacks': ['tsuru', '#4A3A5A', 90], Getränke: ['tatewaku', '#2A4A5A', 60], Drogerie: ['sayagata', '#3D4A3A', 50], Baby: ['ichimatsu', '#5C4A3A', 36], Haushalt: ['kikko', '#3D3A2A', 50], Sonstiges: ['uroko', '#4A4A48', 40] };
+const rgba = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${a})`; };
+// Zeilen-Hintergrund: Pinselstrich in der Gerichtsfarbe, bei mehreren Gerichten geteilt
+const pinsel = fs => fs.length === 1 ? `linear-gradient(90deg,${rgba(fs[0], .38)},${rgba(fs[0], .04)} 80%)`
+  : `linear-gradient(90deg,${fs.map((f, i) => `${rgba(f, .36 - .16 * i / fs.length)} ${(i + .5) * 100 / fs.length}%`).join(',')})`;
+const kurzTitel = t => { let x = t.replace(/\s*\(.*?\)/g, '').split(/\s+[–—-]\s+|[:,]/)[0].replace(/\s+(von|vom|mit|nach|à la|a la|aus|im|in|auf|&|und)\s.*$/i, '').trim(); if (x.length <= 14) return x; const w = x.split(' '), gross = w.filter(v => /^[A-ZÄÖÜ]/.test(v)); return (gross.length ? gross : w).pop(); };
 let listeFokus = null, wagenAuf = false, ekNeu = null;
 function listeDaten() {
   const { items, ids } = sammleListe(), done = store.get('done', {}), manual = store.get('manual', []), diesmal = store.get('diesmal', {}), weg = store.get('weg', {}), km = store.get('kmenge', {});
@@ -679,18 +688,19 @@ function vListe() {
   const auf = new Set(all.map(x => x.name.toLowerCase()));
   const sug = [...new Set([...Object.entries(oft).sort((a, b) => b[1] - a[1]).map(([t]) => t), ...Object.entries(EK.produkte).filter(([, d]) => d.h).sort((a, b) => b[1].h - a[1].h).map(([t]) => t)])]
     .filter(t => !hat.has(t.toLowerCase()) && !auf.has(t.toLowerCase())).slice(0, 5);
-  const punkte = x => `<span class="dots">${(x.ids || []).map(id => `<i style="background:${farbe[id]}"></i>`).join('')}</span>`;
+  const zFarbe = x => { const fs = x.manual ? [EIGEN] : (x.ids || []).map(id => farbe[id]).filter(Boolean); return fs.length ? ` style="background-image:url(bilder/washi.jpg),${pinsel(fs)}"` : ''; };
   const zeile = x => { const f = listeFokus ? ((x.ids || []).includes(listeFokus) ? ' hi' : ' dim') : '';
-    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><div class="zi"><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}</span><button class="mz" aria-label="Menge ändern">${punkte(x)}<span class="m">${esc(x.kauf) || '<i>Menge</i>'}</span></button>${x.manual ? '<span class="vh0"></span>' : `<button class="vh" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div></div>`; };
+    return `<div class="zl${x.drin ? ' x' : ''}${f}" data-k="${esc(x.key)}"><div class="zi"${zFarbe(x)}><button class="hk" aria-label="Abhaken"><span class="bx"></span></button><span class="n">${esc(x.name)}${x.manual ? '<b class="eig" title="Selbst hinzugefügt">自</b>' : ''}</span><button class="mz" aria-label="Menge ändern"><span class="m">${esc(x.kauf) || '<i>Menge</i>'}</span></button>${x.manual ? '<span class="vh0"></span>' : `<button class="vh" aria-label="Hab ich meist da" title="Hab ich meist da">${ic('haus', 17)}</button>`}</div></div>`; };
   view().innerHTML = `<div class="wrap liste">
     <div class="pkopf"><h1>Einkaufsliste</h1>${SB.pill()}</div>
     ${liste.length ? `<div class="prog"><span><b>${drin.length}</b> von ${liste.length} im Wagen</span><span class="bar"><i style="width:${pct}%"></i></span><button id="ek" class="ekb">Einkaufen ›</button></div>` : ''}
-    ${ids.length ? `<div class="gch"><span class="kwl">KW ${kw(weekDays(weekOff)[0])}</span>${ids.map(id => { const r = byId(id); return `<button data-fokus="${id}" class="${listeFokus === id ? 'on' : ''}"><img src="${r.thumb}" alt=""><i style="background:${farbe[id]}"></i>${esc(r.titel.replace(/\s*\(.*?\)/g, ''))}</button>`; }).join('')}</div>` : '<div class="sub">Plane Rezepte im Wochenplan ein oder setze sie über „Auf die Liste“ hierher.</div>'}
+    ${ids.length ? `<div class="gstr-l">KW ${kw(weekDays(weekOff)[0])} · ${ids.length} ${ids.length === 1 ? 'Gericht' : 'Gerichte'}${listeFokus ? ' · <button data-fokus="' + listeFokus + '">alle zeigen</button>' : ' · antippen = nur dessen Zutaten'}</div><div class="gstr${listeFokus ? ' fok' : ''}">${ids.map(id => { const r = byId(id); return `<button data-fokus="${id}" class="${listeFokus === id ? 'on' : ''}" style="--c:${farbe[id]}" title="${esc(r.titel)}"><span>${esc(kurzTitel(r.titel))}</span></button>`; }).join('')}</div>` : '<div class="sub">Plane Rezepte im Wochenplan ein oder setze sie über „Auf die Liste“ hierher.</div>'}
     <form class="add" id="af"><input id="ai" placeholder="Eintrag hinzufügen …" autocomplete="off" enterkeyhint="done"><button aria-label="Hinzufügen">+</button></form><div class="vs" id="vs"></div>
     ${sug.length ? `<div class="sug">${sug.map(t => `<button data-sug="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>` : ''}
     ${liste.length && !store.get('wischOk') ? '<p class="whint">Tipps: Kästchen = abhaken · Menge antippen = ändern · ⌂ = hab ich meist da · nach links wischen = löschen</p>' : ''}
     ${groups.map(([a, xs]) => { const off = xs.filter(x => !x.drin); const p = Math.round((xs.length - off.length) / xs.length * 100);
-      return `<div class="kar${off.length ? '' : ' fertig'}"><div class="kh"><span class="kj">${ABT_KJ[a] || '他'}</span><b>${a}</b><small>${off.length ? off.length + ' offen' : '✓ alles im Wagen'}</small><span class="ring" style="--p:${p}%"></span></div>${off.map(zeile).join('')}</div>`; }).join('')}
+      const [mu, mf, mg] = ABT_MUSTER[a] || ABT_MUSTER.Sonstiges;
+      return `<div class="kar${off.length ? '' : ' fertig'}"><div class="kh" style="--hb:${mf};background:${mf} url(bilder/muster/${mu}.jpg) center/${mg}px"><span class="kj">${ABT_KJ[a] || '他'}</span><b>${a}</b><small>${off.length ? off.length + ' offen' : '✓ alles im Wagen'}</small><span class="ring" style="--p:${p}%"></span></div>${off.map(zeile).join('')}</div>`; }).join('')}
     ${drin.length ? `<div class="kar wagen${wagenAuf ? '' : ' zu'}"><div class="kh" id="wg"><span class="kj ok">✓</span><b>Im Wagen</b><small>${drin.length}</small><span class="pf">${wagenAuf ? '▴' : '▾'}</span></div>${wagenAuf ? drin.map(zeile).join('') : ''}</div>` : ''}
     ${vorrat.length ? `<div class="vr"><div class="lbl">Hab ich meist da <span class="k">常備</span></div><p class="hint">Steht nicht auf der Liste. Antippen, wenn es diesmal fehlt.</p><div class="c">${vorrat.map(x => `<button data-dm="${esc(vKey(x))}">${esc(x.name)}</button>`).join('')}</div></div>` : ''}
     ${all.length ? `<div class="lfuss"><button class="btn" id="share">Teilen</button><button class="btn" id="cl2">Liste neu beginnen</button></div>` : ''}
@@ -709,7 +719,7 @@ function vListe() {
     wischen(z, () => { store.set('wischOk', 1); entfernen(z.dataset.k); });
   });
   view().querySelectorAll('[data-fokus]').forEach(b => b.onclick = () => { listeFokus = listeFokus === b.dataset.fokus ? null : b.dataset.fokus; neu(); });
-  view().querySelector('.gch button.on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  view().querySelector('.gstr button.on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
   view().querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { const d = store.get('diesmal', {}); d[b.dataset.dm] = 1; store.set('diesmal', d); toast('Diesmal auf der Liste'); neu(); });
   const dazu = t => { const m = store.get('manual', []); m.push({ id: Date.now(), text: t, abteilung: 'Sonstiges' }); store.set('manual', m); const o = store.get('oft', {}); o[t] = (o[t] || 0) + 1; store.set('oft', o); neu(); };
   view().querySelectorAll('[data-sug]').forEach(b => b.onclick = () => dazu(b.dataset.sug));
