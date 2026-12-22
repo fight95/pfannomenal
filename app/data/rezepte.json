@@ -1,5 +1,5 @@
 {
- "version": "20261222-070514",
+ "version": "20261222-100501",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -2809,9 +2809,10 @@
    "id": "fladenbrot",
    "titel": "Yufka-Fladen (Naan)",
    "untertitel": "Hauchdünne Pfannenfladen wie für Gyros oder Dürüm",
-   "kategorie": "Brot",
+   "kategorie": "Beilagen",
    "tags": [
     "Beilage",
+    "Brot",
     "Gyros",
     "Dürüm",
     "Wraps",
@@ -2893,14 +2894,14 @@
    "kcal_basis": "Portion",
    "nw": {
     "g": [
-     228,
-     0.8,
+     198,
+     0.7,
      0.1,
-     46.9,
+     40.8,
      0.3,
-     2.6,
-     6.5,
-     1.0
+     2.3,
+     5.7,
+     0.8
     ],
     "p": [
      350,
