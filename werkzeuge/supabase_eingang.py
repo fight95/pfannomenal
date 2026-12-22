@@ -86,7 +86,14 @@ def main():
         notizen = {k: (v.get('text') if isinstance(v, dict) else v) for k, v in roh.items()}
         gesendet = {k: v.get('t') for k, v in roh.items() if isinstance(v, dict)}
         if cmd == 'notizen':
-            offen = {k: v for k, v in notizen.items() if isinstance(v, str) and v.strip() and (status.get(k) or {}).get('text') != v}
+            def fertig(k, v):
+                st = status.get(k) or {}
+                if st.get('text') != v:
+                    return False
+                # gleicher Text nach der Erledigung nochmal gesendet: wieder offen
+                t, zeit = gesendet.get(k), st.get('zeit')
+                return not (t and zeit and t / 1000 > datetime.datetime.fromisoformat(zeit).timestamp())
+            offen = {k: v for k, v in notizen.items() if isinstance(v, str) and v.strip() and not fertig(k, v)}
             print(json.dumps(offen, ensure_ascii=False, indent=1))
         else:
             if len(sys.argv) < 4:

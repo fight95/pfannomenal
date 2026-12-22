@@ -12,6 +12,16 @@ const store = {
   store.set('notizen', o); } catch { } })();
 const notizGet = id => store.get('notizen', {})[id] || '';
 const gesText = v => typeof v === 'string' ? v : v?.text || '';   // gesendete Notiz: alt nur Text, neu {text, t}
+// Erledigt = Claude hat genau diesen gesendeten Text bearbeitet (und er wurde danach nicht nochmal gesendet)
+const notizFertig = id => { const v = store.get('notizGesendet', {})[id], n = SB.stand?.().notizen?.[id], t = gesText(v).trim(); return !!t && !!n && (n.text || '').trim() === t && !(v.t > Date.parse(n.zeit)); };
+// Erledigte Texte aus dem Notizfeld nehmen; neu Geschriebenes bleibt stehen
+function notizAufraeumen() {
+  const n = { ...store.get('notizen', {}) }, ges = store.get('notizGesendet', {}); let weg = false;
+  Object.keys(n).forEach(id => { if (notizFertig(id) && (n[id] || '').trim() === gesText(ges[id]).trim()) { delete n[id]; weg = true; } });
+  if (weg) store.set('notizen', n);
+}
+let notizNeu = null;
+window.addEventListener('pf-sync', () => { notizAufraeumen(); notizNeu?.(); if (location.hash === '#/neu') aenderungen(); });
 const notizSet = (id, t) => { const n = { ...store.get('notizen', {}) }; if (t.trim()) n[id] = t; else delete n[id]; store.set('notizen', n); };
 
 /* ---------- Icons ---------- */
@@ -290,6 +300,7 @@ function vRezept(id) {
   if (!r) { view().innerHTML = `<div class="wrap">${brand}<h2>Rezept nicht gefunden</h2><a class="btn" href="#/">Zur Startseite</a></div>`; return; }
   const portKey = 'port.' + id;
   let port = store.get(portKey, r.portionen);
+  notizAufraeumen();
   const note = notizGet(id);
   const rIng = () => { let g = null; return r.zutaten.map(z => { const s = scaleIng(z, port / r.portionen); const kopf = s.gruppe && s.gruppe !== g ? `<div class="grp">${esc(s.gruppe)}</div>` : ''; g = s.gruppe || g; return `${kopf}<div class="ing"><span>${esc(s.name)}${s.hinweis ? ` <small>${esc(s.hinweis)}</small>` : ''}</span><span class="dots"></span><em>${fmtZ(s, r.loeffel)}</em></div>`; }).join(''); };
   const faktor = r.skala === 'faktor', schritt = r.schritt || (faktor ? 0.5 : 1);
@@ -324,7 +335,8 @@ function vRezept(id) {
     ${pair || backlinks.length ? `<div class="lbl">Passt dazu <span class="k">相性</span></div><div class="pair">${pair}${backlinks.map(b => `<a href="#/rezept/${b.id}"><small>passt zu</small>${esc(b.titel)}</a>`).join('')}</div>` : ''}
     <div class="lbl noprint">Meine Notizen</div>
     <textarea class="note noprint" id="note" placeholder="z. B. „Beim nächsten Mal weniger Salz“">${esc(note)}</textarea>
-    <div class="notiz-senden noprint"><button class="btn fill" id="notizSend">An Claude senden</button><p class="hinw" id="notizStatus"></p></div>
+    <div class="notiz-ges noprint" id="notizGes" hidden></div>
+    <div class="notiz-senden noprint" id="notizLeiste"><button class="btn fill" id="notizSend">An Claude senden</button><p class="hinw" id="notizStatus"></p></div>
     ${r.originalfoto ? `<div class="lbl">Originalrezept</div><div class="origfoto"><img src="${r.originalfoto}" alt="Originalfoto" loading="lazy"></div>` : ''}
     <div class="quelle">${r.quelle?.url ? `Quelle: <a href="${esc(r.quelle.url)}" target="_blank" rel="noopener">${esc(r.quelle.name || r.quelle.url)}</a>` : r.quelle?.name ? 'Quelle: ' + esc(r.quelle.name) : ''}${r.quelle?.bewertung ? ' · ' + esc(r.quelle.bewertung) : ''}</div>
     <button class="del noprint" id="delBtn">Rezept löschen</button>
@@ -333,23 +345,36 @@ function vRezept(id) {
   if (r.rechner === 'pizzateig') pizzaBind($('#rechner')); else { $('#pm').onclick = () => setPort(port - schritt); $('#pp').onclick = () => setPort(port + schritt); }
   const nwBind = () => view().querySelectorAll('.nw-tg button[data-m]').forEach(b => b.onclick = () => { store.set('nwmodus', b.dataset.m); view().querySelector('#nwOben .nwk').innerHTML = nwKacheln(r); $('#nwHinw').innerHTML = nwHinw(r); view().querySelectorAll('.nw-tg button[data-m]').forEach(x => x.classList.toggle('on', x.dataset.m === b.dataset.m)); beilZeig?.(); });
   if (r.nw) nwBind();
-  // Notiz wird beim Tippen gespeichert; erst „An Claude senden“ gibt sie zum Umsetzen frei
+  // Notiz wird beim Tippen gespeichert; erst „An Claude senden“ gibt sie zum Umsetzen frei.
+  // Danach ersetzt eine Karte das Feld, bis Claude fertig ist. Dann ist das Feld wieder leer.
+  let notizT, notizEdit = false;
   const notizZeig = () => {
-    const t = $('#note').value.trim(), ges = gesText(store.get('notizGesendet', {})[id]), nst = SB.stand?.().notizen?.[id], btn = $('#notizSend');
+    const feld = $('#note'), v = store.get('notizGesendet', {})[id], ges = gesText(v).trim(), fertig = notizFertig(id), nst = SB.stand?.().notizen?.[id];
+    if (fertig && feld.value.trim() === ges && !(notizEdit && document.activeElement === feld)) { clearTimeout(notizT); feld.value = ''; notizEdit = false; }
+    const t = feld.value.trim(), wartet = !!ges && !fertig, karte = wartet && t === ges && !notizEdit;
     const datum = z => z ? ' am ' + new Date(z).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' }) : '';
-    btn.disabled = !t || t === ges.trim();
-    btn.textContent = ges && t !== ges.trim() ? 'Änderung senden' : 'An Claude senden';
-    $('#notizStatus').innerHTML = !t ? 'Schreib eine Bemerkung und sende sie. Claude passt das Rezept dann an.'
-      : t !== ges.trim() ? 'Noch nicht gesendet.'
-      : nst && nst.text === ges ? `✓ Übernommen${datum(nst.zeit)}: ${esc(nst.ergebnis || 'Rezept angepasst')}`
-      : 'Gesendet. Claude bearbeitet es beim nächsten Durchgang (8, 12, 16, 20, 22 Uhr).';
+    feld.hidden = $('#notizLeiste').hidden = karte; $('#notizGes').hidden = !karte;
+    if (karte) {
+      const unterwegs = SB.stand?.().ausstehend;
+      $('#notizGes').innerHTML = `<div class="kopf"><span class="st">送</span><b>${unterwegs ? 'Wird gesendet …' : '✓ Abgeschickt'}</b><small>${v?.t ? new Date(v.t).toLocaleString('de-DE', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''}</small></div>
+        <q>${esc(ges)}</q><div class="fuss"><small>${unterwegs && !navigator.onLine ? 'Kein Netz: geht raus, sobald du wieder online bist.' : 'Claude bearbeitet es ' + esc(naechsterLauf()) + '.'}</small><button id="notizAendern">Ändern</button></div>`;
+      $('#notizAendern').onclick = () => { notizEdit = true; notizZeig(); feld.focus(); };
+      return;
+    }
+    const btn = $('#notizSend');
+    btn.disabled = !t || (wartet && t === ges);
+    btn.textContent = wartet ? 'Änderung senden' : 'An Claude senden';
+    $('#notizStatus').innerHTML = t ? (wartet && t === ges ? 'Schon abgeschickt.' : '<b class="offen">Noch nicht abgeschickt</b>')
+      : nst ? `<span class="ok">✓ Erledigt${datum(nst.zeit)}: ${esc(nst.ergebnis || 'Rezept angepasst')}</span>`
+      : 'Schreib eine Bemerkung und sende sie. Claude passt das Rezept dann an.';
   };
-  let notizT; $('#note').oninput = e => { clearTimeout(notizT); const v = e.target.value; notizT = setTimeout(() => notizSet(id, v), 600); notizZeig(); };
+  notizNeu = () => { if ($('#note') && location.hash === '#/rezept/' + id) notizZeig(); };
+  $('#note').oninput = e => { clearTimeout(notizT); const v = e.target.value; notizT = setTimeout(() => notizSet(id, v), 600); notizEdit = true; notizZeig(); };
   $('#notizSend').onclick = () => {
     if (!SB.auth?.()) { toast('Zum Senden bitte zuerst anmelden (Liste → „Nicht geteilt · anmelden“)'); return; }
     const v = $('#note').value; clearTimeout(notizT); notizSet(id, v);
     const g = { ...store.get('notizGesendet', {}) }; g[id] = { text: v.trim(), t: Date.now() }; store.set('notizGesendet', g);
-    toast('Notiz an Claude gesendet'); notizZeig();
+    notizEdit = false; notizZeig();
   };
   notizZeig();
   $('#cookBtn').onclick = () => kochmodus(r, port);
@@ -903,7 +928,7 @@ function aenderungen() {
   const tag = z => z ? new Date(z).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
   const titel = id => byId(id)?.titel || id;
   const st = SB.stand?.() || {}, status = st.notizen || {}, ges = store.get('notizGesendet', {});
-  const offen = Object.entries(ges).map(([id, v]) => ({ id, text: gesText(v), t: v?.t })).filter(x => x.text && status[x.id]?.text !== x.text).sort((a, b) => (b.t || 0) - (a.t || 0));
+  const offen = Object.entries(ges).map(([id, v]) => ({ id, text: gesText(v), t: v?.t })).filter(x => x.text && !notizFertig(x.id)).sort((a, b) => (b.t || 0) - (a.t || 0));
   const fertig = [...(st.aenderungen || [])];
   Object.entries(status).forEach(([id, x]) => { if (!fertig.some(f => f.rezept === id && f.text === x.text)) fertig.push({ rezept: id, ...x }); });
   fertig.sort((a, b) => String(b.zeit || '').localeCompare(String(a.zeit || '')));
