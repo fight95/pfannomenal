@@ -57,22 +57,39 @@ const ABT = ['Obst & Gemüse', 'Fleisch', 'Fisch', 'Kühlregal', 'Tiefkühl', 'B
 /* ---------- Daten ---------- */
 let R = [], DATA_VERSION = '';
 const byId = id => R.find(r => r.id === id);
-async function loadData() {
-  try {
-    // Bei schlechtem Netz nicht ewig warten: nach 5 s die gespeicherte Version nehmen
-    const ab = new AbortController(), t = setTimeout(() => ab.abort(), store.get('cache', null) ? 5000 : 30000);
-    const res = await fetch('data/rezepte.json', { cache: 'no-cache', signal: ab.signal }).finally(() => clearTimeout(t));
-    const j = await res.json();
-    R = j.rezepte; DATA_VERSION = j.version; EK = j.einkauf || EK;
-    store.set('cache', j);
-  } catch {
-    const j = store.get('cache', { rezepte: [] });
-    R = j.rezepte; DATA_VERSION = j.version || ''; EK = j.einkauf || EK;
-  }
+function setDaten(j) {
+  R = j.rezepte || []; DATA_VERSION = j.version || ''; EK = j.einkauf || EK;
   ekIndex();
   const weg = store.get('geloescht', []);
   if (weg.length) R = R.filter(r => !weg.includes(r.id));
   R.sort((a, b) => (b.hinzugefuegt || '').localeCompare(a.hinzugefuegt || ''));
+}
+// Liefert true, wenn neue Rezeptdaten da sind
+async function ladeNetz(ms) {
+  const ab = new AbortController(), t = setTimeout(() => ab.abort(), ms);
+  try {
+    const res = await fetch('data/rezepte.json', { cache: 'no-cache', signal: ab.signal });
+    if (!res.ok) return false;
+    const j = await res.json(), alt = store.get('cache', null);
+    if (alt && JSON.stringify(alt) === JSON.stringify(j)) return false;
+    store.set('cache', j); setDaten(j); return true;
+  } catch { return false; } finally { clearTimeout(t); }
+}
+// Gespeicherte Rezepte sofort zeigen, im Hintergrund nach neuen schauen. Nur beim allerersten Start aufs Netz warten.
+async function loadData() {
+  const alt = store.get('cache', null);
+  if (!alt?.rezepte?.length) { if (!await ladeNetz(30000)) setDaten({ rezepte: [] }); return; }
+  setDaten(alt);
+  if (document.readyState === 'loading') await new Promise(ok => document.addEventListener('DOMContentLoaded', ok, { once: true }));  // sync.js muss geladen sein
+  setTimeout(async () => {
+    const vorher = R;
+    if (!await ladeNetz(20000)) return;
+    const a = document.activeElement, [, h = '', id] = (location.hash || '#/').split('/');
+    if (a && /INPUT|TEXTAREA/.test(a.tagName) || document.querySelector('.sheet-bg') || ovZu.length) return;
+    // Rezeptseite nur neu zeichnen, wenn sich genau dieses Rezept geändert hat
+    const anders = h === 'rezept' && JSON.stringify(vorher.find(r => r.id === id)) !== JSON.stringify(byId(id));
+    if (anders || ['', 'register', 'kategorie', 'region', 'plan', 'liste'].includes(h)) { const y = scrollY; route(); scrollTo(0, y); }
+  }, 600);
 }
 
 /* ---------- Mengen ---------- */
@@ -1121,7 +1138,7 @@ function dojoStapel() {
   const buch = (d, i) => { const e = dojoEinband(i), w = e.w * [0.99, 0.955, 0.975, 0.94, 0.965][i % 5], l = (100 - w) / 2 + [0, 1.6, -0.9, 1.1, -1.3][i % 5];
     if (d.platzhalter) return `<div class="buch leer" style="margin-left:${l}%;width:${w}%;aspect-ratio:${e.ratio};z-index:${i + 2}" aria-hidden="true"><img class="ruecken" src="bilder/dojo/buch-${e.n}.png" alt=""></div>`;
     return `<a class="buch" href="#/dojo/${d.id}" data-i="${i}" style="margin-left:${l}%;width:${w}%;aspect-ratio:${e.ratio};z-index:${i + 2}" aria-label="${d.t}">
-    <img class="ruecken" src="bilder/dojo/buch-${e.n}.png" alt="">
+    <img class="ruecken" decoding="sync" src="bilder/dojo/buch-${e.n}.png" alt="">
     <span class="eti" style="left:${e.el}%;width:${e.ew}%;top:${e.et}%;height:${e.eh}%"><img src="${dojoBild(d, 'sym')}" alt="" onerror="this.remove()"><b>${d.t}</b></span></a>`; };
   return `<div class="lbl dojo">Handwerk <span class="k">道場</span></div>
   <div class="stapel">${DOJO.map(buch).reverse().join('')}<img class="brett" src="bilder/dojo/brett.png" alt="" onerror="this.remove()"></div>`;
@@ -1235,9 +1252,9 @@ const regRez = k => R.filter(r => r.region === k);
 const anzKat = k => R.filter(r => r.kategorie === k).length;
 const anzText = n => `${n} ${n === 1 ? 'Rezept' : 'Rezepte'}`;
 function buch(key, name, n, href) {
-  return `<a class="vb${BUCH_HELL.includes(key) ? ' hell' : ''}" href="${href}" style="--f:${BUCH_FARBE[key] || '#ddd'}"><img src="bilder/buecher/${key}.webp" alt="" onerror="this.remove()"><span class="vt"><b>${esc(name)}</b><small>${anzText(n)}</small></span></a>`;
+  return `<a class="vb${BUCH_HELL.includes(key) ? ' hell' : ''}" href="${href}" style="--f:${BUCH_FARBE[key] || '#ddd'}"><img decoding="sync" src="bilder/buecher/${key}.webp" alt="" onerror="this.remove()"><span class="vt"><b>${esc(name)}</b><small>${anzText(n)}</small></span></a>`;
 }
-const knopf = (name, n, href, icon, kj) => `<a class="vk" href="${href}">${icon ? `<img src="icons/kat/${icon}.png" alt="">` : `<span class="kk">${kj}</span>`}<b>${esc(name)}</b><small>${anzText(n)}</small></a>`;
+const knopf = (name, n, href, icon, kj) => `<a class="vk" href="${href}">${icon ? `<img decoding="sync" src="icons/kat/${icon}.png" alt="">` : `<span class="kk">${kj}</span>`}<b>${esc(name)}</b><small>${anzText(n)}</small></a>`;
 const katKnopf = k => knopf(k, anzKat(k), `#/kategorie/${encodeURIComponent(k)}`, KATICON[k], kanji(k));
 const alleKnopf = () => knopf('Alle A–Z', R.length, '#/register', null, '全');
 function buecher() {
