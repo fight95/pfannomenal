@@ -22,23 +22,30 @@ const SB = (() => {
     });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw Object.assign(new Error(j.error_description || j.msg || j.message || 'Anmeldung fehlgeschlagen'), { status: r.status });
-    raw.set('auth', { access: j.access_token, refresh: j.refresh_token, bis: Date.now() + (j.expires_in || 3600) * 1000, email: j.user?.email, uid: j.user?.id });
+    const a = { access: j.access_token, refresh: j.refresh_token, bis: Date.now() + (j.expires_in || 3600) * 1000, email: j.user?.email, uid: j.user?.id };
+    // In der Android-App verwaltet die App selbst die Anmeldung, weil auch das Widget sie braucht
+    if (window.PfApp) { PfApp.anmelden(JSON.stringify(a)); raw.set('auth', { email: a.email, uid: a.uid }); }
+    else raw.set('auth', a);
   }
   async function anmelden(email, passwort) {
     await token({ grant: 'password', body: { email, password: passwort } });
     raw.set('base', null); // erster Abgleich führt lokal und online zusammen
-    await sync();
+    await sync(); live();
   }
-  function abmelden() { raw.set('auth', null); raw.set('base', null); }
+  function abmelden() { window.PfApp?.abmelden(); liveAus(); raw.set('auth', null); raw.set('base', null); }
   async function frischesToken() {
     const a = auth(); if (!a) return null;
+    if (window.PfApp) { const t = PfApp.token(); if (t === 'abgemeldet') { abmelden(); return null; } return t || null; }
     if (a.bis - Date.now() > 60000) return a.access;
     try { await token({ grant: 'refresh_token', body: { refresh_token: a.refresh } }); return auth().access; }
     catch (e) { if (e.status === 400 || e.status === 401) abmelden(); return null; }
   }
-  async function api(pfad, opt = {}) {
+  async function roh(pfad, opt = {}) {
     const t = await frischesToken(); if (!t) throw new Error('Nicht angemeldet');
-    const r = await fetch(SB_URL + pfad, { ...opt, headers: { apikey: SB_KEY, Authorization: 'Bearer ' + t, ...(opt.headers || {}) } });
+    return fetch(SB_URL + pfad, { ...opt, headers: { apikey: SB_KEY, Authorization: 'Bearer ' + t, ...(opt.headers || {}) } });
+  }
+  async function api(pfad, opt = {}) {
+    const r = await roh(pfad, opt);
     if (!r.ok) throw new Error(`Server ${r.status}: ${(await r.text()).slice(0, 200)}`);
     return r.status === 204 ? null : r.json().catch(() => null);
   }
@@ -90,6 +97,7 @@ const SB = (() => {
           if (!gleich(m, r)) hoch.push({ schluessel: k, wert: m, geaendert: new Date().toISOString() });
           neueBase[k] = m;
         });
+        const w = widgetListe(meta._widget); if (w) hoch.push({ schluessel: '_widget', wert: w, geaendert: new Date().toISOString() });
         if (hoch.length) await api('/rest/v1/sync', {
           method: 'POST', body: JSON.stringify(hoch),
           headers: { 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' }
@@ -106,6 +114,34 @@ const SB = (() => {
     if (g) neuZeichnen();
     return g;
   }
+  // Fertige Einkaufsliste für das Android-Widget mitschreiben (nur wenn sich die Grundlage geändert hat)
+  function widgetListe(alt) {
+    if (typeof listeDaten !== 'function' || !R.length) return null;
+    const grund = JSON.stringify([iso(monday(0)), ...['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat', 'weg', 'kmenge'].map(lokal)]);
+    let h = 5381; for (let i = 0; i < grund.length; i++) h = (h * 33 ^ grund.charCodeAt(i)) >>> 0;
+    if (alt?.sig === h && (alt.daten || '') >= DATA_VERSION) return null;
+    const merk = weekOff; weekOff = 0;
+    try { const { groups } = listeDaten(); return { sig: h, daten: DATA_VERSION, items: groups.flatMap(([a, xs]) => xs.map(x => ({ k: x.key, n: x.name, m: x.kauf || '', a, x: x.drin }))) }; }
+    catch (e) { console.warn('Widget-Liste:', e); return null; }
+    finally { weekOff = merk; }
+  }
+
+  /* ---- Sofort-Abgleich: Der Server meldet Änderungen, solange die App sichtbar ist ---- */
+  let ws = null, herz = 0, anstoss = 0, wieder = 0;
+  function liveAus() { clearInterval(herz); clearTimeout(wieder); const w = ws; ws = null; if (w) { w.onclose = null; w.close(); } }
+  async function live() {
+    if (ws || !auth() || document.visibilityState !== 'visible' || !navigator.onLine) return;
+    const t = await frischesToken().catch(() => null); if (!t || ws) return;
+    const w = ws = new WebSocket(`${SB_URL.replace('https', 'wss')}/realtime/v1/websocket?apikey=${SB_KEY}&vsn=1.0.0`);
+    let ref = 1, tAlt = t; const senden = (topic, event, payload) => w.readyState === 1 && w.send(JSON.stringify({ topic, event, payload, ref: String(ref++), join_ref: '1' }));
+    w.onopen = () => {
+      senden('realtime:pf', 'phx_join', { config: { broadcast: { self: false }, presence: { key: '' }, postgres_changes: ['sync', 'notizen'].map(table => ({ event: '*', schema: 'public', table })) }, access_token: t });
+      herz = setInterval(async () => { senden('phoenix', 'heartbeat', {}); const n = await frischesToken().catch(() => null); if (n && n !== tAlt) { tAlt = n; senden('realtime:pf', 'access_token', { access_token: n }); } }, 25000);
+    };
+    w.onmessage = e => { try { if (JSON.parse(e.data).event === 'postgres_changes') { clearTimeout(anstoss); anstoss = setTimeout(sync, 150); } } catch { } };
+    w.onclose = () => { if (ws === w) ws = null; clearInterval(herz); clearTimeout(wieder); wieder = setTimeout(live, 6000); };
+  }
+
   let st = 'aus';
   function status(s, e) { st = s; if (e) console.warn('Sync:', e.message); const el = document.getElementById('syncpill'); if (el) el.outerHTML = pill(); }
 
@@ -118,15 +154,15 @@ const SB = (() => {
   };
   function neuZeichnen() {
     const a = document.activeElement;
-    if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA')) return;
+    if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable)) return;
     if (document.querySelector('.sheet-bg')) return;
     const h = (location.hash || '#/').split('/')[1] || '';
     if (['', 'plan', 'liste'].includes(h)) { const y = scrollY; route(); scrollTo(0, y); }
   }
   // Regelmäßig nachsehen, solange die App offen ist
   setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - zuletzt > 12000) sync(); }, 4000);
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync(); });
-  addEventListener('online', () => sync());
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { sync(); live(); } else liveAus(); });
+  addEventListener('online', () => { sync(); live(); });
   const uhr = t => new Date(t).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
   const abgeglichen = () => zuletzt || raw.get('zuletzt') || 0;
 
@@ -193,8 +229,8 @@ const SB = (() => {
   const eingangListe = () => api('/rest/v1/eingang?select=id,erstellt,von,art,link,notiz,rezept_id,fotos,erledigt,ergebnis&order=erstellt.desc&limit=8');
   const stand = () => ({ ausstehend: !!raw.get('dirty'), abgeglichen: abgeglichen(), lauf: (meta._lauf || raw.get('meta')?._lauf)?.zeit || null, notizen: (meta._notizen || raw.get('meta')?._notizen) || {}, aenderungen: (meta._aenderungen || raw.get('meta')?._aenderungen) || [] });
 
-  setTimeout(sync, 500);
-  return { auth, anmelden, abmelden, sync, pill, einreichen, eingangListe, wartend, stand };
+  setTimeout(() => { sync(); live(); }, 500);
+  return { roh, api, merge, verkleinern, auth, anmelden, abmelden, sync, pill, einreichen, eingangListe, wartend, stand };
 })();
 
 /* --- Seite „Teilen & Sync“ --- */

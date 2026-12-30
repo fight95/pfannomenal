@@ -1,0 +1,121 @@
+/* Pfannomenal: Notizen. Schriften liegen lokal in fonts/ (alle SIL Open Font License) */
+@font-face{font-family:'Caveat';font-weight:400 700;font-display:swap;src:url(../fonts/caveat.woff2) format('woff2')}
+@font-face{font-family:'Courier Prime';font-weight:400;font-display:swap;src:url(../fonts/courier-prime-400.woff2) format('woff2')}
+@font-face{font-family:'Courier Prime';font-weight:700;font-display:swap;src:url(../fonts/courier-prime-700.woff2) format('woff2')}
+@font-face{font-family:'Patrick Hand';font-weight:400;font-display:swap;src:url(../fonts/patrick-hand.woff2) format('woff2')}
+
+/* ---- Papierfarben ---- */
+.pf-washi{--pg:#FAF6EC;--pt:#1F3550;--pl:rgba(31,53,80,.17);--pr:rgba(200,67,43,.6);--pm:rgba(31,53,80,.55);--pk:rgba(31,53,80,.07)}
+.pf-weiss{--pg:#FFFFFF;--pt:#1d2430;--pl:rgba(46,111,184,.24);--pr:rgba(200,67,43,.6);--pm:rgba(29,36,48,.55);--pk:rgba(31,53,80,.06)}
+.pf-nacht{--pg:#152A42;--pt:#F4EEE1;--pl:rgba(120,165,215,.3);--pr:rgba(214,84,60,.85);--pm:rgba(244,238,225,.6);--pk:rgba(255,255,255,.09)}
+.pf-schwarz{--pg:#17181A;--pt:#ECE9E2;--pl:rgba(255,255,255,.14);--pr:rgba(214,84,60,.75);--pm:rgba(236,233,226,.55);--pk:rgba(255,255,255,.09)}
+.pf-salbei{--pg:#E3E9D8;--pt:#29392a;--pl:rgba(41,57,42,.18);--pr:rgba(180,70,48,.55);--pm:rgba(41,57,42,.6);--pk:rgba(41,57,42,.08)}
+.pf-sakura{--pg:#F6E3E0;--pt:#4a2530;--pl:rgba(74,37,48,.16);--pr:rgba(200,67,43,.55);--pm:rgba(74,37,48,.6);--pk:rgba(74,37,48,.07)}
+.pf-himmel{--pg:#DFE9F2;--pt:#1F3550;--pl:rgba(31,53,80,.18);--pr:rgba(200,67,43,.55);--pm:rgba(31,53,80,.6);--pk:rgba(31,53,80,.08)}
+.pf-ocker{--pg:#F3E3BD;--pt:#4a3714;--pl:rgba(74,55,20,.2);--pr:rgba(190,64,40,.6);--pm:rgba(74,55,20,.6);--pk:rgba(74,55,20,.08)}
+/* ---- Muster: eine Kachel ist genau eine Textzeile hoch ---- */
+.pm-liniert{--bi:linear-gradient(to top,var(--pl) 1px,transparent 1px);--bs:100% var(--lh)}
+.pm-kariert{--bi:linear-gradient(to top,var(--pl) 1px,transparent 1px),linear-gradient(to right,var(--pl) 1px,transparent 1px);--bs:var(--lh) var(--lh)}
+.pm-punkte{--bi:radial-gradient(circle at 50% calc(100% - 1.5px),var(--pm) 1.1px,transparent 1.6px);--bs:var(--lh) var(--lh)}
+.blatt,.nk,.npap i{background-color:var(--pg);background-image:var(--bi,none);background-size:var(--bs,auto);background-position:0 var(--lo,0);color:var(--pt)}
+
+/* ---- Übersicht ---- */
+.nkopf{display:flex;align-items:center;gap:10px;margin-bottom:14px}.nkopf h1{margin:0;flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
+.nkopf .stamp{background:none;color:var(--hanko);border:1.5px solid var(--hanko)}
+.nmehr{margin-left:auto;border:0;background:none;width:42px;height:42px;display:grid;place-items:center;color:var(--ink);cursor:pointer;flex:none}
+.nzur{border:0;background:none;width:34px;height:42px;margin-left:-10px;padding:0;display:grid;place-items:center;cursor:pointer;flex:none}
+.nsuch{display:flex;align-items:center;gap:10px;border:1.3px solid var(--ink);border-radius:24px;padding:9px 16px;background:var(--paper);margin-bottom:12px}
+.nsuch input{border:0;background:none;outline:0;flex:1;min-width:0;font-size:16px}
+.ntab{display:flex;border:1.3px solid var(--ink);border-radius:24px;overflow:hidden;margin-bottom:18px}
+.ntab>*{flex:1;text-align:center;padding:9px 6px;text-decoration:none;font-size:14px;font-weight:500;border:0;background:none;cursor:pointer}.ntab .on{background:var(--ink);color:var(--on)}
+.nhinw{display:block;font-size:13px;text-decoration:none;border-left:3px solid var(--hanko);background:rgba(200,67,43,.07);padding:9px 12px;margin-bottom:16px}
+.nraster{display:flex;gap:12px;align-items:flex-start}.nraster>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px}
+.nk{display:block;text-decoration:none;border-radius:9px;box-shadow:0 1px 5px rgba(31,53,80,.17);overflow:hidden;padding:0 13px var(--lh);font:var(--nfs)/var(--lh) var(--nf);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.nk .nkk{display:flex;align-items:flex-start;min-height:calc(var(--lh)*2)}
+.nk .nkk b{flex:1;min-width:0;font:500 19px/var(--lh) "Shippori Mincho",Georgia,serif;overflow-wrap:anywhere;padding-top:var(--lh);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nks{display:flex;gap:6px;align-items:center;margin-left:auto;padding-top:9px;color:var(--pm);height:var(--lh)}
+.ngt{display:inline-flex;align-items:center;gap:4px;font:500 11px/1 var(--fb);white-space:nowrap}.ngp{opacity:.75;display:inline-flex}
+.nk .nki{overflow:hidden}.nk .nki>*{margin:0}
+.nk .kl{display:flex;gap:8px;min-width:0}.nk .kl span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;min-width:0;padding-right:4px}
+.nk .kl.h{font-weight:700}.nk .kl.m{color:var(--pm);font-size:12.5px}
+.nk .kl i{flex:none;width:14px;height:14px;border:1.4px solid var(--pt);border-radius:50%;margin-top:calc((var(--lh) - 14px)/2 + 1px)}.nk .kl u{text-decoration:none;flex:none;min-width:14px}
+.nk .kl.ok{color:var(--pm);text-decoration:line-through}.nk .kl.ok i{background:var(--hanko);border-color:var(--hanko)}
+.nk .ke{display:flex;align-items:center;gap:7px;height:var(--lh);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nk .ke svg{flex:none}
+.nk .nki img{width:100%;height:calc(var(--lh)*6 - 8px);margin:4px 0;object-fit:cover;border-radius:5px;background:var(--pk)}.nk .kz svg{display:block;width:100%;height:calc(var(--lh)*5)}
+.nkb{display:flex;align-items:center;gap:5px;font:11px/var(--lh) var(--fb);color:var(--pm);margin-bottom:calc(var(--lh)*-.6)}
+.nplus{position:fixed;right:max(18px,calc(50vw - 342px));bottom:calc(84px + var(--safe-b));width:58px;height:58px;border-radius:50%;border:0;background:var(--hanko);color:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(120,40,25,.4);z-index:20;cursor:pointer}
+.notizen{padding-bottom:90px}
+/* ---- Notizbücher ---- */
+.nbuch{position:relative;display:block;height:150px;border-radius:7px;margin-bottom:16px;background-size:cover;background-position:center right;color:#fff;text-decoration:none;padding:26px 20px 0 58px;box-shadow:0 3px 10px rgba(31,53,80,.3);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.nbuch b{display:block;font:500 25px/1.15 "Shippori Mincho",Georgia,serif;max-width:62%;overflow-wrap:anywhere;text-shadow:0 1px 3px rgba(0,0,0,.35)}.nbuch small{font-size:13px;opacity:.9}
+.nbuch span{position:absolute;left:58px;bottom:13px;display:flex;gap:5px;align-items:center;font-size:12px}
+.neinb{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:4px 0 18px}.neinb button{height:62px;border:0;border-radius:5px;background-size:cover;background-position:right;cursor:pointer}.neinb .on{outline:3px solid var(--hanko);outline-offset:2px}
+.nbt{display:grid;grid-template-columns:minmax(92px,30%) 1fr;min-height:62vh}
+.nba{display:flex;flex-direction:column;gap:7px;padding-top:12px}
+.nba button{border:0;color:#fff;text-align:left;padding:11px 9px;border-radius:7px 0 0 7px;font-size:14px;font-weight:500;cursor:pointer;overflow-wrap:anywhere;display:flex;gap:6px;justify-content:space-between;align-items:center;margin-right:8px;opacity:.84}.nba button small{opacity:.8;font-size:11px}
+.nba button.on{margin-right:0;opacity:1;padding-top:14px;padding-bottom:14px}.nba .neu{background:none!important;color:var(--ink);border:1.2px solid var(--rule2);border-radius:18px;font-size:12.5px;padding:7px 10px;opacity:1;justify-content:center}
+.nbs{background:var(--paper);border-radius:9px;box-shadow:0 1px 6px rgba(31,53,80,.16);padding:15px 14px;min-width:0}
+.nbk{display:flex;align-items:center;gap:9px;margin-bottom:10px}.nbk i{width:7px;height:22px;border-radius:3px;flex:none}.nbk h2{margin:0;flex:1;font-family:"Shippori Mincho",Georgia,serif;font-size:21px;overflow-wrap:anywhere;min-width:0}.nbk button{border:0;background:none;padding:8px;cursor:pointer}
+.nse{display:block;border:1px solid var(--rule);border-radius:7px;padding:10px 12px;margin-bottom:8px;text-decoration:none;background:#fffdf7;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.nse b{display:block;font-weight:500;overflow-wrap:anywhere}.nse small{color:var(--muted);font-size:12px}
+.nsneu{border-color:var(--hanko);color:var(--hanko);border-radius:18px}
+/* ---- Blätter von unten ---- */
+.sheet .opt svg{flex:none}.sheet .opt.rot,.rot{color:var(--hanko)}.sheet .opt .r{margin-left:auto;color:var(--muted)}.sheet .opt small{display:block;color:var(--muted);font-size:12px}.sheet .opt.on{font-weight:700}
+.sheet h3 .kj{font:500 14px "Noto Serif JP",serif;color:var(--hanko);vertical-align:4px}
+.ngross{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}.ngross button{display:flex;flex-direction:column;align-items:center;gap:7px;border:1.2px solid var(--rule2);background:var(--paper);border-radius:9px;padding:15px 4px;font-size:13.5px;cursor:pointer}
+.north b{display:block;margin-top:12px;font:500 16px "Shippori Mincho",serif}.north .opt i{width:12px;height:12px;border-radius:3px;flex:none}
+.npk{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}.npk span{flex:1;min-width:0}.npk b,.npk small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.npk b{font-weight:500}.npk small{color:var(--muted);font-size:12px}.npk button{border:1px solid var(--rule2);border-radius:16px;background:none;padding:7px 11px;font-size:12.5px;cursor:pointer}
+.nfarb{display:flex;gap:10px;padding:14px 0;flex-wrap:wrap}.nfarb button{width:34px;height:34px;border-radius:50%;border:0;cursor:pointer}.nfarb .on{outline:2.5px solid var(--ink);outline-offset:2px}
+.sheet-bg.hell{background:rgba(20,30,45,.12)}.sheet-bg.hell .sheet{max-height:62vh;box-shadow:0 -6px 24px rgba(20,30,45,.3)}
+.nst{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:15px 0 8px}
+.npap{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.npap button{border:0;background:none;padding:0;font-size:12px;cursor:pointer}.npap i{display:block;height:46px;border-radius:7px;border:1.2px solid var(--rule2);margin-bottom:4px}.npap .on{font-weight:700}.npap .on i{outline:2.5px solid var(--hanko);outline-offset:1px}
+.nsch{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}.nsch button{flex:none;border:1.2px solid var(--rule2);background:var(--paper);border-radius:7px;padding:9px 13px;font-size:16px;cursor:pointer}.nsch .on{border-color:var(--hanko);box-shadow:inset 0 0 0 1px var(--hanko)}
+.ngr{display:flex;align-items:center;gap:14px}.ngr input{flex:1;accent-color:var(--hanko);height:30px}
+.sheet .ntab{margin-bottom:4px}
+.nhoer{text-align:center;padding:10px 0}.nhoer p{font-size:18px;min-height:54px;margin:14px 0}.puls{display:inline-grid;place-items:center;width:74px;height:74px;border-radius:50%;background:var(--hanko);color:#fff;animation:npuls 1.5s infinite}
+@keyframes npuls{0%{box-shadow:0 0 0 0 rgba(200,67,43,.45)}100%{box-shadow:0 0 0 22px rgba(200,67,43,0)}}
+
+/* ---- Schreibseite ---- */
+body.ne-offen{overflow:hidden}
+.ne{position:fixed;inset:0 0 auto 0;height:100%;z-index:40;display:flex;flex-direction:column;background:var(--pg)}
+.nek{display:flex;align-items:center;background:var(--bg);padding:calc(4px + env(safe-area-inset-top,0px)) 6px 4px;border-bottom:1px solid var(--rule2);flex:none}
+.nek button{border:0;background:none;width:42px;height:44px;display:grid;place-items:center;cursor:pointer;flex:none;color:var(--ink)}.nek button:disabled{opacity:.28}.nek .an{color:var(--hanko)}
+.nek .ort{flex:1;width:auto;min-width:0;display:flex;gap:6px;align-items:center;justify-content:flex-start;font-size:13px;color:var(--muted);padding:0 4px}.nek .ort span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nek .ort svg{flex:none}
+.nes{flex:1;overflow:auto;overscroll-behavior:contain;min-height:0}
+.ne .blatt{position:relative;min-height:100%;display:flex;flex-direction:column;max-width:900px;margin:0 auto;font:var(--nfs)/var(--lh) var(--nf);--sp:20px}
+.ne .blatt.pm-liniert{--sp:56px}.ne .blatt.pm-liniert::before{content:"";position:absolute;top:0;bottom:0;left:46px;width:1.5px;background:var(--pr);pointer-events:none}
+.ne.frei .blatt{margin:0;overflow:visible}.ne:not(.frei) .nes{overflow-x:hidden}
+.tit{display:block;width:100%;border:0;outline:0;background:none;resize:none;overflow:hidden;color:inherit;font:500 calc(var(--nfs)*1.42)/var(--lh) "Shippori Mincho",Georgia,serif;padding:var(--lh) 18px 0 var(--sp);margin:0;flex:none}.tit::placeholder{color:var(--pm);opacity:.75}
+.txt{outline:0;flex:none;min-height:calc(var(--lh)*2);caret-color:var(--hanko);counter-reset:ol;-webkit-user-select:text;user-select:text;touch-action:pan-x pan-y}
+.unten{flex:1;min-height:calc(var(--lh)*4)}
+.z{position:relative;min-height:var(--lh);padding:0 18px 0 var(--sp);overflow-wrap:anywhere;white-space:pre-wrap}
+.z:not([data-t=ol]){counter-reset:ol}
+.txt.leer .z:first-child::after{content:"Schreib los …";position:absolute;top:0;left:var(--sp);color:var(--pm);opacity:.75;pointer-events:none}
+.z[data-t=h]{font-weight:700;font-size:1.22em}
+.z[data-t=ul]{padding-left:calc(var(--sp) + 21px)}.z[data-t=ul]::before{content:"•";position:absolute;left:calc(var(--sp) + 5px)}
+.z[data-t=ol]{padding-left:calc(var(--sp) + 29px);counter-increment:ol}.z[data-t=ol]::before{content:counter(ol) ".";position:absolute;left:var(--sp);width:24px;text-align:right}
+.z[data-t=todo]{padding-left:calc(var(--sp) + 33px)}.pm-liniert .z[data-t=todo]{padding-left:var(--sp)}
+.z[data-t=todo]::before{content:"";position:absolute;left:var(--sp);top:calc((var(--lh) - 22px)/2 + 1px);width:22px;height:22px;box-sizing:border-box;border:1.6px solid var(--pt);border-radius:50%;cursor:pointer}.pm-liniert .z[data-t=todo]::before{left:12px}
+.z[data-t=todo][data-ok]{color:var(--pm);text-decoration:line-through}.z[data-t=todo][data-ok]::before{border-color:var(--hanko);background:var(--hanko) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.z:not(.ein) font,.z:not(.ein) span{line-height:0}.z font[size="2"]{font-size:.78em}.z font[size="3"]{font-size:1em}.z font[size="5"]{font-size:1.36em}
+.z a{color:inherit;text-decoration-color:var(--hanko);text-underline-offset:3px}.z:not(.ein) span[style*=background]{color:#1F3550;border-radius:3px}
+/* Einlagen */
+.z.ein{white-space:normal;user-select:none;-webkit-user-select:none;padding-right:18px}.ein .ei{position:relative;top:5px;width:fit-content;max-width:100%;line-height:1.3;font-family:var(--fb);font-size:15px}
+.ein[data-t=img] .ei{width:100%}.ein img{max-width:100%;max-height:460px;border-radius:6px;min-height:90px;min-width:120px;background:var(--pk)}.ein img.fehlt{width:100%;padding:34px 10px;text-align:center;font-size:13px}
+.ein[data-t=zeichnung] .ei{width:100%}.ein[data-t=zeichnung] svg{display:block;width:100%;height:auto}
+.ein .ew{position:absolute;top:8px;right:20px;width:32px;height:32px;border:0;border-radius:50%;background:var(--pg);color:var(--pt);opacity:.82;display:grid;place-items:center;cursor:pointer}
+.ein[data-t=audio] .ei,.ein[data-t=datei] .ei,.ein[data-t=notiz] .ei{display:flex;align-items:center;gap:11px;background:var(--pk);border-radius:9px;padding:9px 50px 9px 10px;width:100%;box-sizing:border-box;cursor:pointer}.ein[data-t=audio] .ew,.ein[data-t=datei] .ew,.ein[data-t=notiz] .ew{position:absolute;top:14px;right:24px;background:none}
+.ein .ekn{width:40px;height:40px;border-radius:50%;border:0;background:var(--hanko);color:#fff;display:grid;place-items:center;flex:none}.ein .ekn.an{animation:npuls 1.4s infinite}.ein b,.ein small{display:block;font-weight:500;overflow-wrap:anywhere}.ein small{font-size:12px;opacity:.7;font-weight:400}
+.ein .tw{overflow-x:auto;max-width:100%;padding-right:34px}.ein[data-t=tabelle] .ew{right:6px;top:4px}.ein table{border-collapse:collapse;background:var(--pg)}.ein td{border:1.2px solid var(--pm);padding:7px 10px;min-width:76px;height:36px;user-select:text;-webkit-user-select:text;outline:0}.ein td:focus{box-shadow:inset 0 0 0 2px var(--hanko)}
+.ngb{position:fixed;inset:0;background:#0b0d10;z-index:70;display:grid;place-items:center}.ngb img{max-width:100vw;max-height:100vh;object-fit:contain}
+/* Leisten */
+.nel{display:flex;align-items:center;background:var(--bg);border-top:1px solid var(--rule2);padding:5px 4px calc(5px + var(--safe-b));flex:none}
+.nel button{flex:1;min-width:0;height:42px;border:0;border-radius:7px;background:none;display:grid;place-items:center;cursor:pointer;color:var(--ink)}.nel b{font:500 18px "Shippori Mincho",serif}.nel .on,.nef .on{background:var(--ink);color:var(--on)}
+.nef{background:var(--bg);border-top:1px solid var(--rule2);flex:none}.nef[hidden]{display:none}.nef>div{display:flex;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:none;padding:6px 10px}.nef svg{flex:none}
+.nef button:not(.fb){flex:none;min-width:40px;height:38px;border:1px solid var(--rule);border-radius:7px;background:var(--paper);display:grid;place-items:center;font-size:18px;cursor:pointer}
+.fb{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid rgba(31,53,80,.35);cursor:pointer;padding:0}.fb.ohne{background:linear-gradient(135deg,#fff 46%,var(--hanko) 46%,var(--hanko) 54%,#fff 54%)}.tr{width:1px;height:24px;background:var(--rule2);flex:none;margin:0 3px}
+/* Zeichenfläche */
+.nz{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:var(--bg)}.nz header{display:flex;align-items:center;gap:4px;padding:calc(6px + env(safe-area-inset-top,0px)) 8px 6px}.nz header button{border:0;background:none;height:42px;padding:0 11px;cursor:pointer}.nz header button:nth-child(2){margin-left:auto}.nz .ok{background:var(--hanko);color:#fff;border-radius:21px;padding:0 18px}
+.nz .fl{flex:1;min-height:0}.nz canvas{display:block;width:100%;height:100%;touch-action:none}
+.nz footer{padding:8px 10px calc(8px + var(--safe-b));display:grid;gap:8px}.nz footer>div{display:flex;align-items:center;justify-content:space-between}.nz footer button:not(.fb){border:0;background:none;width:42px;height:40px;border-radius:9px;display:grid;place-items:center;cursor:pointer}.nz footer button:not(.fb).on{background:var(--ink);color:var(--on)}.nz .fb.on{outline:2.5px solid var(--hanko);outline-offset:2px}.nz footer i{background:currentColor;border-radius:50%}
+.nz .fb{width:32px;height:32px}
+.nav a{font-size:9.5px}

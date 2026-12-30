@@ -1,7 +1,7 @@
 /* Pfannomenal Service Worker: offline-fähig, Rezeptdaten immer frisch wenn online */
 const VERSION = 'pf-__BUILD__';
 const IMAGES = __IMAGES__;
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/sync.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
+const SHELL = ['./', 'index.html', 'css/app.css', 'css/notizen.css', 'js/app.js', 'js/sync.js', 'js/notizen.js', 'js/notizen-seiten.js', 'js/notizen-schreiben.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/rezepte.json'];
 
 const HASHES = 'hashes.json';  // merkt sich im Cache, welche Datei-Version gespeichert ist
 

@@ -1309,25 +1309,28 @@ function beilageWahl(r, fertig) {
 }
 
 /* ---------- Router ---------- */
-const NAV = [['home', 'Start', '#/'], ['plus', 'Neues Rezept', '#/neu'], ['cal', 'Wochenplan', '#/plan'], ['cart', 'Liste', '#/liste']];
+const NAV = [['home', 'Start', '#/'], ['plus', 'Neu', '#/neu'], ['cal', 'Plan', '#/plan'], ['cart', 'Liste', '#/liste'], ['notizbuch', 'Notizen', '#/notizen']];
 function route() {
+  NE.zu(); nNeuZeichnen = null;
   const h = location.hash || '#/', [, a, b] = h.split('/');
-  const tab = { '': 'Start', register: 'Start', kategorie: 'Start', region: 'Start', rezept: 'Start', dojo: 'Start', neu: 'Neues Rezept', sync: 'Liste', plan: 'Wochenplan', liste: 'Liste', werkzeug: 'Start' }[a || ''] || 'Start';
+  const tab = { '': 'Start', register: 'Start', kategorie: 'Start', region: 'Start', rezept: 'Start', dojo: 'Start', neu: 'Neu', sync: 'Liste', plan: 'Plan', liste: 'Liste', notizen: 'Notizen', notiz: 'Notizen', buch: 'Notizen', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
-  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, neu: vNeu, sync: () => vSync(), region: () => vRegion(b), werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, notizen: () => vNotizen(b === 'buecher' ? 'buecher' : 'karten'), buch: () => vBuch(b), notiz: () => NE.seite(b), neu: vNeu, sync: () => vSync(), region: () => vRegion(b), werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
   seitenMuster(a === 'kategorie' ? decodeURIComponent(b) : a === 'rezept' ? byId(b)?.kategorie : null, !a || a === 'register' ? 'start' : a === 'rezept' ? 'rezept' : a === 'dojo' ? 'dojo' : 'seite');
   window.scrollTo(0, 0);
 }
 // Zurück geht stufenweise: Rezept → Übersicht → Start → (2× zurück) App zu.
 // Verlauf: [Wächter 0, Start 1, Übersicht 2, Rezept 3]; Überlagerungen (Kochmodus) bekommen einen eigenen Eintrag.
-const stufe = h => { const a = (h || '#/').split('/')[1] || ''; return !a ? 0 : a === 'rezept' ? 2 : 1; };
-let navAkt = null, navUm = null, wTimer = 0, navEben = 0;
+const stufe = h => { const a = (h || '#/').split('/')[1] || ''; return !a ? 0 : a === 'rezept' || a === 'notiz' ? 2 : a === 'buch' ? 1.5 : 1; };
+let navAkt = null, navUm = null, wTimer = 0, navEben = 0, navTief = false;   // navTief: verlinkte Notiz liegt über der vorigen
 const ovZu = [];
 function navZiel(h, alt) {
   const l = stufe(h);
   if (l === 0) return 1;
   if (l === 1) return 2;
-  return alt?.l === 1 ? 3 : alt?.l === 2 ? alt.i : 2;
+  if (navTief) { navTief = false; return alt.i + 1; }
+  if (l === 1.5) return alt?.l === 1 ? 3 : alt?.l >= 1.5 ? alt.i : 2;
+  return alt?.l === 1 || alt?.l === 1.5 ? alt.i + 1 : alt?.l === 2 ? alt.i : 2;
 }
 window.addEventListener('popstate', () => {
   const st = history.state;
@@ -1390,7 +1393,7 @@ function overlayVerlauf(zu) {
     // Nicht mitten im Tippen neu laden, sondern sobald das Feld verlassen wird
     const neuLaden = () => {
       const a = document.activeElement;
-      if (a && /INPUT|TEXTAREA/.test(a.tagName)) a.addEventListener('blur', () => location.reload(), { once: true });
+      if (a && (/INPUT|TEXTAREA/.test(a.tagName) || a.isContentEditable)) a.addEventListener('blur', () => location.reload(), { once: true });
       else location.reload();
     };
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (hatteSW && !neu) { neu = true; neuLaden(); } });
