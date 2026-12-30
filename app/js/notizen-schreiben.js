@@ -204,7 +204,7 @@ const NE = (() => {
       const a = e.target.closest('a[href]'); if (a) { e.preventDefault(); window.open(a.href, '_blank', 'noopener'); return; }
       const ein = e.target.closest('.ein'); if (ein) einlageTipp(ein, e);
     });
-    $('.unten', w).onclick = () => { let l = txt.lastElementChild; if (l.classList.contains('ein') || l.textContent && l.dataset.t !== 'p') { const n = zuEl({ t: 'p', h: '' }); l.after(n); l = n; } ende(l); };
+    $('.unten', w).onclick = () => { let l = txt.lastElementChild; if (l.classList.contains('ein') || l.textContent && l.dataset.t !== 'p') { const n = zuEl({ t: ['todo', 'ul', 'ol'].includes(l.dataset.t) ? l.dataset.t : 'p', h: '' }); l.after(n); l = n; geaendert(); } ende(l); };
     // Leisten: Tippen darf Markierung und Tastatur nicht verlieren
     [$('.nel', w), $('.nef', w)].forEach(l => { l.addEventListener('mousedown', e => e.preventDefault()); l.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') e.preventDefault(); }); });
     w.querySelectorAll('[data-art]').forEach(b => b.onclick = () => art(b.dataset.art));

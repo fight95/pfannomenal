@@ -1,6 +1,11 @@
 /* Pfannomenal – Sync über Supabase (Einkaufsliste, Wochenplan, Rezept-Eingang)
    Ohne Bibliothek: Auth- und REST-Aufrufe direkt per fetch. Offline-fähig:
    Änderungen bleiben lokal und werden beim nächsten Kontakt zusammengeführt. */
+// In der Android-App fehlen dem eingebauten Browser Teilen und „Bildschirm an lassen“: Das übernimmt die App
+if (window.PfApp) {
+  if (!navigator.share) navigator.share = async d => PfApp.teilen(d.title || '', [d.text, d.url].filter(Boolean).join('\n'));
+  if (!navigator.wakeLock) Object.defineProperty(navigator, 'wakeLock', { value: { request: async () => { PfApp.wach(true); return { release: async () => PfApp.wach(false), addEventListener() { } }; } } });
+}
 const SB_URL = 'https://wkrzcyrgswdemiyiwloz.supabase.co';
 const SB_KEY = 'sb_publishable_pczdPL8VJGTwuHE0LzrOEA_CrqKpxAx';
 // Diese lokalen Schlüssel werden zwischen beiden Geräten geteilt
@@ -115,13 +120,22 @@ const SB = (() => {
     return g;
   }
   // Fertige Einkaufsliste für das Android-Widget mitschreiben (nur wenn sich die Grundlage geändert hat)
+  // Schlüssel sortiert, damit zwei Handys mit denselben Daten auch dieselbe Prüfsumme haben
+  const fest = v => Array.isArray(v) ? v.map(fest) : istObj(v) ? Object.fromEntries(Object.keys(v).sort().map(k => [k, fest(v[k])])) : v;
+  let wZeiten = [];
   function widgetListe(alt) {
     if (typeof listeDaten !== 'function' || !R.length) return null;
-    const grund = JSON.stringify([iso(monday(0)), ...['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat', 'weg', 'kmenge'].map(lokal)]);
+    const grund = JSON.stringify([iso(monday(0)), ...['plan', 'extra', 'manual', 'done', 'diesmal', 'vorrat', 'weg', 'kmenge'].map(k => fest(lokal(k)))]);
     let h = 5381; for (let i = 0; i < grund.length; i++) h = (h * 33 ^ grund.charCodeAt(i)) >>> 0;
     if (alt?.sig === h && (alt.daten || '') >= DATA_VERSION) return null;
     const merk = weekOff; weekOff = 0;
-    try { const { groups } = listeDaten(); return { sig: h, daten: DATA_VERSION, items: groups.flatMap(([a, xs]) => xs.map(x => ({ k: x.key, n: x.name, m: x.kauf || '', a, x: x.drin }))) }; }
+    try {
+      const { groups } = listeDaten(), items = groups.flatMap(([a, xs]) => xs.map(x => ({ k: x.key, n: x.name, m: x.kauf || '', a, x: !!x.drin })));
+      if (alt?.items && JSON.stringify(fest(alt.items)) === JSON.stringify(fest(items))) return null;
+      // Bremse: höchstens 6 Mal je Minute schreiben, damit nie eine Schleife zwischen Geräten entsteht
+      wZeiten = wZeiten.filter(t => Date.now() - t < 60000); if (wZeiten.length >= 6) return null; wZeiten.push(Date.now());
+      return { sig: h, daten: DATA_VERSION, items };
+    }
     catch (e) { console.warn('Widget-Liste:', e); return null; }
     finally { weekOff = merk; }
   }
