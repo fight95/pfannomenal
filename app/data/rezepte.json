@@ -1,5 +1,5 @@
 {
- "version": "20261230-170828",
+ "version": "20261230-172039",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -14029,6 +14029,210 @@
     ],
     "pl": "Portion",
     "amp": "oggo"
+   }
+  },
+  {
+   "id": "suesse-dampfnudeln",
+   "titel": "Süße Dampfnudeln",
+   "untertitel": "Luftiger Hefeteig mit Karamellkruste, 9 Stück",
+   "kategorie": "Desserts",
+   "tags": [
+    "Süß",
+    "Hefeteig",
+    "Kinder",
+    "Vegetarisch"
+   ],
+   "quelle": {
+    "name": "chefkoch.de (Küchenfee1976)",
+    "url": "https://www.chefkoch.de/rezepte/669181168937885/Suesse-Dampfnudeln.html",
+    "bewertung": "4,7 / 5 (687)"
+   },
+   "portionen": 4,
+   "zeiten": {
+    "arbeit": 20,
+    "kochen": 30,
+    "gesamt": 130
+   },
+   "schwierigkeit": "normal",
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "name": "Mehl",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "name": "Frischhefe",
+     "hinweis": "oder 1 Pck. Trockenhefe",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "name": "Zucker",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "name": "Milch",
+     "hinweis": "lauwarm",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "name": "Salz",
+     "abteilung": "Gewürze",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "zerlassen",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk.",
+     "name": "Ei",
+     "hinweis": "mittelgroß",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für den Teig"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Butter",
+     "hinweis": "weniger geht auch",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für die Pfanne"
+    },
+    {
+     "menge": 125,
+     "einheit": "ml",
+     "name": "Milch",
+     "abteilung": "Kühlregal",
+     "gruppe": "Für die Pfanne"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "name": "Zucker",
+     "hinweis": "100 bis 150 g, je nach Geschmack",
+     "abteilung": "Konserven & Vorrat",
+     "gruppe": "Für die Pfanne"
+    }
+   ],
+   "schritte": [
+    {
+     "text": "Hefe und Zucker in der lauwarmen Milch auflösen. Mit Mehl, Salz, zerlassener Butter und Ei zu einem glatten Teig kneten."
+    },
+    {
+     "text": "Zugedeckt an einem warmen Ort mindestens 1 Stunde gehen lassen.",
+     "timer_min": 60
+    },
+    {
+     "text": "Den Teig zu einer etwa 7 cm dicken Rolle formen und in 9 gleich große Stücke teilen. Zu Kugeln formen und leicht flach drücken."
+    },
+    {
+     "text": "Die Kugeln zugedeckt noch einmal rund 20 Minuten gehen lassen, bis sie sichtbar größer sind.",
+     "timer_min": 20
+    },
+    {
+     "text": "Butter, Milch und Zucker in eine große, hohe Pfanne mit gut schließendem Deckel geben. Die Teigkugeln mit etwas Abstand hineinsetzen."
+    },
+    {
+     "text": "Zugedeckt bei mittlerer Hitze etwa 30 Minuten garen, bis die Flüssigkeit verdampft ist und sich unten eine Karamellkruste bildet. Den Deckel dabei auf keinen Fall öffnen, sonst fallen die Dampfnudeln zusammen.",
+     "timer_min": 30
+    }
+   ],
+   "tipps": [
+    "Die Kugeln gehen stark auf. Bei einer kleinen Pfanne lieber zwei Pfannen nehmen oder weniger Teig machen, sonst drücken sie den Deckel hoch und werden innen teigig.",
+    "Ob sie fertig sind, hört man: Wenn es nicht mehr blubbert, sondern leise brutzelt, ist die Flüssigkeit weg.",
+    "Ofen statt Pfanne (Tipp aus den Kommentaren): Teig aus 750 g Mehl in 16 Stücken auf ein tiefes Blech setzen, 200 ml warme Milch mit 1 EL Honig darübergießen und 25 Minuten bei 180 °C backen."
+   ],
+   "passt_dazu": [
+    {
+     "typ": "Sauce",
+     "name": "Vanillesoße"
+    },
+    {
+     "typ": "Dazu",
+     "name": "Apfelmus"
+    }
+   ],
+   "hinzugefuegt": "2026-12-30",
+   "tabelle": [
+    {
+     "titel": "Teig",
+     "zeilen": [
+      1,
+      2,
+      3,
+      0,
+      4,
+      5,
+      6
+     ],
+     "zellen": [
+      "0-2 1 auflösen * Die Milch soll lauwarm sein, nicht heiß.",
+      "0-6 2 glatt kneten",
+      "0-6 3 gehen lassen ⏱60 * Zugedeckt an einem warmen Ort, gern auch länger.",
+      "0-6 4 9 Kugeln formen * Erst eine etwa 7 cm dicke Rolle formen, dann teilen und leicht flach drücken.",
+      "0-6 5! nochmal gehen ⏱20"
+     ]
+    },
+    {
+     "titel": "Garen",
+     "zeilen": [
+      7,
+      8,
+      9,
+      "Teigkugeln"
+     ],
+     "zellen": [
+      "0-2 1 in hohe Pfanne geben",
+      "0-3 2 Kugeln hineinsetzen * Mit etwas Abstand, sie gehen stark auf.",
+      "0-3 3! Deckel zu, garen ⏱30 * Mittlere Hitze. Deckel nie öffnen, sonst fallen sie zusammen."
+     ]
+    }
+   ],
+   "bild": "bilder/rezepte/suesse-dampfnudeln.jpg",
+   "thumb": "bilder/rezepte/suesse-dampfnudeln.thumb.jpg",
+   "kcal": 1010,
+   "kcal_basis": "Portion",
+   "nw": {
+    "g": [
+     312,
+     13.4,
+     7.8,
+     41.0,
+     13.3,
+     1.6,
+     5.7,
+     0.3
+    ],
+    "p": [
+     1009,
+     43.4,
+     25.3,
+     132.6,
+     43.1,
+     5.3,
+     18.6,
+     0.9
+    ],
+    "pl": "Portion",
+    "amp": "orog"
    }
   },
   {
