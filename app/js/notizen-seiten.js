@@ -130,10 +130,10 @@ function nPlatzSichern(l) {
   const neu = Object.fromEntries(l.map((p, i) => ['k_' + p.id, [i, p.sp || 0, p.breit ? 1 : 0]])), o = nOrdnung();
   if (o) NZ.aendern(o.id, d => Object.assign(d, neu)); else NZ.neu('ordnung', neu, false, nOrdId());
 }
-// Neues liegt oben (Angeheftetes zuerst), der Rest so, wie er hingelegt wurde
+// Neues liegt immer ganz oben, der Rest so, wie er hingelegt wurde
 function nPinnListe() {
   const l = [...nBuecher(), ...nAlle().filter(r => !r.daten.buch || !NZ.get(r.daten.buch) || r.daten.pin)].map(nPlatz);
-  return [...l.filter(p => p.nr == null).sort((a, b) => !!b.r.daten.pin - !!a.r.daten.pin || (b.r.t || 0) - (a.r.t || 0)), ...l.filter(p => p.nr != null).sort((a, b) => a.nr - b.nr)];
+  return [...l.filter(p => p.nr == null).sort((a, b) => (b.r.daten.erst || b.r.t || 0) - (a.r.daten.erst || a.r.t || 0)), ...l.filter(p => p.nr != null).sort((a, b) => a.nr - b.nr)];
 }
 let nZieht = false, nWand = null;
 function nPinnwand(el, zeig) {
@@ -292,7 +292,7 @@ function nMenue(id, fertig, offen) {
     ${offen ? `<button class="opt" data-a="stil">${ic('papier')} Papier &amp; Schrift</button><button class="opt" data-a="erl">${ic('haken')} Erledigte entfernen</button>` : ''}
     ${NZ.eigene(r) ? `<button class="opt rot" data-a="weg">${ic('muell')} Löschen</button>` : ''}`, (e, zu) => {
     const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return; zu();
-    if (a === 'pin') { NZ.aendern(id, d => { if (d.pin) delete d.pin; else d.pin = true; }); if (r.daten.pin && nAufWand() && nOrdnung()) nNachOben(id); fertig?.(); }
+    if (a === 'pin') { NZ.aendern(id, d => { if (d.pin) delete d.pin; else d.pin = true; }); if (r.daten.pin && nAufWand()) nNachOben(id); fertig?.(); }
     if (a === 'breit') nBreit(id);
     if (a === 'teilen') nTeilen(id, fertig);
     if (a === 'ort') nOrt(id, fertig);

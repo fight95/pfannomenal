@@ -71,7 +71,9 @@ const NZ = (() => {
 
   let timer;
   const bald = (ms = 500) => { clearTimeout(timer); timer = setTimeout(sync, ms); };
+  // erst = angelegt am: Neue Notizen liegen auf der Übersicht ganz oben
   function neu(typ, daten, geteilt = false, id = null) {
+    if (typ === 'notiz' || typ === 'buch') daten = { ...daten, erst: Date.now() };
     const r = { id: id || nid(), typ, besitzer: uid(), uid: uid(), geteilt, geloescht: false, daten, rev: 0, basis: null, neu: true, dirty: true, v: 1, t: Date.now() };
     alle.set(r.id, r); sichern(r); bald(1200); return r;
   }
