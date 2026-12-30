@@ -79,8 +79,8 @@ const NZ = (() => {
   }
   function aendern(id, fn, ms) {
     const r = alle.get(id); if (!r) return;
-    const vorher = JSON.stringify([r.daten, r.geteilt, r.geloescht]); fn(r.daten, r);
-    if (JSON.stringify([r.daten, r.geteilt, r.geloescht]) === vorher) return;
+    const stand = () => JSON.stringify(geordnet([r.daten, r.geteilt, r.geloescht])), vorher = stand(); fn(r.daten, r); // Feldreihenfolge zählt nicht, der Server sortiert um
+    if (stand() === vorher) return;
     r.dirty = true; r.v = (r.v || 0) + 1; r.t = Date.now(); sichern(r); bald(ms);
   }
 

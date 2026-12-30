@@ -26,6 +26,21 @@ const NE = (() => {
     return { id: d.dataset.id, t: d.dataset.t || 'p', h: nSauber(d.innerHTML), ...(d.dataset.ok ? { ok: 1 } : {}) };
   }
   const lesen = () => [...txt.children].map(vonEl);
+  /* Abgehaktes rutscht ans Ende seiner Liste, Offenes bleibt oben. Eine Liste sind direkt aufeinander folgende To-dos */
+  const sortiert = bl => { const aus = []; let fertig = []; (bl || []).forEach(b => { if (b.t !== 'todo') { aus.push(...fertig, b); fertig = []; } else (b.ok ? fertig : aus).push(b); }); return [...aus, ...fertig]; };
+  const istTodo = e => e?.dataset.t === 'todo';
+  // Zeile an die Grenze zwischen offen und erledigt legen: gerade Abgehaktes oben im Erledigten, wieder Offenes unten im Offenen
+  function anGrenze(z) {
+    let e = z; while (istTodo(e.previousElementSibling)) e = e.previousElementSibling;
+    while (istTodo(e) && (e === z || !e.dataset.ok)) e = e.nextElementSibling;
+    if (e === z.nextElementSibling) return; if (e) e.before(z); else txt.append(z);
+  }
+  function abhaken(z) {
+    const vor = new Map([...txt.children].map(e => [e, e.offsetTop]));
+    const s = getSelection(), g = s.rangeCount && z.contains(s.anchorNode) ? [s.anchorNode, s.anchorOffset] : null;
+    if (z.dataset.ok) delete z.dataset.ok; else z.dataset.ok = '1'; anGrenze(z); if (g) s.collapse(...g); navigator.vibrate?.(8); geaendert(true);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) vor.forEach((y, e) => { const d = y - e.offsetTop; if (d && e.isConnected) e.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 220, easing: 'ease' }); });
+  }
   // Browser legen beim Tippen manchmal eigene Elemente an: wieder in saubere Zeilen bringen
   function ordnen() {
     const da = new Set();
@@ -107,7 +122,7 @@ const NE = (() => {
       const r = getSelection().getRangeAt(0), rest = document.createRange(); rest.setStart(r.startContainer, r.startOffset); rest.setEnd(y, y.childNodes.length);
       const n = zuEl({ t: y.dataset.t === 'h' ? 'p' : y.dataset.t, h: '' }); const f = rest.extractContents(); n.innerHTML = '';
       n.append(f); if (!n.textContent) n.innerHTML = '<br>'; if (!y.textContent) y.innerHTML = '<br>';
-      y.after(n); setzen(n, true); n.scrollIntoView({ block: 'nearest' }); geaendert(); return;
+      y.after(n); if (y.dataset.ok) anGrenze(n); setzen(n, true); n.scrollIntoView({ block: 'nearest' }); geaendert(); return;
     }
     if (e.inputType === 'deleteContentBackward' && getSelection().isCollapsed && amAnfang(z)) {
       merken();
@@ -160,7 +175,7 @@ const NE = (() => {
         <footer class="nel">${kn('id="ne"', 'plus', 'Einfügen')}${kn('data-art="todo"', 'todo', 'To-do')}${kn('data-art="ul"', 'ul', 'Liste')}${kn('data-art="ol"', 'ol', 'Nummeriert')}<button id="ns" aria-label="Papier und Schrift"><b>Aa</b></button>${kn('data-form="bold"', 'fett', 'Fett')}${kn('data-form="italic"', 'kursiv', 'Kursiv')}${kn('data-form="underline"', 'unter', 'Unterstrichen')}${kn('id="nf"', 'marker', 'Farbe und Größe')}</footer>`;
       document.body.append(wurzel); document.body.classList.add('ne-offen');
       txt = $('.txt', wurzel); titelEl = $('.tit', wurzel); titelEl.value = r.daten.titel || '';
-      aussehen(); (r.daten.bloecke?.length ? r.daten.bloecke : [nBlock()]).forEach(b => txt.append(zuEl(b))); nachladen(); kopf(); leerZeigen(); titelHoch();
+      aussehen(); (r.daten.bloecke?.length ? sortiert(r.daten.bloecke) : [nBlock()]).forEach(b => txt.append(zuEl(b))); nachladen(); kopf(); leerZeigen(); titelHoch();
       stapel = []; stelle = -1; letzteWahl = null; merken(); ereignisse();
       const st = api.start; api.start = null;
       if (st === 'zeichnung') zeichenflaeche(); else if (st === 'foto') foto(true); else if (st === 'diktat') { ende(txt.firstElementChild); diktat(); } else if (st) ende(txt.firstElementChild);
@@ -200,11 +215,11 @@ const NE = (() => {
     const imRand = e => { const z = e.target.closest?.('.z[data-t="todo"]'); if (!z) return null; const r = z.getBoundingClientRect(); return (e.clientX - r.left) < parseFloat(getComputedStyle(z).paddingLeft) * (parseFloat($('.blatt', w).style.zoom) || 1) - 2 ? z : null; };
     ['pointerdown', 'mousedown', 'touchstart'].forEach(n => txt.addEventListener(n, e => { if (n !== 'touchstart' && imRand(e)) e.preventDefault(); }, { passive: n === 'touchstart' }));
     txt.addEventListener('click', e => {
-      const z = imRand(e); if (z) { if (z.dataset.ok) delete z.dataset.ok; else z.dataset.ok = '1'; navigator.vibrate?.(8); geaendert(true); return; }
+      const z = imRand(e); if (z) { abhaken(z); return; }
       const a = e.target.closest('a[href]'); if (a) { e.preventDefault(); window.open(a.href, '_blank', 'noopener'); return; }
       const ein = e.target.closest('.ein'); if (ein) einlageTipp(ein, e);
     });
-    $('.unten', w).onclick = () => { let l = txt.lastElementChild; if (l.classList.contains('ein') || l.textContent && l.dataset.t !== 'p') { const n = zuEl({ t: ['todo', 'ul', 'ol'].includes(l.dataset.t) ? l.dataset.t : 'p', h: '' }); l.after(n); l = n; geaendert(); } ende(l); };
+    $('.unten', w).onclick = () => { let l = txt.lastElementChild; if (l.classList.contains('ein') || l.textContent && l.dataset.t !== 'p') { const n = zuEl({ t: ['todo', 'ul', 'ol'].includes(l.dataset.t) ? l.dataset.t : 'p', h: '' }); l.after(n); if (l.dataset.ok) anGrenze(n); l = n; geaendert(); } ende(l); };
     // Leisten: Tippen darf Markierung und Tastatur nicht verlieren
     [$('.nel', w), $('.nef', w)].forEach(l => { l.addEventListener('mousedown', e => e.preventDefault()); l.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') e.preventDefault(); }); });
     w.querySelectorAll('[data-art]').forEach(b => b.onclick = () => art(b.dataset.art));
@@ -246,7 +261,7 @@ const NE = (() => {
     if (!r || r.geloescht) { toast('Diese Notiz ist nicht mehr da'); const n = wurzel; vvAus?.(); vvAus = null; n.remove(); document.body.classList.remove('ne-offen'); wurzel = txt = titelEl = null; id = null; history.back(); return; }
     // Noch nicht gespeicherte Tipperei zuerst mit dem neuen Stand zusammenführen
     ordnen(); const hier = { titel: titelEl.value, bloecke: lesen() }, alt = JSON.parse(stapel[stelle] || '{}');
-    const m = NZ.mergeDaten({ titel: alt.titel, bloecke: alt.bl }, hier, { titel: r.daten.titel || '', bloecke: r.daten.bloecke || [] });
+    const m = NZ.mergeDaten({ titel: alt.titel, bloecke: alt.bl }, hier, { titel: r.daten.titel || '', bloecke: r.daten.bloecke || [] }); m.bloecke = sortiert(m.bloecke);
     if (titelEl.value !== m.titel) { titelEl.value = m.titel || ''; titelHoch(); } if (!NZ.gleich(m.bloecke, hier.bloecke)) zeichnen(m.bloecke || []);
     aussehen(); kopf(); leerZeigen(); speichern(); merken();
   });
