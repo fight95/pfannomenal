@@ -1388,6 +1388,9 @@ function overlayVerlauf(zu) {
   if ('serviceWorker' in navigator) {
     const hatteSW = !!navigator.serviceWorker.controller;
     const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => null);
+    // Bildervorrat für unterwegs vervollständigen, falls das Laden beim letzten Mal unterbrochen wurde
+    const vorrat = () => { if (navigator.onLine) navigator.serviceWorker.ready.then(r => r.active?.postMessage('vorrat')).catch(() => { }); };
+    setTimeout(vorrat, 3000); window.addEventListener('online', vorrat);
     // Neue Version übernimmt sofort: einmal automatisch neu laden
     let neu = false;
     // Nicht mitten im Tippen neu laden, sondern sobald das Feld verlassen wird

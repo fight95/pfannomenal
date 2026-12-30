@@ -5,6 +5,18 @@ const SHELL = ['./', 'index.html', 'css/app.css', 'css/notizen.css', 'js/app.js'
 
 const HASHES = 'hashes.json';  // merkt sich im Cache, welche Datei-Version gespeichert ist
 
+// Bildervorrat auffüllen: lädt nur, was noch fehlt. Wird bei jedem Öffnen angestoßen, falls es beim letzten Mal abbrach
+let laeuft = null;
+const fuellen = () => laeuft || (laeuft = (async () => {
+  const c = await caches.open(VERSION);
+  const da = new Set((await c.keys()).map(r => r.url));
+  const offen = Object.keys(IMAGES).filter(u => !da.has(new URL(u, self.registration.scope).href));
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (offen.length) { const u = offen.shift(); try { await c.add(new Request(u, { cache: 'reload' })); } catch (e) { if (!navigator.onLine) offen.length = 0; } }
+  }));
+})().catch(() => { }).finally(() => { laeuft = null; }));
+self.addEventListener('message', e => { if (e.data === 'vorrat') e.waitUntil(fuellen()); });
+
 self.addEventListener('install', e => {
   // cache: 'reload' umgeht den Browser-Cache (GitHub Pages hält Dateien sonst bis zu 10 Min.)
   const frisch = u => new Request(u, { cache: 'reload' });
@@ -18,14 +30,13 @@ self.addEventListener('install', e => {
       const x = await caches.open(k), r = await x.match(HASHES);
       if (r) { altH = await r.json().catch(() => ({})); altC = x; break; }
     }
-    const laden = [];
     await Promise.all(Object.entries(IMAGES).map(async ([u, h]) => {
       const r = altC && altH[u] === h ? await altC.match(u) : null;
-      if (r) await c.put(u, r); else laden.push(u);
+      if (r) await c.put(u, r);
     }));
     await c.put(HASHES, new Response(JSON.stringify(IMAGES), { headers: { 'Content-Type': 'application/json' } }));
-    // Geänderte Bilder im Hintergrund nachladen, die neue Version wartet nicht darauf
-    Promise.allSettled(laden.map(u => c.add(frisch(u))));
+    // Fehlende Bilder im Hintergrund nachladen, die neue Version wartet nicht darauf
+    fuellen();
     await self.skipWaiting();
   })());
 });
