@@ -112,38 +112,115 @@ function nRaster(l) {
   });
   return `<div class="nraster"><div>${sp[0].join('')}</div><div>${sp[1].join('')}</div></div>`;
 }
-function vNotizen(tab = 'karten') {
-  const buecher = tab === 'buecher';
+function nBuchKarte(b) {
+  const n = nAlle().filter(r => r.daten.buch === b.id).length, e = N_EINBAND.find(x => x[0] === b.daten.farbe) || N_EINBAND[1];
+  return `<a class="nbuch" href="#/buch/${b.id}" data-id="${b.id}" style="background-color:${e[1]};background-image:url(bilder/notizbuch/${e[0]}.jpg)"><b>${esc(b.daten.titel || 'Notizbuch')}</b><small>${n} ${n === 1 ? 'Seite' : 'Seiten'}</small>${b.geteilt ? `<span>${ic('leute', 14)} ${NZ.eigene(b) ? 'Geteilt' : 'Mit dir geteilt'}</span>` : ''}</a>`;
+}
+
+/* ---------- Pinnwand: Notizen und Bücher frei anordnen ----------
+   Die Anordnung gehört der Person, nicht der Notiz (geteilte Notizen liegen bei jedem woanders).
+   Sie steht in einem eigenen Eintrag vom Typ „ordnung“: { k_<id>: [Reihenfolge, Spalte, breit] } */
+const nOrdId = () => { const u = NZ.uid(); return u ? u.slice(0, 14) + (u[14] === '5' ? '6' : '5') + u.slice(15) : null; };
+const nOrdnung = () => { const l = NZ.liste().filter(r => r.typ === 'ordnung' && NZ.eigene(r)), i = nOrdId(); return l.find(r => r.id === i) || l.sort((a, b) => a.id < b.id ? -1 : 1)[0]; };
+function nPlatz(r) {
+  const p = nOrdnung()?.daten['k_' + r.id], da = Array.isArray(p);
+  return { r, id: r.id, nr: da ? +p[0] || 0 : null, sp: da ? (p[1] ? 1 : 0) : null, breit: da ? !!p[2] : r.typ === 'buch' };
+}
+function nPlatzSichern(l) {
+  const neu = Object.fromEntries(l.map((p, i) => ['k_' + p.id, [i, p.sp || 0, p.breit ? 1 : 0]])), o = nOrdnung();
+  if (o) NZ.aendern(o.id, d => Object.assign(d, neu)); else NZ.neu('ordnung', neu, false, nOrdId());
+}
+// Neues liegt oben (Angeheftetes zuerst), der Rest so, wie er hingelegt wurde
+function nPinnListe() {
+  const l = [...nBuecher(), ...nAlle().filter(r => !r.daten.buch || !NZ.get(r.daten.buch) || r.daten.pin)].map(nPlatz);
+  return [...l.filter(p => p.nr == null).sort((a, b) => !!b.r.daten.pin - !!a.r.daten.pin || (b.r.t || 0) - (a.r.t || 0)), ...l.filter(p => p.nr != null).sort((a, b) => a.nr - b.nr)];
+}
+let nZieht = false, nWand = null;
+function nPinnwand(el, zeig) {
+  let l = nPinnListe();
+  if (!l.length) { el.innerHTML = '<div class="empty">Noch keine Notizen. Mit dem Plus unten rechts legst du Notizen und Notizbücher an.</div>'; return; }
+  el.innerHTML = `${l.length > 1 && !nOrdnung() ? '<p class="nzieh">Halten und ziehen: So legst du alles dorthin, wo du es haben willst.</p>' : ''}<div class="nwand"><div class="nluecke" hidden></div>${l.map(p => p.r.typ === 'buch' ? nBuchKarte(p.r) : nKarte(p.r)).join('')}</div>`;
+  const wand = $('.nwand', el), luecke = $('.nluecke', el), LUFT = 12;
+  l.forEach(p => { p.el = wand.querySelector(`[data-id="${p.id}"]`); p.el.draggable = false; p.el.classList.toggle('breit', p.breit); });
+  const legen = () => {
+    const w = (wand.clientWidth - LUFT) / 2, h = [0, 0]; if (w < 1) return;
+    l.forEach(p => {
+      if (p.sp == null) p.sp = h[0] <= h[1] ? 0 : 1;
+      const y = p.breit ? Math.max(h[0], h[1]) : h[p.sp], x = p.breit ? 0 : p.sp * (w + LUFT); p.y = y; p.h = p.el.offsetHeight;
+      if (p.breit) h[0] = h[1] = y + p.h + LUFT; else h[p.sp] = y + p.h + LUFT;
+      if (p === zug?.p) { luecke.style.cssText = `width:${p.el.offsetWidth}px;height:${p.h}px;transform:translate(${x}px,${y}px)`; return; }
+      p.el.style.transform = `translate(${x}px,${y}px)`;
+    });
+    wand.style.height = Math.max(h[0], h[1], 0) + 'px';
+  };
+  let zug = null, t, start, roll;
+  // Stelle suchen: vor die erste Kachel derselben Spalte, deren Mitte unter der gezogenen Oberkante liegt
+  const ziehen = () => {
+    const { p } = zug, k = wand.getBoundingClientRect(), w = p.el.offsetWidth, x = zug.x - k.left - zug.dx, y = zug.y - k.top - zug.dy;
+    p.el.style.transform = `translate(${x}px,${y}px) scale(1.03)`;
+    const rest = l.filter(q => q !== p), sp = p.breit ? p.sp || 0 : x + w / 2 < k.width / 2 ? 0 : 1;
+    let i = rest.findIndex(q => (p.breit || q.breit || q.sp === sp) && q.y + q.h / 2 > y + Math.min(p.h, q.h) * .25); if (i < 0) i = rest.length;
+    if (p.sp !== sp || l.indexOf(p) !== i) { p.sp = sp; rest.splice(i, 0, p); l = rest; legen(); }
+  };
+  const rollen = () => {
+    if (!zug) return; const rand = 90, u = innerHeight - 80;
+    const v = zug.y < rand ? zug.y - rand : zug.y > u - rand && wand.getBoundingClientRect().bottom > u - 60 ? zug.y - u + rand : 0;
+    if (v && zug.los) { const vor = scrollY; scrollBy(0, Math.max(-14, Math.min(14, v / 6))); if (scrollY !== vor) ziehen(); }
+    roll = requestAnimationFrame(rollen);
+  };
+  const ende = ab => {
+    clearTimeout(t); start = null; if (!zug) return; const { p, los } = zug; zug = null; nZieht = false; cancelAnimationFrame(roll);
+    // Der Tipp vom Loslassen darf weder die Kachel öffnen noch das neue Menü gleich wieder schließen
+    const schluck = e => { e.preventDefault(); e.stopPropagation(); }; addEventListener('click', schluck, true); setTimeout(() => removeEventListener('click', schluck, true), 120);
+    p.el._lang = Date.now(); p.el.classList.remove('hoch'); luecke.hidden = true; legen();
+    if (los) { nPlatzSichern(l); $('.nzieh', el)?.remove(); } else if (!ab) p.r.typ === 'buch' ? nBuchMenue(p.id) : nMenue(p.id, zeig);
+    if (zeig.spaeter) { zeig.spaeter = false; if (!document.querySelector('.sheet-bg')) zeig(); }
+  };
+  l.forEach(p => {
+    p.el.addEventListener('pointerdown', e => {
+      if (e.button || !e.isPrimary) return; start = [e.clientX, e.clientY]; const id = e.pointerId; clearTimeout(t);
+      t = setTimeout(() => {
+        if (!start) return; const k = p.el.getBoundingClientRect();
+        zug = { p, los: false, x: start[0], y: start[1], sx: start[0], sy: start[1], dx: start[0] - k.left, dy: start[1] - k.top }; nZieht = true;
+        try { p.el.setPointerCapture(id); } catch { }
+        navigator.vibrate?.(12); p.el.classList.add('hoch'); luecke.hidden = false; legen(); ziehen(); roll = requestAnimationFrame(rollen);
+      }, 380);
+    });
+    p.el.addEventListener('pointermove', e => {
+      if (!zug) { if (start && Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 9) { clearTimeout(t); start = null; } return; }
+      if (zug.p !== p) return; zug.x = e.clientX; zug.y = e.clientY;
+      if (!zug.los && Math.hypot(zug.x - zug.sx, zug.y - zug.sy) > 9) zug.los = true;
+      if (zug.los) ziehen();
+    });
+    p.el.addEventListener('pointerup', () => ende()); p.el.addEventListener('pointercancel', () => ende(true));
+    p.el.addEventListener('contextmenu', e => e.preventDefault());
+    p.el.addEventListener('click', e => { if (Date.now() - (p.el._lang || 0) < 900) { e.preventDefault(); e.stopPropagation(); } }, true);
+  });
+  // Solange eine Kachel gezogen wird, darf die Seite nicht mitscrollen
+  wand.addEventListener('touchmove', e => { if (zug) e.preventDefault(); }, { passive: false });
+  nWand?.disconnect(); nWand = new ResizeObserver(() => { if (wand.isConnected) legen(); }); nWand.observe(wand); l.forEach(p => nWand.observe(p.el));
+  legen(); requestAnimationFrame(() => requestAnimationFrame(() => wand.classList.add('sanft')));
+}
+function nNachOben(id) { const l = nPinnListe(), i = l.findIndex(x => x.id === id); if (i < 0) return; let a = 0; l.unshift(...l.splice(i, 1)); l.forEach(x => { if (x.sp == null) x.sp = x.breit ? 0 : a++ % 2; }); nPlatzSichern(l); }
+const nAufWand = () => /^#\/notizen/.test(location.hash);
+const nBreitKnopf = id => nAufWand() && !nSuche.trim() ? `<button class="opt" data-a="breit">${ic('grid')} ${nPlatz(NZ.get(id)).breit ? 'Schmal anzeigen' : 'Breit anzeigen'}</button>` : '';
+function nBreit(id) { const l = nPinnListe(), p = l.find(x => x.id === id); if (!p) return; let a = 0; l.forEach(x => { if (x.sp == null) x.sp = x.breit ? 0 : a++ % 2; }); p.breit = !p.breit; nPlatzSichern(l); nNeuZeichnen?.(); }
+
+function vNotizen() {
   view().innerHTML = `<div class="wrap notizen"><div class="nkopf"><h1>Notizen</h1><span class="stamp">記</span><button class="nmehr" id="nMehr" aria-label="Mehr">${ic('mehr', 20)}</button></div>
     <label class="nsuch">${ic('search', 17)}<input id="nq" type="search" placeholder="Notizen suchen …" autocomplete="off" value="${esc(nSuche)}"></label>
-    <div class="ntab"><a class="${buecher ? '' : 'on'}" href="#/notizen">Schnelle Notizen</a><a class="${buecher ? 'on' : ''}" href="#/notizen/buecher">Notizbücher</a></div>
     ${SB.auth() ? '' : '<a class="nhinw" href="#/sync">Deine Notizen liegen nur auf diesem Gerät. Zum Sichern und Teilen anmelden ›</a>'}
     <div id="nl"></div></div><button class="nplus" id="nPlus" aria-label="Neue Notiz">${ic('plus', 26)}</button>`;
-  view().querySelectorAll('.ntab a').forEach(a => a.onclick = e => {
-    e.preventDefault(); if (a.classList.contains('on')) return;
-    history.replaceState(history.state, '', a.getAttribute('href')); vNotizen(buecher ? 'karten' : 'buecher');
-  });
   const zeig = () => {
     const q = nSuche.trim().toLowerCase(), el = $('#nl'); if (!el) return;
+    if (nZieht) { if (el.querySelector('.hoch')) { zeig.spaeter = true; return; } nZieht = false; }
     if (q) {
-      const tr = nSort(nAlle().filter(r => q.split(/\s+/).every(w => nInhalt(r).includes(w))));
-      el.innerHTML = tr.length ? nRaster(tr) : '<div class="empty">Nichts gefunden.</div>';
-    } else if (buecher) {
-      const l = nBuecher();
-      el.innerHTML = l.map(b => {
-        const n = nAlle().filter(r => r.daten.buch === b.id).length, e = N_EINBAND.find(x => x[0] === b.daten.farbe) || N_EINBAND[1];
-        return `<a class="nbuch" href="#/buch/${b.id}" style="background-color:${e[1]};background-image:url(bilder/notizbuch/${e[0]}.jpg)"><b>${esc(b.daten.titel || 'Notizbuch')}</b><small>${n} ${n === 1 ? 'Seite' : 'Seiten'}</small>${b.geteilt ? `<span>${ic('leute', 14)} ${NZ.eigene(b) ? 'Geteilt' : 'Mit dir geteilt'}</span>` : ''}</a>`;
-      }).join('') + (l.length ? '' : '<div class="empty">Noch kein Notizbuch. Ein Buch hat Abschnitte, und jeder Abschnitt hat seine Seiten.</div>') + `<button class="btn full" id="nbNeu">${ic('plus')} Neues Notizbuch</button>`;
-      $('#nbNeu').onclick = () => nBuchForm();
-    } else {
-      // Seiten aus Notizbüchern bleiben in ihrem Buch; angeheftete zeigen sich auch hier
-      const l = nSort(nAlle().filter(r => !r.daten.buch || !NZ.get(r.daten.buch) || r.daten.pin)), pin = l.filter(r => r.daten.pin), rest = l.filter(r => !r.daten.pin);
-      el.innerHTML = l.length ? (pin.length ? `<div class="lbl">Angeheftet</div>${nRaster(pin)}${rest.length ? '<div class="lbl">Weitere</div>' : ''}` : '') + nRaster(rest)
-        : '<div class="empty">Noch keine Notizen. Mit dem Plus unten rechts geht es los.</div>';
-    }
+      const passt = t => q.split(/\s+/).every(w => t.includes(w)), bu = nBuecher().filter(b => passt((b.daten.titel || '').toLowerCase())), tr = nSort(nAlle().filter(r => passt(nInhalt(r))));
+      el.innerHTML = bu.map(nBuchKarte).join('') + (tr.length ? nRaster(tr) : bu.length ? '' : '<div class="empty">Nichts gefunden.</div>');
+      el.querySelectorAll('.nk').forEach(k => nHalten(k, () => nMenue(k.dataset.id, zeig)));
+      el.querySelectorAll('.nbuch').forEach(k => nHalten(k, () => nBuchMenue(k.dataset.id)));
+    } else nPinnwand(el, zeig);
     nBilder(el);
-    el.querySelectorAll('.nk').forEach(k => nHalten(k, () => nMenue(k.dataset.id, zeig)));
-    el.querySelectorAll('.nbuch').forEach(k => nHalten(k, () => nBuchMenue(k.getAttribute('href').split('/')[2])));
   };
   $('#nq').oninput = e => { nSuche = e.target.value; zeig(); };
   $('#nPlus').onclick = () => nNeuWahl();
@@ -211,10 +288,12 @@ function nMenue(id, fertig, offen) {
     <button class="opt" data-a="teilen">${ic(r.geteilt ? 'leute' : 'schloss')} ${r.geteilt ? 'Geteilt' : 'Teilen'}</button>
     <button class="opt" data-a="ort">${ic('ordner')} ${r.daten.buch && NZ.get(r.daten.buch) ? 'Verschieben' : 'In ein Notizbuch legen'}</button>
     <button class="opt" data-a="kopie">${ic('copy')} Kopie anlegen</button>
+    ${offen ? '' : nBreitKnopf(id)}
     ${offen ? `<button class="opt" data-a="stil">${ic('papier')} Papier &amp; Schrift</button><button class="opt" data-a="erl">${ic('haken')} Erledigte entfernen</button>` : ''}
     ${NZ.eigene(r) ? `<button class="opt rot" data-a="weg">${ic('muell')} Löschen</button>` : ''}`, (e, zu) => {
     const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return; zu();
-    if (a === 'pin') { NZ.aendern(id, d => { if (d.pin) delete d.pin; else d.pin = true; }); fertig?.(); }
+    if (a === 'pin') { NZ.aendern(id, d => { if (d.pin) delete d.pin; else d.pin = true; }); if (r.daten.pin && nAufWand() && nOrdnung()) nNachOben(id); fertig?.(); }
+    if (a === 'breit') nBreit(id);
     if (a === 'teilen') nTeilen(id, fertig);
     if (a === 'ort') nOrt(id, fertig);
     if (a === 'stil') NE.stil();
@@ -234,7 +313,7 @@ async function nKopie(r) {
 }
 function nOrt(id, fertig) {
   const r = NZ.get(id), l = nBuecher();
-  sheet(`<div class="grip"></div><h3>Wohin?</h3><button class="opt" data-b="">${ic('seite')} Schnelle Notizen (ohne Buch)</button>${l.map(b => `<div class="north"><b>${esc(b.daten.titel)}</b>${(b.daten.abschnitte || []).map(a => `<button class="opt${r.daten.buch === b.id && r.daten.abschnitt === a.id ? ' on' : ''}" data-b="${b.id}" data-s="${esc(a.id)}"><i style="background:${nAbFarbe(a)}"></i>${esc(a.titel)}</button>`).join('')}</div>`).join('')}<button class="opt" data-neu="1">${ic('plus')} Neues Notizbuch</button>`, (e, zu) => {
+  sheet(`<div class="grip"></div><h3>Wohin?</h3><button class="opt" data-b="">${ic('seite')} Übersicht (ohne Buch)</button>${l.map(b => `<div class="north"><b>${esc(b.daten.titel)}</b>${(b.daten.abschnitte || []).map(a => `<button class="opt${r.daten.buch === b.id && r.daten.abschnitt === a.id ? ' on' : ''}" data-b="${b.id}" data-s="${esc(a.id)}"><i style="background:${nAbFarbe(a)}"></i>${esc(a.titel)}</button>`).join('')}</div>`).join('')}<button class="opt" data-neu="1">${ic('plus')} Neues Notizbuch</button>`, (e, zu) => {
     if (e.target.closest('[data-neu]')) { zu(); nBuchForm(null, b => { nHin(id, b.id, b.daten.abschnitte[0].id); fertig?.(); }); return; }
     const o = e.target.closest('[data-b]'); if (!o) return; zu(); nHin(id, o.dataset.b, o.dataset.s); fertig?.();
   });
@@ -243,7 +322,7 @@ function nHin(id, buch, abschnitt) {
   const b = buch && NZ.get(buch), r = NZ.get(id), teil = b?.geteilt && !r.geteilt && NZ.eigene(r);
   if (teil && !confirm(`„${b.daten.titel}“ ist geteilt. Dann sieht die andere Person diese Notiz auch. Trotzdem hineinlegen?`)) return;
   NZ.aendern(id, (d, x) => { if (b) { d.buch = buch; d.abschnitt = abschnitt; } else { delete d.buch; delete d.abschnitt; } if (teil) x.geteilt = true; });
-  toast(b ? `Liegt jetzt in „${b.daten.titel}“` : 'Liegt jetzt bei den schnellen Notizen');
+  toast(b ? `Liegt jetzt in „${b.daten.titel}“` : 'Liegt jetzt auf der Übersicht');
 }
 function nPapierkorb() {
   const l = () => NZ.liste().filter(r => r.geloescht && NZ.eigene(r)).sort((a, b) => b.t - a.t);
@@ -285,9 +364,10 @@ function nBuchForm(id, fertig) {
 }
 function nBuchMenue(id, offen) {
   const b = NZ.get(id); if (!b) return;
-  sheet(`<div class="grip"></div><h3>${esc(b.daten.titel)}</h3><button class="opt" data-a="form">${ic('stift')} Name und Einband</button><button class="opt" data-a="teilen">${ic(b.geteilt ? 'leute' : 'schloss')} ${b.geteilt ? 'Geteilt' : 'Ganzes Buch teilen'}</button>${NZ.eigene(b) ? `<button class="opt rot" data-a="weg">${ic('muell')} Buch löschen</button>` : ''}`, (e, zu) => {
+  sheet(`<div class="grip"></div><h3>${esc(b.daten.titel)}</h3><button class="opt" data-a="form">${ic('stift')} Name und Einband</button>${offen ? '' : nBreitKnopf(id)}<button class="opt" data-a="teilen">${ic(b.geteilt ? 'leute' : 'schloss')} ${b.geteilt ? 'Geteilt' : 'Ganzes Buch teilen'}</button>${NZ.eigene(b) ? `<button class="opt rot" data-a="weg">${ic('muell')} Buch löschen</button>` : ''}`, (e, zu) => {
     const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return; zu();
     if (a === 'form') nBuchForm(id);
+    if (a === 'breit') nBreit(id);
     if (a === 'teilen') nTeilen(id, () => nNeuZeichnen?.());
     if (a === 'weg') {
       const s = nAlle().filter(r => r.daten.buch === id && NZ.eigene(r));
@@ -305,7 +385,7 @@ function vBuch(id) {
     const drin = a => seiten.filter(r => (abs.some(x => x.id === r.daten.abschnitt) ? r.daten.abschnitt : abs[0]?.id) === a.id);
     view().innerHTML = `<div class="wrap nbo"><div class="nkopf"><button class="nzur" id="nz" aria-label="Zurück">${ic('back', 22)}</button><h1>${esc(b.daten.titel)}</h1>${b.geteilt ? nGeteilt(b) : ''}<button class="nmehr" id="bm" aria-label="Mehr">${ic('mehr', 20)}</button></div>
       <div class="nbt"><div class="nba">${abs.map(a => `<button data-s="${esc(a.id)}" class="${a === akt ? 'on' : ''}" style="background-color:${nAbFarbe(a)}">${esc(a.titel)}<small>${drin(a).length}</small></button>`).join('')}<button class="neu" id="an">+ Abschnitt</button></div>
-      <div class="nbs">${akt ? `<div class="nbk"><i style="background:${nAbFarbe(akt)}"></i><h2>${esc(akt.titel)}</h2><button id="am" aria-label="Abschnitt ändern">${ic('mehr', 17)}</button></div>${drin(akt).map(r => `<a class="nse" href="#/notiz/${r.id}" data-id="${r.id}"><b>${esc(nTitel(r))}</b><small>${r.daten.pin ? ic('pin', 11) + ' ' : ''}${nWann(r.t)}</small></a>`).join('') || '<div class="empty">Noch keine Seite.</div>'}<button class="btn nsneu" id="sn">+ Seite</button>` : '<div class="empty">Lege links einen Abschnitt an.</div>'}</div></div></div>`;
+      <div class="nbs">${akt ? `<div class="nbk"><i style="background:${nAbFarbe(akt)}"></i><h2>${esc(akt.titel)}</h2><button id="am" aria-label="Abschnitt ändern">${ic('mehr', 17)}</button></div>${drin(akt).map(r => `<a class="nse ${nKlassen(r.daten)}" href="#/notiz/${r.id}" data-id="${r.id}" style="${esc(nZeile(r.daten, true))}"><b>${esc(nTitel(r))}</b><small>${r.daten.pin ? ic('pin', 11) + ' ' : ''}${nWann(r.t)}</small></a>`).join('') || '<div class="empty">Noch keine Seite.</div>'}<button class="btn nsneu" id="sn">+ Seite</button>` : '<div class="empty">Lege links einen Abschnitt an.</div>'}</div></div></div>`;
     $('#nz').onclick = () => history.back();
     $('#bm').onclick = () => nBuchMenue(id, true);
     view().querySelectorAll('[data-s]').forEach(k => k.onclick = () => { nAbAkt[id] = k.dataset.s; zeig(); });

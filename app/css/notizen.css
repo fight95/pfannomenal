@@ -17,7 +17,7 @@
 .pm-liniert{--bi:linear-gradient(to top,var(--pl) 1px,transparent 1px);--bs:100% var(--lh)}
 .pm-kariert{--bi:linear-gradient(to top,var(--pl) 1px,transparent 1px),linear-gradient(to right,var(--pl) 1px,transparent 1px);--bs:var(--lh) var(--lh)}
 .pm-punkte{--bi:radial-gradient(circle at 50% calc(100% - 1.5px),var(--pm) 1.1px,transparent 1.6px);--bs:var(--lh) var(--lh)}
-.blatt,.nk,.npap i{background-color:var(--pg);background-image:var(--bi,none);background-size:var(--bs,auto);background-position:0 var(--lo,0);color:var(--pt)}
+.blatt,.nk,.nse,.npap i{background-color:var(--pg);background-image:var(--bi,none);background-size:var(--bs,auto);background-position:0 var(--lo,0);color:var(--pt)}
 
 /* ---- Übersicht ---- */
 .nkopf{display:flex;align-items:center;gap:10px;margin-bottom:14px}.nkopf h1{margin:0;flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
@@ -31,9 +31,9 @@
 .nhinw{display:block;font-size:13px;text-decoration:none;border-left:3px solid var(--hanko);background:rgba(200,67,43,.07);padding:9px 12px;margin-bottom:16px}
 .nraster{display:flex;gap:12px;align-items:flex-start}.nraster>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px}
 .nk{display:block;text-decoration:none;border-radius:9px;box-shadow:0 1px 5px rgba(31,53,80,.17);overflow:hidden;padding:0 13px var(--lh);font:var(--nfs)/var(--lh) var(--nf);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.nk .nkk{display:flex;align-items:flex-start;min-height:calc(var(--lh)*2)}
-.nk .nkk b{flex:1;min-width:0;font:500 19px/var(--lh) "Shippori Mincho",Georgia,serif;overflow-wrap:anywhere;padding-top:var(--lh);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.nks{display:flex;gap:6px;align-items:center;margin-left:auto;padding-top:9px;color:var(--pm);height:var(--lh)}
+.nk .nkk{position:relative;display:flex;align-items:flex-start;min-height:calc(var(--lh)*2)}
+.nk .nkk b{flex:1;min-width:0;font:500 19px/var(--lh) "Shippori Mincho",Georgia,serif;overflow-wrap:anywhere;padding-top:var(--lh);hyphens:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nks{position:absolute;right:0;top:0;display:flex;gap:6px;align-items:center;margin-left:auto;padding-top:9px;color:var(--pm);height:var(--lh)}
 .ngt{display:inline-flex;align-items:center;gap:4px;font:500 11px/1 var(--fb);white-space:nowrap}.ngp{opacity:.75;display:inline-flex}
 .nk .nki{overflow:hidden}.nk .nki>*{margin:0}
 .nk .kl{display:flex;gap:8px;min-width:0}.nk .kl span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;min-width:0;padding-right:4px}
@@ -45,6 +45,17 @@
 .nkb{display:flex;align-items:center;gap:5px;font:11px/var(--lh) var(--fb);color:var(--pm);margin-bottom:calc(var(--lh)*-.6)}
 .nplus{position:fixed;right:max(18px,calc(50vw - 342px));bottom:calc(84px + var(--safe-b));width:58px;height:58px;border-radius:50%;border:0;background:var(--hanko);color:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(120,40,25,.4);z-index:20;cursor:pointer}
 .notizen{padding-bottom:90px}
+/* Liniertes Papier hat auch auf der Kachel den roten Rand, Kreise sitzen links davon */
+.nk.pm-liniert,.nse.pm-liniert{position:relative;padding-left:35px}
+.nk.pm-liniert::before,.nse.pm-liniert::before{content:"";position:absolute;top:0;bottom:0;left:27px;width:1.2px;background:var(--pr);pointer-events:none}
+.nk.pm-liniert .nki{overflow:visible}.nk.pm-liniert .kl.todo i{margin-left:-28px;margin-right:6px}
+/* Pinnwand */
+.nzieh{font-size:13px;color:var(--muted);margin:0 0 12px}
+.nwand{position:relative}.nwand>*{position:absolute;left:0;top:0;width:calc(50% - 6px);margin:0;box-sizing:border-box;-webkit-user-drag:none}.nwand>.breit{width:100%}
+.nwand.sanft>*{transition:transform .2s ease}.nwand>.hoch{z-index:5;transition:none;box-shadow:0 12px 28px rgba(31,53,80,.38);touch-action:none}
+.nluecke{border:1.6px dashed var(--rule2);border-radius:9px}
+.nwand>.nk.pm-liniert{position:absolute}
+.nwand>.nbuch:not(.breit){padding:22px 12px 0 40px;background-position:left center;background-size:auto 113%}.nwand>.nbuch:not(.breit) b{font-size:19px;max-width:none}.nwand>.nbuch:not(.breit) span{left:40px}
 /* ---- Notizbücher ---- */
 .nbuch{position:relative;display:block;height:150px;border-radius:7px;margin-bottom:16px;background-size:cover;background-position:center right;color:#fff;text-decoration:none;padding:26px 20px 0 58px;box-shadow:0 3px 10px rgba(31,53,80,.3);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .nbuch b{display:block;font:500 25px/1.15 "Shippori Mincho",Georgia,serif;max-width:62%;overflow-wrap:anywhere;text-shadow:0 1px 3px rgba(0,0,0,.35)}.nbuch small{font-size:13px;opacity:.9}
@@ -56,7 +67,7 @@
 .nba button.on{margin-right:0;opacity:1;padding-top:14px;padding-bottom:14px}.nba .neu{background:none!important;color:var(--ink);border:1.2px solid var(--rule2);border-radius:18px;font-size:12.5px;padding:7px 10px;opacity:1;justify-content:center}
 .nbs{background:var(--paper);border-radius:9px;box-shadow:0 1px 6px rgba(31,53,80,.16);padding:15px 14px;min-width:0}
 .nbk{display:flex;align-items:center;gap:9px;margin-bottom:10px}.nbk i{width:7px;height:22px;border-radius:3px;flex:none}.nbk h2{margin:0;flex:1;font-family:"Shippori Mincho",Georgia,serif;font-size:21px;overflow-wrap:anywhere;min-width:0}.nbk button{border:0;background:none;padding:8px;cursor:pointer}
-.nse{display:block;border:1px solid var(--rule);border-radius:7px;padding:10px 12px;margin-bottom:8px;text-decoration:none;background:#fffdf7;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.nse b{display:block;font-weight:500;overflow-wrap:anywhere}.nse small{color:var(--muted);font-size:12px}
+.nse{display:block;border-radius:7px;padding:var(--lh) 13px calc(var(--lh)*.6);margin-bottom:10px;text-decoration:none;box-shadow:0 1px 5px rgba(31,53,80,.17);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.nse b{display:block;font:500 18px/var(--lh) "Shippori Mincho",Georgia,serif;overflow-wrap:anywhere}.nse small{display:block;color:var(--pm);font:12px/var(--lh) var(--fb)}
 .nsneu{border-color:var(--hanko);color:var(--hanko);border-radius:18px}
 /* ---- Blätter von unten ---- */
 .sheet .opt svg{flex:none}.sheet .opt.rot,.rot{color:var(--hanko)}.sheet .opt .r{margin-left:auto;color:var(--muted)}.sheet .opt small{display:block;color:var(--muted);font-size:12px}.sheet .opt.on{font-weight:700}

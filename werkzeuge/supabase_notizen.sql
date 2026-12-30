@@ -2,7 +2,7 @@
 create table if not exists public.notizen (
   id uuid primary key,
   besitzer uuid not null default auth.uid() references auth.users on delete cascade,
-  typ text not null default 'notiz' check (typ in ('notiz', 'buch')),
+  typ text not null default 'notiz' check (typ in ('notiz', 'buch', 'ordnung')),
   geteilt boolean not null default false,
   geloescht boolean not null default false,
   daten jsonb not null default '{}',

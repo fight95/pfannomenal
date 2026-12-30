@@ -1315,7 +1315,7 @@ function route() {
   const h = location.hash || '#/', [, a, b] = h.split('/');
   const tab = { '': 'Start', register: 'Start', kategorie: 'Start', region: 'Start', rezept: 'Start', dojo: 'Start', neu: 'Neu', sync: 'Liste', plan: 'Plan', liste: 'Liste', notizen: 'Notizen', notiz: 'Notizen', buch: 'Notizen', werkzeug: 'Start' }[a || ''] || 'Start';
   $('#nav').innerHTML = NAV.map(([i, l, u]) => `<a href="${u}" class="${l === tab ? 'on' : ''}">${ic(i, 22)}${l}</a>`).join('');
-  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, notizen: () => vNotizen(b === 'buecher' ? 'buecher' : 'karten'), buch: () => vBuch(b), notiz: () => NE.seite(b), neu: vNeu, sync: () => vSync(), region: () => vRegion(b), werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
+  ({ '': vStart, register: () => vRegister(), kategorie: () => vRegister(decodeURIComponent(b)), rezept: () => vRezept(b), dojo: () => vDojo(b), plan: vPlan, liste: vListe, notizen: () => vNotizen(), buch: () => vBuch(b), notiz: () => NE.seite(b), neu: vNeu, sync: () => vSync(), region: () => vRegion(b), werkzeug: () => b === 'umrechner' ? vUmrechner() : (location.replace('#/dojo/pizza')) }[a || ''] || vStart)();
   seitenMuster(a === 'kategorie' ? decodeURIComponent(b) : a === 'rezept' ? byId(b)?.kategorie : null, !a || a === 'register' ? 'start' : a === 'rezept' ? 'rezept' : a === 'dojo' ? 'dojo' : 'seite');
   window.scrollTo(0, 0);
 }

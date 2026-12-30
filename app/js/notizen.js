@@ -71,8 +71,8 @@ const NZ = (() => {
 
   let timer;
   const bald = (ms = 500) => { clearTimeout(timer); timer = setTimeout(sync, ms); };
-  function neu(typ, daten, geteilt = false) {
-    const r = { id: nid(), typ, besitzer: uid(), uid: uid(), geteilt, geloescht: false, daten, rev: 0, basis: null, neu: true, dirty: true, v: 1, t: Date.now() };
+  function neu(typ, daten, geteilt = false, id = null) {
+    const r = { id: id || nid(), typ, besitzer: uid(), uid: uid(), geteilt, geloescht: false, daten, rev: 0, basis: null, neu: true, dirty: true, v: 1, t: Date.now() };
     alle.set(r.id, r); sichern(r); bald(1200); return r;
   }
   function aendern(id, fn, ms) {
