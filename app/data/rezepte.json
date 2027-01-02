@@ -1,5 +1,5 @@
 {
- "version": "20261230-180622",
+ "version": "20270102-133206",
  "rezepte": [
   {
    "id": "allgaeuer-kaesspaetzle",
@@ -19194,6 +19194,9 @@
    },
    "Kopfschmerztabletten": {
     "a": "Drogerie"
+   },
+   "Korb": {
+    "a": "Haushalt"
    },
    "Koriander": {
     "a": "Obst & Gemüse"
